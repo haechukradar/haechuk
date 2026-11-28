@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-28T18:12:01.509Z",
+ "updatedAt": "2026-11-28T19:07:44.347Z",
  "hot": [
   "man-utd-brentford-2026-11-29",
-  "hamburg-bayern-2026-11-28",
   "man-utd-brentford-2026-11-28",
-  "malaga-bilbao-2026-11-28",
-  "lammens-man-utd-discipline"
+  "hamburg-bayern-2026-11-28",
+  "psg-lorient-2026-11-28",
+  "angers-lens-2026-11-28"
  ],
  "days": [
   "2026-10-18",
@@ -52,8 +52,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 56,
-   "added": 4,
+   "items": 58,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -63,7 +63,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 9,
+   "added": 6,
    "authorRate": 0
   },
   "espn": {
@@ -87,7 +87,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 11,
+   "added": 9,
    "authorRate": 100
   },
   "gazzetta": {
@@ -99,14 +99,14 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 13,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 5,
-   "authorRate": 84
+   "added": 6,
+   "authorRate": 80
   },
   "fblondon": {
    "ok": true,
@@ -117,19 +117,19 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 83
   },
   "waz": {
@@ -153,7 +153,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 16,
    "authorRate": 0
   },
   "fotomac": {
@@ -165,31 +165,31 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 14,
-   "added": 4,
+   "items": 16,
+   "added": 2,
    "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
@@ -201,7 +201,7 @@
   "fbinsider": {
    "ok": true,
    "items": 7,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -224,7 +224,7 @@
   },
   {
    "name": "잭 그릴리시",
-   "count": 45
+   "count": 46
   },
   {
    "name": "다비드 라야",
@@ -267,12 +267,12 @@
    "count": 30
   },
   {
-   "name": "레니 요로",
+   "name": "이스테방",
    "count": 29
   },
   {
-   "name": "이스테방",
-   "count": 28
+   "name": "레니 요로",
+   "count": 29
   },
   {
    "name": "주앙 펠릭스",
@@ -287,11 +287,11 @@
    "count": 27
   },
   {
-   "name": "티에르노 배리",
-   "count": 24
+   "name": "니코 파스",
+   "count": 25
   },
   {
-   "name": "니코 파스",
+   "name": "티에르노 배리",
    "count": 24
   },
   {
@@ -333,14 +333,14 @@
   "broad": [
    {
     "slug": "sporting-man-utd-2026-11-26",
-    "count": 50
-   },
-   {
-    "slug": "club-brugge-liverpool-2026-11-26",
-    "count": 28
+    "count": 48
    },
    {
     "slug": "man-utd-brentford-2026-11-29",
+    "count": 27
+   },
+   {
+    "slug": "club-brugge-liverpool-2026-11-26",
     "count": 27
    },
    {
@@ -372,10 +372,6 @@
     "count": 18
    },
    {
-    "slug": "losc-bayern-2026-11-25",
-    "count": 18
-   },
-   {
     "slug": "chelsea-manager-future",
     "count": 15
    },
@@ -384,7 +380,7 @@
     "count": 15
    },
    {
-    "slug": "psg-roma-2026-11-25",
+    "slug": "losc-bayern-2026-11-25",
     "count": 15
    }
   ]
@@ -432,10 +428,6 @@
     },
     {
      "ko": "제네 람멘스",
-     "count": 1
-    },
-    {
-     "ko": "세네 람멘스",
      "count": 1
     }
    ]
@@ -503,6 +495,20 @@
    ]
   },
   {
+   "en": "Juary",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "주아리",
+     "count": 8
+    },
+    {
+     "ko": "후아리",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "David Raya",
    "dictionary": null,
    "variants": [
@@ -516,20 +522,6 @@
     },
     {
      "ko": "라야",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Juary",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "주아리",
-     "count": 7
-    },
-    {
-     "ko": "후아리",
      "count": 1
     }
    ]
@@ -655,6 +647,28 @@
    ]
   },
   {
+   "en": "Vasco Seabra",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "바스코 세아브라",
+     "count": 1
+    },
+    {
+     "ko": "바스쿠 시브라",
+     "count": 1
+    },
+    {
+     "ko": "바스쿠 세브라",
+     "count": 1
+    },
+    {
+     "ko": "바스코 세브라",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "João Gião",
    "dictionary": null,
    "variants": [
@@ -669,20 +683,6 @@
     {
      "ko": "조앙 지앙",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Borja Sainz",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "보르하 사인스",
-     "count": 2
-    },
-    {
-     "ko": "보르자 사인스",
-     "count": 2
     }
    ]
   },
@@ -785,24 +785,6 @@
    ]
   },
   {
-   "en": "Vasco Seabra",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "바스코 세아브라",
-     "count": 1
-    },
-    {
-     "ko": "바스쿠 시브라",
-     "count": 1
-    },
-    {
-     "ko": "바스쿠 세브라",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Eberl",
    "dictionary": null,
    "variants": [
@@ -853,20 +835,6 @@
    ]
   },
   {
-   "en": "Buchanan",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "부캐넌",
-     "count": 2
-    },
-    {
-     "ko": "부크난",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Ruben Amorim",
    "dictionary": null,
    "variants": [
@@ -890,6 +858,20 @@
     },
     {
      "ko": "모이하",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Borja Sainz",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "보르자 사인스",
+     "count": 2
+    },
+    {
+     "ko": "보르하 사인스",
      "count": 1
     }
    ]
@@ -983,6 +965,34 @@
    ]
   },
   {
+   "en": "Timothy Weah",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "티모시 웨아",
+     "count": 1
+    },
+    {
+     "ko": "티머시 웨아",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Vuskovic",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "부스코비치",
+     "count": 1
+    },
+    {
+     "ko": "부시코비치",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Nick Woltemade",
    "dictionary": null,
    "variants": [
@@ -1048,20 +1058,6 @@
     },
     {
      "ko": "얀 조머",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Bruno",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "브루노",
-     "count": 1
-    },
-    {
-     "ko": "브루노 페르난데스",
      "count": 1
     }
    ]
@@ -1301,8 +1297,8 @@
    "llm": 707
   },
   "2026-11-29": {
-   "collected": 206,
-   "llm": 206
+   "collected": 266,
+   "llm": 266
   }
  },
  "llmErrors": []
