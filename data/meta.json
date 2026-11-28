@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T23:13:23.087Z",
+ "updatedAt": "2026-11-28T23:56:56.611Z",
  "hot": [
   "pochettino-man-utd-manager-future",
   "man-utd-affairs-fan-protest",
@@ -53,7 +53,7 @@
   "bbc": {
    "ok": true,
    "items": 55,
-   "added": 4,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -63,14 +63,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 17,
-   "added": 12,
-   "authorRate": 88
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
@@ -87,7 +87,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 3,
+   "added": 9,
    "authorRate": 100
   },
   "gazzetta": {
@@ -99,19 +99,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 1,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 4,
+   "added": 10,
    "authorRate": 82
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
@@ -146,14 +146,14 @@
   },
   "rp": {
    "ok": true,
-   "items": 20,
+   "items": 0,
    "added": 0,
-   "authorRate": 100
+   "authorRate": 0
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 11,
    "authorRate": 0
   },
   "fotomac": {
@@ -165,7 +165,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -183,7 +183,7 @@
   "sun": {
    "ok": true,
    "items": 27,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "star": {
@@ -195,12 +195,12 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 8,
+   "items": 6,
    "added": 0,
    "authorRate": 0
   }
@@ -328,8 +328,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 231,
-  "singleArticleRate": 43,
+  "recentIssues": 234,
+  "singleArticleRate": 44,
   "broad": [
    {
     "slug": "pochettino-man-utd-manager-future",
@@ -352,10 +352,6 @@
     "count": 21
    },
    {
-    "slug": "sporting-man-utd-2026-11-26",
-    "count": 19
-   },
-   {
     "slug": "fofana-chelsea-relationship",
     "count": 18
    },
@@ -364,8 +360,12 @@
     "count": 17
    },
    {
-    "slug": "joshua-kimmich-bayern-affairs-criticism",
-    "count": 17
+    "slug": "sporting-man-utd-2026-11-26",
+    "count": 16
+   },
+   {
+    "slug": "psg-lorient-2026-11-28",
+    "count": 15
    },
    {
     "slug": "everton-liverpool-2026-11-29",
@@ -377,6 +377,10 @@
    },
    {
     "slug": "viktoria-plzen-benfica-2026-11-26",
+    "count": 15
+   },
+   {
+    "slug": "joshua-kimmich-bayern-affairs-criticism",
     "count": 15
    }
   ]
@@ -412,10 +416,6 @@
     },
     {
      "ko": "센 람멘스",
-     "count": 1
-    },
-    {
-     "ko": "람멘스",
      "count": 1
     }
    ]
@@ -639,6 +639,20 @@
    ]
   },
   {
+   "en": "Wahi",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "와히",
+     "count": 4
+    },
+    {
+     "ko": "와이",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Blessin",
    "dictionary": null,
    "variants": [
@@ -649,20 +663,6 @@
     {
      "ko": "블레싱",
      "count": 2
-    }
-   ]
-  },
-  {
-   "en": "Victor Munoz",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "빅토르 무뇨스",
-     "count": 3
-    },
-    {
-     "ko": "비토르 무뇨스",
-     "count": 1
     }
    ]
   },
@@ -802,6 +802,20 @@
     },
     {
      "ko": "모이하",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Víctor Muñoz",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "빅토르 무뇨스",
+     "count": 2
+    },
+    {
+     "ko": "비토르 무뇨스",
      "count": 1
     }
    ]
@@ -1043,6 +1057,20 @@
    ]
   },
   {
+   "en": "Tiago Margarido",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "티아구 마르가리두",
+     "count": 1
+    },
+    {
+     "ko": "티아구 마르가리도",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Overton",
    "dictionary": null,
    "variants": [
@@ -1122,34 +1150,6 @@
     },
     {
      "ko": "부르거",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Enache",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "에나체",
-     "count": 1
-    },
-    {
-     "ko": "에나슈",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Kahn",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "칼",
-     "count": 1
-    },
-    {
-     "ko": "칸",
      "count": 1
     }
    ]
@@ -1277,8 +1277,8 @@
    "llm": 707
   },
   "2026-11-29": {
-   "collected": 488,
-   "llm": 488
+   "collected": 520,
+   "llm": 520
   }
  },
  "llmErrors": []
