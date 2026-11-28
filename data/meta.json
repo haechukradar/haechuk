@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-28T22:25:57.877Z",
+ "updatedAt": "2026-11-28T23:13:23.087Z",
  "hot": [
   "pochettino-man-utd-manager-future",
+  "man-utd-affairs-fan-protest",
+  "man-utd-result-2026-11-28",
   "elche-atletico-2026-11-28",
-  "psg-lorient-2026-11-28",
-  "man-utd-brentford-2026-11-29",
-  "ipswich-aston-villa-2026-11-28"
+  "psg-lorient-2026-11-28"
  ],
  "days": [
   "2026-10-18",
@@ -53,7 +53,7 @@
   "bbc": {
    "ok": true,
    "items": 55,
-   "added": 0,
+   "added": 4,
    "authorRate": 0
   },
   "guardian": {
@@ -63,14 +63,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 4,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 17,
+   "added": 12,
+   "authorRate": 88
   },
   "athletic": {
    "ok": true,
@@ -87,7 +87,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 8,
+   "added": 3,
    "authorRate": 100
   },
   "gazzetta": {
@@ -99,19 +99,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 10,
+   "added": 6,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 4,
    "authorRate": 82
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
@@ -153,7 +153,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 6,
    "authorRate": 0
   },
   "fotomac": {
@@ -165,7 +165,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -182,8 +182,8 @@
   },
   "sun": {
    "ok": true,
-   "items": 23,
-   "added": 2,
+   "items": 27,
+   "added": 4,
    "authorRate": 100
   },
   "star": {
@@ -195,12 +195,12 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 11,
+   "items": 8,
    "added": 0,
    "authorRate": 0
   }
@@ -332,31 +332,27 @@
   "singleArticleRate": 43,
   "broad": [
    {
+    "slug": "pochettino-man-utd-manager-future",
+    "count": 28
+   },
+   {
     "slug": "man-utd-brentford-2026-11-29",
     "count": 28
    },
    {
-    "slug": "sporting-man-utd-2026-11-26",
-    "count": 28
-   },
-   {
-    "slug": "pochettino-man-utd-manager-future",
-    "count": 27
+    "slug": "arsenal-man-city-2026-11-29",
+    "count": 23
    },
    {
     "slug": "besiktas-hapoel-2026-11-22",
     "count": 23
    },
    {
-    "slug": "arsenal-man-city-2026-11-29",
-    "count": 22
-   },
-   {
     "slug": "marseille-levski-2026-11-26",
     "count": 21
    },
    {
-    "slug": "joshua-kimmich-bayern-affairs-criticism",
+    "slug": "sporting-man-utd-2026-11-26",
     "count": 19
    },
    {
@@ -365,6 +361,10 @@
    },
    {
     "slug": "man-city-affairs-charges",
+    "count": 17
+   },
+   {
+    "slug": "joshua-kimmich-bayern-affairs-criticism",
     "count": 17
    },
    {
@@ -388,7 +388,7 @@
    "variants": [
     {
      "ko": "셴 램멘스",
-     "count": 4
+     "count": 5
     },
     {
      "ko": "램멘스",
@@ -417,10 +417,6 @@
     {
      "ko": "람멘스",
      "count": 1
-    },
-    {
-     "ko": "세네 라먼스",
-     "count": 1
     }
    ]
   },
@@ -430,7 +426,7 @@
    "variants": [
     {
      "ko": "무리뉴",
-     "count": 9
+     "count": 12
     },
     {
      "ko": "모리뉴",
@@ -452,6 +448,24 @@
     },
     {
      "ko": "마르코 시우바",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Matthias Jaissle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "야이슬레",
+     "count": 6
+    },
+    {
+     "ko": "마티아스 야이슬레",
+     "count": 3
+    },
+    {
+     "ko": "자이슬레",
      "count": 1
     }
    ]
@@ -489,32 +503,6 @@
    ]
   },
   {
-   "en": "Lammens",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "라멘스",
-     "count": 2
-    },
-    {
-     "ko": "란스",
-     "count": 2
-    },
-    {
-     "ko": "래먼스",
-     "count": 1
-    },
-    {
-     "ko": "램메스",
-     "count": 1
-    },
-    {
-     "ko": "람멘스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Abdallah Sima",
    "dictionary": null,
    "variants": [
@@ -528,6 +516,24 @@
     },
     {
      "ko": "아브달라 시마",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Lammens",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "라멘스",
+     "count": 2
+    },
+    {
+     "ko": "란스",
+     "count": 2
+    },
+    {
+     "ko": "래먼스",
      "count": 1
     }
    ]
@@ -643,20 +649,6 @@
     {
      "ko": "블레싱",
      "count": 2
-    }
-   ]
-  },
-  {
-   "en": "Nuno Mendes",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "누노 멘데스",
-     "count": 3
-    },
-    {
-     "ko": "누노 메스",
-     "count": 1
     }
    ]
   },
@@ -1037,20 +1029,6 @@
    ]
   },
   {
-   "en": "André",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "앙드레",
-     "count": 1
-    },
-    {
-     "ko": "안드레",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "McInnes",
    "dictionary": null,
    "variants": [
@@ -1158,6 +1136,20 @@
     },
     {
      "ko": "에나슈",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Kahn",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "칼",
+     "count": 1
+    },
+    {
+     "ko": "칸",
      "count": 1
     }
    ]
@@ -1285,8 +1277,8 @@
    "llm": 707
   },
   "2026-11-29": {
-   "collected": 442,
-   "llm": 442
+   "collected": 488,
+   "llm": 488
   }
  },
  "llmErrors": []
