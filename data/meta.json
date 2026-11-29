@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-29T04:59:29.592Z",
+ "updatedAt": "2026-11-29T05:57:39.406Z",
  "hot": [
-  "pochettino-man-utd-manager-future",
   "man-utd-affairs-fan-protest",
-  "man-utd-result-2026-11-28",
-  "elche-atletico-2026-11-28",
-  "psg-lorient-2026-11-28"
+  "everton-liverpool-2026-11-29",
+  "arsenal-man-city-2026-11-29",
+  "pochettino-man-utd-manager-future",
+  "man-utd-result-2026-11-28"
  ],
  "days": [
   "2026-10-18",
@@ -75,7 +75,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 4,
    "authorRate": 0
   },
   "marca": {
@@ -99,13 +99,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 3,
    "authorRate": 84
   },
   "fblondon": {
@@ -117,13 +117,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
@@ -159,7 +159,7 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
@@ -177,7 +177,7 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
@@ -332,16 +332,16 @@
   "singleArticleRate": 45,
   "broad": [
    {
-    "slug": "pochettino-man-utd-manager-future",
-    "count": 28
-   },
-   {
     "slug": "man-utd-brentford-2026-11-29",
     "count": 28
    },
    {
+    "slug": "pochettino-man-utd-manager-future",
+    "count": 27
+   },
+   {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 23
+    "count": 24
    },
    {
     "slug": "besiktas-hapoel-2026-11-22",
@@ -360,12 +360,12 @@
     "count": 18
    },
    {
-    "slug": "psg-lorient-2026-11-28",
-    "count": 15
+    "slug": "everton-liverpool-2026-11-29",
+    "count": 16
    },
    {
-    "slug": "everton-liverpool-2026-11-29",
-    "count": 15
+    "slug": "psg-lorient-2026-11-28",
+    "count": 16
    },
    {
     "slug": "chelsea-manager-future",
@@ -373,10 +373,6 @@
    },
    {
     "slug": "viktoria-plzen-benfica-2026-11-26",
-    "count": 15
-   },
-   {
-    "slug": "joshua-kimmich-bayern-affairs-criticism",
     "count": 15
    }
   ]
@@ -427,6 +423,24 @@
    ]
   },
   {
+   "en": "Matthias Jaissle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "야이슬레",
+     "count": 7
+    },
+    {
+     "ko": "마티아스 야이슬레",
+     "count": 3
+    },
+    {
+     "ko": "자이슬레",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Marco Silva",
    "dictionary": null,
    "variants": [
@@ -440,24 +454,6 @@
     },
     {
      "ko": "마르코 시우바",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Matthias Jaissle",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "야이슬레",
-     "count": 6
-    },
-    {
-     "ko": "마티아스 야이슬레",
-     "count": 3
-    },
-    {
-     "ko": "자이슬레",
      "count": 1
     }
    ]
@@ -1269,8 +1265,8 @@
    "llm": 707
   },
   "2026-11-29": {
-   "collected": 556,
-   "llm": 556
+   "collected": 571,
+   "llm": 571
   }
  },
  "llmErrors": []
