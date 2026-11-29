@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T22:16:51.234Z",
+ "updatedAt": "2026-11-29T23:14:49.565Z",
  "hot": [
   "arsenal-man-city-2026-11-29",
   "como-juventus-2026-11-29",
@@ -53,8 +53,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 76,
-   "added": 5,
+   "items": 77,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -64,7 +64,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -87,8 +87,8 @@
   },
   "as": {
    "ok": true,
-   "items": 49,
-   "added": 12,
+   "items": 50,
+   "added": 8,
    "authorRate": 100
   },
   "gazzetta": {
@@ -100,14 +100,14 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 6,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 2,
-   "authorRate": 88
+   "added": 6,
+   "authorRate": 90
   },
   "fblondon": {
    "ok": true,
@@ -154,7 +154,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 12,
+   "added": 8,
    "authorRate": 0
   },
   "fotomac": {
@@ -166,7 +166,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -184,7 +184,7 @@
   "sun": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 2,
    "authorRate": 100
   },
   "star": {
@@ -196,13 +196,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 7,
-   "added": 1,
+   "items": 4,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -329,7 +329,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 252,
+  "recentIssues": 251,
   "singleArticleRate": 43,
   "broad": [
    {
@@ -355,10 +355,6 @@
    {
     "slug": "psg-lorient-2026-11-28",
     "count": 17
-   },
-   {
-    "slug": "chelsea-manager-future",
-    "count": 16
    },
    {
     "slug": "fofana-chelsea-relationship",
@@ -513,6 +509,24 @@
     },
     {
      "ko": "룬트리넬리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Tonda Eckert",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에케르트",
+     "count": 3
+    },
+    {
+     "ko": "토니 에케르트",
+     "count": 1
+    },
+    {
+     "ko": "톤다 에커트",
      "count": 1
     }
    ]
@@ -682,11 +696,11 @@
      "count": 2
     },
     {
-     "ko": "미카우타체",
+     "ko": "미카우타드제",
      "count": 1
     },
     {
-     "ko": "미카우타드제",
+     "ko": "미카우타체",
      "count": 1
     }
    ]
@@ -998,6 +1012,20 @@
    ]
   },
   {
+   "en": "Randal Kolo Muani",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "랑달 콜로 무아니",
+     "count": 2
+    },
+    {
+     "ko": "랜달 콜로 무아니",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Soulé",
    "dictionary": null,
    "variants": [
@@ -1095,34 +1123,6 @@
     },
     {
      "ko": "에나슈",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Kahn",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "칼",
-     "count": 1
-    },
-    {
-     "ko": "칸",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Arda Güler",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아르다 귈레",
-     "count": 1
-    },
-    {
-     "ko": "아르다 귈러",
      "count": 1
     }
    ]
@@ -1254,8 +1254,8 @@
    "llm": 830
   },
   "2026-11-30": {
-   "collected": 470,
-   "llm": 470
+   "collected": 502,
+   "llm": 502
   }
  },
  "llmErrors": []
