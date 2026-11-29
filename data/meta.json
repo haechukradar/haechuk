@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T00:53:38.712Z",
+ "updatedAt": "2026-11-29T02:03:53.571Z",
  "hot": [
   "pochettino-man-utd-manager-future",
   "man-utd-affairs-fan-protest",
@@ -53,7 +53,7 @@
   "bbc": {
    "ok": true,
    "items": 55,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -75,7 +75,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -87,7 +87,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -153,7 +153,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 9,
+   "added": 2,
    "authorRate": 0
   },
   "fotomac": {
@@ -200,7 +200,7 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 1,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -328,7 +328,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 236,
+  "recentIssues": 237,
   "singleArticleRate": 44,
   "broad": [
    {
@@ -549,28 +549,6 @@
    ]
   },
   {
-   "en": "Vasco Seabra",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "바스코 세아브라",
-     "count": 2
-    },
-    {
-     "ko": "바스쿠 시브라",
-     "count": 1
-    },
-    {
-     "ko": "바스쿠 세브라",
-     "count": 1
-    },
-    {
-     "ko": "바스코 세브라",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Stefan Borson",
    "dictionary": null,
    "variants": [
@@ -659,6 +637,28 @@
     {
      "ko": "블레싱",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Vasco Seabra",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "바스쿠 시브라",
+     "count": 1
+    },
+    {
+     "ko": "바스쿠 세브라",
+     "count": 1
+    },
+    {
+     "ko": "바스코 세아브라",
+     "count": 1
+    },
+    {
+     "ko": "바스코 세브라",
+     "count": 1
     }
    ]
   },
@@ -1053,20 +1053,6 @@
    ]
   },
   {
-   "en": "Seedorf",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "세도르프",
-     "count": 1
-    },
-    {
-     "ko": "세들프",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "McInnes",
    "dictionary": null,
    "variants": [
@@ -1146,6 +1132,20 @@
     },
     {
      "ko": "아모링",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Diego Moreira",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "디에고 모레이라",
+     "count": 1
+    },
+    {
+     "ko": "디오고 모레이라",
      "count": 1
     }
    ]
@@ -1273,8 +1273,8 @@
    "llm": 707
   },
   "2026-11-29": {
-   "collected": 536,
-   "llm": 536
+   "collected": 539,
+   "llm": 539
   }
  },
  "llmErrors": []
