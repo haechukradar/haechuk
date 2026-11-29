@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T17:43:52.286Z",
+ "updatedAt": "2026-11-29T18:27:31.961Z",
  "hot": [
   "arsenal-man-city-2026-11-29",
   "everton-liverpool-2026-11-29",
@@ -64,7 +64,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 5,
    "authorRate": 0
   },
   "espn": {
@@ -88,7 +88,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 6,
+   "added": 5,
    "authorRate": 100
   },
   "gazzetta": {
@@ -100,37 +100,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 12,
+   "added": 13,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 7,
+   "added": 4,
    "authorRate": 88
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 1,
    "authorRate": 83
   },
   "waz": {
@@ -166,7 +166,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "stoke": {
@@ -184,7 +184,7 @@
   "sun": {
    "ok": true,
    "items": 23,
-   "added": 3,
+   "added": 1,
    "authorRate": 96
   },
   "star": {
@@ -196,13 +196,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
    "items": 14,
-   "added": 4,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -224,12 +224,12 @@
    "count": 52
   },
   {
-   "name": "잭 그릴리시",
-   "count": 48
+   "name": "노이어",
+   "count": 49
   },
   {
-   "name": "노이어",
-   "count": 46
+   "name": "잭 그릴리시",
+   "count": 48
   },
   {
    "name": "다비드 라야",
@@ -265,7 +265,7 @@
   },
   {
    "name": "마누엘 노이어",
-   "count": 31
+   "count": 32
   },
   {
    "name": "이스테방",
@@ -329,16 +329,16 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 241,
-  "singleArticleRate": 46,
+  "recentIssues": 242,
+  "singleArticleRate": 44,
   "broad": [
    {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 47
+    "count": 48
    },
    {
     "slug": "everton-liverpool-2026-11-29",
-    "count": 46
+    "count": 47
    },
    {
     "slug": "man-utd-brentford-2026-11-29",
@@ -350,7 +350,7 @@
    },
    {
     "slug": "marseille-levski-2026-11-26",
-    "count": 19
+    "count": 18
    },
    {
     "slug": "psg-lorient-2026-11-28",
@@ -361,11 +361,11 @@
     "count": 17
    },
    {
-    "slug": "chelsea-manager-future",
+    "slug": "sunderland-tottenham-2026-11-29",
     "count": 16
    },
    {
-    "slug": "besiktas-hapoel-2026-11-22",
+    "slug": "chelsea-manager-future",
     "count": 16
    }
   ]
@@ -381,7 +381,7 @@
     },
     {
      "ko": "마티아스 야이슬레",
-     "count": 2
+     "count": 3
     },
     {
      "ko": "매티아스 야이슬레",
@@ -590,20 +590,6 @@
    ]
   },
   {
-   "en": "Ingvar Jonsson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "잉바르 욘손",
-     "count": 3
-    },
-    {
-     "ko": "잉바르 요나손",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Honorat",
    "dictionary": null,
    "variants": [
@@ -743,6 +729,20 @@
     },
     {
      "ko": "키스 와이네스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Ingvar Jonsson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "잉바르 욘손",
+     "count": 2
+    },
+    {
+     "ko": "잉바르 요나손",
      "count": 1
     }
    ]
@@ -1254,8 +1254,8 @@
    "llm": 830
   },
   "2026-11-30": {
-   "collected": 218,
-   "llm": 218
+   "collected": 266,
+   "llm": 266
   }
  },
  "llmErrors": []
