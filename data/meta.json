@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-29T10:21:26.346Z",
+ "updatedAt": "2026-11-29T11:17:54.254Z",
  "hot": [
+  "everton-liverpool-2026-11-29",
   "arsenal-man-city-2026-11-29",
-  "mourinho-benfica-discipline",
-  "laimer-injury",
   "pochettino-man-utd-manager-future",
-  "everton-liverpool-2026-11-29"
+  "mourinho-benfica-discipline",
+  "kimmich-tackle-discipline"
  ],
  "days": [
   "2026-10-18",
@@ -52,8 +52,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 61,
-   "added": 0,
+   "items": 63,
+   "added": 2,
    "authorRate": 0
   },
   "guardian": {
@@ -63,7 +63,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "espn": {
@@ -87,7 +87,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 6,
+   "added": 2,
    "authorRate": 100
   },
   "gazzetta": {
@@ -99,37 +99,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 8,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 0,
    "authorRate": 90
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 80
   },
   "waz": {
@@ -153,7 +153,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 3,
    "authorRate": 0
   },
   "fotomac": {
@@ -165,7 +165,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -177,7 +177,7 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
@@ -195,13 +195,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 10,
-   "added": 1,
+   "items": 12,
+   "added": 2,
    "authorRate": 0
   }
  },
@@ -228,7 +228,7 @@
   },
   {
    "name": "다비드 라야",
-   "count": 43
+   "count": 44
   },
   {
    "name": "오워노",
@@ -255,12 +255,12 @@
    "count": 38
   },
   {
-   "name": "요로",
+   "name": "그릴리시",
    "count": 37
   },
   {
-   "name": "그릴리시",
-   "count": 36
+   "name": "요로",
+   "count": 37
   },
   {
    "name": "이스테방",
@@ -328,12 +328,12 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 244,
+  "recentIssues": 241,
   "singleArticleRate": 43,
   "broad": [
    {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 33
+    "count": 34
    },
    {
     "slug": "man-utd-brentford-2026-11-29",
@@ -341,15 +341,15 @@
    },
    {
     "slug": "everton-liverpool-2026-11-29",
-    "count": 24
+    "count": 27
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 23
+    "count": 24
    },
    {
     "slug": "marseille-levski-2026-11-26",
-    "count": 21
+    "count": 20
    },
    {
     "slug": "fofana-chelsea-relationship",
@@ -360,15 +360,15 @@
     "count": 18
    },
    {
+    "slug": "man-city-affairs-charges",
+    "count": 16
+   },
+   {
     "slug": "chelsea-manager-future",
     "count": 16
    },
    {
     "slug": "psg-lorient-2026-11-28",
-    "count": 16
-   },
-   {
-    "slug": "man-city-affairs-charges",
     "count": 16
    },
    {
@@ -446,7 +446,7 @@
    "variants": [
     {
      "ko": "다비드 라야",
-     "count": 7
+     "count": 8
     },
     {
      "ko": "데이비드 라야",
@@ -767,20 +767,6 @@
    ]
   },
   {
-   "en": "Gabri Veiga",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "가브리 벡가",
-     "count": 2
-    },
-    {
-     "ko": "가브리 베이가",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Chevalier",
    "dictionary": null,
    "variants": [
@@ -943,6 +929,20 @@
    ]
   },
   {
+   "en": "Eberl",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에베를",
+     "count": 2
+    },
+    {
+     "ko": "에벌",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Bruno Genesio",
    "dictionary": null,
    "variants": [
@@ -1063,15 +1063,15 @@
    ]
   },
   {
-   "en": "Timothy Weah",
+   "en": "Gabri Veiga",
    "dictionary": null,
    "variants": [
     {
-     "ko": "티모시 웨아",
+     "ko": "가브리 베이가",
      "count": 1
     },
     {
-     "ko": "티머시 웨아",
+     "ko": "가브리 벡가",
      "count": 1
     }
    ]
@@ -1269,8 +1269,8 @@
    "llm": 707
   },
   "2026-11-29": {
-   "collected": 700,
-   "llm": 700
+   "collected": 724,
+   "llm": 724
   }
  },
  "llmErrors": []
