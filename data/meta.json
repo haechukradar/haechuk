@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-29T14:27:38.826Z",
+ "updatedAt": "2026-11-29T15:14:53.912Z",
  "hot": [
   "everton-liverpool-2026-11-29",
-  "crystal-palace-hull-2026-11-28",
+  "man-utd-affairs-fan-protest",
   "fulham-bournemouth-2026-11-29",
-  "mourinho-benfica-discipline",
-  "laimer-injury"
+  "valencia-osasuna-2026-11-29",
+  "arsenal-man-city-2026-11-29"
  ],
  "days": [
   "2026-10-18",
@@ -47,13 +47,14 @@
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 64,
-   "added": 1,
+   "items": 65,
+   "added": 3,
    "authorRate": 0
   },
   "guardian": {
@@ -63,14 +64,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 4,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 17,
+   "added": 8,
+   "authorRate": 76
   },
   "athletic": {
    "ok": true,
@@ -87,7 +88,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 0,
+   "added": 16,
    "authorRate": 100
   },
   "gazzetta": {
@@ -99,13 +100,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 13,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 1,
    "authorRate": 90
   },
   "fblondon": {
@@ -117,7 +118,7 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
@@ -141,26 +142,24 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 96
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 5,
    "authorRate": 0
   },
   "fotomac": {
-   "ok": true,
-   "items": 50,
-   "added": 1,
-   "authorRate": 0
+   "ok": false,
+   "error": "HTTP 403"
   },
   "hln": {
    "ok": true,
@@ -182,9 +181,9 @@
   },
   "sun": {
    "ok": true,
-   "items": 24,
+   "items": 23,
    "added": 3,
-   "authorRate": 92
+   "authorRate": 91
   },
   "star": {
    "ok": true,
@@ -195,13 +194,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 8,
-   "added": 4,
+   "items": 7,
+   "added": 1,
    "authorRate": 0
   }
  },
@@ -228,7 +227,7 @@
   },
   {
    "name": "다비드 라야",
-   "count": 44
+   "count": 46
   },
   {
    "name": "오워노",
@@ -283,12 +282,12 @@
    "count": 27
   },
   {
-   "name": "알리송",
+   "name": "니코 파스",
    "count": 27
   },
   {
-   "name": "니코 파스",
-   "count": 26
+   "name": "알리송",
+   "count": 27
   },
   {
    "name": "티에르노 배리",
@@ -328,16 +327,16 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 233,
-  "singleArticleRate": 42,
+  "recentIssues": 232,
+  "singleArticleRate": 41,
   "broad": [
    {
     "slug": "everton-liverpool-2026-11-29",
-    "count": 38
+    "count": 43
    },
    {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 35
+    "count": 37
    },
    {
     "slug": "man-utd-brentford-2026-11-29",
@@ -356,10 +355,6 @@
     "count": 19
    },
    {
-    "slug": "besiktas-hapoel-2026-11-22",
-    "count": 18
-   },
-   {
     "slug": "chelsea-manager-future",
     "count": 17
    },
@@ -368,12 +363,34 @@
     "count": 17
    },
    {
+    "slug": "besiktas-hapoel-2026-11-22",
+    "count": 16
+   },
+   {
     "slug": "viktoria-plzen-benfica-2026-11-26",
     "count": 15
    }
   ]
  },
  "nameReport": [
+  {
+   "en": "Marco Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르코 실바",
+     "count": 6
+    },
+    {
+     "ko": "마르코 시우바",
+     "count": 4
+    },
+    {
+     "ko": "마르쿠 실바",
+     "count": 3
+    }
+   ]
+  },
   {
    "en": "Matthias Jaissle",
    "dictionary": null,
@@ -409,29 +426,11 @@
      "count": 3
     },
     {
-     "ko": "셴 람멘스",
-     "count": 2
-    },
-    {
      "ko": "라멘스",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 실바",
-     "count": 6
     },
     {
-     "ko": "마르쿠 실바",
-     "count": 3
-    },
-    {
-     "ko": "마르코 시우바",
+     "ko": "셴 람멘스",
      "count": 1
     }
    ]
@@ -483,6 +482,20 @@
    ]
   },
   {
+   "en": "Lustrinelli",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "루스트리넬리",
+     "count": 5
+    },
+    {
+     "ko": "룬트리넬리",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Franck Haise",
    "dictionary": null,
    "variants": [
@@ -519,20 +532,6 @@
    ]
   },
   {
-   "en": "Lustrinelli",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "루스트리넬리",
-     "count": 4
-    },
-    {
-     "ko": "룬트리넬리",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Slegers",
    "dictionary": null,
    "variants": [
@@ -557,20 +556,6 @@
     {
      "ko": "와이",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Blessin",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "블레신",
-     "count": 2
-    },
-    {
-     "ko": "블레싱",
-     "count": 2
     }
    ]
   },
@@ -815,24 +800,6 @@
    ]
   },
   {
-   "en": "Will Lankshear",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "랭클셔",
-     "count": 1
-    },
-    {
-     "ko": "윌 랭클셔",
-     "count": 1
-    },
-    {
-     "ko": "윌 랭크셔",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Eberl",
    "dictionary": null,
    "variants": [
@@ -860,6 +827,20 @@
     },
     {
      "ko": "브루노 제네시오",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Blessin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "블레싱",
+     "count": 2
+    },
+    {
+     "ko": "블레신",
      "count": 1
     }
    ]
@@ -939,20 +920,6 @@
    ]
   },
   {
-   "en": "Vuskovic",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "부스코비치",
-     "count": 2
-    },
-    {
-     "ko": "부시코비치",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Carlos Eduardo",
    "dictionary": null,
    "variants": [
@@ -962,6 +929,20 @@
     },
     {
      "ko": "카를루스 에두아르두",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Vuskovic",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "부스코비치",
+     "count": 2
+    },
+    {
+     "ko": "부시코비치",
      "count": 1
     }
    ]
@@ -1133,6 +1114,20 @@
      "count": 1
     }
    ]
+  },
+  {
+   "en": "Doğan Alemdar",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "도안 알템다르",
+     "count": 1
+    },
+    {
+     "ko": "도안 알렘다르",
+     "count": 1
+    }
+   ]
   }
  ],
  "daily": {
@@ -1259,6 +1254,10 @@
   "2026-11-29": {
    "collected": 830,
    "llm": 830
+  },
+  "2026-11-30": {
+   "collected": 63,
+   "llm": 63
   }
  },
  "llmErrors": []
