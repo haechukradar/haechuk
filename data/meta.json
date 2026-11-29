@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-29T19:28:35.031Z",
+ "updatedAt": "2026-11-29T20:22:44.405Z",
  "hot": [
   "arsenal-man-city-2026-11-29",
-  "everton-liverpool-2026-11-29",
+  "barcelona-deportivo-2026-11-29",
   "sunderland-tottenham-2026-11-29",
-  "roma-monza-2026-11-29",
-  "man-utd-affairs-fan-protest"
+  "fulham-bournemouth-2026-11-29",
+  "roma-monza-2026-11-29"
  ],
  "days": [
   "2026-10-18",
@@ -53,8 +53,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 65,
-   "added": 2,
+   "items": 71,
+   "added": 10,
    "authorRate": 0
   },
   "guardian": {
@@ -64,7 +64,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 2,
    "authorRate": 0
   },
   "espn": {
@@ -76,7 +76,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -88,7 +88,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -100,25 +100,25 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 9,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 3,
-   "authorRate": 86
+   "added": 6,
+   "authorRate": 88
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 3,
    "authorRate": 100
   },
   "lecho": {
@@ -130,7 +130,7 @@
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 2,
+   "added": 0,
    "authorRate": 83
   },
   "waz": {
@@ -142,7 +142,7 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 96
   },
   "rp": {
@@ -154,7 +154,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 15,
+   "added": 12,
    "authorRate": 0
   },
   "fotomac": {
@@ -183,14 +183,14 @@
   },
   "sun": {
    "ok": true,
-   "items": 23,
-   "added": 4,
+   "items": 24,
+   "added": 1,
    "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
@@ -202,7 +202,7 @@
   "fbinsider": {
    "ok": true,
    "items": 12,
-   "added": 4,
+   "added": 2,
    "authorRate": 0
   }
  },
@@ -329,16 +329,16 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 247,
+  "recentIssues": 251,
   "singleArticleRate": 44,
   "broad": [
    {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 75
+    "count": 85
    },
    {
     "slug": "everton-liverpool-2026-11-29",
-    "count": 47
+    "count": 48
    },
    {
     "slug": "man-utd-brentford-2026-11-29",
@@ -350,7 +350,7 @@
    },
    {
     "slug": "sunderland-tottenham-2026-11-29",
-    "count": 17
+    "count": 18
    },
    {
     "slug": "psg-lorient-2026-11-28",
@@ -362,22 +362,32 @@
    },
    {
     "slug": "chelsea-manager-future",
-    "count": 16
-   },
-   {
-    "slug": "marseille-levski-2026-11-26",
-    "count": 16
+    "count": 15
    }
   ]
  },
  "nameReport": [
+  {
+   "en": "Abel Ferreira",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아벨 페헤이라",
+     "count": 13
+    },
+    {
+     "ko": "아벨 페레이라",
+     "count": 1
+    }
+   ]
+  },
   {
    "en": "Matthias Jaissle",
    "dictionary": null,
    "variants": [
     {
      "ko": "야이슬레",
-     "count": 9
+     "count": 8
     },
     {
      "ko": "마티아스 야이슬레",
@@ -394,15 +404,19 @@
    ]
   },
   {
-   "en": "Abel Ferreira",
+   "en": "Senne Lammens",
    "dictionary": null,
    "variants": [
     {
-     "ko": "아벨 페헤이라",
-     "count": 13
+     "ko": "셴 램멘스",
+     "count": 6
     },
     {
-     "ko": "아벨 페레이라",
+     "ko": "램멘스",
+     "count": 3
+    },
+    {
+     "ko": "라멘스",
      "count": 1
     }
    ]
@@ -421,24 +435,6 @@
     },
     {
      "ko": "마르쿠 실바",
-     "count": 3
-    }
-   ]
-  },
-  {
-   "en": "Senne Lammens",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "셴 램멘스",
-     "count": 6
-    },
-    {
-     "ko": "램멘스",
-     "count": 3
-    },
-    {
-     "ko": "라멘스",
      "count": 1
     }
    ]
@@ -1086,20 +1082,6 @@
    ]
   },
   {
-   "en": "Diego Moreira",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "디에고 모레이라",
-     "count": 1
-    },
-    {
-     "ko": "디오고 모레이라",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Chevalier",
    "dictionary": null,
    "variants": [
@@ -1123,6 +1105,20 @@
     },
     {
      "ko": "부르거",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Enache",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에나체",
+     "count": 1
+    },
+    {
+     "ko": "에나슈",
      "count": 1
     }
    ]
@@ -1254,8 +1250,8 @@
    "llm": 830
   },
   "2026-11-30": {
-   "collected": 331,
-   "llm": 331
+   "collected": 382,
+   "llm": 382
   }
  },
  "llmErrors": []
