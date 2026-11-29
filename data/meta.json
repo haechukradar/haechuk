@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T08:21:37.462Z",
+ "updatedAt": "2026-11-29T09:19:32.706Z",
  "hot": [
   "arsenal-man-city-2026-11-29",
   "everton-liverpool-2026-11-29",
@@ -52,8 +52,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 60,
-   "added": 2,
+   "items": 61,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -63,7 +63,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -87,7 +87,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 6,
+   "added": 3,
    "authorRate": 100
   },
   "gazzetta": {
@@ -99,37 +99,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 4,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 4,
+   "added": 3,
    "authorRate": 88
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 1,
    "authorRate": 80
   },
   "waz": {
@@ -147,7 +147,7 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
@@ -159,13 +159,13 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 4,
    "authorRate": 100
   },
   "stoke": {
@@ -177,14 +177,14 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 27,
-   "added": 3,
-   "authorRate": 100
+   "items": 28,
+   "added": 4,
+   "authorRate": 96
   },
   "star": {
    "ok": true,
@@ -195,13 +195,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 6,
-   "added": 6,
+   "items": 9,
+   "added": 3,
    "authorRate": 0
   }
  },
@@ -328,12 +328,12 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 242,
-  "singleArticleRate": 45,
+  "recentIssues": 245,
+  "singleArticleRate": 46,
   "broad": [
    {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 31
+    "count": 33
    },
    {
     "slug": "man-utd-brentford-2026-11-29",
@@ -341,11 +341,11 @@
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 22
+    "count": 23
    },
    {
     "slug": "everton-liverpool-2026-11-29",
-    "count": 21
+    "count": 22
    },
    {
     "slug": "marseille-levski-2026-11-26",
@@ -391,10 +391,6 @@
      "count": 3
     },
     {
-     "ko": "라멘스",
-     "count": 2
-    },
-    {
      "ko": "셴 람멘스",
      "count": 2
     },
@@ -404,6 +400,10 @@
     },
     {
      "ko": "세네 라멘스",
+     "count": 1
+    },
+    {
+     "ko": "라멘스",
      "count": 1
     }
    ]
@@ -435,11 +435,11 @@
      "count": 3
     },
     {
-     "ko": "자이슬레",
+     "ko": "매티아스 야이슬레",
      "count": 1
     },
     {
-     "ko": "매티아스 야이슬레",
+     "ko": "자이슬레",
      "count": 1
     }
    ]
@@ -527,38 +527,6 @@
    ]
   },
   {
-   "en": "Lammens",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "라멘스",
-     "count": 2
-    },
-    {
-     "ko": "란스",
-     "count": 2
-    },
-    {
-     "ko": "래먼스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Glasner",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "글라스너",
-     "count": 3
-    },
-    {
-     "ko": "글래스너",
-     "count": 2
-    }
-   ]
-  },
-  {
    "en": "Franck Haise",
    "dictionary": null,
    "variants": [
@@ -632,6 +600,20 @@
     },
     {
      "ko": "블레싱",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Glasner",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "글래스너",
+     "count": 2
+    },
+    {
+     "ko": "글라스너",
      "count": 2
     }
    ]
@@ -817,34 +799,6 @@
    ]
   },
   {
-   "en": "Vuskovic",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "부스코비치",
-     "count": 2
-    },
-    {
-     "ko": "부시코비치",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Sir Alex Ferguson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "퍼거슨",
-     "count": 2
-    },
-    {
-     "ko": "알렉스 퍼거슨 경",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Mohya",
    "dictionary": null,
    "variants": [
@@ -915,6 +869,20 @@
    ]
   },
   {
+   "en": "Hoeneß",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "회네스",
+     "count": 2
+    },
+    {
+     "ko": "회너스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Kahraman",
    "dictionary": null,
    "variants": [
@@ -924,6 +892,20 @@
     },
     {
      "ko": "카라만",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Duran",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "듀란",
+     "count": 2
+    },
+    {
+     "ko": "두란",
      "count": 1
     }
    ]
@@ -1029,6 +1011,34 @@
    ]
   },
   {
+   "en": "Vuskovic",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "부스코비치",
+     "count": 2
+    },
+    {
+     "ko": "부시코비치",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Lammens",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "라멘스",
+     "count": 1
+    },
+    {
+     "ko": "래먼스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Stefan Stegemann",
    "dictionary": null,
    "variants": [
@@ -1085,6 +1095,20 @@
    ]
   },
   {
+   "en": "Sir Alex Ferguson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "알렉스 퍼거슨 경",
+     "count": 1
+    },
+    {
+     "ko": "퍼거슨",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "McInnes",
    "dictionary": null,
    "variants": [
@@ -1122,34 +1146,6 @@
     },
     {
      "ko": "오버튼",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "António Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "안토니우 실바",
-     "count": 1
-    },
-    {
-     "ko": "안토니우 시우바",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Ruben Amorim",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아모림",
-     "count": 1
-    },
-    {
-     "ko": "아모링",
      "count": 1
     }
    ]
@@ -1277,8 +1273,8 @@
    "llm": 707
   },
   "2026-11-29": {
-   "collected": 642,
-   "llm": 642
+   "collected": 672,
+   "llm": 672
   }
  },
  "llmErrors": []
