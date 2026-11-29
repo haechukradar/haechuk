@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T23:56:56.611Z",
+ "updatedAt": "2026-11-29T00:53:38.712Z",
  "hot": [
   "pochettino-man-utd-manager-future",
   "man-utd-affairs-fan-protest",
@@ -53,7 +53,7 @@
   "bbc": {
    "ok": true,
    "items": 55,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "guardian": {
@@ -63,7 +63,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
@@ -87,7 +87,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 9,
+   "added": 5,
    "authorRate": 100
   },
   "gazzetta": {
@@ -99,13 +99,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 10,
+   "added": 0,
    "authorRate": 82
   },
   "fblondon": {
@@ -146,14 +146,14 @@
   },
   "rp": {
    "ok": true,
-   "items": 0,
+   "items": 20,
    "added": 0,
-   "authorRate": 0
+   "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 11,
+   "added": 9,
    "authorRate": 0
   },
   "fotomac": {
@@ -170,7 +170,7 @@
   },
   "stoke": {
    "ok": true,
-   "items": 20,
+   "items": 16,
    "added": 0,
    "authorRate": 100
   },
@@ -200,7 +200,7 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 6,
+   "items": 1,
    "added": 0,
    "authorRate": 0
   }
@@ -328,16 +328,16 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 234,
+  "recentIssues": 236,
   "singleArticleRate": 44,
   "broad": [
    {
-    "slug": "pochettino-man-utd-manager-future",
+    "slug": "man-utd-brentford-2026-11-29",
     "count": 28
    },
    {
-    "slug": "man-utd-brentford-2026-11-29",
-    "count": 28
+    "slug": "pochettino-man-utd-manager-future",
+    "count": 27
    },
    {
     "slug": "arsenal-man-city-2026-11-29",
@@ -358,10 +358,6 @@
    {
     "slug": "man-city-affairs-charges",
     "count": 17
-   },
-   {
-    "slug": "sporting-man-utd-2026-11-26",
-    "count": 16
    },
    {
     "slug": "psg-lorient-2026-11-28",
@@ -821,6 +817,20 @@
    ]
   },
   {
+   "en": "Leila Pereira",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "레일라 페레이라",
+     "count": 2
+    },
+    {
+     "ko": "리일라 페레이라",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Borja Sainz",
    "dictionary": null,
    "variants": [
@@ -908,6 +918,20 @@
     },
     {
      "ko": "티에르노 바리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Lamine",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "라민",
+     "count": 2
+    },
+    {
+     "ko": "라민 야말",
      "count": 1
     }
    ]
@@ -1125,34 +1149,6 @@
      "count": 1
     }
    ]
-  },
-  {
-   "en": "Diego Moreira",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "디에고 모레이라",
-     "count": 1
-    },
-    {
-     "ko": "디오고 모레이라",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Burger",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "뷔르거",
-     "count": 1
-    },
-    {
-     "ko": "부르거",
-     "count": 1
-    }
-   ]
   }
  ],
  "daily": {
@@ -1277,8 +1273,8 @@
    "llm": 707
   },
   "2026-11-29": {
-   "collected": 520,
-   "llm": 520
+   "collected": 536,
+   "llm": 536
   }
  },
  "llmErrors": []
