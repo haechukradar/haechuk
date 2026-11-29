@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-29T16:58:24.364Z",
+ "updatedAt": "2026-11-29T17:43:52.286Z",
  "hot": [
   "arsenal-man-city-2026-11-29",
   "everton-liverpool-2026-11-29",
-  "man-utd-affairs-fan-protest",
   "sunderland-tottenham-2026-11-29",
-  "fulham-bournemouth-2026-11-29"
+  "roma-monza-2026-11-29",
+  "man-utd-affairs-fan-protest"
  ],
  "days": [
   "2026-10-18",
@@ -54,7 +54,7 @@
   "bbc": {
    "ok": true,
    "items": 65,
-   "added": 1,
+   "added": 3,
    "authorRate": 0
   },
   "guardian": {
@@ -64,7 +64,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 2,
    "authorRate": 0
   },
   "espn": {
@@ -88,7 +88,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 5,
+   "added": 6,
    "authorRate": 100
   },
   "gazzetta": {
@@ -100,14 +100,14 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 10,
+   "added": 12,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 5,
-   "authorRate": 90
+   "added": 7,
+   "authorRate": 88
   },
   "fblondon": {
    "ok": true,
@@ -118,19 +118,19 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 83
   },
   "waz": {
@@ -154,7 +154,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 9,
    "authorRate": 0
   },
   "fotomac": {
@@ -178,7 +178,7 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
@@ -201,8 +201,8 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 10,
-   "added": 2,
+   "items": 14,
+   "added": 4,
    "authorRate": 0
   }
  },
@@ -329,16 +329,16 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 233,
-  "singleArticleRate": 43,
+  "recentIssues": 241,
+  "singleArticleRate": 46,
   "broad": [
+   {
+    "slug": "arsenal-man-city-2026-11-29",
+    "count": 47
+   },
    {
     "slug": "everton-liverpool-2026-11-29",
     "count": 46
-   },
-   {
-    "slug": "arsenal-man-city-2026-11-29",
-    "count": 44
    },
    {
     "slug": "man-utd-brentford-2026-11-29",
@@ -350,7 +350,7 @@
    },
    {
     "slug": "marseille-levski-2026-11-26",
-    "count": 20
+    "count": 19
    },
    {
     "slug": "psg-lorient-2026-11-28",
@@ -377,7 +377,7 @@
    "variants": [
     {
      "ko": "야이슬레",
-     "count": 8
+     "count": 9
     },
     {
      "ko": "마티아스 야이슬레",
@@ -425,10 +425,6 @@
     },
     {
      "ko": "라멘스",
-     "count": 1
-    },
-    {
-     "ko": "셴 람멘스",
      "count": 1
     }
    ]
@@ -490,6 +486,20 @@
     {
      "ko": "룬트리넬리",
      "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Hoeneß",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "회네스",
+     "count": 3
+    },
+    {
+     "ko": "회너스",
+     "count": 2
     }
    ]
   },
@@ -590,20 +600,6 @@
     {
      "ko": "잉바르 요나손",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Hoeneß",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "회네스",
-     "count": 2
-    },
-    {
-     "ko": "회너스",
-     "count": 2
     }
    ]
   },
@@ -747,6 +743,20 @@
     },
     {
      "ko": "키스 와이네스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Gary Neville",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "개리 네빌",
+     "count": 2
+    },
+    {
+     "ko": "게리 네빌",
      "count": 1
     }
    ]
@@ -946,6 +956,38 @@
    ]
   },
   {
+   "en": "Marcus Thuram",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마커스 튀람",
+     "count": 2
+    },
+    {
+     "ko": "마커스 튀랑",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jurrien Timber",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "팀버",
+     "count": 1
+    },
+    {
+     "ko": "유리엔 팀버",
+     "count": 1
+    },
+    {
+     "ko": "티머",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Sir Alex Ferguson",
    "dictionary": null,
    "variants": [
@@ -1084,48 +1126,6 @@
      "count": 1
     }
    ]
-  },
-  {
-   "en": "Kahn",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "칼",
-     "count": 1
-    },
-    {
-     "ko": "칸",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Arda Güler",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아르다 귈레",
-     "count": 1
-    },
-    {
-     "ko": "아르다 귈러",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Doğan Alemdar",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "도안 알템다르",
-     "count": 1
-    },
-    {
-     "ko": "도안 알렘다르",
-     "count": 1
-    }
-   ]
   }
  ],
  "daily": {
@@ -1254,8 +1254,8 @@
    "llm": 830
   },
   "2026-11-30": {
-   "collected": 163,
-   "llm": 163
+   "collected": 218,
+   "llm": 218
   }
  },
  "llmErrors": []
