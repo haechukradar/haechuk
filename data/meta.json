@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-11-30T20:11:17.907Z",
+ "updatedAt": "2026-11-30T20:59:45.754Z",
  "hot": [
-  "arsenal-man-city-2026-11-29",
   "pochettino-man-utd-manager-future",
+  "arsenal-man-city-2026-11-29",
   "cagliari-ac-milan-2026-11-30",
   "marseille-incident",
   "gyokeres-discipline"
@@ -55,7 +55,7 @@
   "bbc": {
    "ok": true,
    "items": 77,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -65,14 +65,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 15,
+   "added": 2,
+   "authorRate": 87
   },
   "athletic": {
    "ok": true,
@@ -89,7 +89,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 5,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -101,19 +101,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 3,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 4,
-   "authorRate": 76
+   "added": 5,
+   "authorRate": 78
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
@@ -149,25 +149,25 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 12,
+   "added": 7,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 4,
+   "added": 3,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
@@ -179,7 +179,7 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
@@ -197,13 +197,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 15,
-   "added": 3,
+   "items": 14,
+   "added": 2,
    "authorRate": 0
   }
  },
@@ -330,12 +330,12 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 236,
+  "recentIssues": 234,
   "singleArticleRate": 43,
   "broad": [
    {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 117
+    "count": 119
    },
    {
     "slug": "everton-liverpool-2026-11-29",
@@ -343,7 +343,7 @@
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 33
+    "count": 35
    },
    {
     "slug": "man-utd-brentford-2026-11-29",
@@ -351,18 +351,18 @@
    },
    {
     "slug": "besiktas-galatasaray-2026-11-29",
-    "count": 22
+    "count": 23
    },
    {
     "slug": "sunderland-tottenham-2026-11-29",
     "count": 19
    },
    {
-    "slug": "chelsea-manager-future",
-    "count": 18
+    "slug": "porto-sporting-2026-11-28",
+    "count": 17
    },
    {
-    "slug": "porto-sporting-2026-11-28",
+    "slug": "chelsea-manager-future",
     "count": 17
    },
    {
@@ -375,10 +375,6 @@
    },
    {
     "slug": "psg-lorient-2026-11-28",
-    "count": 15
-   },
-   {
-    "slug": "fofana-chelsea-relationship",
     "count": 15
    }
   ]
@@ -475,24 +471,6 @@
    ]
   },
   {
-   "en": "Rui Borges",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "루이 보르게스",
-     "count": 4
-    },
-    {
-     "ko": "루이 보르헤스",
-     "count": 2
-    },
-    {
-     "ko": "루이 보르지스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Samu",
    "dictionary": null,
    "variants": [
@@ -506,24 +484,6 @@
     },
     {
      "ko": "삼우",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Franck Haise",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "프랭크 아이즈",
-     "count": 4
-    },
-    {
-     "ko": "프랑크 아이즈",
-     "count": 1
-    },
-    {
-     "ko": "프랑크 하이스",
      "count": 1
     }
    ]
@@ -556,6 +516,38 @@
     },
     {
      "ko": "룬트리넬리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Rui Borges",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "루이 보르게스",
+     "count": 4
+    },
+    {
+     "ko": "루이 보르지스",
+     "count": 1
+    },
+    {
+     "ko": "루이 보르헤스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Franck Haise",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "프랭크 아이즈",
+     "count": 4
+    },
+    {
+     "ko": "프랑크 하이스",
      "count": 1
     }
    ]
@@ -897,20 +889,6 @@
    ]
   },
   {
-   "en": "Honorat",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "호나트",
-     "count": 2
-    },
-    {
-     "ko": "호니어",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Carlos Eduardo",
    "dictionary": null,
    "variants": [
@@ -1187,6 +1165,20 @@
      "count": 1
     }
    ]
+  },
+  {
+   "en": "Arbeloa",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아르베로아",
+     "count": 1
+    },
+    {
+     "ko": "아르벨로아",
+     "count": 1
+    }
+   ]
   }
  ],
  "daily": {
@@ -1319,8 +1311,8 @@
    "llm": 903
   },
   "2026-12-01": {
-   "collected": 243,
-   "llm": 243
+   "collected": 271,
+   "llm": 271
   }
  },
  "llmErrors": []
