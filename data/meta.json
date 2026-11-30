@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-30T20:59:45.754Z",
+ "updatedAt": "2026-11-30T21:56:14.619Z",
  "hot": [
   "pochettino-man-utd-manager-future",
-  "arsenal-man-city-2026-11-29",
   "cagliari-ac-milan-2026-11-30",
+  "arsenal-man-city-2026-11-29",
   "marseille-incident",
-  "gyokeres-discipline"
+  "besiktas-galatasaray-2026-11-29"
  ],
  "days": [
   "2026-10-18",
@@ -55,7 +55,7 @@
   "bbc": {
    "ok": true,
    "items": 77,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -65,14 +65,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 15,
-   "added": 2,
-   "authorRate": 87
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
@@ -89,7 +89,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 1,
+   "added": 5,
    "authorRate": 100
   },
   "gazzetta": {
@@ -101,19 +101,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 2,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 5,
+   "added": 4,
    "authorRate": 78
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
@@ -125,7 +125,7 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
@@ -161,13 +161,13 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 2,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "stoke": {
@@ -185,7 +185,7 @@
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 3,
    "authorRate": 100
   },
   "star": {
@@ -202,8 +202,8 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 14,
-   "added": 2,
+   "items": 12,
+   "added": 1,
    "authorRate": 0
   }
  },
@@ -331,7 +331,7 @@
  ],
  "issueHealth": {
   "recentIssues": 234,
-  "singleArticleRate": 43,
+  "singleArticleRate": 41,
   "broad": [
    {
     "slug": "arsenal-man-city-2026-11-29",
@@ -339,7 +339,7 @@
    },
    {
     "slug": "everton-liverpool-2026-11-29",
-    "count": 57
+    "count": 58
    },
    {
     "slug": "pochettino-man-utd-manager-future",
@@ -351,18 +351,18 @@
    },
    {
     "slug": "besiktas-galatasaray-2026-11-29",
-    "count": 23
+    "count": 25
    },
    {
     "slug": "sunderland-tottenham-2026-11-29",
     "count": 19
    },
    {
-    "slug": "porto-sporting-2026-11-28",
+    "slug": "chelsea-manager-future",
     "count": 17
    },
    {
-    "slug": "chelsea-manager-future",
+    "slug": "porto-sporting-2026-11-28",
     "count": 17
    },
    {
@@ -471,6 +471,42 @@
    ]
   },
   {
+   "en": "Thorup",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "토르업",
+     "count": 4
+    },
+    {
+     "ko": "토롭",
+     "count": 2
+    },
+    {
+     "ko": "토루프",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Rui Borges",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "루이 보르게스",
+     "count": 5
+    },
+    {
+     "ko": "루이 보르지스",
+     "count": 1
+    },
+    {
+     "ko": "루이 보르헤스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Samu",
    "dictionary": null,
    "variants": [
@@ -484,24 +520,6 @@
     },
     {
      "ko": "삼우",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Thorup",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "토르업",
-     "count": 3
-    },
-    {
-     "ko": "토롭",
-     "count": 2
-    },
-    {
-     "ko": "토루프",
      "count": 1
     }
    ]
@@ -521,19 +539,23 @@
    ]
   },
   {
-   "en": "Rui Borges",
+   "en": "Dirk Kuyt",
    "dictionary": null,
    "variants": [
     {
-     "ko": "루이 보르게스",
-     "count": 4
+     "ko": "디르크 카위트",
+     "count": 3
     },
     {
-     "ko": "루이 보르지스",
+     "ko": "커위트",
      "count": 1
     },
     {
-     "ko": "루이 보르헤스",
+     "ko": "커트",
+     "count": 1
+    },
+    {
+     "ko": "더크 카위트",
      "count": 1
     }
    ]
@@ -567,24 +589,6 @@
    ]
   },
   {
-   "en": "Gibbs-White",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "깁스-화이트",
-     "count": 2
-    },
-    {
-     "ko": "기브스-화이트",
-     "count": 2
-    },
-    {
-     "ko": "기브스화이트",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Kiernan Dewsbury-Hall",
    "dictionary": null,
    "variants": [
@@ -612,24 +616,6 @@
     },
     {
      "ko": "와이",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Dirk Kuyt",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "디르크 카위트",
-     "count": 3
-    },
-    {
-     "ko": "커위트",
-     "count": 1
-    },
-    {
-     "ko": "커트",
      "count": 1
     }
    ]
@@ -695,20 +681,6 @@
    ]
   },
   {
-   "en": "Glasner",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "글라스너",
-     "count": 3
-    },
-    {
-     "ko": "글래스너",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Lamine",
    "dictionary": null,
    "variants": [
@@ -719,20 +691,6 @@
     {
      "ko": "라민 야말",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Hoeneß",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "회네스",
-     "count": 2
-    },
-    {
-     "ko": "회너스",
-     "count": 2
     }
    ]
   },
@@ -853,6 +811,20 @@
    ]
   },
   {
+   "en": "Glasner",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "글라스너",
+     "count": 2
+    },
+    {
+     "ko": "글래스너",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "McPake",
    "dictionary": null,
    "variants": [
@@ -889,6 +861,20 @@
    ]
   },
   {
+   "en": "Gibbs-White",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "깁스-화이트",
+     "count": 2
+    },
+    {
+     "ko": "기브스화이트",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Carlos Eduardo",
    "dictionary": null,
    "variants": [
@@ -898,6 +884,20 @@
     },
     {
      "ko": "카를루스 에두아르두",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Hoeneß",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "회너스",
+     "count": 2
+    },
+    {
+     "ko": "회네스",
      "count": 1
     }
    ]
@@ -1311,8 +1311,8 @@
    "llm": 903
   },
   "2026-12-01": {
-   "collected": 271,
-   "llm": 271
+   "collected": 302,
+   "llm": 302
   }
  },
  "llmErrors": []
