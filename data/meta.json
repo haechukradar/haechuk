@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-30T17:59:34.297Z",
+ "updatedAt": "2026-11-30T19:06:01.512Z",
  "hot": [
   "arsenal-man-city-2026-11-29",
-  "chelsea-manager-future",
-  "gyokeres-discipline",
   "pochettino-man-utd-manager-future",
-  "union-berlin-manager-future"
+  "marseille-incident",
+  "gyokeres-discipline",
+  "kompany-bayern-manager-future"
  ],
  "days": [
   "2026-10-18",
@@ -54,7 +54,7 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 80,
+   "items": 77,
    "added": 2,
    "authorRate": 0
   },
@@ -65,14 +65,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 2,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 15,
+   "added": 10,
+   "authorRate": 80
   },
   "athletic": {
    "ok": true,
@@ -89,7 +89,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 5,
+   "added": 3,
    "authorRate": 100
   },
   "gazzetta": {
@@ -101,13 +101,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 2,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 7,
+   "added": 4,
    "authorRate": 80
   },
   "fblondon": {
@@ -119,13 +119,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
@@ -155,19 +155,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 20,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 2,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
@@ -179,13 +179,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 3,
    "authorRate": 100
   },
   "star": {
@@ -202,8 +202,8 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 10,
-   "added": 3,
+   "items": 14,
+   "added": 6,
    "authorRate": 0
   }
  },
@@ -301,11 +301,11 @@
    "count": 25
   },
   {
-   "name": "포파나",
-   "count": 22
+   "name": "반 다이크",
+   "count": 23
   },
   {
-   "name": "반 다이크",
+   "name": "포파나",
    "count": 22
   },
   {
@@ -314,7 +314,7 @@
   },
   {
    "name": "트루빈",
-   "count": 21
+   "count": 22
   },
   {
    "name": "웨슬리 포파나",
@@ -330,12 +330,12 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 240,
+  "recentIssues": 241,
   "singleArticleRate": 44,
   "broad": [
    {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 113
+    "count": 117
    },
    {
     "slug": "everton-liverpool-2026-11-29",
@@ -343,7 +343,7 @@
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 30
+    "count": 33
    },
    {
     "slug": "man-utd-brentford-2026-11-29",
@@ -366,10 +366,6 @@
     "count": 17
    },
    {
-    "slug": "psg-lorient-2026-11-28",
-    "count": 16
-   },
-   {
     "slug": "fofana-chelsea-relationship",
     "count": 16
    },
@@ -379,6 +375,10 @@
    },
    {
     "slug": "barcelona-deportivo-2026-11-29",
+    "count": 15
+   },
+   {
+    "slug": "psg-lorient-2026-11-28",
     "count": 15
    }
   ]
@@ -399,12 +399,30 @@
    ]
   },
   {
+   "en": "Senne Lammens",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "셴 램멘스",
+     "count": 7
+    },
+    {
+     "ko": "램멘스",
+     "count": 4
+    },
+    {
+     "ko": "람멘스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Matthias Jaissle",
    "dictionary": null,
    "variants": [
     {
      "ko": "야이슬레",
-     "count": 5
+     "count": 6
     },
     {
      "ko": "마티아스 야이슬레",
@@ -439,19 +457,37 @@
    ]
   },
   {
-   "en": "Gary Neville",
+   "en": "Marco Silva",
    "dictionary": null,
    "variants": [
     {
-     "ko": "게리 네빌",
-     "count": 4
+     "ko": "마르코 시우바",
+     "count": 3
     },
     {
-     "ko": "개리 네빌",
+     "ko": "마르코 실바",
      "count": 2
     },
     {
-     "ko": "네빌",
+     "ko": "마르쿠 실바",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Samu",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "사무",
+     "count": 5
+    },
+    {
+     "ko": "사뮤",
+     "count": 1
+    },
+    {
+     "ko": "삼우",
      "count": 1
     }
    ]
@@ -470,24 +506,6 @@
     },
     {
      "ko": "프랑크 하이스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 시우바",
-     "count": 3
-    },
-    {
-     "ko": "마르코 실바",
-     "count": 2
-    },
-    {
-     "ko": "마르쿠 실바",
      "count": 1
     }
    ]
@@ -543,24 +561,6 @@
    ]
   },
   {
-   "en": "Samu",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "사무",
-     "count": 4
-    },
-    {
-     "ko": "사뮤",
-     "count": 1
-    },
-    {
-     "ko": "삼우",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Gibbs-White",
    "dictionary": null,
    "variants": [
@@ -574,24 +574,6 @@
     },
     {
      "ko": "기브스화이트",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Haaland",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "홀란",
-     "count": 3
-    },
-    {
-     "ko": "엘링 홀란",
-     "count": 1
-    },
-    {
-     "ko": "하이들",
      "count": 1
     }
    ]
@@ -703,6 +685,20 @@
    ]
   },
   {
+   "en": "Glasner",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "글라스너",
+     "count": 3
+    },
+    {
+     "ko": "글래스너",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Lamine",
    "dictionary": null,
    "variants": [
@@ -775,6 +771,38 @@
    ]
   },
   {
+   "en": "Dirk Kuyt",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "디르크 카위트",
+     "count": 3
+    },
+    {
+     "ko": "커위트",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Haaland",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "홀란",
+     "count": 2
+    },
+    {
+     "ko": "엘링 홀란",
+     "count": 1
+    },
+    {
+     "ko": "하이들",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Mikautadze",
    "dictionary": null,
    "variants": [
@@ -788,20 +816,6 @@
     },
     {
      "ko": "미카우타체",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "João Gião",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "주앙 지앙",
-     "count": 2
-    },
-    {
-     "ko": "조앙 지앙",
      "count": 1
     }
    ]
@@ -838,20 +852,6 @@
     },
     {
      "ko": "브루노 제네시오",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Glasner",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "글라스너",
-     "count": 2
-    },
-    {
-     "ko": "글래스너",
      "count": 1
     }
    ]
@@ -971,20 +971,6 @@
    ]
   },
   {
-   "en": "Juary",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "주아리",
-     "count": 2
-    },
-    {
-     "ko": "후아리",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Carlos Eduardo",
    "dictionary": null,
    "variants": [
@@ -1036,6 +1022,20 @@
     },
     {
      "ko": "아이번 토니",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jarrod Bowen",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "보웬",
+     "count": 2
+    },
+    {
+     "ko": "보엔",
      "count": 1
     }
    ]
@@ -1137,6 +1137,20 @@
    ]
   },
   {
+   "en": "João Gião",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "조앙 지앙",
+     "count": 1
+    },
+    {
+     "ko": "주앙 지앙",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Silas Andersen",
    "dictionary": null,
    "variants": [
@@ -1174,20 +1188,6 @@
     },
     {
      "ko": "뵈크",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Merse",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "메르세",
-     "count": 1
-    },
-    {
-     "ko": "머스",
      "count": 1
     }
    ]
@@ -1323,8 +1323,8 @@
    "llm": 903
   },
   "2026-12-01": {
-   "collected": 132,
-   "llm": 132
+   "collected": 193,
+   "llm": 193
   }
  },
  "llmErrors": []
