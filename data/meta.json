@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-30T00:02:00.238Z",
+ "updatedAt": "2026-11-30T01:29:51.705Z",
  "hot": [
   "arsenal-man-city-2026-11-29",
   "como-juventus-2026-11-29",
-  "barcelona-deportivo-2026-11-29",
+  "gyokeres-discipline",
   "sunderland-tottenham-2026-11-29",
-  "lyon-monaco-2026-11-29"
+  "barcelona-deportivo-2026-11-29"
  ],
  "days": [
   "2026-10-18",
@@ -54,7 +54,7 @@
   "bbc": {
    "ok": true,
    "items": 76,
-   "added": 2,
+   "added": 3,
    "authorRate": 0
   },
   "guardian": {
@@ -64,7 +64,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
@@ -88,7 +88,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -100,13 +100,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 4,
+   "added": 0,
    "authorRate": 90
   },
   "fblondon": {
@@ -154,7 +154,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 13,
+   "added": 8,
    "authorRate": 0
   },
   "fotomac": {
@@ -201,7 +201,7 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 1,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -329,7 +329,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 250,
+  "recentIssues": 247,
   "singleArticleRate": 43,
   "broad": [
    {
@@ -606,6 +606,20 @@
    ]
   },
   {
+   "en": "Samu",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "사무",
+     "count": 4
+    },
+    {
+     "ko": "삼우",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Vasco Seabra",
    "dictionary": null,
    "variants": [
@@ -697,20 +711,6 @@
     },
     {
      "ko": "루이 보르게스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Samu",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "사무",
-     "count": 3
-    },
-    {
-     "ko": "삼우",
      "count": 1
     }
    ]
@@ -1254,8 +1254,8 @@
    "llm": 830
   },
   "2026-11-30": {
-   "collected": 528,
-   "llm": 528
+   "collected": 540,
+   "llm": 540
   }
  },
  "llmErrors": []
