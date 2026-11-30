@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-30T14:56:08.185Z",
+ "updatedAt": "2026-11-30T15:56:08.982Z",
  "hot": [
-  "arsenal-man-city-2026-11-29",
-  "gyokeres-discipline",
   "union-berlin-manager-future",
+  "marseille-levski-sofia-incident",
+  "arsenal-man-city-2026-11-29",
   "chelsea-manager-future",
-  "man-city-affairs-charges"
+  "gyokeres-discipline"
  ],
  "days": [
   "2026-10-18",
@@ -48,13 +48,14 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "feeds": {
   "bbc": {
    "ok": true,
    "items": 76,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -76,7 +77,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -88,7 +89,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -100,7 +101,7 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 8,
    "authorRate": 0
   },
   "lequipe": {
@@ -112,25 +113,25 @@
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 2,
+   "added": 0,
    "authorRate": 80
   },
   "waz": {
@@ -142,13 +143,13 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
@@ -166,7 +167,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -178,13 +179,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 7,
    "authorRate": 100
   },
   "star": {
@@ -201,8 +202,8 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 12,
-   "added": 0,
+   "items": 10,
+   "added": 2,
    "authorRate": 0
   }
  },
@@ -330,15 +331,15 @@
  ],
  "issueHealth": {
   "recentIssues": 246,
-  "singleArticleRate": 46,
+  "singleArticleRate": 45,
   "broad": [
    {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 113
+    "count": 109
    },
    {
     "slug": "everton-liverpool-2026-11-29",
-    "count": 57
+    "count": 56
    },
    {
     "slug": "man-utd-brentford-2026-11-29",
@@ -346,11 +347,11 @@
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 26
+    "count": 28
    },
    {
     "slug": "sunderland-tottenham-2026-11-29",
-    "count": 19
+    "count": 20
    },
    {
     "slug": "besiktas-galatasaray-2026-11-29",
@@ -358,7 +359,7 @@
    },
    {
     "slug": "chelsea-manager-future",
-    "count": 16
+    "count": 17
    },
    {
     "slug": "porto-sporting-2026-11-28",
@@ -456,6 +457,38 @@
    ]
   },
   {
+   "en": "Gary Neville",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "게리 네빌",
+     "count": 4
+    },
+    {
+     "ko": "개리 네빌",
+     "count": 2
+    },
+    {
+     "ko": "네빌",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Lustrinelli",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "루스트리넬리",
+     "count": 6
+    },
+    {
+     "ko": "룬트리넬리",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Franck Haise",
    "dictionary": null,
    "variants": [
@@ -469,20 +502,6 @@
     },
     {
      "ko": "프랑크 하이스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Lustrinelli",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "루스트리넬리",
-     "count": 5
-    },
-    {
-     "ko": "룬트리넬리",
      "count": 1
     }
    ]
@@ -542,20 +561,6 @@
    ]
   },
   {
-   "en": "Slegers",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "슬레허스",
-     "count": 4
-    },
-    {
-     "ko": "슬레거스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Wahi",
    "dictionary": null,
    "variants": [
@@ -594,6 +599,20 @@
     {
      "ko": "트레이 니오니",
      "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Blessin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "블레싱",
+     "count": 2
+    },
+    {
+     "ko": "블레신",
+     "count": 2
     }
    ]
   },
@@ -644,6 +663,24 @@
    ]
   },
   {
+   "en": "Thorup",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "토롭",
+     "count": 2
+    },
+    {
+     "ko": "토루프",
+     "count": 1
+    },
+    {
+     "ko": "토르업",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Kiernan Dewsbury-Hall",
    "dictionary": null,
    "variants": [
@@ -657,6 +694,28 @@
     },
     {
      "ko": "뎁스버리홀",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jess Thorup",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "예스 토루프",
+     "count": 1
+    },
+    {
+     "ko": "요흐 토르프",
+     "count": 1
+    },
+    {
+     "ko": "예스 소르프",
+     "count": 1
+    },
+    {
+     "ko": "욘 토롭",
      "count": 1
     }
    ]
@@ -684,24 +743,6 @@
    ]
   },
   {
-   "en": "Randal Kolo Muani",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "랑달 콜로 무아니",
-     "count": 2
-    },
-    {
-     "ko": "랜달 콜로 무아니",
-     "count": 1
-    },
-    {
-     "ko": "콜로 무아니",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Mikautadze",
    "dictionary": null,
    "variants": [
@@ -715,20 +756,6 @@
     },
     {
      "ko": "미카우타체",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Sir Alex Ferguson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "퍼거슨",
-     "count": 2
-    },
-    {
-     "ko": "알렉스 퍼거슨 경",
      "count": 1
     }
    ]
@@ -793,20 +820,6 @@
     },
     {
      "ko": "브루노 제네시오",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Blessin",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "블레싱",
-     "count": 2
-    },
-    {
-     "ko": "블레신",
      "count": 1
     }
    ]
@@ -944,11 +957,11 @@
      "count": 1
     },
     {
-     "ko": "크리스티아니뇨",
+     "ko": "크리스티아뉴",
      "count": 1
     },
     {
-     "ko": "크리스티아뉴",
+     "ko": "크리스티아니뇨",
      "count": 1
     }
    ]
@@ -977,42 +990,6 @@
     },
     {
      "ko": "스테판 보르손",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Thorup",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "토롭",
-     "count": 1
-    },
-    {
-     "ko": "토루프",
-     "count": 1
-    },
-    {
-     "ko": "토르업",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Jess Thorup",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "예스 토루프",
-     "count": 1
-    },
-    {
-     "ko": "요흐 토르프",
-     "count": 1
-    },
-    {
-     "ko": "예스 소르프",
      "count": 1
     }
    ]
@@ -1178,6 +1155,34 @@
      "count": 1
     }
    ]
+  },
+  {
+   "en": "Wück",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "뷕",
+     "count": 1
+    },
+    {
+     "ko": "뵈크",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Merse",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "메르세",
+     "count": 1
+    },
+    {
+     "ko": "머스",
+     "count": 1
+    }
+   ]
   }
  ],
  "daily": {
@@ -1308,6 +1313,10 @@
   "2026-11-30": {
    "collected": 903,
    "llm": 903
+  },
+  "2026-12-01": {
+   "collected": 37,
+   "llm": 37
   }
  },
  "llmErrors": []

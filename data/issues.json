@@ -1,129 +1,56 @@
 [
  {
-  "slug": "marseille-incident",
+  "slug": "emegha-chelsea-transfer",
   "mode": "llm",
-  "titleKo": "마르세유 폭력 사태, 살인미수 수사",
-  "createdAt": "2026-11-30T14:48:06.000Z",
-  "updatedAt": "2026-11-30T14:48:06.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "marseille"
-  ],
-  "players": [],
-  "sig": [],
-  "articles": [
-   {
-    "id": "f91e23fe3277",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
-    "title": "Attempted murder investigation into Marseille violence",
-    "ko": "마르세유 폭력 사태, 살인미수 수사 착수",
-    "source": "bbc",
-    "publishedAt": "2026-11-30T14:48:06.000Z",
-    "credited": null,
-    "clubs": [
-     "marseille"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 2.93,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-11-30T14:48:06.000Z",
-   "viaQuote": false
-  },
-  "headline": "Attempted murder investigation into Marseille violence"
- },
- {
-  "slug": "maza-contract",
-  "mode": "llm",
-  "titleKo": "마자 레버쿠젠 재계약",
-  "createdAt": "2026-11-30T12:44:00.000Z",
-  "updatedAt": "2026-11-30T14:44:30.000Z",
+  "titleKo": "첼시 엠메냐 영입 후 옛 클럽 팬 반발",
+  "createdAt": "2026-11-30T15:50:28.000Z",
+  "updatedAt": "2026-11-30T15:50:28.000Z",
   "category": "transfer",
   "stage": "interest",
   "clubs": [
-   "leverkusen"
+   "chelsea"
   ],
   "players": [
-   "마자"
+   "엠메냐"
   ],
   "sig": [
-   "montag",
-   "maza",
-   "bayer"
+   "emegha"
   ],
   "articles": [
    {
-    "id": "884227edbb4d",
-    "url": "https://www.kicker.de/deal-noch-am-montag-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel#omrss",
-    "title": "Deal noch am Montag: Maza verlängert bei Bayer bis 2031",
-    "ko": "마자, 바이어 레버쿠젠과 2031년까지 재계약 합의",
-    "source": "kicker",
-    "publishedAt": "2026-11-30T12:44:00.000Z",
+    "id": "f398c2ef2ac1",
+    "url": "https://www.thesun.co.uk/sport/41207079/emmanuel-emegha-chelsea-fan-protests-strasbourg-pedro/",
+    "title": "Emmanuel Emegha, 23, is Chelsea’s new 6ft 5in leading man who sparked bitter fan protests at old club for being ‘pawn’",
+    "ko": "첼시 새 중심 엠메냐, 옛 클럽 팬들 반발 부른 '꼭두각시' 논란",
+    "source": "sun",
+    "publishedAt": "2026-11-30T15:50:28.000Z",
     "credited": null,
     "clubs": [
-     "leverkusen"
+     "chelsea"
     ],
     "category": "transfer",
     "stage": "done",
     "players": [
-     "마자"
+     "엠메냐"
     ],
     "playerTags": [],
-    "author": null,
+    "author": "Mitchell Hall",
     "transfer": {
-     "player": "마자",
+     "player": "엠메냐",
      "from": null,
-     "to": null
-    }
-   },
-   {
-    "id": "ff215cb584fd",
-    "url": "https://www.kicker.de/erwartungen-mehr-als-erfuellt-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel#omrss",
-    "title": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031",
-    "ko": "마자, 레버쿠젠과 2031년까지 재계약",
-    "source": "kicker",
-    "publishedAt": "2026-11-30T14:44:30.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "transfer",
-    "stage": "done",
-    "players": [
-     "마자"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": {
-     "player": "마자",
-     "from": null,
-     "to": null
+     "to": "첼시"
     }
    }
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.37,
-  "topTier": 2,
+  "score": 0.59,
+  "topTier": 4,
   "stageHistory": [
    {
-    "id": "884227edbb4d",
-    "at": "2026-11-30T12:44:00.000Z",
-    "source": "kicker",
+    "id": "f398c2ef2ac1",
+    "at": "2026-11-30T15:50:28.000Z",
+    "source": "sun",
     "from": null,
     "to": "interest"
    }
@@ -131,293 +58,475 @@
   "stageChange": null,
   "playerTags": [],
   "transfer": {
-   "player": "마자",
+   "player": "엠메냐",
    "from": null,
-   "to": null
+   "to": "첼시"
   },
   "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-11-30T12:44:00.000Z",
+   "name": "The Sun",
+   "source": "sun",
+   "at": "2026-11-30T15:50:28.000Z",
    "viaQuote": false
   },
-  "headline": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031"
+  "headline": "Emmanuel Emegha, 23, is Chelsea’s new 6ft 5in leading man who sparked bitter fan protests at old club for being ‘pawn’"
  },
  {
-  "slug": "benfica-affairs-corruption-case",
+  "slug": "sunderland-tottenham-2026-11-29",
   "mode": "llm",
-  "titleKo": "벤피카 부패 사건 8년 만에 종결",
-  "createdAt": "2026-11-30T14:34:00.000Z",
-  "updatedAt": "2026-11-30T14:34:00.000Z",
-  "category": "other",
+  "titleKo": "선덜랜드 대 토트넘 경기 판정 논란",
+  "createdAt": "2026-11-27T16:48:07.000Z",
+  "updatedAt": "2026-11-30T15:44:56.000Z",
+  "category": "match",
   "stage": null,
-  "clubs": [],
-  "players": [],
+  "clubs": [
+   "tottenham"
+  ],
+  "players": [
+   "루카 윌리엄스-바넷",
+   "로드리고 벤탄쿠르",
+   "제임스 매디슨",
+   "토날리",
+   "매디슨",
+   "로버트슨"
+  ],
   "sig": [
-   "benfica"
+   "sunderland",
+   "roberto",
+   "zerbi"
   ],
   "articles": [
    {
-    "id": "99ae8198000b",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/caso-de-corrupcao-que-envolvia-o-benfica-arquivado-ao-fim-de-8-anos",
-    "title": "Caso de corrupção que envolvia o Benfica arquivado ao fim de 8 anos",
-    "ko": "벤피카 연관 부패 사건, 8년 만에 종결 처리",
-    "source": "record",
-    "publishedAt": "2026-11-30T14:34:00.000Z",
+    "id": "83fe4ac899ba",
+    "url": "https://www.thesun.co.uk/sport/41174522/sunderland-virus-rocks-tottenham-clash/",
+    "title": "Sunderland preparations for Tottenham clash rocked by dressing room virus with host of stars sidelined",
+    "ko": "선덜랜드, 토트넘전 준비에 선수단 바이러스 감염 악재",
+    "source": "sun",
+    "publishedAt": "2026-11-27T16:48:07.000Z",
     "credited": null,
-    "clubs": [],
-    "category": "other",
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
     "stage": null,
     "players": [],
     "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.88,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-11-30T14:34:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Caso de corrupção que envolvia o Benfica arquivado ao fim de 8 anos"
- },
- {
-  "slug": "antwerp-manager-future",
-  "mode": "llm",
-  "titleKo": "앤트워프 콤퍼 감독 거취 논란",
-  "createdAt": "2026-11-30T06:07:31.000Z",
-  "updatedAt": "2026-11-30T14:31:23.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "degryse",
-   "marvin",
-   "compper",
-   "antwerp"
-  ],
-  "articles": [
-   {
-    "id": "dc893733f2f8",
-    "url": "https://www.hln.be/belgisch-voetbal/marc-degryse-legt-uit-waarom-hij-marvin-compper-nog-niet-zou-ontslaan-bij-antwerp-ik-zou-wachten-tot-de-winterstop~aa573a51/",
-    "title": "Marc Degryse legt uit waarom hij Marvin Compper nog niet zou ontslaan bij Antwerp: “Ik zou wachten tot de winterstop”",
-    "ko": "데그라이스, 앤트워프 콤퍼 감독 경질은 겨울 휴식기까지 기다려야 한다고 밝혀",
-    "source": "hln",
-    "publishedAt": "2026-11-30T06:07:31.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Stephan Keygnaert",
+    "author": "Gary Stonehouse",
     "transfer": null
    },
    {
-    "id": "baa64c634baf",
-    "url": "https://www.hln.be/antwerp/ondanks-de-dramatische-resultaten-marvin-compper-blijft-voorlopig-aan-als-coach-van-antwerp~aa8f563e/",
-    "title": "Ondanks de dramatische resultaten: Marvin Compper blijft voorlopig aan als coach van Antwerp",
-    "ko": "앤트워프, 참패에도 콤퍼 감독 체제 유지",
-    "source": "hln",
-    "publishedAt": "2026-11-30T14:31:23.000Z",
+    "id": "d76d0d1ab959",
+    "url": "https://www.football.london/tottenham-hotspur-fc/news/six-players-could-miss-sunderland-34979600",
+    "title": "Six players could miss Sunderland vs Tottenham as injury curse for Roberto De Zerbi strikes again",
+    "ko": "선덜랜드 대 토트넘, 데 제르비 감독 부상 악재로 6명 결장 가능성",
+    "source": "fblondon",
+    "publishedAt": "2026-11-28T07:58:02.000Z",
     "credited": null,
-    "clubs": [],
-    "category": "manager",
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "injury",
     "stage": null,
     "players": [],
     "playerTags": [],
-    "author": "Axel Brisart",
+    "author": "Mark Whiley",
     "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 0.26,
-  "topTier": 3,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "HLN",
-   "source": "hln",
-   "at": "2026-11-30T06:07:31.000Z",
-   "viaQuote": false
-  },
-  "headline": "Ondanks de dramatische resultaten: Marvin Compper blijft voorlopig aan als coach van Antwerp"
- },
- {
-  "slug": "bentayeb-injury",
-  "mode": "llm",
-  "titleKo": "벤타이예브 부상, 앤더를레흐트 장기 결장 우려",
-  "createdAt": "2026-11-30T14:30:13.000Z",
-  "updatedAt": "2026-11-30T14:30:13.000Z",
-  "category": "injury",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "타우피크 벤타이예브"
-  ],
-  "sig": [
-   "bosuil",
-   "anderlecht",
-   "tawfik",
-   "bentayeb"
-  ],
-  "articles": [
+   },
    {
-    "id": "9d5bf8082a99",
-    "url": "https://www.hln.be/anderlecht/nadat-hij-de-bosuil-op-krukken-verliet-anderlecht-vreest-lange-afwezigheid-tawfik-bentayeb~a0c5c928/",
-    "title": "Nadat hij de Bosuil op krukken verliet: Anderlecht vreest lange afwezigheid Tawfik Bentayeb",
-    "ko": "앤더를레흐트, 타우피크 벤타이예브 장기 결장 우려",
-    "source": "hln",
-    "publishedAt": "2026-11-30T14:30:13.000Z",
+    "id": "f531af4429d6",
+    "url": "https://www.footballinsider247.com/sunderland/three-sunderland-dilemmas-regis-le-bris-must-resolve-vs-tottenham-include-academy-star",
+    "title": "Three Sunderland dilemmas Regis Le Bris must resolve vs Tottenham include academy star",
+    "ko": "선덜랜드, 토트넘전 레 브리스의 세 가지 고민",
+    "source": "fbinsider",
+    "publishedAt": "2026-11-28T15:50:27.000Z",
     "credited": null,
-    "clubs": [],
-    "category": "injury",
-    "stage": null,
-    "players": [
-     "타우피크 벤타이예브"
+    "clubs": [
+     "tottenham"
     ],
-    "playerTags": [],
-    "author": "Kjell Doms",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.11,
-  "topTier": 3,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "HLN",
-   "source": "hln",
-   "at": "2026-11-30T14:30:13.000Z",
-   "viaQuote": false
-  },
-  "headline": "Nadat hij de Bosuil op krukken verliet: Anderlecht vreest lange afwezigheid Tawfik Bentayeb"
- },
- {
-  "slug": "werder-affairs-racism-violence",
-  "mode": "llm",
-  "titleKo": "베르더 브레멘 인종차별·폭력 사건 규탄",
-  "createdAt": "2026-11-30T14:20:24.000Z",
-  "updatedAt": "2026-11-30T14:20:24.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "vorfälle",
-   "übergriffe"
-  ],
-  "articles": [
-   {
-    "id": "aa7f6b9c998c",
-    "url": "https://www.kicker.de/werder-verurteilt-rassistische-vorfaelle-und-koerperliche-uebergriffe-1276589/artikel#omrss",
-    "title": "Werder verurteilt rassistische Vorfälle und körperliche Übergriffe",
-    "ko": "베르더 브레멘, 인종차별 사건과 폭력 행위 규탄",
-    "source": "kicker",
-    "publishedAt": "2026-11-30T14:20:24.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
+    "category": "match",
     "stage": null,
     "players": [],
     "playerTags": [],
     "author": null,
     "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.8,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-11-30T14:20:24.000Z",
-   "viaQuote": false
-  },
-  "headline": "Werder verurteilt rassistische Vorfälle und körperliche Übergriffe"
- },
- {
-  "slug": "frankfurt-dortmund-2026-11-30",
-  "mode": "llm",
-  "titleKo": "프랑크푸르트 대 도르트문트 경기 전략",
-  "createdAt": "2026-11-30T14:02:18.000Z",
-  "updatedAt": "2026-11-30T14:02:18.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "아투불루"
-  ],
-  "sig": [
-   "plan",
-   "alles",
-   "karte",
-   "atubolu"
-  ],
-  "articles": [
+   },
    {
-    "id": "937865e50bd8",
-    "url": "https://www.kicker.de/frankfurts-plan-gegen-dortmund-alles-auf-die-karte-atubolu-setzen-1276565/artikel#omrss",
-    "title": "Frankfurts Plan gegen Dortmund: Alles auf die Karte Atubolu setzen?",
-    "ko": "프랑크푸르트, 도르트문트전 아투불루 카드 승부수 검토",
-    "source": "kicker",
-    "publishedAt": "2026-11-30T14:02:18.000Z",
+    "id": "245e5f95e416",
+    "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-predicted-team-vs-sunderland-34981716",
+    "title": "Tottenham predicted team vs Sunderland - Williams-Barnett, Bentancur and Maddison decisions made",
+    "ko": "토트넘 vs 선덜랜드 예상 선발, 윌리엄스-바넷·벤탄쿠르·매디슨 결정",
+    "source": "fblondon",
+    "publishedAt": "2026-11-29T07:00:00.000Z",
     "credited": null,
-    "clubs": [],
+    "clubs": [
+     "tottenham"
+    ],
     "category": "match",
     "stage": null,
     "players": [
-     "아투불루"
+     "루카 윌리엄스-바넷",
+     "로드리고 벤탄쿠르",
+     "제임스 매디슨"
+    ],
+    "playerTags": [
+     "james-maddison"
+    ],
+    "author": "Alasdair Gold",
+    "transfer": null
+   },
+   {
+    "id": "7576dc91dbc5",
+    "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/sunderland-vs-tottenham-live-goal-34975363",
+    "title": "Sunderland vs Tottenham LIVE - Goal and score updates, confirmed team news, live stream details",
+    "ko": "선덜랜드 대 토트넘 실시간 경기 소식과 선발 정보",
+    "source": "fblondon",
+    "publishedAt": "2026-11-29T11:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Alasdair Gold",
+    "transfer": null
+   },
+   {
+    "id": "131e42322aea",
+    "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/live/559563",
+    "title": "Spurs make SIX changes at Sunderland as Tonali returns LIVE!",
+    "ko": "토트넘, 선덜랜드 원정서 선발 6명 교체…토날리 복귀",
+    "source": "sky",
+    "publishedAt": "2026-11-29T12:25:00.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "토날리"
     ],
     "playerTags": [],
     "author": null,
     "transfer": null
+   },
+   {
+    "id": "774d6e2dbcba",
+    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-confirmed-team-vs-sunderland-34982116",
+    "title": "Tottenham confirmed team vs Sunderland - Six changes with Luca Williams-Barnett on bench",
+    "ko": "토트넘 선덜랜드전 확정 명단, 6명 교체 및 루카 윌리엄스-바넷 벤치",
+    "source": "fblondon",
+    "publishedAt": "2026-11-29T12:57:40.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "루카 윌리엄스-바넷"
+    ],
+    "playerTags": [],
+    "author": "Alasdair Gold",
+    "transfer": null
+   },
+   {
+    "id": "1d4f04e30fc0",
+    "url": "https://as.com/futbol/internacional/sunderland-tottenham-en-directo-premier-league-hoy-en-vivo-f202611-n/",
+    "title": "Sunderland-Tottenham, en directo: Premier League, hoy en vivo",
+    "ko": "선덜랜드 대 토트넘, 프리미어리그 생중계 경기 안내",
+    "source": "as",
+    "publishedAt": "2026-11-29T13:50:51.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "As.com As.com",
+    "transfer": null
+   },
+   {
+    "id": "2c75e0f47b0a",
+    "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
+    "title": "Maddison scores direct from a corner as Spurs win at 10-man Sunderland",
+    "ko": "매디슨 코너킥 직접 득점…토트넘, 10명 선덜랜드 원정 승리",
+    "source": "sky",
+    "publishedAt": "2026-11-29T16:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "매디슨"
+    ],
+    "playerTags": [
+     "james-maddison"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "3611a9abfd4f",
+    "url": "https://www.nytimes.com/athletic/7814594/2026/11/29/sunderland-tottenham-james-maddison/",
+    "title": "Breaking down James Maddison's 'olympico' goal in Spurs win over Sunderland",
+    "ko": null,
+    "source": "athletic",
+    "publishedAt": "2026-11-29T16:01:13.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "제임스 매디슨"
+    ],
+    "playerTags": [
+     "james-maddison"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "1e88041f4e0f",
+    "url": "https://www.thesun.co.uk/sport/41200920/sunderland-tottenham-maddison-goal-corner/",
+    "title": "Sunderland 0 Tottenham 2: Two-goal hero James Maddison scores from CORNER and pulls out Dele Alli celebration",
+    "ko": "선덜랜드 0-2 토트넘, 매디슨 코너킥 골로 승리 견인",
+    "source": "sun",
+    "publishedAt": "2026-11-29T16:01:53.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "제임스 매디슨"
+    ],
+    "playerTags": [
+     "james-maddison"
+    ],
+    "author": "Gary Stonehouse",
+    "transfer": null
+   },
+   {
+    "id": "6e6a8ecc89d5",
+    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-players-ratings-vs-sunderland-34982876",
+    "title": "Tottenham player ratings vs Sunderland - Maddison and Robertson the difference makers after red",
+    "ko": "토트넘, 선덜랜드 원정서 10명 상대 승리…매디슨 직접 득점",
+    "source": "fblondon",
+    "publishedAt": "2026-11-29T16:05:53.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "매디슨",
+     "로버트슨"
+    ],
+    "playerTags": [
+     "james-maddison"
+    ],
+    "author": "Alasdair Gold",
+    "transfer": null
+   },
+   {
+    "id": "9a0063296c79",
+    "url": "https://as.com/futbol/videos/resumen-y-goles-del-sunderland-vs-tottenham-jornada-12-de-premier-league-f202611-v/",
+    "title": "Resumen y goles del Sunderland vs Tottenham, jornada 12 de Premier League",
+    "ko": "선덜랜드 대 토트넘 프리미어리그 12라운드 경기 요약",
+    "source": "as",
+    "publishedAt": "2026-11-29T16:49:27.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "DAZN",
+    "transfer": null
+   },
+   {
+    "id": "6abd038e6f37",
+    "url": "https://www.footballinsider247.com/sunderland/ref-watch-james-maddison-flashpoint-among-four-peter-bankes-blunders-in-sunderland-vs-tottenham",
+    "title": "Ref Watch: James Maddison flashpoint among four Peter Bankes blunders in Sunderland vs Tottenham",
+    "ko": "선덜랜드 대 토트넘, 매디슨 장면 포함 주심 실수 4건",
+    "source": "fbinsider",
+    "publishedAt": "2026-11-29T17:02:55.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "제임스 매디슨"
+    ],
+    "playerTags": [
+     "james-maddison"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "f30fd99bbfca",
+    "url": "https://www.football.london/tottenham-hotspur-fc/news/james-maddison-roberto-de-zerbi-34983609",
+    "title": "What James Maddison did in Tottenham training before scoring from corner vs Sunderland",
+    "ko": "매디슨, 선덜랜드전 득점 전 토트넘 훈련에서 보여준 장면",
+    "source": "fblondon",
+    "publishedAt": "2026-11-29T18:05:25.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "제임스 매디슨"
+    ],
+    "playerTags": [
+     "james-maddison"
+    ],
+    "author": "Alasdair Gold",
+    "transfer": null
+   },
+   {
+    "id": "85af1bd3db30",
+    "url": "https://as.com/futbol/videos/el-gol-olimpico-de-maddison-que-oposita-a-mejor-de-la-temporada-en-premier-vean-y-disfruten-f202611-v/",
+    "title": "El gol olímpico de Maddison que oposita a mejor de la temporada en Premier: vean y disfruten",
+    "ko": "매디슨, 프리미어리그 올 시즌 최고 골 중 하나인 올림픽 골",
+    "source": "as",
+    "publishedAt": "2026-11-29T18:13:32.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "매디슨"
+    ],
+    "playerTags": [
+     "james-maddison"
+    ],
+    "author": "AStv",
+    "transfer": null
+   },
+   {
+    "id": "6c32d028431d",
+    "url": "https://www.footballinsider247.com/tottenham-hotspur/james-maddison-celebration-regis-le-bris-snub-four-things-you-may-have-missed-from-tottenham-vs-sunderland",
+    "title": "James Maddison celebration, Regis Le Bris snub: Four things you may have missed from Tottenham vs Sunderland",
+    "ko": "매디슨 세리머니·르 브리 제외 등 토트넘 대 선덜랜드 주요 장면",
+    "source": "fbinsider",
+    "publishedAt": "2026-11-29T18:40:30.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "제임스 매디슨"
+    ],
+    "playerTags": [
+     "james-maddison"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "f633d01823c2",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
+    "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+    "ko": "매디슨 활약, 토트넘 10명 남은 선덜랜드 제압",
+    "source": "bbc",
+    "publishedAt": "2026-11-29T20:00:07.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "제임스 매디슨"
+    ],
+    "playerTags": [
+     "james-maddison"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d09d5c42077a",
+    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-star-slammed-behaviour-during-34986192",
+    "title": "Tottenham star slammed behaviour during Sunderland clash and told he shouldn’t be playing",
+    "ko": "토트넘 스타, 선덜랜드전 태도 질타…출전 자격 없다는 지적",
+    "source": "fblondon",
+    "publishedAt": "2026-11-30T12:43:30.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mark Whiley",
+    "transfer": null
+   },
+   {
+    "id": "9ef26b6e1e25",
+    "url": "https://www.football.london/tottenham-hotspur-fc/news/unsung-hero-tottenhams-win-sunderland-34987474",
+    "title": "The unsung hero of Tottenham's win at Sunderland is set to hit remarkable milestone",
+    "ko": "토트넘 선덜랜드 원정 승리의 숨은 영웅, 의미 있는 기록 눈앞",
+    "source": "fblondon",
+    "publishedAt": "2026-11-30T15:44:56.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Alasdair Gold",
+    "transfer": null
    }
   ],
   "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.71,
-  "topTier": 2,
+  "sourceCount": 7,
+  "score": 1.15,
+  "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
-  "playerTags": [],
+  "playerTags": [
+   "james-maddison"
+  ],
   "transfer": null,
   "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-11-30T14:02:18.000Z",
+   "name": "The Sun",
+   "source": "sun",
+   "at": "2026-11-27T16:48:07.000Z",
    "viaQuote": false
   },
-  "headline": "Frankfurts Plan gegen Dortmund: Alles auf die Karte Atubolu setzen?"
+  "headline": "Maddison stars in Spurs victory over 10-man Sunderland"
  },
  {
   "slug": "pochettino-man-utd-manager-future",
   "mode": "llm",
   "titleKo": "포체티노 맨유 감독 거취와 재건 전망",
   "createdAt": "2026-11-10T17:08:58.000Z",
-  "updatedAt": "2026-11-30T14:00:00.000Z",
+  "updatedAt": "2026-11-30T15:30:00.000Z",
   "category": "manager",
   "stage": null,
   "clubs": [
@@ -10314,11 +10423,83 @@
     "playerTags": [],
     "author": "Steven Railston",
     "transfer": null
+   },
+   {
+    "id": "ee660efb6122",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-makes-january-transfer-34986495",
+    "title": "Mauricio Pochettino makes January transfer window vow ahead of Manchester United talks",
+    "ko": "포체티노, 맨유 면담 앞두고 1월 이적시장 다짐",
+    "source": "men",
+    "publishedAt": "2026-11-30T15:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "127fd0242fae",
+    "url": "https://www.footballinsider247.com/manchester-united/man-united-boards-stance-on-whether-mauricio-pochettino-is-still-right-man-for-the-job",
+    "title": "Man United board's stance on whether Mauricio Pochettino is still 'right man for the job'",
+    "ko": "맨유 이사회, 포체티노 '적임자' 여부에 입장",
+    "source": "fbinsider",
+    "publishedAt": "2026-11-30T15:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4c7f8eda34cc",
+    "url": "https://www.thesun.co.uk/sport/41209656/pochettino-confident-signings-manchester-united/",
+    "title": "Mauricio Pochettino confident of January signings but best players in the world would struggle at Manchester United",
+    "ko": "포체티노, 1월 영입은 자신하지만 맨유에선 세계 최고 선수도 고전할 것",
+    "source": "sun",
+    "publishedAt": "2026-11-30T15:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Luckhurst",
+    "transfer": null
+   },
+   {
+    "id": "99967d645074",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-adamant-one-thing-34986504",
+    "title": "Mauricio Pochettino is adamant about one thing at Manchester United",
+    "ko": "포체티노, 맨유에서 한 가지 원칙은 확고하다고 강조",
+    "source": "men",
+    "publishedAt": "2026-11-30T15:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 3,
   "sourceCount": 18,
-  "score": 1.5,
+  "score": 1.77,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -10343,11 +10524,11 @@
   ]
  },
  {
-  "slug": "man-utd-affairs-fan-protest",
+  "slug": "man-utd-affairs-january-funds",
   "mode": "llm",
-  "titleKo": "맨유 팬 시위와 구조조정설",
-  "createdAt": "2026-11-28T09:15:00.000Z",
-  "updatedAt": "2026-11-30T13:48:44.000Z",
+  "titleKo": "맨유 1월 이적 자금 확충 계획",
+  "createdAt": "2026-11-30T12:24:00.000Z",
+  "updatedAt": "2026-11-30T15:27:04.000Z",
   "category": "other",
   "stage": null,
   "clubs": [
@@ -10355,91 +10536,16 @@
   ],
   "players": [],
   "sig": [
-   "berrada",
-   "wilcox",
-   "glazers",
-   "ratcliffe"
+   "pochettino"
   ],
   "articles": [
    {
-    "id": "42c945204e58",
-    "url": "https://www.footballinsider247.com/manchester-united/sources-man-uniteds-reaction-to-fan-protests-revealed-amid-cull-whispers",
-    "title": "Sources: Man United's reaction to fan protests revealed amid cull whispers",
-    "ko": "맨유, 팬 시위에 대한 반응 공개…구조조정설 확산",
-    "source": "fbinsider",
-    "publishedAt": "2026-11-28T09:15:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "39366e747dfe",
-    "url": "https://as.com/futbol/internacional/old-trafford-estalla-contra-el-united-f202611-n/",
-    "title": "Old Trafford estalla contra el United",
-    "ko": "올드 트래퍼드, 맨유에 분노 폭발",
-    "source": "as",
-    "publishedAt": "2026-11-28T17:17:04.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Xavi Heras",
-    "transfer": null
-   },
-   {
-    "id": "803963ed0661",
-    "url": "https://www.dailystar.co.uk/sport/football/man-utd-fans-berrada-wilcox-37925725",
-    "title": "Man Utd fans turn on Berrada, Wilcox, Glazers, Ratcliffe, new stadium and players",
-    "ko": "맨유 팬들, 베라다·글레이저·래트클리프 및 선수단 비판 폭발",
-    "source": "star",
-    "publishedAt": "2026-11-28T18:43:15.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Cockerton",
-    "transfer": null
-   },
-   {
-    "id": "b63a87beae37",
-    "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-    "title": "Pochettino's Man Utd in crisis after Brentford battering",
-    "ko": "브렌트퍼드에 大패 후 위기 빠진 포체티노의 맨유",
-    "source": "bbc",
-    "publishedAt": "2026-11-28T20:00:15.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "28d9fe2fbe82",
-    "url": "https://www.skysports.com/football/news/12040/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap",
-    "title": "How much worse can it possibly get for Man Utd?",
-    "ko": "맨유, 얼마나 더 나빠질 수 있나",
+    "id": "cc5eb9e9979c",
+    "url": "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season",
+    "title": "Man Utd to boost transfer funds in January to avoid relegation fight",
+    "ko": "맨유, 강등 싸움 피하려 1월 이적 자금 확충",
     "source": "sky",
-    "publishedAt": "2026-11-28T22:30:00.000Z",
+    "publishedAt": "2026-11-30T12:24:00.000Z",
     "credited": null,
     "clubs": [
      "man-utd"
@@ -10452,156 +10558,12 @@
     "transfer": null
    },
    {
-    "id": "2aacdb3e0db6",
-    "url": "https://www.nytimes.com/athletic/7819456/2026/11/29/manchester-united-relegation-defending-atrocious/",
-    "title": "Manchester United's atrocious defending is why this team is in the relegation zone",
-    "ko": null,
-    "source": "athletic",
-    "publishedAt": "2026-11-29T05:15:24.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "10b9730f4dff",
-    "url": "https://www.mirror.co.uk/sport/football/news/breaking-man-utd-training-ground-37837079",
-    "title": "Police descend on Man Utd training ground after incident reported",
-    "ko": "맨유 훈련장에 사건 신고…경찰 출동",
+    "id": "30b8be4a1b3d",
+    "url": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-man-utd-newcastle-37929699",
+    "title": "Mauricio Pochettino makes demand to Man Utd board as they rip up January transfer plans",
+    "ko": "포체티노, 맨유 이사회에 요구…1월 이적 계획 백지화 위기",
     "source": "mirror",
-    "publishedAt": "2026-11-29T14:03:16.000Z",
-    "credited": "더 미러",
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mark Whiley",
-    "transfer": null
-   },
-   {
-    "id": "0a5331195f18",
-    "url": "https://www.dailystar.co.uk/sport/football/breaking-man-united-training-centre-37926809",
-    "title": "Man United training centre swarmed by police over 'incident' at Carrington",
-    "ko": "맨유 훈련장 캐릭턴 '사건' 신고에 경찰 출동",
-    "source": "star",
-    "publishedAt": "2026-11-29T14:13:01.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Simon Hamalienko",
-    "transfer": null
-   },
-   {
-    "id": "1b810950d30d",
-    "url": "https://www.thesun.co.uk/sport/41199566/police-called-man-utd-carrington-fan-protest/",
-    "title": "Police called to Carrington over fan protest just hours after Man Utd’s woeful 4-0 defeat to Brentford",
-    "ko": "브렌트퍼드전 대패 후 맨유 훈련장에 경찰 출동",
-    "source": "sun",
-    "publishedAt": "2026-11-29T14:16:58.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Samuel Luckhurst",
-    "transfer": null
-   },
-   {
-    "id": "4b3c8aa997c0",
-    "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
-    "title": "Police at Man Utd training ground over fan protest",
-    "ko": "맨유 훈련장에 경찰 출동, 팬 시위 대응",
-    "source": "bbc",
-    "publishedAt": "2026-11-29T14:59:24.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "aeccd3a7a729",
-    "url": "https://www.hln.be/voetbal/het-is-ambras-bij-manchester-united-oefencomplex-tijdelijk-in-lockdown-en-politie-patrouilleert-met-speurhonden-na-supportersprotest~aad5d2be/",
-    "title": "Het is ambras bij Manchester United: oefencomplex tijdelijk in lockdown en politie patrouilleert met speurhonden na supportersprotest",
-    "ko": "맨유 훈련장 일시 봉쇄, 서포터 시위 후 경찰 순찰",
-    "source": "hln",
-    "publishedAt": "2026-11-29T15:34:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Redactie",
-    "transfer": null
-   },
-   {
-    "id": "3689f35342a9",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/man--united/detalhe/policia-chamada-ao-centro-de-treinos-do-manchester-united-para-controlar-protesto-de-adeptos",
-    "title": "Polícia chamada ao centro de treinos do Manchester United para controlar protesto de adeptos",
-    "ko": "맨유 훈련장에 경찰 출동…팬 시위 통제",
-    "source": "record",
-    "publishedAt": "2026-11-29T16:03:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "a505e684856f",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fan-group-criticise-34985412",
-    "title": "Manchester United fan group criticise club as protesting supporters face lengthy bans",
-    "ko": "맨유 팬 단체, 시위 참가자 장기 출입금지 위기에 구단 비판",
-    "source": "men",
-    "publishedAt": "2026-11-30T11:46:33.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Steven Railston",
-    "transfer": null
-   },
-   {
-    "id": "3f34384ee4dd",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-fans-protest-statement-37928686",
-    "title": "Man Utd branded 'dictatorship' by furious fan group after 13 BANNED over protests",
-    "ko": "맨유 팬 단체, 시위 관련 13명 출입 금지에 '독재' 비판",
-    "source": "mirror",
-    "publishedAt": "2026-11-30T12:19:08.000Z",
+    "publishedAt": "2026-11-30T15:27:04.000Z",
     "credited": null,
     "clubs": [
      "man-utd"
@@ -10612,47 +10574,333 @@
     "playerTags": [],
     "author": "Felix Keith",
     "transfer": null
-   },
-   {
-    "id": "8933b8479501",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fan-removed-old-34984537",
-    "title": "Manchester United fan removed from Old Trafford for banner",
-    "ko": "맨유 팬, 배너 문제로 올드 트래퍼드에서 퇴장",
-    "source": "men",
-    "publishedAt": "2026-11-30T13:48:44.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Steven Railston",
-    "transfer": null
    }
   ],
   "recentSources": 2,
-  "sourceCount": 11,
-  "score": 1.54,
-  "topTier": 1,
+  "sourceCount": 2,
+  "score": 1.64,
+  "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [],
   "transfer": null,
   "firstReport": {
-   "name": "더 미러",
-   "at": "2026-11-28T09:15:00.000Z",
-   "viaQuote": true
+   "name": "Sky Sports",
+   "source": "sky",
+   "at": "2026-11-30T12:24:00.000Z",
+   "viaQuote": false
   },
-  "headline": "Police at Man Utd training ground over fan protest"
+  "headline": "Man Utd to boost transfer funds in January to avoid relegation fight"
+ },
+ {
+  "slug": "marseille-levski-sofia-incident",
+  "mode": "llm",
+  "titleKo": "마르세유-레프스키 소피아 경기 충돌 수사",
+  "createdAt": "2026-11-30T13:40:09.000Z",
+  "updatedAt": "2026-11-30T15:18:38.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "marseille"
+  ],
+  "players": [],
+  "sig": [
+   "levski",
+   "sofia"
+  ],
+  "articles": [
+   {
+    "id": "f675e6ba08fa",
+    "url": "https://www.lequipe.fr/Football/Actualites/Le-parquet-bulgare-annonce-l-ouverture-d-une-enquete-pour-tentatives-d-homicides-volontaires-apres-les-incidents-lors-de-marseille-levski-sofia/1747483#at_medium=RSS_feeds",
+    "title": "Le parquet bulgare annonce l'ouverture d'une enquête pour tentatives d'homicide volontaire, après les incidents lors de Marseille-Levski Sofia",
+    "ko": "불가리아 검찰, 마르세유-레프스키 소피아 충돌 수사 착수",
+    "source": "lequipe",
+    "publishedAt": "2026-11-30T13:40:09.000Z",
+    "credited": null,
+    "clubs": [
+     "marseille"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "55ea4733c349",
+    "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-europa/detalhe/justica-bulgara-vai-investigar-tentativa-de-homicidio-a-dois-adeptos-em-marselha",
+    "title": "Justiça búlgara vai investigar tentativa de homicídio a dois adeptos em Marselha",
+    "ko": "불가리아 사법당국, 마르세유 팬 두 명 살해 시도 수사 착수",
+    "source": "record",
+    "publishedAt": "2026-11-30T15:18:38.000Z",
+    "credited": null,
+    "clubs": [
+     "marseille"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 3.14,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-11-30T13:40:09.000Z",
+   "viaQuote": false
+  },
+  "headline": "Justiça búlgara vai investigar tentativa de homicídio a dois adeptos em Marselha"
+ },
+ {
+  "slug": "union-berlin-manager-future",
+  "mode": "llm",
+  "titleKo": "우니온 베를린 감독 교체 및 지도부 개편",
+  "createdAt": "2026-11-28T21:42:13.000Z",
+  "updatedAt": "2026-11-30T15:18:00.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "union-berlin"
+  ],
+  "players": [],
+  "sig": [
+   "lustrinelli",
+   "hoffmann",
+   "sportdirektor",
+   "heldt",
+   "sommer"
+  ],
+  "articles": [
+   {
+    "id": "4a7c5505c505",
+    "url": "https://www.kicker.de/union-trennt-sich-von-lustrinelli-hoffmann-wird-sportdirektor-heldt-geht-im-sommer-1274599/artikel#omrss",
+    "title": "Union trennt sich von Lustrinelli - Hoffmann wird Sportdirektor, Heldt geht im Sommer",
+    "ko": "우니온 베를린, 루스트리넬리와 결별…호프만 스포츠디렉터 선임",
+    "source": "kicker",
+    "publishedAt": "2026-11-28T21:42:13.000Z",
+    "credited": null,
+    "clubs": [
+     "union-berlin"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "2ff445071128",
+    "url": "https://www.kicker.de/nach-dem-spiel-noch-optimstisch-lustrinellis-letzte-worte-als-union-trainer-1276060/video#omrss",
+    "title": "Nach dem Spiel noch optimstisch: Lustrinellis letzte Worte als Union-Trainer",
+    "ko": "우니온 베를린 루스트리넬리 감독, 마지막 발언 낙관",
+    "source": "kicker",
+    "publishedAt": "2026-11-28T22:57:28.000Z",
+    "credited": null,
+    "clubs": [
+     "union-berlin"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "b13b8c01c8b1",
+    "url": "https://www.augsburger-allgemeine.de/sport/fc-augsburg/fussball-bundesliga-berichte-thorup-wird-neuer-trainer-bei-union-berlin-115792203",
+    "title": "Ex-FCA-Trainer Jess Thorup wird laut Berichten neuer Coach bei Union Berlin",
+    "ko": "우니온 베를린, 예스타 토루프 신임 감독 선임 보도",
+    "source": "augsburger",
+    "publishedAt": "2026-11-29T14:05:31.000Z",
+    "credited": null,
+    "clubs": [
+     "union-berlin"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Florian Eisele",
+    "transfer": null
+   },
+   {
+    "id": "bcb931a09c63",
+    "url": "https://www.kicker.de/der-gesuchte-pragmatiker-thorup-soll-lustrinelli-bei-union-beerben-1276164/artikel#omrss",
+    "title": "Der gesuchte Pragmatiker: Thorup soll Lustrinelli bei Union beerben",
+    "ko": "우니온 베를린, 토롭 감독 영입 물색 중",
+    "source": "kicker",
+    "publishedAt": "2026-11-29T14:20:31.000Z",
+    "credited": null,
+    "clubs": [
+     "union-berlin"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "a97cb64b24dd",
+    "url": "https://www.kicker.de/der-gesuchte-pragmatiker-thorup-soll-lustrinelli-bei-union-beerben-1276202/artikel#omrss",
+    "title": "Der gesuchte Pragmatiker: Thorup soll Lustrinelli bei Union beerben",
+    "ko": "우니온 베를린, 루스트리넬리 후임으로 토루프 물색",
+    "source": "kicker",
+    "publishedAt": "2026-11-29T14:20:31.000Z",
+    "credited": null,
+    "clubs": [
+     "union-berlin"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "e5fd08e60a69",
+    "url": "https://www.kicker.de/alarmierende-ansage-von-zingler-an-union-team-nach-lustrinelli-aus-1276199/video#omrss",
+    "title": "\"Alarmierende\" Ansage von Zingler an Union-Team nach Lustrinelli-Aus",
+    "ko": "칭글러, 루스트리넬리 방출 후 우니온 팀에 강한 경고",
+    "source": "kicker",
+    "publishedAt": "2026-11-29T15:05:14.000Z",
+    "credited": null,
+    "clubs": [
+     "union-berlin"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "6faa78d9cc2e",
+    "url": "https://www.kicker.de/eine-anspruchsvolle-aufgabe-thorup-wird-trainer-von-union-berlin-1276204/artikel#omrss",
+    "title": "\"Eine anspruchsvolle Aufgabe\": Thorup wird Trainer von Union Berlin",
+    "ko": "토르업, 우니온 베를린 감독 선임 확정",
+    "source": "kicker",
+    "publishedAt": "2026-11-30T09:05:28.000Z",
+    "credited": null,
+    "clubs": [
+     "union-berlin"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "cd5a4b3ec1a0",
+    "url": "https://www.lequipe.fr/Football/Actualites/Un-retour-en-bundesliga-jess-thorup-remplace-mauro-lustrinelli-comme-entraineur-de-l-union-berlin/1747458#at_medium=RSS_feeds",
+    "title": "Un retour en Bundesliga : Jess Thorup remplace Mauro Lustrinelli comme entraîneur de l'Union Berlin",
+    "ko": "욘 소르프, 마우로 루스트리넬리 대신 우니온 베를린 감독 부임",
+    "source": "lequipe",
+    "publishedAt": "2026-11-30T12:01:40.000Z",
+    "credited": null,
+    "clubs": [
+     "union-berlin"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "0d26bf765dd2",
+    "url": "https://www.hln.be/voetbal/amper-drie-weken-na-zn-ontslag-bij-racing-genk-jess-thorup-trekt-naar-bundesliga-en-tekent-contract-tot-2029-bij-union-berlijn~a42e00ca/",
+    "title": "Amper drie weken na z’n ontslag bij Racing Genk: Jess Thorup trekt naar Bundesliga en tekent contract tot 2029 bij Union Berlijn",
+    "ko": "요흐 토르프, 레이싱 헹크 경질 3주 만에 분데스리가행…우니온 베를린과 2029년까지 계약",
+    "source": "hln",
+    "publishedAt": "2026-11-30T12:40:00.000Z",
+    "credited": null,
+    "clubs": [
+     "union-berlin"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Redactie",
+    "transfer": null
+   },
+   {
+    "id": "836f354c734d",
+    "url": "https://www.kicker.de/blessin-ueber-elfmeterschiessen-habe-punkte-von-union-mitgenommen-1276612/video#omrss",
+    "title": "Blessin über Elfmeterschießen: \"Habe Punkte von Union mitgenommen\"",
+    "ko": "블레신 감독 \"우니온에서 승점 가져왔다\"며 승부차기 소감",
+    "source": "kicker",
+    "publishedAt": "2026-11-30T15:07:04.000Z",
+    "credited": null,
+    "clubs": [
+     "union-berlin"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "7adbf76dd542",
+    "url": "https://www.record.pt/internacional/paises/alemanha/union-berlin/detalhe/jess-thorup-sucede-a-lustrinelli-e-e-o-novo-treinador-do-union-berlin",
+    "title": "Jess Thorup sucede a Lustrinelli e é o novo treinador do Union Berlin",
+    "ko": "욘 토롭, 루스트리넬리 뒤이어 우니온 베를린 신임 감독 선임",
+    "source": "record",
+    "publishedAt": "2026-11-30T15:18:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 4,
+  "sourceCount": 5,
+  "score": 4.1,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "키커",
+   "source": "kicker",
+   "at": "2026-11-28T21:42:13.000Z",
+   "viaQuote": false
+  },
+  "headline": "Jess Thorup sucede a Lustrinelli e é o novo treinador do Union Berlin"
  },
  {
   "slug": "chelsea-manager-future",
   "mode": "llm",
   "titleKo": "첼시 알론소 감독 경질 위기설",
   "createdAt": "2026-11-21T19:04:09.000Z",
-  "updatedAt": "2026-11-30T13:43:24.000Z",
+  "updatedAt": "2026-11-30T15:15:00.000Z",
   "category": "manager",
   "stage": null,
   "clubs": [
@@ -11476,11 +11724,29 @@
     "playerTags": [],
     "author": "Sam Truelove",
     "transfer": null
+   },
+   {
+    "id": "8e1d17bd33c7",
+    "url": "https://www.footballinsider247.com/chelsea/chelsea-have-serious-doubts-about-xabi-alonso-as-sack-decision-looms-expert",
+    "title": "Chelsea have 'serious doubts' about Xabi Alonso as sack decision looms - expert",
+    "ko": "첼시, 알론소 경질 결정 임박…전문가 '의구심 커져'",
+    "source": "fbinsider",
+    "publishedAt": "2026-11-30T15:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 3,
   "sourceCount": 9,
-  "score": 2.39,
+  "score": 2.54,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -11499,6 +11765,949 @@
    "viaQuote": false
   },
   "headline": "Chelsea must stick together in 'difficult moment' - Alonso"
+ },
+ {
+  "slug": "doue-injury-20261130",
+  "mode": "llm",
+  "titleKo": "두에 수술 위해 도하행",
+  "createdAt": "2026-11-30T15:08:14.000Z",
+  "updatedAt": "2026-11-30T15:08:14.000Z",
+  "category": "injury",
+  "stage": null,
+  "clubs": [
+   "psg"
+  ],
+  "players": [
+   "데지레 두에"
+  ],
+  "sig": [
+   "désiré",
+   "doué",
+   "doha"
+  ],
+  "articles": [
+   {
+    "id": "03ae28f9e739",
+    "url": "https://www.lequipe.fr/Football/Actualites/Psg-desire-doue-est-arrive-a-doha-pour-se-faire-operer/1747507#at_medium=RSS_feeds",
+    "title": "PSG : Désiré Doué est arrivé à Doha pour se faire opérer",
+    "ko": "두에, 수술 받기 위해 도하 도착",
+    "source": "lequipe",
+    "publishedAt": "2026-11-30T15:08:14.000Z",
+    "credited": null,
+    "clubs": [
+     "psg"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "데지레 두에"
+    ],
+    "playerTags": [
+     "desire-doue"
+    ],
+    "author": "Loïc Tanzi",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.74,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "desire-doue"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-11-30T15:08:14.000Z",
+   "viaQuote": false
+  },
+  "headline": "PSG : Désiré Doué est arrivé à Doha pour se faire opérer"
+ },
+ {
+  "slug": "man-utd-result-2026-11-28",
+  "mode": "llm",
+  "titleKo": "맨유 4-0 패배 후 반응",
+  "createdAt": "2026-11-28T17:49:50.000Z",
+  "updatedAt": "2026-11-30T15:00:35.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [
+   "담스고르",
+   "퍼디낸드"
+  ],
+  "sig": [
+   "andrews"
+  ],
+  "articles": [
+   {
+    "id": "1ad3237809b6",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
+    "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
+    "ko": "앤드루스, 맨유 4-0 참패에 초현실적 기분 토로",
+    "source": "bbc",
+    "publishedAt": "2026-11-28T17:49:50.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "7bc05a5afee6",
+    "url": "https://www.lequipe.fr/Football/Video/Premier-league-manchester-united-mauricio-pochettino-apres-la-lourde-defaite-de-manchester-united-a-domicile-contre-brentford-ce-resultat-est-tres-douloureux/20246565#at_medium=RSS_feeds",
+    "title": "Pochettino : «Ce résultat est très douloureux»",
+    "ko": "포체티노 \"이번 결과 매우 고통스럽다\"",
+    "source": "lequipe",
+    "publishedAt": "2026-11-28T20:08:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d44301242e85",
+    "url": "https://www.thesun.co.uk/sport/41194825/man-utd-face-relegation-brentford-defeat/",
+    "title": "Man Utd WILL be relegated according to three worrying omens after horror 4-0 Brentford battering",
+    "ko": "맨유, 브렌트퍼드에 0-4 대패…강등 징조 지적",
+    "source": "sun",
+    "publishedAt": "2026-11-28T21:13:31.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "James Graham",
+    "transfer": null
+   },
+   {
+    "id": "51a69ce2270c",
+    "url": "https://www.espn.com/soccer/story/_/id/50622177/man-united-brentford-premier-league",
+    "title": "Man United relegation fears increased by humiliating defeat",
+    "ko": "맨유, 굴욕적 패배로 강등 우려 커져",
+    "source": "espn",
+    "publishedAt": "2026-11-28T22:13:49.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "da40a3f6c421",
+    "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
+    "title": "How 'clever' Damsgaard picked apart Man Utd",
+    "ko": "담스고르, 맨유를 어떻게 공략했나",
+    "source": "bbc",
+    "publishedAt": "2026-11-29T00:02:01.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "담스고르"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "fe7e5ee31147",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/e-como-se-estivessemos-sempre-estourados-ferdinand-diz-que-man-united-tem-sido-aniquilado",
+    "title": "«É como se estivéssemos sempre estourados»: Ferdinand diz que Man. United tem sido \"aniquilado\"",
+    "ko": "퍼디낸드, 맨유 \"계속 짓밟히는 느낌\"이라 평가",
+    "source": "record",
+    "publishedAt": "2026-11-29T12:02:12.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "퍼디낸드"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "b84f1ba7da50",
+    "url": "https://www.thesun.co.uk/sport/41209799/mauricio-pochettino-defends-united-lap-gives-noussair-mazraoui-update/",
+    "title": "Mauricio Pochettino explains Man Utd’s ‘lap of dishonour’ after 4-0 hammering to Brentford",
+    "ko": "포체티노, 브렌트퍼드전 4-0 대패 후 '명예의 행진' 설명",
+    "source": "sun",
+    "publishedAt": "2026-11-30T15:00:35.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Luckhurst",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 5,
+  "score": 0.51,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-11-28T17:49:50.000Z",
+   "viaQuote": false
+  },
+  "headline": "How 'clever' Damsgaard picked apart Man Utd"
+ },
+ {
+  "slug": "marseille-incident",
+  "mode": "llm",
+  "titleKo": "마르세유 폭력 사태, 살인미수 수사",
+  "createdAt": "2026-11-30T14:48:06.000Z",
+  "updatedAt": "2026-11-30T14:48:06.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "marseille"
+  ],
+  "players": [],
+  "sig": [],
+  "articles": [
+   {
+    "id": "f91e23fe3277",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
+    "title": "Attempted murder investigation into Marseille violence",
+    "ko": "마르세유 폭력 사태, 살인미수 수사 착수",
+    "source": "bbc",
+    "publishedAt": "2026-11-30T14:48:06.000Z",
+    "credited": null,
+    "clubs": [
+     "marseille"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 2.46,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-11-30T14:48:06.000Z",
+   "viaQuote": false
+  },
+  "headline": "Attempted murder investigation into Marseille violence"
+ },
+ {
+  "slug": "maza-contract",
+  "mode": "llm",
+  "titleKo": "마자 레버쿠젠 재계약",
+  "createdAt": "2026-11-30T12:44:00.000Z",
+  "updatedAt": "2026-11-30T14:44:30.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "leverkusen"
+  ],
+  "players": [
+   "마자"
+  ],
+  "sig": [
+   "montag",
+   "maza",
+   "bayer"
+  ],
+  "articles": [
+   {
+    "id": "884227edbb4d",
+    "url": "https://www.kicker.de/deal-noch-am-montag-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel#omrss",
+    "title": "Deal noch am Montag: Maza verlängert bei Bayer bis 2031",
+    "ko": "마자, 바이어 레버쿠젠과 2031년까지 재계약 합의",
+    "source": "kicker",
+    "publishedAt": "2026-11-30T12:44:00.000Z",
+    "credited": null,
+    "clubs": [
+     "leverkusen"
+    ],
+    "category": "transfer",
+    "stage": "done",
+    "players": [
+     "마자"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "마자",
+     "from": null,
+     "to": null
+    }
+   },
+   {
+    "id": "ff215cb584fd",
+    "url": "https://www.kicker.de/erwartungen-mehr-als-erfuellt-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel#omrss",
+    "title": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031",
+    "ko": "마자, 레버쿠젠과 2031년까지 재계약",
+    "source": "kicker",
+    "publishedAt": "2026-11-30T14:44:30.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "done",
+    "players": [
+     "마자"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "마자",
+     "from": null,
+     "to": null
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.15,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "884227edbb4d",
+    "at": "2026-11-30T12:44:00.000Z",
+    "source": "kicker",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "마자",
+   "from": null,
+   "to": null
+  },
+  "firstReport": {
+   "name": "키커",
+   "source": "kicker",
+   "at": "2026-11-30T12:44:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031"
+ },
+ {
+  "slug": "benfica-affairs-corruption-case",
+  "mode": "llm",
+  "titleKo": "벤피카 부패 사건 8년 만에 종결",
+  "createdAt": "2026-11-30T14:34:00.000Z",
+  "updatedAt": "2026-11-30T14:34:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "benfica"
+  ],
+  "articles": [
+   {
+    "id": "99ae8198000b",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/caso-de-corrupcao-que-envolvia-o-benfica-arquivado-ao-fim-de-8-anos",
+    "title": "Caso de corrupção que envolvia o Benfica arquivado ao fim de 8 anos",
+    "ko": "벤피카 연관 부패 사건, 8년 만에 종결 처리",
+    "source": "record",
+    "publishedAt": "2026-11-30T14:34:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.58,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-11-30T14:34:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Caso de corrupção que envolvia o Benfica arquivado ao fim de 8 anos"
+ },
+ {
+  "slug": "antwerp-manager-future",
+  "mode": "llm",
+  "titleKo": "앤트워프 콤퍼 감독 거취 논란",
+  "createdAt": "2026-11-30T06:07:31.000Z",
+  "updatedAt": "2026-11-30T14:31:23.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "degryse",
+   "marvin",
+   "compper",
+   "antwerp"
+  ],
+  "articles": [
+   {
+    "id": "dc893733f2f8",
+    "url": "https://www.hln.be/belgisch-voetbal/marc-degryse-legt-uit-waarom-hij-marvin-compper-nog-niet-zou-ontslaan-bij-antwerp-ik-zou-wachten-tot-de-winterstop~aa573a51/",
+    "title": "Marc Degryse legt uit waarom hij Marvin Compper nog niet zou ontslaan bij Antwerp: “Ik zou wachten tot de winterstop”",
+    "ko": "데그라이스, 앤트워프 콤퍼 감독 경질은 겨울 휴식기까지 기다려야 한다고 밝혀",
+    "source": "hln",
+    "publishedAt": "2026-11-30T06:07:31.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Stephan Keygnaert",
+    "transfer": null
+   },
+   {
+    "id": "baa64c634baf",
+    "url": "https://www.hln.be/antwerp/ondanks-de-dramatische-resultaten-marvin-compper-blijft-voorlopig-aan-als-coach-van-antwerp~aa8f563e/",
+    "title": "Ondanks de dramatische resultaten: Marvin Compper blijft voorlopig aan als coach van Antwerp",
+    "ko": "앤트워프, 참패에도 콤퍼 감독 체제 유지",
+    "source": "hln",
+    "publishedAt": "2026-11-30T14:31:23.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Axel Brisart",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.22,
+  "topTier": 3,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "HLN",
+   "source": "hln",
+   "at": "2026-11-30T06:07:31.000Z",
+   "viaQuote": false
+  },
+  "headline": "Ondanks de dramatische resultaten: Marvin Compper blijft voorlopig aan als coach van Antwerp"
+ },
+ {
+  "slug": "bentayeb-injury",
+  "mode": "llm",
+  "titleKo": "벤타이예브 부상, 앤더를레흐트 장기 결장 우려",
+  "createdAt": "2026-11-30T14:30:13.000Z",
+  "updatedAt": "2026-11-30T14:30:13.000Z",
+  "category": "injury",
+  "stage": null,
+  "clubs": [],
+  "players": [
+   "타우피크 벤타이예브"
+  ],
+  "sig": [
+   "bosuil",
+   "anderlecht",
+   "tawfik",
+   "bentayeb"
+  ],
+  "articles": [
+   {
+    "id": "9d5bf8082a99",
+    "url": "https://www.hln.be/anderlecht/nadat-hij-de-bosuil-op-krukken-verliet-anderlecht-vreest-lange-afwezigheid-tawfik-bentayeb~a0c5c928/",
+    "title": "Nadat hij de Bosuil op krukken verliet: Anderlecht vreest lange afwezigheid Tawfik Bentayeb",
+    "ko": "앤더를레흐트, 타우피크 벤타이예브 장기 결장 우려",
+    "source": "hln",
+    "publishedAt": "2026-11-30T14:30:13.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "타우피크 벤타이예브"
+    ],
+    "playerTags": [],
+    "author": "Kjell Doms",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.94,
+  "topTier": 3,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "HLN",
+   "source": "hln",
+   "at": "2026-11-30T14:30:13.000Z",
+   "viaQuote": false
+  },
+  "headline": "Nadat hij de Bosuil op krukken verliet: Anderlecht vreest lange afwezigheid Tawfik Bentayeb"
+ },
+ {
+  "slug": "werder-affairs-racism-violence",
+  "mode": "llm",
+  "titleKo": "베르더 브레멘 인종차별·폭력 사건 규탄",
+  "createdAt": "2026-11-30T14:20:24.000Z",
+  "updatedAt": "2026-11-30T14:20:24.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "vorfälle",
+   "übergriffe"
+  ],
+  "articles": [
+   {
+    "id": "aa7f6b9c998c",
+    "url": "https://www.kicker.de/werder-verurteilt-rassistische-vorfaelle-und-koerperliche-uebergriffe-1276589/artikel#omrss",
+    "title": "Werder verurteilt rassistische Vorfälle und körperliche Übergriffe",
+    "ko": "베르더 브레멘, 인종차별 사건과 폭력 행위 규탄",
+    "source": "kicker",
+    "publishedAt": "2026-11-30T14:20:24.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.52,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "키커",
+   "source": "kicker",
+   "at": "2026-11-30T14:20:24.000Z",
+   "viaQuote": false
+  },
+  "headline": "Werder verurteilt rassistische Vorfälle und körperliche Übergriffe"
+ },
+ {
+  "slug": "frankfurt-dortmund-2026-11-30",
+  "mode": "llm",
+  "titleKo": "프랑크푸르트 대 도르트문트 경기 전략",
+  "createdAt": "2026-11-30T14:02:18.000Z",
+  "updatedAt": "2026-11-30T14:02:18.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [],
+  "players": [
+   "아투불루"
+  ],
+  "sig": [
+   "plan",
+   "alles",
+   "karte",
+   "atubolu"
+  ],
+  "articles": [
+   {
+    "id": "937865e50bd8",
+    "url": "https://www.kicker.de/frankfurts-plan-gegen-dortmund-alles-auf-die-karte-atubolu-setzen-1276565/artikel#omrss",
+    "title": "Frankfurts Plan gegen Dortmund: Alles auf die Karte Atubolu setzen?",
+    "ko": "프랑크푸르트, 도르트문트전 아투불루 카드 승부수 검토",
+    "source": "kicker",
+    "publishedAt": "2026-11-30T14:02:18.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "아투불루"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.44,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "키커",
+   "source": "kicker",
+   "at": "2026-11-30T14:02:18.000Z",
+   "viaQuote": false
+  },
+  "headline": "Frankfurts Plan gegen Dortmund: Alles auf die Karte Atubolu setzen?"
+ },
+ {
+  "slug": "man-utd-affairs-fan-protest",
+  "mode": "llm",
+  "titleKo": "맨유 팬 시위와 구조조정설",
+  "createdAt": "2026-11-28T09:15:00.000Z",
+  "updatedAt": "2026-11-30T13:48:44.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [],
+  "sig": [
+   "berrada",
+   "wilcox",
+   "glazers",
+   "ratcliffe"
+  ],
+  "articles": [
+   {
+    "id": "42c945204e58",
+    "url": "https://www.footballinsider247.com/manchester-united/sources-man-uniteds-reaction-to-fan-protests-revealed-amid-cull-whispers",
+    "title": "Sources: Man United's reaction to fan protests revealed amid cull whispers",
+    "ko": "맨유, 팬 시위에 대한 반응 공개…구조조정설 확산",
+    "source": "fbinsider",
+    "publishedAt": "2026-11-28T09:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "39366e747dfe",
+    "url": "https://as.com/futbol/internacional/old-trafford-estalla-contra-el-united-f202611-n/",
+    "title": "Old Trafford estalla contra el United",
+    "ko": "올드 트래퍼드, 맨유에 분노 폭발",
+    "source": "as",
+    "publishedAt": "2026-11-28T17:17:04.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Xavi Heras",
+    "transfer": null
+   },
+   {
+    "id": "803963ed0661",
+    "url": "https://www.dailystar.co.uk/sport/football/man-utd-fans-berrada-wilcox-37925725",
+    "title": "Man Utd fans turn on Berrada, Wilcox, Glazers, Ratcliffe, new stadium and players",
+    "ko": "맨유 팬들, 베라다·글레이저·래트클리프 및 선수단 비판 폭발",
+    "source": "star",
+    "publishedAt": "2026-11-28T18:43:15.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Cockerton",
+    "transfer": null
+   },
+   {
+    "id": "b63a87beae37",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+    "title": "Pochettino's Man Utd in crisis after Brentford battering",
+    "ko": "브렌트퍼드에 大패 후 위기 빠진 포체티노의 맨유",
+    "source": "bbc",
+    "publishedAt": "2026-11-28T20:00:15.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "28d9fe2fbe82",
+    "url": "https://www.skysports.com/football/news/12040/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap",
+    "title": "How much worse can it possibly get for Man Utd?",
+    "ko": "맨유, 얼마나 더 나빠질 수 있나",
+    "source": "sky",
+    "publishedAt": "2026-11-28T22:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "2aacdb3e0db6",
+    "url": "https://www.nytimes.com/athletic/7819456/2026/11/29/manchester-united-relegation-defending-atrocious/",
+    "title": "Manchester United's atrocious defending is why this team is in the relegation zone",
+    "ko": null,
+    "source": "athletic",
+    "publishedAt": "2026-11-29T05:15:24.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "10b9730f4dff",
+    "url": "https://www.mirror.co.uk/sport/football/news/breaking-man-utd-training-ground-37837079",
+    "title": "Police descend on Man Utd training ground after incident reported",
+    "ko": "맨유 훈련장에 사건 신고…경찰 출동",
+    "source": "mirror",
+    "publishedAt": "2026-11-29T14:03:16.000Z",
+    "credited": "더 미러",
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mark Whiley",
+    "transfer": null
+   },
+   {
+    "id": "0a5331195f18",
+    "url": "https://www.dailystar.co.uk/sport/football/breaking-man-united-training-centre-37926809",
+    "title": "Man United training centre swarmed by police over 'incident' at Carrington",
+    "ko": "맨유 훈련장 캐릭턴 '사건' 신고에 경찰 출동",
+    "source": "star",
+    "publishedAt": "2026-11-29T14:13:01.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Simon Hamalienko",
+    "transfer": null
+   },
+   {
+    "id": "1b810950d30d",
+    "url": "https://www.thesun.co.uk/sport/41199566/police-called-man-utd-carrington-fan-protest/",
+    "title": "Police called to Carrington over fan protest just hours after Man Utd’s woeful 4-0 defeat to Brentford",
+    "ko": "브렌트퍼드전 대패 후 맨유 훈련장에 경찰 출동",
+    "source": "sun",
+    "publishedAt": "2026-11-29T14:16:58.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Luckhurst",
+    "transfer": null
+   },
+   {
+    "id": "4b3c8aa997c0",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+    "title": "Police at Man Utd training ground over fan protest",
+    "ko": "맨유 훈련장에 경찰 출동, 팬 시위 대응",
+    "source": "bbc",
+    "publishedAt": "2026-11-29T14:59:24.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "aeccd3a7a729",
+    "url": "https://www.hln.be/voetbal/het-is-ambras-bij-manchester-united-oefencomplex-tijdelijk-in-lockdown-en-politie-patrouilleert-met-speurhonden-na-supportersprotest~aad5d2be/",
+    "title": "Het is ambras bij Manchester United: oefencomplex tijdelijk in lockdown en politie patrouilleert met speurhonden na supportersprotest",
+    "ko": "맨유 훈련장 일시 봉쇄, 서포터 시위 후 경찰 순찰",
+    "source": "hln",
+    "publishedAt": "2026-11-29T15:34:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Redactie",
+    "transfer": null
+   },
+   {
+    "id": "3689f35342a9",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/man--united/detalhe/policia-chamada-ao-centro-de-treinos-do-manchester-united-para-controlar-protesto-de-adeptos",
+    "title": "Polícia chamada ao centro de treinos do Manchester United para controlar protesto de adeptos",
+    "ko": "맨유 훈련장에 경찰 출동…팬 시위 통제",
+    "source": "record",
+    "publishedAt": "2026-11-29T16:03:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "a505e684856f",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fan-group-criticise-34985412",
+    "title": "Manchester United fan group criticise club as protesting supporters face lengthy bans",
+    "ko": "맨유 팬 단체, 시위 참가자 장기 출입금지 위기에 구단 비판",
+    "source": "men",
+    "publishedAt": "2026-11-30T11:46:33.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "3f34384ee4dd",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-fans-protest-statement-37928686",
+    "title": "Man Utd branded 'dictatorship' by furious fan group after 13 BANNED over protests",
+    "ko": "맨유 팬 단체, 시위 관련 13명 출입 금지에 '독재' 비판",
+    "source": "mirror",
+    "publishedAt": "2026-11-30T12:19:08.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Felix Keith",
+    "transfer": null
+   },
+   {
+    "id": "8933b8479501",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fan-removed-old-34984537",
+    "title": "Manchester United fan removed from Old Trafford for banner",
+    "ko": "맨유 팬, 배너 문제로 올드 트래퍼드에서 퇴장",
+    "source": "men",
+    "publishedAt": "2026-11-30T13:48:44.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Steven Railston",
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 11,
+  "score": 1.29,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "더 미러",
+   "at": "2026-11-28T09:15:00.000Z",
+   "viaQuote": true
+  },
+  "headline": "Police at Man Utd training ground over fan protest"
  },
  {
   "slug": "sporting-porto-2026-11-29",
@@ -11699,7 +12908,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.77,
+  "score": 0.65,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -11715,58 +12924,6 @@
   "aliases": [
    "porto-sporting-2026-11-29"
   ]
- },
- {
-  "slug": "marseille-levski-sofia-incident",
-  "mode": "llm",
-  "titleKo": "마르세유-레프스키 소피아 경기 충돌 수사",
-  "createdAt": "2026-11-30T13:40:09.000Z",
-  "updatedAt": "2026-11-30T13:40:09.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "marseille"
-  ],
-  "players": [],
-  "sig": [
-   "levski",
-   "sofia"
-  ],
-  "articles": [
-   {
-    "id": "f675e6ba08fa",
-    "url": "https://www.lequipe.fr/Football/Actualites/Le-parquet-bulgare-annonce-l-ouverture-d-une-enquete-pour-tentatives-d-homicides-volontaires-apres-les-incidents-lors-de-marseille-levski-sofia/1747483#at_medium=RSS_feeds",
-    "title": "Le parquet bulgare annonce l'ouverture d'une enquête pour tentatives d'homicide volontaire, après les incidents lors de Marseille-Levski Sofia",
-    "ko": "불가리아 검찰, 마르세유-레프스키 소피아 충돌 수사 착수",
-    "source": "lequipe",
-    "publishedAt": "2026-11-30T13:40:09.000Z",
-    "credited": null,
-    "clubs": [
-     "marseille"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.61,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-11-30T13:40:09.000Z",
-   "viaQuote": false
-  },
-  "headline": "Le parquet bulgare annonce l'ouverture d'une enquête pour tentatives d'homicide volontaire, après les incidents lors de Marseille-Levski Sofia"
  },
  {
   "slug": "arsenal-man-city-2026-11-29",
@@ -14462,7 +15619,7 @@
   ],
   "recentSources": 9,
   "sourceCount": 14,
-  "score": 3.65,
+  "score": 3.07,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -14527,7 +15684,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 2.38,
+  "score": 2,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -15791,7 +16948,7 @@
   ],
   "recentSources": 3,
   "sourceCount": 12,
-  "score": 1.5,
+  "score": 1.26,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -15860,7 +17017,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.47,
+  "score": 0.39,
   "topTier": 4,
   "stageHistory": [
    {
@@ -15924,7 +17081,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.54,
+  "score": 1.29,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -15985,7 +17142,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.45,
+  "score": 0.38,
   "topTier": 4,
   "stageHistory": [
    {
@@ -16082,7 +17239,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.43,
+  "score": 0.36,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -16151,7 +17308,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.43,
+  "score": 1.2,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -16741,7 +17898,7 @@
   ],
   "recentSources": 3,
   "sourceCount": 7,
-  "score": 2.16,
+  "score": 1.81,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -16757,638 +17914,6 @@
    "viaQuote": true
   },
   "headline": "Regulator chief 'has stomach' to face Man City"
- },
- {
-  "slug": "sunderland-tottenham-2026-11-29",
-  "mode": "llm",
-  "titleKo": "선덜랜드 대 토트넘 경기 판정 논란",
-  "createdAt": "2026-11-27T16:48:07.000Z",
-  "updatedAt": "2026-11-30T12:43:30.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "tottenham"
-  ],
-  "players": [
-   "루카 윌리엄스-바넷",
-   "로드리고 벤탄쿠르",
-   "제임스 매디슨",
-   "토날리",
-   "매디슨",
-   "로버트슨"
-  ],
-  "sig": [
-   "sunderland",
-   "roberto",
-   "zerbi"
-  ],
-  "articles": [
-   {
-    "id": "83fe4ac899ba",
-    "url": "https://www.thesun.co.uk/sport/41174522/sunderland-virus-rocks-tottenham-clash/",
-    "title": "Sunderland preparations for Tottenham clash rocked by dressing room virus with host of stars sidelined",
-    "ko": "선덜랜드, 토트넘전 준비에 선수단 바이러스 감염 악재",
-    "source": "sun",
-    "publishedAt": "2026-11-27T16:48:07.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Gary Stonehouse",
-    "transfer": null
-   },
-   {
-    "id": "d76d0d1ab959",
-    "url": "https://www.football.london/tottenham-hotspur-fc/news/six-players-could-miss-sunderland-34979600",
-    "title": "Six players could miss Sunderland vs Tottenham as injury curse for Roberto De Zerbi strikes again",
-    "ko": "선덜랜드 대 토트넘, 데 제르비 감독 부상 악재로 6명 결장 가능성",
-    "source": "fblondon",
-    "publishedAt": "2026-11-28T07:58:02.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "injury",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mark Whiley",
-    "transfer": null
-   },
-   {
-    "id": "f531af4429d6",
-    "url": "https://www.footballinsider247.com/sunderland/three-sunderland-dilemmas-regis-le-bris-must-resolve-vs-tottenham-include-academy-star",
-    "title": "Three Sunderland dilemmas Regis Le Bris must resolve vs Tottenham include academy star",
-    "ko": "선덜랜드, 토트넘전 레 브리스의 세 가지 고민",
-    "source": "fbinsider",
-    "publishedAt": "2026-11-28T15:50:27.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "245e5f95e416",
-    "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-predicted-team-vs-sunderland-34981716",
-    "title": "Tottenham predicted team vs Sunderland - Williams-Barnett, Bentancur and Maddison decisions made",
-    "ko": "토트넘 vs 선덜랜드 예상 선발, 윌리엄스-바넷·벤탄쿠르·매디슨 결정",
-    "source": "fblondon",
-    "publishedAt": "2026-11-29T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "루카 윌리엄스-바넷",
-     "로드리고 벤탄쿠르",
-     "제임스 매디슨"
-    ],
-    "playerTags": [
-     "james-maddison"
-    ],
-    "author": "Alasdair Gold",
-    "transfer": null
-   },
-   {
-    "id": "7576dc91dbc5",
-    "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/sunderland-vs-tottenham-live-goal-34975363",
-    "title": "Sunderland vs Tottenham LIVE - Goal and score updates, confirmed team news, live stream details",
-    "ko": "선덜랜드 대 토트넘 실시간 경기 소식과 선발 정보",
-    "source": "fblondon",
-    "publishedAt": "2026-11-29T11:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Alasdair Gold",
-    "transfer": null
-   },
-   {
-    "id": "131e42322aea",
-    "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/live/559563",
-    "title": "Spurs make SIX changes at Sunderland as Tonali returns LIVE!",
-    "ko": "토트넘, 선덜랜드 원정서 선발 6명 교체…토날리 복귀",
-    "source": "sky",
-    "publishedAt": "2026-11-29T12:25:00.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "토날리"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "774d6e2dbcba",
-    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-confirmed-team-vs-sunderland-34982116",
-    "title": "Tottenham confirmed team vs Sunderland - Six changes with Luca Williams-Barnett on bench",
-    "ko": "토트넘 선덜랜드전 확정 명단, 6명 교체 및 루카 윌리엄스-바넷 벤치",
-    "source": "fblondon",
-    "publishedAt": "2026-11-29T12:57:40.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "루카 윌리엄스-바넷"
-    ],
-    "playerTags": [],
-    "author": "Alasdair Gold",
-    "transfer": null
-   },
-   {
-    "id": "1d4f04e30fc0",
-    "url": "https://as.com/futbol/internacional/sunderland-tottenham-en-directo-premier-league-hoy-en-vivo-f202611-n/",
-    "title": "Sunderland-Tottenham, en directo: Premier League, hoy en vivo",
-    "ko": "선덜랜드 대 토트넘, 프리미어리그 생중계 경기 안내",
-    "source": "as",
-    "publishedAt": "2026-11-29T13:50:51.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "As.com As.com",
-    "transfer": null
-   },
-   {
-    "id": "2c75e0f47b0a",
-    "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
-    "title": "Maddison scores direct from a corner as Spurs win at 10-man Sunderland",
-    "ko": "매디슨 코너킥 직접 득점…토트넘, 10명 선덜랜드 원정 승리",
-    "source": "sky",
-    "publishedAt": "2026-11-29T16:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "매디슨"
-    ],
-    "playerTags": [
-     "james-maddison"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "3611a9abfd4f",
-    "url": "https://www.nytimes.com/athletic/7814594/2026/11/29/sunderland-tottenham-james-maddison/",
-    "title": "Breaking down James Maddison's 'olympico' goal in Spurs win over Sunderland",
-    "ko": null,
-    "source": "athletic",
-    "publishedAt": "2026-11-29T16:01:13.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "제임스 매디슨"
-    ],
-    "playerTags": [
-     "james-maddison"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "1e88041f4e0f",
-    "url": "https://www.thesun.co.uk/sport/41200920/sunderland-tottenham-maddison-goal-corner/",
-    "title": "Sunderland 0 Tottenham 2: Two-goal hero James Maddison scores from CORNER and pulls out Dele Alli celebration",
-    "ko": "선덜랜드 0-2 토트넘, 매디슨 코너킥 골로 승리 견인",
-    "source": "sun",
-    "publishedAt": "2026-11-29T16:01:53.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "제임스 매디슨"
-    ],
-    "playerTags": [
-     "james-maddison"
-    ],
-    "author": "Gary Stonehouse",
-    "transfer": null
-   },
-   {
-    "id": "6e6a8ecc89d5",
-    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-players-ratings-vs-sunderland-34982876",
-    "title": "Tottenham player ratings vs Sunderland - Maddison and Robertson the difference makers after red",
-    "ko": "토트넘, 선덜랜드 원정서 10명 상대 승리…매디슨 직접 득점",
-    "source": "fblondon",
-    "publishedAt": "2026-11-29T16:05:53.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "매디슨",
-     "로버트슨"
-    ],
-    "playerTags": [
-     "james-maddison"
-    ],
-    "author": "Alasdair Gold",
-    "transfer": null
-   },
-   {
-    "id": "9a0063296c79",
-    "url": "https://as.com/futbol/videos/resumen-y-goles-del-sunderland-vs-tottenham-jornada-12-de-premier-league-f202611-v/",
-    "title": "Resumen y goles del Sunderland vs Tottenham, jornada 12 de Premier League",
-    "ko": "선덜랜드 대 토트넘 프리미어리그 12라운드 경기 요약",
-    "source": "as",
-    "publishedAt": "2026-11-29T16:49:27.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "DAZN",
-    "transfer": null
-   },
-   {
-    "id": "6abd038e6f37",
-    "url": "https://www.footballinsider247.com/sunderland/ref-watch-james-maddison-flashpoint-among-four-peter-bankes-blunders-in-sunderland-vs-tottenham",
-    "title": "Ref Watch: James Maddison flashpoint among four Peter Bankes blunders in Sunderland vs Tottenham",
-    "ko": "선덜랜드 대 토트넘, 매디슨 장면 포함 주심 실수 4건",
-    "source": "fbinsider",
-    "publishedAt": "2026-11-29T17:02:55.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "제임스 매디슨"
-    ],
-    "playerTags": [
-     "james-maddison"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "f30fd99bbfca",
-    "url": "https://www.football.london/tottenham-hotspur-fc/news/james-maddison-roberto-de-zerbi-34983609",
-    "title": "What James Maddison did in Tottenham training before scoring from corner vs Sunderland",
-    "ko": "매디슨, 선덜랜드전 득점 전 토트넘 훈련에서 보여준 장면",
-    "source": "fblondon",
-    "publishedAt": "2026-11-29T18:05:25.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "제임스 매디슨"
-    ],
-    "playerTags": [
-     "james-maddison"
-    ],
-    "author": "Alasdair Gold",
-    "transfer": null
-   },
-   {
-    "id": "85af1bd3db30",
-    "url": "https://as.com/futbol/videos/el-gol-olimpico-de-maddison-que-oposita-a-mejor-de-la-temporada-en-premier-vean-y-disfruten-f202611-v/",
-    "title": "El gol olímpico de Maddison que oposita a mejor de la temporada en Premier: vean y disfruten",
-    "ko": "매디슨, 프리미어리그 올 시즌 최고 골 중 하나인 올림픽 골",
-    "source": "as",
-    "publishedAt": "2026-11-29T18:13:32.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "매디슨"
-    ],
-    "playerTags": [
-     "james-maddison"
-    ],
-    "author": "AStv",
-    "transfer": null
-   },
-   {
-    "id": "6c32d028431d",
-    "url": "https://www.footballinsider247.com/tottenham-hotspur/james-maddison-celebration-regis-le-bris-snub-four-things-you-may-have-missed-from-tottenham-vs-sunderland",
-    "title": "James Maddison celebration, Regis Le Bris snub: Four things you may have missed from Tottenham vs Sunderland",
-    "ko": "매디슨 세리머니·르 브리 제외 등 토트넘 대 선덜랜드 주요 장면",
-    "source": "fbinsider",
-    "publishedAt": "2026-11-29T18:40:30.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "제임스 매디슨"
-    ],
-    "playerTags": [
-     "james-maddison"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "f633d01823c2",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
-    "title": "Maddison stars in Spurs victory over 10-man Sunderland",
-    "ko": "매디슨 활약, 토트넘 10명 남은 선덜랜드 제압",
-    "source": "bbc",
-    "publishedAt": "2026-11-29T20:00:07.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "제임스 매디슨"
-    ],
-    "playerTags": [
-     "james-maddison"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "d09d5c42077a",
-    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-star-slammed-behaviour-during-34986192",
-    "title": "Tottenham star slammed behaviour during Sunderland clash and told he shouldn’t be playing",
-    "ko": "토트넘 스타, 선덜랜드전 태도 질타…출전 자격 없다는 지적",
-    "source": "fblondon",
-    "publishedAt": "2026-11-30T12:43:30.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mark Whiley",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 7,
-  "score": 1.36,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "james-maddison"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "The Sun",
-   "source": "sun",
-   "at": "2026-11-27T16:48:07.000Z",
-   "viaQuote": false
-  },
-  "headline": "Maddison stars in Spurs victory over 10-man Sunderland"
- },
- {
-  "slug": "union-berlin-manager-future",
-  "mode": "llm",
-  "titleKo": "우니온 베를린 감독 교체 및 지도부 개편",
-  "createdAt": "2026-11-28T21:42:13.000Z",
-  "updatedAt": "2026-11-30T12:40:00.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "union-berlin"
-  ],
-  "players": [],
-  "sig": [
-   "lustrinelli",
-   "hoffmann",
-   "sportdirektor",
-   "heldt",
-   "sommer"
-  ],
-  "articles": [
-   {
-    "id": "4a7c5505c505",
-    "url": "https://www.kicker.de/union-trennt-sich-von-lustrinelli-hoffmann-wird-sportdirektor-heldt-geht-im-sommer-1274599/artikel#omrss",
-    "title": "Union trennt sich von Lustrinelli - Hoffmann wird Sportdirektor, Heldt geht im Sommer",
-    "ko": "우니온 베를린, 루스트리넬리와 결별…호프만 스포츠디렉터 선임",
-    "source": "kicker",
-    "publishedAt": "2026-11-28T21:42:13.000Z",
-    "credited": null,
-    "clubs": [
-     "union-berlin"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "2ff445071128",
-    "url": "https://www.kicker.de/nach-dem-spiel-noch-optimstisch-lustrinellis-letzte-worte-als-union-trainer-1276060/video#omrss",
-    "title": "Nach dem Spiel noch optimstisch: Lustrinellis letzte Worte als Union-Trainer",
-    "ko": "우니온 베를린 루스트리넬리 감독, 마지막 발언 낙관",
-    "source": "kicker",
-    "publishedAt": "2026-11-28T22:57:28.000Z",
-    "credited": null,
-    "clubs": [
-     "union-berlin"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "b13b8c01c8b1",
-    "url": "https://www.augsburger-allgemeine.de/sport/fc-augsburg/fussball-bundesliga-berichte-thorup-wird-neuer-trainer-bei-union-berlin-115792203",
-    "title": "Ex-FCA-Trainer Jess Thorup wird laut Berichten neuer Coach bei Union Berlin",
-    "ko": "우니온 베를린, 예스타 토루프 신임 감독 선임 보도",
-    "source": "augsburger",
-    "publishedAt": "2026-11-29T14:05:31.000Z",
-    "credited": null,
-    "clubs": [
-     "union-berlin"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Florian Eisele",
-    "transfer": null
-   },
-   {
-    "id": "bcb931a09c63",
-    "url": "https://www.kicker.de/der-gesuchte-pragmatiker-thorup-soll-lustrinelli-bei-union-beerben-1276164/artikel#omrss",
-    "title": "Der gesuchte Pragmatiker: Thorup soll Lustrinelli bei Union beerben",
-    "ko": "우니온 베를린, 토롭 감독 영입 물색 중",
-    "source": "kicker",
-    "publishedAt": "2026-11-29T14:20:31.000Z",
-    "credited": null,
-    "clubs": [
-     "union-berlin"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "a97cb64b24dd",
-    "url": "https://www.kicker.de/der-gesuchte-pragmatiker-thorup-soll-lustrinelli-bei-union-beerben-1276202/artikel#omrss",
-    "title": "Der gesuchte Pragmatiker: Thorup soll Lustrinelli bei Union beerben",
-    "ko": "우니온 베를린, 루스트리넬리 후임으로 토루프 물색",
-    "source": "kicker",
-    "publishedAt": "2026-11-29T14:20:31.000Z",
-    "credited": null,
-    "clubs": [
-     "union-berlin"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "e5fd08e60a69",
-    "url": "https://www.kicker.de/alarmierende-ansage-von-zingler-an-union-team-nach-lustrinelli-aus-1276199/video#omrss",
-    "title": "\"Alarmierende\" Ansage von Zingler an Union-Team nach Lustrinelli-Aus",
-    "ko": "칭글러, 루스트리넬리 방출 후 우니온 팀에 강한 경고",
-    "source": "kicker",
-    "publishedAt": "2026-11-29T15:05:14.000Z",
-    "credited": null,
-    "clubs": [
-     "union-berlin"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "6faa78d9cc2e",
-    "url": "https://www.kicker.de/eine-anspruchsvolle-aufgabe-thorup-wird-trainer-von-union-berlin-1276204/artikel#omrss",
-    "title": "\"Eine anspruchsvolle Aufgabe\": Thorup wird Trainer von Union Berlin",
-    "ko": "토르업, 우니온 베를린 감독 선임 확정",
-    "source": "kicker",
-    "publishedAt": "2026-11-30T09:05:28.000Z",
-    "credited": null,
-    "clubs": [
-     "union-berlin"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "cd5a4b3ec1a0",
-    "url": "https://www.lequipe.fr/Football/Actualites/Un-retour-en-bundesliga-jess-thorup-remplace-mauro-lustrinelli-comme-entraineur-de-l-union-berlin/1747458#at_medium=RSS_feeds",
-    "title": "Un retour en Bundesliga : Jess Thorup remplace Mauro Lustrinelli comme entraîneur de l'Union Berlin",
-    "ko": "욘 소르프, 마우로 루스트리넬리 대신 우니온 베를린 감독 부임",
-    "source": "lequipe",
-    "publishedAt": "2026-11-30T12:01:40.000Z",
-    "credited": null,
-    "clubs": [
-     "union-berlin"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   },
-   {
-    "id": "0d26bf765dd2",
-    "url": "https://www.hln.be/voetbal/amper-drie-weken-na-zn-ontslag-bij-racing-genk-jess-thorup-trekt-naar-bundesliga-en-tekent-contract-tot-2029-bij-union-berlijn~a42e00ca/",
-    "title": "Amper drie weken na z’n ontslag bij Racing Genk: Jess Thorup trekt naar Bundesliga en tekent contract tot 2029 bij Union Berlijn",
-    "ko": "요흐 토르프, 레이싱 헹크 경질 3주 만에 분데스리가행…우니온 베를린과 2029년까지 계약",
-    "source": "hln",
-    "publishedAt": "2026-11-30T12:40:00.000Z",
-    "credited": null,
-    "clubs": [
-     "union-berlin"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Redactie",
-    "transfer": null
-   }
-  ],
-  "recentSources": 3,
-  "sourceCount": 4,
-  "score": 2.74,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-11-28T21:42:13.000Z",
-   "viaQuote": false
-  },
-  "headline": "Un retour en Bundesliga : Jess Thorup remplace Mauro Lustrinelli comme entraîneur de l'Union Berlin"
  },
  {
   "slug": "rice-injury",
@@ -17506,7 +18031,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 3,
-  "score": 0.63,
+  "score": 0.53,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -17576,7 +18101,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.4,
+  "score": 0.34,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -17627,7 +18152,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.39,
+  "score": 0.33,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -17640,55 +18165,6 @@
    "viaQuote": false
   },
   "headline": "Thomas Frank faces Crystal Palace sack threat after just two games in charge"
- },
- {
-  "slug": "man-utd-affairs-january-funds",
-  "mode": "llm",
-  "titleKo": "맨유 1월 이적 자금 확충 계획",
-  "createdAt": "2026-11-30T12:24:00.000Z",
-  "updatedAt": "2026-11-30T12:24:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [],
-  "sig": [],
-  "articles": [
-   {
-    "id": "cc5eb9e9979c",
-    "url": "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season",
-    "title": "Man Utd to boost transfer funds in January to avoid relegation fight",
-    "ko": "맨유, 강등 싸움 피하려 1월 이적 자금 확충",
-    "source": "sky",
-    "publishedAt": "2026-11-30T12:24:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.29,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Sky Sports",
-   "source": "sky",
-   "at": "2026-11-30T12:24:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Man Utd to boost transfer funds in January to avoid relegation fight"
  },
  {
   "slug": "real-madrid-affairs-var-appeal",
@@ -17727,7 +18203,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.23,
+  "score": 1.04,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -17791,7 +18267,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.2,
+  "score": 1.01,
   "topTier": 2,
   "stageHistory": [
    {
@@ -18189,7 +18665,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.41,
+  "score": 0.35,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -18251,7 +18727,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.35,
+  "score": 0.3,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -18544,7 +19020,7 @@
   ],
   "recentSources": 5,
   "sourceCount": 7,
-  "score": 2.96,
+  "score": 2.49,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -18868,7 +19344,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 6,
-  "score": 0.31,
+  "score": 0.26,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -18950,7 +19426,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.53,
+  "score": 1.28,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -19061,7 +19537,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 3,
-  "score": 1.78,
+  "score": 1.5,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -19143,7 +19619,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.93,
+  "score": 0.78,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -19323,7 +19799,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 3,
-  "score": 1.14,
+  "score": 0.96,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -19421,7 +19897,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.88,
+  "score": 0.74,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -19482,7 +19958,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.86,
+  "score": 0.73,
   "topTier": 2,
   "stageHistory": [
    {
@@ -19675,7 +20151,7 @@
   ],
   "recentSources": 3,
   "sourceCount": 5,
-  "score": 0.91,
+  "score": 0.77,
   "topTier": 2,
   "stageHistory": [
    {
@@ -19798,7 +20274,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.8,
+  "score": 0.67,
   "topTier": 2,
   "stageHistory": [
    {
@@ -19924,7 +20400,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.22,
+  "score": 0.18,
   "topTier": 4,
   "stageHistory": [
    {
@@ -20293,7 +20769,7 @@
   ],
   "recentSources": 3,
   "sourceCount": 7,
-  "score": 1.97,
+  "score": 1.66,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -20537,7 +21013,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 8,
-  "score": 0.21,
+  "score": 0.17,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -20761,7 +21237,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 5,
-  "score": 0.67,
+  "score": 0.56,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -20812,7 +21288,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.67,
+  "score": 0.56,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21138,7 +21614,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.49,
+  "score": 0.41,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21195,7 +21671,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.18,
+  "score": 0.15,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -21247,7 +21723,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.36,
+  "score": 0.3,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -21336,7 +21812,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.16,
+  "score": 0.13,
   "topTier": 4,
   "stageHistory": [
    {
@@ -21421,7 +21897,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.52,
+  "score": 0.44,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -22935,7 +23411,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 6,
-  "score": 0.43,
+  "score": 0.36,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -23721,7 +24197,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 9,
-  "score": 0.15,
+  "score": 0.13,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -23784,7 +24260,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.15,
+  "score": 0.12,
   "topTier": 4,
   "stageHistory": [
    {
@@ -23869,7 +24345,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.29,
+  "score": 0.25,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -23926,7 +24402,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.45,
+  "score": 0.38,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -23978,7 +24454,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.43,
+  "score": 0.37,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -24097,7 +24573,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.43,
+  "score": 0.36,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -24170,7 +24646,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 0.23,
+  "score": 0.2,
   "topTier": 4,
   "stageHistory": [
    {
@@ -24296,7 +24772,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.12,
+  "score": 0.1,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -24350,7 +24826,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.38,
+  "score": 0.32,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -24398,7 +24874,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.57,
+  "score": 0.48,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -24629,7 +25105,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.36,
+  "score": 0.3,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -24680,7 +25156,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.35,
+  "score": 0.3,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -24731,7 +25207,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.3,
+  "score": 0.25,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -25010,7 +25486,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 4,
-  "score": 0.3,
+  "score": 0.25,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -25144,9 +25620,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.26,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -30149,152 +30625,6 @@
    "viaQuote": false
   },
   "headline": "Maladresse ou malédiction ? Avec un troisième échec consécutif dans l'exercice face au PSG, le FC Lorient semble maudit sur penalty"
- },
- {
-  "slug": "man-utd-result-2026-11-28",
-  "mode": "llm",
-  "titleKo": "맨유 4-0 패배 후 반응",
-  "createdAt": "2026-11-28T17:49:50.000Z",
-  "updatedAt": "2026-11-29T12:02:12.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [
-   "담스고르",
-   "퍼디낸드"
-  ],
-  "sig": [
-   "andrews"
-  ],
-  "articles": [
-   {
-    "id": "1ad3237809b6",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
-    "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
-    "ko": "앤드루스, 맨유 4-0 참패에 초현실적 기분 토로",
-    "source": "bbc",
-    "publishedAt": "2026-11-28T17:49:50.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "7bc05a5afee6",
-    "url": "https://www.lequipe.fr/Football/Video/Premier-league-manchester-united-mauricio-pochettino-apres-la-lourde-defaite-de-manchester-united-a-domicile-contre-brentford-ce-resultat-est-tres-douloureux/20246565#at_medium=RSS_feeds",
-    "title": "Pochettino : «Ce résultat est très douloureux»",
-    "ko": "포체티노 \"이번 결과 매우 고통스럽다\"",
-    "source": "lequipe",
-    "publishedAt": "2026-11-28T20:08:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "d44301242e85",
-    "url": "https://www.thesun.co.uk/sport/41194825/man-utd-face-relegation-brentford-defeat/",
-    "title": "Man Utd WILL be relegated according to three worrying omens after horror 4-0 Brentford battering",
-    "ko": "맨유, 브렌트퍼드에 0-4 대패…강등 징조 지적",
-    "source": "sun",
-    "publishedAt": "2026-11-28T21:13:31.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "James Graham",
-    "transfer": null
-   },
-   {
-    "id": "51a69ce2270c",
-    "url": "https://www.espn.com/soccer/story/_/id/50622177/man-united-brentford-premier-league",
-    "title": "Man United relegation fears increased by humiliating defeat",
-    "ko": "맨유, 굴욕적 패배로 강등 우려 커져",
-    "source": "espn",
-    "publishedAt": "2026-11-28T22:13:49.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "da40a3f6c421",
-    "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-    "title": "How 'clever' Damsgaard picked apart Man Utd",
-    "ko": "담스고르, 맨유를 어떻게 공략했나",
-    "source": "bbc",
-    "publishedAt": "2026-11-29T00:02:01.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "담스고르"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "fe7e5ee31147",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/e-como-se-estivessemos-sempre-estourados-ferdinand-diz-que-man-united-tem-sido-aniquilado",
-    "title": "«É como se estivéssemos sempre estourados»: Ferdinand diz que Man. United tem sido \"aniquilado\"",
-    "ko": "퍼디낸드, 맨유 \"계속 짓밟히는 느낌\"이라 평가",
-    "source": "record",
-    "publishedAt": "2026-11-29T12:02:12.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "퍼디낸드"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 5,
-  "score": 0,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-11-28T17:49:50.000Z",
-   "viaQuote": false
-  },
-  "headline": "How 'clever' Damsgaard picked apart Man Utd"
  },
  {
   "slug": "mourinho-benfica-discipline",
@@ -124871,148 +125201,6 @@
    "viaQuote": false
   },
   "headline": "Seimen über Belgien-Niederlage: \"Fehler nicht erlaubt in dem Sport\""
- },
- {
-  "slug": "dortmund-schalke-2026-11-15",
-  "mode": "llm",
-  "titleKo": "도르트문트 대 샬케 더비 경기",
-  "createdAt": "2026-11-15T22:02:24.000Z",
-  "updatedAt": "2026-11-16T15:05:06.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "dortmund",
-   "schalke"
-  ],
-  "players": [
-   "포프"
-  ],
-  "sig": [
-   "popp",
-   "revierderby"
-  ],
-  "articles": [
-   {
-    "id": "8b2854ddac0d",
-    "url": "https://www.kicker.de/dreierpack-popp-bvb-schiesst-schalke-im-revierderby-ab-1271926/video#omrss",
-    "title": "Dreierpack Popp: BVB schießt Schalke im Revierderby ab",
-    "ko": "포프 해트트릭…도르트문트, 샬케 대파하고 더비 승리",
-    "source": "kicker",
-    "publishedAt": "2026-11-15T22:02:24.000Z",
-    "credited": null,
-    "clubs": [
-     "dortmund",
-     "schalke"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "포프"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "e4fd7ffd3daf",
-    "url": "https://www.kicker.de/rekordkulisse-und-popp-dreierpack-warum-das-frauen-revierderby-ganz-anders-ist-1272130/video#omrss",
-    "title": "Rekordkulisse und Popp-Dreierpack: Warum das Frauen-Revierderby ganz anders ist",
-    "ko": "여자 레비어더비 기록적 관중 속 포프 세 골",
-    "source": "kicker",
-    "publishedAt": "2026-11-16T14:23:31.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "8c206eb23a7c",
-    "url": "https://www.kicker.de/startet-schlotterbeck-die-letzten-fragen-vor-dem-dfb-klassiker-1272096/artikel#omrss",
-    "title": "Startet Schlotterbeck? Die letzten Fragen vor dem DFB-Klassiker",
-    "ko": "슐로터베크 선발 여부 등 도르트문트-샬케 더비 최종 점검",
-    "source": "kicker",
-    "publishedAt": "2026-11-16T15:05:06.000Z",
-    "credited": null,
-    "clubs": [
-     "dortmund",
-     "schalke"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-11-15T22:02:24.000Z",
-   "viaQuote": false
-  },
-  "headline": "Startet Schlotterbeck? Die letzten Fragen vor dem DFB-Klassiker"
- },
- {
-  "slug": "hutchinson-injury",
-  "mode": "llm",
-  "titleKo": "허친슨 세리머니 중 시즌 아웃 부상",
-  "createdAt": "2026-11-16T15:00:00.000Z",
-  "updatedAt": "2026-11-16T15:00:00.000Z",
-  "category": "injury",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "허친슨"
-  ],
-  "sig": [],
-  "articles": [
-   {
-    "id": "8a0e8f49560e",
-    "url": "https://www.skysports.com/nfl/news/12040/13612573/nfl-detroit-lions-star-aidan-hutchinson-out-for-rest-of-season-after-suffering-knee-injury-during-celebration",
-    "title": "Hutchinson celebration results in season-ending injury",
-    "ko": "허친슨, 세리머니 중 부상으로 시즌 아웃",
-    "source": "sky",
-    "publishedAt": "2026-11-16T15:00:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "injury",
-    "stage": null,
-    "players": [
-     "허친슨"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Sky Sports",
-   "source": "sky",
-   "at": "2026-11-16T15:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Hutchinson celebration results in season-ending injury"
  },
  {
   "slug": "ratcliffe-ainslie-affairs-dispute",
