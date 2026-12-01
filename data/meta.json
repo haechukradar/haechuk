@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-01T01:58:30.651Z",
+ "updatedAt": "2026-12-01T03:55:29.260Z",
  "hot": [
+  "cagliari-ac-milan-2026-11-30",
   "pochettino-man-utd-manager-future",
   "arsenal-man-city-2026-11-29",
-  "cagliari-ac-milan-2026-11-30",
   "besiktas-galatasaray-2026-11-29",
-  "marseille-incident"
+  "rennes-manager-future"
  ],
  "days": [
   "2026-10-18",
@@ -70,9 +70,9 @@
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 14,
+   "added": 2,
+   "authorRate": 86
   },
   "athletic": {
    "ok": true,
@@ -125,7 +125,7 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
@@ -155,13 +155,13 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 5,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 7,
    "authorRate": 0
   },
   "hln": {
@@ -335,7 +335,7 @@
   "broad": [
    {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 118
+    "count": 119
    },
    {
     "slug": "everton-liverpool-2026-11-29",
@@ -351,7 +351,7 @@
    },
    {
     "slug": "besiktas-galatasaray-2026-11-29",
-    "count": 25
+    "count": 28
    },
    {
     "slug": "sunderland-tottenham-2026-11-29",
@@ -376,6 +376,24 @@
   ]
  },
  "nameReport": [
+  {
+   "en": "Paulo Fonseca",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "파울루 폰세카",
+     "count": 10
+    },
+    {
+     "ko": "폰세카",
+     "count": 2
+    },
+    {
+     "ko": "포네카",
+     "count": 1
+    }
+   ]
+  },
   {
    "en": "Abel Ferreira",
    "dictionary": null,
@@ -1157,20 +1175,6 @@
      "count": 1
     }
    ]
-  },
-  {
-   "en": "Warren Zaïre-Emery",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "자이르에메리",
-     "count": 1
-    },
-    {
-     "ko": "자이르 에메리",
-     "count": 1
-    }
-   ]
   }
  ],
  "daily": {
@@ -1303,8 +1307,8 @@
    "llm": 903
   },
   "2026-12-01": {
-   "collected": 352,
-   "llm": 352
+   "collected": 366,
+   "llm": 366
   }
  },
  "llmErrors": []
