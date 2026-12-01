@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-30T23:01:31.362Z",
+ "updatedAt": "2026-12-01T00:02:22.674Z",
  "hot": [
   "pochettino-man-utd-manager-future",
   "cagliari-ac-milan-2026-11-30",
   "arsenal-man-city-2026-11-29",
-  "marseille-incident",
-  "besiktas-galatasaray-2026-11-29"
+  "besiktas-galatasaray-2026-11-29",
+  "marseille-incident"
  ],
  "days": [
   "2026-10-18",
@@ -55,7 +55,7 @@
   "bbc": {
    "ok": true,
    "items": 77,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -65,7 +65,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -89,7 +89,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -101,13 +101,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 5,
    "authorRate": 76
   },
   "fblondon": {
@@ -119,7 +119,7 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
@@ -155,7 +155,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 13,
    "authorRate": 0
   },
   "fotomac": {
@@ -172,26 +172,26 @@
   },
   "stoke": {
    "ok": true,
-   "items": 17,
+   "items": 15,
    "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
@@ -202,7 +202,7 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 12,
+   "items": 3,
    "added": 0,
    "authorRate": 0
   }
@@ -330,7 +330,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 234,
+  "recentIssues": 231,
   "singleArticleRate": 41,
   "broad": [
    {
@@ -454,7 +454,7 @@
    "variants": [
     {
      "ko": "마르코 실바",
-     "count": 3
+     "count": 4
     },
     {
      "ko": "마르코 시우바",
@@ -557,20 +557,6 @@
    ]
   },
   {
-   "en": "Blessin",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "블레신",
-     "count": 3
-    },
-    {
-     "ko": "블레싱",
-     "count": 2
-    }
-   ]
-  },
-  {
    "en": "Kiernan Dewsbury-Hall",
    "dictionary": null,
    "variants": [
@@ -659,20 +645,16 @@
    ]
   },
   {
-   "en": "Tonda Eckert",
+   "en": "Blessin",
    "dictionary": null,
    "variants": [
     {
-     "ko": "에케르트",
+     "ko": "블레싱",
      "count": 2
     },
     {
-     "ko": "토니 에케르트",
-     "count": 1
-    },
-    {
-     "ko": "톤다 에커트",
-     "count": 1
+     "ko": "블레신",
+     "count": 2
     }
    ]
   },
@@ -730,6 +712,28 @@
     },
     {
      "ko": "티머",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Maxi Araújo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마시 아라우호",
+     "count": 1
+    },
+    {
+     "ko": "마스 아라우호",
+     "count": 1
+    },
+    {
+     "ko": "마스 아라우주",
+     "count": 1
+    },
+    {
+     "ko": "마시 아라우주",
      "count": 1
     }
    ]
@@ -802,6 +806,24 @@
     },
     {
      "ko": "브루노 제네시오",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Tonda Eckert",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "토니 에케르트",
+     "count": 1
+    },
+    {
+     "ko": "에케르트",
+     "count": 1
+    },
+    {
+     "ko": "톤다 에커트",
      "count": 1
     }
    ]
@@ -977,24 +999,6 @@
    ]
   },
   {
-   "en": "Maxi Araújo",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마시 아라우호",
-     "count": 1
-    },
-    {
-     "ko": "마스 아라우호",
-     "count": 1
-    },
-    {
-     "ko": "마스 아라우주",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Gabri Veiga",
    "dictionary": null,
    "variants": [
@@ -1121,20 +1125,6 @@
    ]
   },
   {
-   "en": "Finn Azaz",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "핀 아자즈",
-     "count": 1
-    },
-    {
-     "ko": "핀 아자스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Arbeloa",
    "dictionary": null,
    "variants": [
@@ -1144,6 +1134,20 @@
     },
     {
      "ko": "아르벨로아",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Gonçalo Ramos",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "곤살루 하모스",
+     "count": 1
+    },
+    {
+     "ko": "곤살루 하무스",
      "count": 1
     }
    ]
@@ -1307,8 +1311,8 @@
    "llm": 903
   },
   "2026-12-01": {
-   "collected": 324,
-   "llm": 324
+   "collected": 344,
+   "llm": 344
   }
  },
  "llmErrors": []
