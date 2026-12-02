@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-02T03:29:07.002Z",
+ "updatedAt": "2026-12-02T05:43:45.367Z",
  "hot": [
+  "kimmich-discipline",
   "neymar-mbappe-relationship",
+  "arsenal-brentford-2026-12-01",
   "bayern-dfb-pokal-2026-12-01",
-  "coventry-ipswich-2026-11-30",
-  "bellingham-discipline",
   "man-utd-affairs-director-exit"
  ],
  "days": [
@@ -66,7 +66,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -78,7 +78,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 5,
    "authorRate": 0
   },
   "marca": {
@@ -102,38 +102,38 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
-   "authorRate": 70
+   "added": 4,
+   "authorRate": 74
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 4,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
-   "authorRate": 85
+   "added": 2,
+   "authorRate": 88
   },
   "waz": {
    "ok": true,
@@ -150,7 +150,7 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
@@ -162,7 +162,7 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 9,
    "authorRate": 0
   },
   "hln": {
@@ -198,7 +198,7 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
@@ -322,29 +322,29 @@
    "count": 22
   },
   {
-   "name": "로멜루 루카쿠",
-   "count": 20
+   "name": "그라벤베르흐",
+   "count": 21
   },
   {
-   "name": "그라벤베르흐",
+   "name": "로멜루 루카쿠",
    "count": 20
   }
  ],
  "issueHealth": {
-  "recentIssues": 220,
+  "recentIssues": 221,
   "singleArticleRate": 45,
   "broad": [
    {
     "slug": "arsenal-man-city-2026-11-29",
-    "count": 117
+    "count": 116
    },
    {
     "slug": "everton-liverpool-2026-11-29",
-    "count": 52
+    "count": 51
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 35
+    "count": 34
    },
    {
     "slug": "besiktas-galatasaray-2026-11-29",
@@ -352,7 +352,7 @@
    },
    {
     "slug": "man-utd-affairs-director-exit",
-    "count": 21
+    "count": 23
    },
    {
     "slug": "gyokeres-discipline",
@@ -378,12 +378,12 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "데이비드 모예스",
+     "ko": "모예스",
      "count": 7
     },
     {
-     "ko": "모예스",
-     "count": 6
+     "ko": "데이비드 모예스",
+     "count": 7
     },
     {
      "ko": "데이비드 모이스",
@@ -405,7 +405,7 @@
     },
     {
      "ko": "폰세카",
-     "count": 2
+     "count": 3
     },
     {
      "ko": "포네카",
@@ -1042,20 +1042,6 @@
    ]
   },
   {
-   "en": "Bouaddi",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "부아다디",
-     "count": 1
-    },
-    {
-     "ko": "부아디",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Atubolu",
    "dictionary": null,
    "variants": [
@@ -1149,6 +1135,20 @@
     },
     {
      "ko": "아이번 토니",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Cristiano Ronaldo Jr",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "크리스티아누 호날두 주니어",
+     "count": 1
+    },
+    {
+     "ko": "크리스티아누 주니어",
      "count": 1
     }
    ]
@@ -1288,8 +1288,8 @@
    "llm": 667
   },
   "2026-12-02": {
-   "collected": 417,
-   "llm": 417
+   "collected": 456,
+   "llm": 456
   }
  },
  "llmErrors": []
