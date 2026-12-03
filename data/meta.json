@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-03T09:22:27.343Z",
+ "updatedAt": "2026-12-03T11:51:00.651Z",
  "hot": [
+  "gyokeres-discipline",
   "pochettino-man-utd-manager-future",
-  "liverpool-sunderland-2026-12-02",
+  "brentford-arsenal-2026-12-02",
   "chelsea-manager-future",
-  "newcastle-man-utd-2026-12-01",
   "man-utd-affairs-relegation-threat"
  ],
  "days": [
@@ -56,8 +56,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 72,
-   "added": 5,
+   "items": 74,
+   "added": 3,
    "authorRate": 0
   },
   "guardian": {
@@ -67,19 +67,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 6,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 19,
-   "added": 10,
-   "authorRate": 89
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 2,
+   "added": 5,
    "authorRate": 0
   },
   "marca": {
@@ -91,7 +91,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 10,
+   "added": 14,
    "authorRate": 100
   },
   "gazzetta": {
@@ -103,31 +103,31 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 11,
+   "added": 9,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 11,
+   "added": 8,
    "authorRate": 86
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 5,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 6,
+   "added": 4,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
@@ -145,7 +145,7 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "rp": {
@@ -157,7 +157,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 13,
+   "added": 20,
    "authorRate": 0
   },
   "fotomac": {
@@ -169,25 +169,25 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 5,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 16,
-   "added": 0,
+   "items": 17,
+   "added": 1,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 23,
-   "added": 8,
+   "items": 27,
+   "added": 7,
    "authorRate": 96
   },
   "star": {
@@ -199,13 +199,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 15,
-   "added": 15,
+   "items": 11,
+   "added": 6,
    "authorRate": 0
   }
  },
@@ -220,7 +220,7 @@
   },
   {
    "name": "JJ 가브리엘",
-   "count": 65
+   "count": 66
   },
   {
    "name": "루카쿠",
@@ -239,11 +239,11 @@
    "count": 46
   },
   {
-   "name": "맥스 다우먼",
-   "count": 42
+   "name": "이스테방",
+   "count": 44
   },
   {
-   "name": "이스테방",
+   "name": "맥스 다우먼",
    "count": 42
   },
   {
@@ -276,7 +276,7 @@
   },
   {
    "name": "레니 요로",
-   "count": 36
+   "count": 37
   },
   {
    "name": "니코 파스",
@@ -287,15 +287,15 @@
    "count": 30
   },
   {
+   "name": "바르콜라",
+   "count": 29
+  },
+  {
    "name": "루이스 홀",
    "count": 29
   },
   {
    "name": "포파나",
-   "count": 28
-  },
-  {
-   "name": "바르콜라",
    "count": 28
   },
   {
@@ -315,12 +315,12 @@
    "count": 25
   },
   {
-   "name": "트루빈",
+   "name": "브래들리 바르콜라",
    "count": 25
   },
   {
-   "name": "브래들리 바르콜라",
-   "count": 24
+   "name": "트루빈",
+   "count": 25
   },
   {
    "name": "웨슬리 포파나",
@@ -332,24 +332,20 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 217,
+  "recentIssues": 213,
   "singleArticleRate": 45,
   "broad": [
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 52
+    "count": 53
    },
    {
     "slug": "newcastle-man-utd-2026-12-01",
-    "count": 41
+    "count": 42
    },
    {
     "slug": "man-utd-affairs-director-exit",
     "count": 32
-   },
-   {
-    "slug": "arsenal-man-city-2026-11-29",
-    "count": 26
    },
    {
     "slug": "brentford-arsenal-2026-12-02",
@@ -357,22 +353,22 @@
    },
    {
     "slug": "liverpool-sunderland-2026-12-02",
+    "count": 24
+   },
+   {
+    "slug": "arsenal-man-city-2026-11-29",
     "count": 22
    },
    {
     "slug": "chelsea-manager-future",
-    "count": 19
+    "count": 21
    },
    {
     "slug": "man-utd-affairs-wilcox-exit",
-    "count": 19
+    "count": 20
    },
    {
     "slug": "real-madrid-real-sociedad-2026-12-01",
-    "count": 16
-   },
-   {
-    "slug": "besiktas-galatasaray-2026-11-29",
     "count": 16
    }
   ]
@@ -383,11 +379,11 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "모예스",
-     "count": 7
+     "ko": "데이비드 모예스",
+     "count": 6
     },
     {
-     "ko": "데이비드 모예스",
+     "ko": "모예스",
      "count": 6
     },
     {
@@ -414,6 +410,28 @@
     },
     {
      "ko": "마티아스 자이슬",
+     "count": 1
+    },
+    {
+     "ko": "매티아스 야이슬",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Gary Neville",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "게리 네빌",
+     "count": 8
+    },
+    {
+     "ko": "개리 네빌",
+     "count": 2
+    },
+    {
+     "ko": "네빌",
      "count": 1
     }
    ]
@@ -591,6 +609,20 @@
    ]
   },
   {
+   "en": "Arda Güler",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아르다 귈러",
+     "count": 4
+    },
+    {
+     "ko": "아르다 귈레르",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Stefan Borson",
    "dictionary": null,
    "variants": [
@@ -661,16 +693,16 @@
    ]
   },
   {
-   "en": "Arda Güler",
+   "en": "José Cautela",
    "dictionary": null,
    "variants": [
     {
-     "ko": "아르다 귈러",
-     "count": 3
+     "ko": "주제 카우텔라",
+     "count": 2
     },
     {
-     "ko": "아르다 귈레르",
-     "count": 1
+     "ko": "조제 카우텔라",
+     "count": 2
     }
    ]
   },
@@ -703,20 +735,6 @@
    ]
   },
   {
-   "en": "Xander Dierckx",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "잰더 디어크스",
-     "count": 2
-    },
-    {
-     "ko": "잔데르 디어크스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Jess Thorup",
    "dictionary": null,
    "variants": [
@@ -730,20 +748,6 @@
     },
     {
      "ko": "욘 토롭",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Keith Wyness",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "키스 와이네스",
-     "count": 2
-    },
-    {
-     "ko": "키스 와이니스",
      "count": 1
     }
    ]
@@ -981,34 +985,6 @@
    ]
   },
   {
-   "en": "Schwäbe",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "슈베",
-     "count": 1
-    },
-    {
-     "ko": "슈바베",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Ivan Toney",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "이반 토니",
-     "count": 1
-    },
-    {
-     "ko": "아이번 토니",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Lieberknecht",
    "dictionary": null,
    "variants": [
@@ -1051,6 +1027,20 @@
    ]
   },
   {
+   "en": "Keith Wyness",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "키스 와이네스",
+     "count": 1
+    },
+    {
+     "ko": "키스 와이니스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Maxi Araújo",
    "dictionary": null,
    "variants": [
@@ -1060,6 +1050,20 @@
     },
     {
      "ko": "마시 아라우호",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Schjelderup",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "쉘데루프",
+     "count": 1
+    },
+    {
+     "ko": "셸데루프",
      "count": 1
     }
    ]
@@ -1273,8 +1277,8 @@
    "llm": 686
   },
   "2026-12-03": {
-   "collected": 718,
-   "llm": 718
+   "collected": 825,
+   "llm": 825
   }
  },
  "llmErrors": []
