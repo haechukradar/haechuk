@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-03T01:24:06.597Z",
+ "updatedAt": "2026-12-03T04:02:35.197Z",
  "hot": [
+  "newcastle-man-utd-2026-12-01",
   "barcelona-atletico-2026-12-01",
   "liverpool-sunderland-2026-12-02",
-  "newcastle-man-utd-2026-12-01",
-  "chelsea-crystal-palace-2026-12-02",
-  "brentford-arsenal-2026-12-02"
+  "pochettino-man-utd-manager-future",
+  "chelsea-crystal-palace-2026-12-02"
  ],
  "days": [
   "2026-10-18",
@@ -57,7 +57,7 @@
   "bbc": {
    "ok": true,
    "items": 67,
-   "added": 13,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -67,7 +67,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
@@ -91,7 +91,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -103,13 +103,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 12,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 0,
    "authorRate": 84
   },
   "fblondon": {
@@ -121,13 +121,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
@@ -157,13 +157,13 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 9,
+   "added": 7,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 6,
    "authorRate": 0
   },
   "hln": {
@@ -181,13 +181,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 22,
-   "added": 2,
+   "added": 0,
    "authorRate": 95
   },
   "star": {
@@ -199,7 +199,7 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
@@ -332,8 +332,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 216,
-  "singleArticleRate": 42,
+  "recentIssues": 215,
+  "singleArticleRate": 41,
   "broad": [
    {
     "slug": "pochettino-man-utd-manager-future",
@@ -605,20 +605,6 @@
    ]
   },
   {
-   "en": "Arda Güler",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아르다 귈러",
-     "count": 3
-    },
-    {
-     "ko": "아르다 귈레르",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Ebnoutalib",
    "dictionary": null,
    "variants": [
@@ -628,6 +614,20 @@
     },
     {
      "ko": "에브노우타리브",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Arda Güler",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아르다 귈러",
+     "count": 3
+    },
+    {
+     "ko": "아르다 귈레르",
      "count": 1
     }
    ]
@@ -1037,20 +1037,6 @@
    ]
   },
   {
-   "en": "Samu",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "사뮤",
-     "count": 1
-    },
-    {
-     "ko": "사무",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Lieberknecht",
    "dictionary": null,
    "variants": [
@@ -1130,6 +1116,20 @@
     },
     {
      "ko": "투나라",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Max Scholze",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "맥스 숄체",
+     "count": 1
+    },
+    {
+     "ko": "막스 숄체",
      "count": 1
     }
    ]
@@ -1273,8 +1273,8 @@
    "llm": 686
   },
   "2026-12-03": {
-   "collected": 543,
-   "llm": 543
+   "collected": 556,
+   "llm": 556
   }
  },
  "llmErrors": []
