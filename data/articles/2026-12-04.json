@@ -1141,6 +1141,30 @@
   "issue": "joao-pedro-injury-20261204"
  },
  {
+  "id": "fe8233a70e3c",
+  "url": "https://as.com/futbol/fotorrelato/las-alegrias-del-sorteo-de-copa-f202612-f/",
+  "title": "Las alegrías del sorteo de Copa",
+  "source": "as",
+  "publishedAt": "2026-12-04T13:56:40.000Z",
+  "author": "AS Fotografía",
+  "collectedAt": "2026-12-05T01:24:51.283Z",
+  "ko": "코파 델 레이 대진 추첨의 기쁨",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "otherClubs": [],
+  "players": [],
+  "managers": [],
+  "league": "laliga",
+  "credited": null,
+  "enrichedBy": "llm",
+  "transfer": null,
+  "playerTags": [],
+  "playerVia": {},
+  "promptVersion": 8,
+  "issue": null
+ },
+ {
   "id": "e244b60150d0",
   "url": "https://www.lequipe.fr/Football/Actualites/Liam-rosenior-avant-paris-fc-le-mans-maxime-lopez-est-l-un-des-meilleurs-joueurs-du-championnat-a-son-poste/1748436#at_medium=RSS_feeds",
   "title": "Liam Rosenior avant Paris FC - Le Mans : « Maxime Lopez est l'un des meilleurs joueurs du Championnat à son poste »",
@@ -3387,20 +3411,35 @@
   "publishedAt": "2026-12-04T11:27:19.000Z",
   "author": null,
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "키슬략, 베식타시 이적 관련 입장 밝혀…터키행 가능성 주목",
   "category": "transfer",
   "stage": "interest",
-  "clubs": [],
+  "clubs": [
+   "besiktas"
+  ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "키슬략"
+  ],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
-  "transfer": null,
+  "enrichedBy": "llm",
+  "transfer": {
+   "player": "키슬략",
+   "from": null,
+   "to": "베식타스"
+  },
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Kislyak",
+    "키슬략"
+   ]
+  ]
  },
  {
   "id": "1a5adf09337e",
@@ -3410,22 +3449,31 @@
   "publishedAt": "2026-12-04T11:24:45.000Z",
   "author": "Alasdair Gold",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "transfer",
-  "stage": "interest",
+  "ko": "데 제르비, 1월 이적시장 큰 과제 안고 토트넘 문제 해결 예고",
+  "category": "manager",
+  "stage": null,
   "clubs": [
    "tottenham"
   ],
   "otherClubs": [],
   "players": [],
-  "managers": [],
+  "managers": [
+   "데 제르비"
+  ],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "tottenham-manager-future",
+  "promptVersion": 8,
+  "names": [
+   [
+    "De Zerbi",
+    "데 제르비"
+   ]
+  ]
  },
  {
   "id": "fa7a247a2275",
@@ -3435,22 +3483,38 @@
   "publishedAt": "2026-12-04T11:20:59.000Z",
   "author": "Jocelyn Lermusieaux",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "other",
+  "ko": "PSG, 툴루즈 원정 명단 발표…누노 멘데스 복귀·파비안 루이스 제외",
+  "category": "match",
   "stage": null,
   "clubs": [
    "psg"
   ],
-  "otherClubs": [],
-  "players": [],
+  "otherClubs": [
+   "Toulouse"
+  ],
+  "players": [
+   "누노 멘데스",
+   "파비안 루이스"
+  ],
   "managers": [],
   "league": "ligue1",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "psg-toulouse-2026-12-03",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Nuno Mendes",
+    "누노 멘데스"
+   ],
+   [
+    "Fabian Ruiz",
+    "파비안 루이스"
+   ]
+  ]
  },
  {
   "id": "ecd989233438",
@@ -3460,20 +3524,32 @@
   "publishedAt": "2026-12-04T11:20:00.000Z",
   "author": null,
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "match",
+  "ko": "트로트, 라이온스 감독직 떠나 방글라데시 사령탑으로",
+  "category": "other",
   "stage": null,
   "clubs": [],
-  "otherClubs": [],
+  "otherClubs": [
+   "Bangladesh"
+  ],
   "players": [],
-  "managers": [],
+  "managers": [
+   "트로트"
+  ],
   "league": null,
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Trott",
+    "트로트"
+   ]
+  ],
+  "offTopic": true
  },
  {
   "id": "25a4099db7a5",
@@ -3483,22 +3559,31 @@
   "publishedAt": "2026-12-04T11:17:57.000Z",
   "author": "Nathan Ridley",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "match",
+  "ko": "이라올라, 리버풀 논란 골 판정 실수 인정에 반응",
+  "category": "manager",
   "stage": null,
   "clubs": [
    "liverpool"
   ],
   "otherClubs": [],
   "players": [],
-  "managers": [],
+  "managers": [
+   "이라올라"
+  ],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "liverpool-manager-future",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Andoni Iraola",
+    "이라올라"
+   ]
+  ]
  },
  {
   "id": "3cd05fe7b782",
@@ -3508,18 +3593,20 @@
   "publishedAt": "2026-12-04T11:15:31.000Z",
   "author": "Nick Elliott",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "드림팀 감독들, 셰르키 대체 후보 순위 공개",
   "category": "other",
   "stage": null,
   "clubs": [
    "man-city"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "라얀 셰르키"
+  ],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [
    "rayan-cherki"
@@ -3527,7 +3614,14 @@
   "playerVia": {
    "rayan-cherki": "fullname"
   },
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Rayan Cherki",
+    "라얀 셰르키"
+   ]
+  ]
  },
  {
   "id": "a3e73225e92d",
@@ -3537,8 +3631,8 @@
   "publishedAt": "2026-12-04T11:15:12.000Z",
   "author": "Will Schofield",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "injury",
+  "ko": "영국 금메달 리스트, 충돌 사고 후유증으로 조기 은퇴",
+  "category": "other",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
@@ -3546,11 +3640,13 @@
   "managers": [],
   "league": null,
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "offTopic": true
  },
  {
   "id": "44228c8b4469",
@@ -3560,7 +3656,7 @@
   "publishedAt": "2026-12-04T11:07:07.000Z",
   "author": "Daniel Orme",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "제프 캐머런, 스토크 시티의 1년짜리 비밀 스카우트 미션 공개",
   "category": "other",
   "stage": null,
   "clubs": [
@@ -3569,13 +3665,20 @@
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": "other",
+  "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Geoff Cameron",
+    "제프 캐머런"
+   ]
+  ]
  },
  {
   "id": "a5949bc8fe68",
@@ -3585,20 +3688,35 @@
   "publishedAt": "2026-12-04T11:00:05.000Z",
   "author": "Carlos Forjanes",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "other",
-  "stage": null,
-  "clubs": [],
+  "ko": "발베르데, 레알 마드리드와 2031년까지 재계약",
+  "category": "transfer",
+  "stage": "done",
+  "clubs": [
+   "real-madrid"
+  ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "페데리코 발베르데"
+  ],
   "managers": [],
   "league": "laliga",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
-  "playerTags": [],
-  "playerVia": {},
-  "issue": null
+  "playerTags": [
+   "federico-valverde"
+  ],
+  "playerVia": {
+   "federico-valverde": "llm"
+  },
+  "issue": "valverde-contract",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Valverde",
+    "발베르데"
+   ]
+  ]
  },
  {
   "id": "ec0f6d4e388b",
@@ -3611,15 +3729,17 @@
   "ko": null,
   "category": "other",
   "stage": null,
-  "clubs": [
-   "inter"
+  "clubs": [],
+  "otherClubs": [
+   "인터 마이애미"
   ],
-  "otherClubs": [],
-  "players": [],
+  "players": [
+   "리오넬 메시"
+  ],
   "managers": [],
-  "league": "seriea",
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [
    "lionel-messi"
@@ -3627,7 +3747,14 @@
   "playerVia": {
    "lionel-messi": "short"
   },
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Messi",
+    "메시"
+   ]
+  ]
  },
  {
   "id": "ee0b06e093c6",
@@ -3637,20 +3764,21 @@
   "publishedAt": "2026-12-04T10:55:00.000Z",
   "author": "Rédaction",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "판타지 프리미어리그, 잉글랜드 감독들 분노 유발",
   "category": "other",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": "ligue1",
+  "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "f5b8b1ca3262",
@@ -3660,20 +3788,23 @@
   "publishedAt": "2026-12-04T10:50:21.000Z",
   "author": null,
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "other",
+  "ko": "킬마녹, 옛 영웅이냐 새 얼굴이냐 감독 선택 기로",
+  "category": "manager",
   "stage": null,
   "clubs": [],
-  "otherClubs": [],
+  "otherClubs": [
+   "킬마녹"
+  ],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "kilmarnock-manager-future",
+  "promptVersion": 8
  },
  {
   "id": "aae6d1313c3d",
@@ -3683,7 +3814,7 @@
   "publishedAt": "2026-12-04T10:50:00.000Z",
   "author": null,
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "구이리 \"지금 컨디션 아주 좋다\"",
   "category": "other",
   "stage": null,
   "clubs": [],
@@ -3692,11 +3823,18 @@
   "managers": [],
   "league": "ligue1",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Gouiri",
+    "구이리"
+   ]
+  ]
  },
  {
   "id": "098c03d8a86d",
@@ -3706,22 +3844,31 @@
   "publishedAt": "2026-12-04T10:48:40.000Z",
   "author": "Sean McCormick",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "호르니체크, 뉴캐슬 더비 앞두고 세인트 제임스 파크의 감동 전해",
   "category": "other",
   "stage": null,
   "clubs": [
    "newcastle"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "루카스 호르니체크"
+  ],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Lukas Hornicek",
+    "루카스 호르니체크"
+   ]
+  ]
  },
  {
   "id": "4519587541f7",
@@ -3731,22 +3878,37 @@
   "publishedAt": "2026-12-04T10:46:55.000Z",
   "author": "Morgan King",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "하이라이트 아이라올라, 리버풀 부상 4명 업데이트…레오니 복귀 계획 구체화",
   "category": "injury",
   "stage": null,
   "clubs": [
    "liverpool"
   ],
   "otherClubs": [],
-  "players": [],
-  "managers": [],
+  "players": [
+   "지오반니 레오니"
+  ],
+  "managers": [
+   "안드오니 이라올라"
+  ],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Andoni Iraola",
+    "안도니 이라올라"
+   ],
+   [
+    "Giovanni Leoni",
+    "지오반니 레오니"
+   ]
+  ]
  },
  {
   "id": "5e70b2b8095d",
@@ -3756,20 +3918,25 @@
   "publishedAt": "2026-12-04T10:44:39.000Z",
   "author": "Rédaction",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "match",
+  "ko": "레프스키 소피아 선수들, 마르세유 사태 후 팬 지지 티셔츠 착용",
+  "category": "other",
   "stage": null,
-  "clubs": [],
-  "otherClubs": [],
+  "clubs": [
+   "marseille"
+  ],
+  "otherClubs": [
+   "레프스키 소피아"
+  ],
   "players": [],
   "managers": [],
   "league": "ligue1",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "marseille-incident",
+  "promptVersion": 8
  },
  {
   "id": "7214601a4a55",
@@ -3779,22 +3946,27 @@
   "publishedAt": "2026-12-04T10:36:16.000Z",
   "author": null,
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "튀르키예컵 대진 확정, 베식타스·페네르바체·갈라타사라이·트라브존스포르 상대 결정",
   "category": "other",
   "stage": null,
   "clubs": [
    "besiktas"
   ],
-  "otherClubs": [],
+  "otherClubs": [
+   "페네르바체",
+   "갈라타사라이",
+   "트라브존스포르"
+  ],
   "players": [],
   "managers": [],
   "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "f8db2b8d2921",
@@ -3804,20 +3976,33 @@
   "publishedAt": "2026-12-04T10:33:58.000Z",
   "author": "Florian Eisele",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "DFB 단장 레티히, 다멘 격려와 아우크스부르크에 이례적 제안",
   "category": "other",
   "stage": null,
-  "clubs": [],
+  "clubs": [
+   "augsburg"
+  ],
   "otherClubs": [],
   "players": [],
   "managers": [],
   "league": "bundesliga",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Andreas Rettig",
+    "안드레아스 레티히"
+   ],
+   [
+    "Finn Dahmen",
+    "핀 다멘"
+   ]
+  ]
  },
  {
   "id": "ffaa3c340a9b",
@@ -3834,13 +4019,14 @@
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "a2e8262a91ff",
@@ -3850,22 +4036,25 @@
   "publishedAt": "2026-12-04T10:27:42.000Z",
   "author": "Thomas Doucet",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "니스 팬들, 이번 주 마르세유 원정 응원 불가",
   "category": "other",
   "stage": null,
   "clubs": [
    "marseille"
   ],
-  "otherClubs": [],
+  "otherClubs": [
+   "니스"
+  ],
   "players": [],
   "managers": [],
   "league": "ligue1",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "613163a82345",
@@ -3875,22 +4064,35 @@
   "publishedAt": "2026-12-04T10:26:07.000Z",
   "author": "Samuel Luckhurst, Katherine Walsh",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "맨유 파일: 윌콕스가 공개 석상에서 침묵한 이유, 올드 트래퍼드 수익 사업 확대, 니코 파스 연결 소식",
   "category": "other",
   "stage": null,
   "clubs": [
    "man-utd"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "니코 파스"
+  ],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "man-utd-affairs-director-exit",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Jason Wilcox",
+    "제이슨 윌콕스"
+   ],
+   [
+    "Nico Paz",
+    "니코 파스"
+   ]
+  ]
  },
  {
   "id": "7e7b742347dc",
@@ -3900,20 +4102,31 @@
   "publishedAt": "2026-12-04T10:23:58.000Z",
   "author": "Sam Allen",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "other",
+  "ko": "르 브리스, 선덜랜드에 더비 핵심 강점 있다 주장…\"걱정 없다\"",
+  "category": "manager",
   "stage": null,
   "clubs": [],
-  "otherClubs": [],
+  "otherClubs": [
+   "sunderland"
+  ],
   "players": [],
-  "managers": [],
+  "managers": [
+   "레지스 르 브리스"
+  ],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Regis Le Bris",
+    "레지스 르 브리스"
+   ]
+  ]
  },
  {
   "id": "06d529aceba5",
@@ -3923,7 +4136,7 @@
   "publishedAt": "2026-12-04T10:23:16.000Z",
   "author": "Charlie Gordon",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "맨유, 'VIP 이너서클' 티켓 7,500파운드 책정…지붕 워크 패스도 판매",
   "category": "other",
   "stage": null,
   "clubs": [
@@ -3934,11 +4147,12 @@
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "d28810052080",
@@ -3948,24 +4162,24 @@
   "publishedAt": "2026-12-04T10:21:36.000Z",
   "author": "Ryan Taylor",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "본머스 주전 5명과 맨유 2명, 아스널전 출전 정지 위기",
   "category": "other",
   "stage": null,
   "clubs": [
-   "arsenal",
-   "man-utd",
-   "bournemouth"
+   "bournemouth",
+   "man-utd"
   ],
   "otherClubs": [],
   "players": [],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "4a1e0d8eee78",
@@ -3975,7 +4189,7 @@
   "publishedAt": "2026-12-04T10:19:06.000Z",
   "author": "Rahman Osman",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "슈워제네거, 조지나 로드리게스에게 \"반지 멋지다\" 깜짝 인사",
   "category": "other",
   "stage": null,
   "clubs": [],
@@ -3984,11 +4198,23 @@
   "managers": [],
   "league": null,
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Arnold Schwarzenegger",
+    "아놀드 슈워제네거"
+   ],
+   [
+    "Georgina Rodriguez",
+    "조지나 로드리게스"
+   ]
+  ],
+  "offTopic": true
  },
  {
   "id": "2760b83d5ef4",
@@ -3998,22 +4224,31 @@
   "publishedAt": "2026-12-04T10:18:11.000Z",
   "author": null,
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "보웬 이탈에 웨스트햄 대체 방법 고민",
   "category": "other",
   "stage": null,
   "clubs": [
    "west-ham"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "보웬"
+  ],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "bowen-injury",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Bowen",
+    "보웬"
+   ]
+  ]
  },
  {
   "id": "92d151615af4",
@@ -4023,20 +4258,21 @@
   "publishedAt": "2026-12-04T10:14:22.000Z",
   "author": "Will Schofield",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "테니스 하던 23세 선수 사망, 유럽 명문 구단 비통",
   "category": "other",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "d258223fc928",
@@ -4046,20 +4282,23 @@
   "publishedAt": "2026-12-04T10:11:30.000Z",
   "author": null,
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "게이츠헤드, 인수 완료로 새 장 열어",
   "category": "other",
   "stage": null,
   "clubs": [],
-  "otherClubs": [],
+  "otherClubs": [
+   "Gateshead"
+  ],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "2afc117fe3ef",
@@ -4069,9 +4308,9 @@
   "publishedAt": "2026-12-04T10:10:44.000Z",
   "author": "Kostas Lianos",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "transfer",
-  "stage": "interest",
+  "ko": "시어러, 맨유 강등 가능성 지목…뉴캐슬전서 '불길한 신호' 포착",
+  "category": "other",
+  "stage": null,
   "clubs": [
    "man-utd",
    "newcastle"
@@ -4081,11 +4320,18 @@
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "man-utd-affairs-relegation-threat",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Shearer",
+    "시어러"
+   ]
+  ]
  },
  {
   "id": "404ff4763da4",
@@ -4095,22 +4341,31 @@
   "publishedAt": "2026-12-04T10:09:03.000Z",
   "author": "Samuel Luckhurst",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "transfer",
-  "stage": "interest",
+  "ko": "19세 치도 오비, 행동 문제로 정직 후 계약 해지 가능성",
+  "category": "other",
+  "stage": null,
   "clubs": [
    "man-utd"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "치도 오비"
+  ],
   "managers": [],
   "league": "epl",
-  "credited": null,
-  "enrichedBy": "rule",
+  "credited": "디 선",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "chido-obi-discipline",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Chido Obi",
+    "치도 오비"
+   ]
+  ]
  },
  {
   "id": "e83c24c2656d",
@@ -4120,22 +4375,33 @@
   "publishedAt": "2026-12-04T10:06:14.000Z",
   "author": "Daniel Orme",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "other",
+  "ko": "마크 로빈스, QPR전 앞두고 스토크 팬들에 약속",
+  "category": "manager",
   "stage": null,
   "clubs": [
    "stoke"
   ],
-  "otherClubs": [],
+  "otherClubs": [
+   "QPR"
+  ],
   "players": [],
-  "managers": [],
+  "managers": [
+   "마크 로빈스"
+  ],
   "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Mark Robins",
+    "마크 로빈스"
+   ]
+  ]
  },
  {
   "id": "9d69005f92bd",
@@ -4145,20 +4411,33 @@
   "publishedAt": "2026-12-04T10:02:41.000Z",
   "author": "Mathieu Grégoire",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "other",
+  "ko": "제네시오, 마르세유-니스전 앞두고 홈에서 영역 표시 강조",
+  "category": "match",
   "stage": null,
-  "clubs": [],
-  "otherClubs": [],
+  "clubs": [
+   "marseille"
+  ],
+  "otherClubs": [
+   "nice"
+  ],
   "players": [],
-  "managers": [],
+  "managers": [
+   "브루노 제네시오"
+  ],
   "league": "ligue1",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Bruno Genesio",
+    "브루노 제네시오"
+   ]
+  ]
  },
  {
   "id": "08b4bb918751",
@@ -4169,23 +4448,24 @@
   "author": null,
   "collectedAt": "2026-12-04T18:43:32.830Z",
   "ko": null,
-  "category": "other",
+  "category": "match",
   "stage": null,
   "clubs": [
    "man-city",
-   "man-utd",
-   "newcastle"
+   "newcastle",
+   "man-utd"
   ],
   "otherClubs": [],
   "players": [],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "5bf4df46ace8",
@@ -4195,20 +4475,30 @@
   "publishedAt": "2026-12-04T10:00:14.000Z",
   "author": "Mark Whiley",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "마크 앨런, 가족 메시지 후 우려됐던 TV 인터뷰 돌아봐",
   "category": "other",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "마크 앨런"
+  ],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Mark Allen",
+    "마크 앨런"
+   ]
+  ],
+  "offTopic": true
  },
  {
   "id": "064ebc6e4399",
@@ -4218,22 +4508,33 @@
   "publishedAt": "2026-12-04T10:00:00.000Z",
   "author": "Lee Ryder",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "other",
+  "ko": "뉴캐슬 두 선수 타인-웨어 더비 출전 여부 확인, 야일레 변화 요구",
+  "category": "match",
   "stage": null,
   "clubs": [
    "newcastle"
   ],
-  "otherClubs": [],
+  "otherClubs": [
+   "Sunderland"
+  ],
   "players": [],
-  "managers": [],
+  "managers": [
+   "마티아스 야일레"
+  ],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "newcastle-sunderland-2026-12-06",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Matthias Jaissle",
+    "마티아스 야일레"
+   ]
+  ]
  },
  {
   "id": "9193a568fdbd",
@@ -4243,23 +4544,42 @@
   "publishedAt": "2026-12-04T09:58:39.000Z",
   "author": "Samuel Luckhurst",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "맨유, 니코 파스 영입 추진 강화…포체티노 관심에 레알 '재미있어해'",
   "category": "transfer",
-  "stage": "interest",
+  "stage": "negotiation",
   "clubs": [
    "man-utd",
    "real-madrid"
   ],
   "otherClubs": [],
-  "players": [],
-  "managers": [],
+  "players": [
+   "니코 파스"
+  ],
+  "managers": [
+   "포체티노"
+  ],
   "league": "epl",
-  "credited": null,
-  "enrichedBy": "rule",
-  "transfer": null,
+  "credited": "디 선",
+  "enrichedBy": "llm",
+  "transfer": {
+   "player": "니코 파스",
+   "from": "코모",
+   "to": "맨유"
+  },
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "nico-paz-man-utd-transfer",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Nico Paz",
+    "니코 파스"
+   ],
+   [
+    "Pochettino",
+    "포체티노"
+   ]
+  ]
  },
  {
   "id": "e3cc76744751",
@@ -4269,18 +4589,20 @@
   "publishedAt": "2026-12-04T09:51:00.000Z",
   "author": "Redactie",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "맨시티 제재 우려 확산…두쿠 등 선수들 영향 전망",
   "category": "other",
   "stage": null,
   "clubs": [
    "man-city"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "제레미 도쿠"
+  ],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [
    "jeremy-doku"
@@ -4288,7 +4610,14 @@
   "playerVia": {
    "jeremy-doku": "fullname"
   },
-  "issue": null
+  "issue": "man-city-affairs-charges",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Jeremy Doku",
+    "제레미 도쿠"
+   ]
+  ]
  },
  {
   "id": "1330ecdc31f9",
@@ -4298,22 +4627,28 @@
   "publishedAt": "2026-12-04T09:49:30.000Z",
   "author": "Elio Bono",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "프랑스컵 32강 대진 확정, 밀리자크-PSG는 브레스트에서 열려",
   "category": "other",
   "stage": null,
   "clubs": [
    "psg"
   ],
-  "otherClubs": [],
+  "otherClubs": [
+   "Milizac",
+   "Oberlauterbach",
+   "Strasbourg",
+   "Saint-Paul-en-Jarez"
+  ],
   "players": [],
   "managers": [],
   "league": "ligue1",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "f70971b20b08",
@@ -4323,20 +4658,22 @@
   "publishedAt": "2026-12-04T09:46:58.000Z",
   "author": "Paul Cockerton",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "경주마 로미오 쿨리오, 사고로 일곱 살에 사망",
   "category": "other",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "offTopic": true
  },
  {
   "id": "b626a5c4684b",
@@ -4709,20 +5046,23 @@
   "publishedAt": "2026-12-04T09:18:45.000Z",
   "author": "Matt Morlidge",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "칠레에서 한국까지, 윔본 타운의 FA컵 돌풍 현장",
   "category": "other",
   "stage": null,
   "clubs": [],
-  "otherClubs": [],
+  "otherClubs": [
+   "Wimborne Town"
+  ],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "647d6f1f8a12",
@@ -5014,18 +5354,20 @@
   "publishedAt": "2026-12-04T09:00:00.000Z",
   "author": "Sven Van Londersele, Imar Vandenabeele",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "transfer",
-  "stage": "interest",
+  "ko": "쿠르투아, 레알 마드리드와 2028년까지 계약 연장",
+  "category": "other",
+  "stage": null,
   "clubs": [
    "real-madrid"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "티보 쿠르투아"
+  ],
   "managers": [],
   "league": "laliga",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [
    "thibaut-courtois"
@@ -5033,7 +5375,14 @@
   "playerVia": {
    "thibaut-courtois": "fullname"
   },
-  "issue": null
+  "issue": "courtois-contract-20261204",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Thibaut Courtois",
+    "티보 쿠르투아"
+   ]
+  ]
  },
  {
   "id": "9b432ec58993",
@@ -5365,20 +5714,21 @@
   "publishedAt": "2026-12-04T08:39:12.000Z",
   "author": "Jeff Carlisle and Joseph Lowery",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "other",
+  "ko": "MLS 컨퍼런스 준결승 진출팀 예측",
+  "category": "match",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "2c78dd94f146",
@@ -5388,20 +5738,24 @@
   "publishedAt": "2026-12-04T08:39:12.000Z",
   "author": "Lizzy Becherano and Cesar Hernandez",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
-  "category": "other",
+  "ko": "MLS 1라운드 짚어보기, 내슈빌·마이애미 탈락으로 플레이오프 판도 요동",
+  "category": "match",
   "stage": null,
   "clubs": [],
-  "otherClubs": [],
+  "otherClubs": [
+   "Nashville",
+   "Miami"
+  ],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "77b99464e607",
@@ -5411,20 +5765,21 @@
   "publishedAt": "2026-12-04T08:34:38.000Z",
   "author": "Ryan O'Hanlon",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "프리미어리그 팀별 활동량 순위…좋은 팀 예측할까",
   "category": "other",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "5c1b201f2cf5",
@@ -5940,20 +6295,31 @@
   "publishedAt": "2026-12-04T08:00:00.000Z",
   "author": null,
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "팟캐스트: 맥캔 경질, 셀틱 혼란 등 주간 이슈",
   "category": "other",
   "stage": null,
   "clubs": [],
-  "otherClubs": [],
+  "otherClubs": [
+   "celtic"
+  ],
   "players": [],
-  "managers": [],
-  "league": null,
+  "managers": [
+   "맥캔"
+  ],
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "McCann",
+    "맥캔"
+   ]
+  ]
  },
  {
   "id": "ce8b60fd6921",
@@ -6181,7 +6547,7 @@
   "publishedAt": "2026-12-04T07:37:58.000Z",
   "author": "Will Schofield, Aaron Morris",
   "collectedAt": "2026-12-04T18:43:32.830Z",
-  "ko": null,
+  "ko": "윔블던 스타, 5년 남편에게 '남자로서 사랑하지 않아' 고백",
   "category": "other",
   "stage": null,
   "clubs": [],
@@ -6190,11 +6556,13 @@
   "managers": [],
   "league": null,
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "offTopic": true
  },
  {
   "id": "75bdda15ccfe",
@@ -7743,15 +8111,17 @@
   "ko": null,
   "category": "other",
   "stage": null,
-  "clubs": [
-   "inter"
+  "clubs": [],
+  "otherClubs": [
+   "인터 마이애미"
   ],
-  "otherClubs": [],
-  "players": [],
+  "players": [
+   "리오넬 메시"
+  ],
   "managers": [],
-  "league": "seriea",
+  "league": null,
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [
    "lionel-messi"
@@ -7759,7 +8129,14 @@
   "playerVia": {
    "lionel-messi": "short"
   },
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Messi",
+    "메시"
+   ]
+  ]
  },
  {
   "id": "b3654ea176a0",
