@@ -1,0 +1,410 @@
+---
+// 시안(로컬 전용): 스카우팅 리포트 웹 버전. 데이터는 data/scout/raum.json (캐러셀과 같은 파일).
+import Layout from '../../layouts/Layout.astro';
+import d from '../../../data/scout/raum.json';
+
+const mean = (a: number[]) => a.reduce((x, y) => x + y, 0) / a.length;
+const axes = d.axes.map((a: any) => ({ label: a.label, score: Math.round(mean(a.pct)) }));
+const overall = Math.round(mean(axes.map((a: any) => a.score)));
+const tone = (p: number) => (p >= 70 ? 'good' : p >= 40 ? 'mid' : 'bad');
+
+// 레이더 (viewBox 520×460, 중심 260,230)
+const CX = 260, CY = 230, R = 150;
+const pt = (i: number, k: number) => {
+  const a = -Math.PI / 2 + (i * 2 * Math.PI) / axes.length;
+  return [CX + Math.cos(a) * R * k, CY + Math.sin(a) * R * k];
+};
+const ring = (k: number) => axes.map((_: any, i: number) => pt(i, k).map((v) => v.toFixed(1)).join(',')).join(' ');
+const shape = axes.map((a: any, i: number) => pt(i, a.score / 100).map((v) => v.toFixed(1)).join(',')).join(' ');
+const labelPos = axes.map((a: any, i: number) => ({ ...a, p: pt(i, 1.3) }));
+
+const rivalNames: string[] = d.rivals.names;
+const metricRows = d.rivals.rows.slice(3); // 기회 창출 … 경합 승률
+const factRows = d.rivals.rows.slice(0, 3);
+const rivals = rivalNames.slice(1).map((n: string, k: number) => ({
+  name: n,
+  facts: factRows.map((r: any) => [r[0], r[1][k + 1]]),
+  metrics: metricRows.map((r: any) => [r[0], parseFloat(r[1][0]), parseFloat(r[1][k + 1])]),
+  facts0: factRows.map((r: any) => [r[0], r[1][0]]),
+}));
+
+const feeMax = Math.max(...d.fees.flatMap((g: any) => g[1].map((r: any) => r[1])));
+const fairPct = (20 / feeMax) * 100;
+const verdict = [
+  ['공격 지원', 5, '기회 창출 90분당 3.10회, 같은 포지션 상위 7%'],
+  ['세트피스', 5, '코너·프리킥을 도맡는 왼발 키커 (RB-Live 분석)'],
+  ['가성비', 3, '추정 가치 €16m, 보도 £30m, 계약 6개월 남음'],
+  ['수비 안정', 2, '태클 백분위 13, 경합 승률 백분위 5'],
+  ['장기 투자', 2, '28세, 계약 2027.6 만료'],
+];
+const heatPayload = d.heat;
+---
+
+<Layout title="스카우팅 리포트 · 라움, 맨유에 맞을까?" description="다비드 라움의 기록·활동 구역·이적료를 한눈에 정리한 스카우팅 리포트">
+
+  <!-- 1. 히어로 -->
+  <section class="sc-hero rv">
+    <div class="ph" style="background-image:url(/scout/raum-bg.jpg)">
+      <div class="asof-big" id="asof" data-asof={d.asOf}>
+        <b>기준일 {d.asOf}</b>
+        <span id="asof-age">이후 경기·보도는 반영되지 않았습니다</span>
+      </div>
+      <div class="ttl">
+        <p class="sc-kicker">SCOUTING REPORT · {d.player.en}</p>
+        <h1>라움,<br />맨유에 맞을까?</h1>
+        <p class="sc-sub">{d.player.club} · {d.player.pos}</p>
+      </div>
+    </div>
+    <div class="hb">
+      <div class="sc-tiles">
+        <div><b><span data-count="28" data-suf="세">0</span></b><i>1998.04.22</i></div>
+        <div><b><span data-count="180" data-suf="cm">0</span></b><i>왼발</i></div>
+        <div><b>2027.6</b><i>계약 만료</i></div>
+        <div><b><span data-count="16" data-pre="€" data-suf="m">0</span></b><i>추정 가치</i></div>
+      </div>
+      <div class="sc-stage">
+        <p>이적설 단계 <em>{d.status}</em></p>
+        <ol>
+          <li class="on"><span></span>관심</li><li><span></span>협상</li><li><span></span>합의</li><li><span></span>확정</li>
+        </ol>
+        <p class="sc-note">재계약 제안을 받았지만 아직 미서명</p>
+      </div>
+      <p class="credit">
+        사진: “<a href="https://commons.wikimedia.org/wiki/File:David_Raum_Ecuador_v_Germany_25_June_2026-117.jpg" target="_blank" rel="noopener">David Raum, Ecuador v Germany, 25 June 2026</a>”
+        © Bryan Berlin / WikiPortraits, 위키미디어 공용 ·
+        <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a> ·
+        원본을 잘라내고 어둡게 처리해 변경했으며, 이 변경본도 같은 라이선스로 제공합니다. 저작자가 이 사이트를 보증하지 않습니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- 2. 스카우트 카드 -->
+  <section class="sc-card rv">
+    <span class="sc-asof">{d.asOf} 기준</span>
+    <h2>스카우트 카드 <small>만드는 건 최상급, 버티는 건 물음표</small></h2>
+    <div class="sc-radar-wrap">
+      <div class="sc-overall"><b><span data-count={overall}>0</span></b><i>종합</i></div>
+      <svg viewBox="0 0 520 460" class="sc-radar" role="img" aria-label={`레이더 차트: ${axes.map((a: any) => `${a.label} ${a.score}`).join(', ')}`}>
+        {[0.25, 0.5, 0.75, 1].map((k) => <polygon points={ring(k)} class="grid" />)}
+        {axes.map((_: any, i: number) => <line x1={CX} y1={CY} x2={pt(i, 1)[0]} y2={pt(i, 1)[1]} class="grid" />)}
+        <polygon points={shape} class="shape" />
+        {axes.map((a: any, i: number) => <circle cx={pt(i, a.score / 100)[0]} cy={pt(i, a.score / 100)[1]} r="5" class="dot" />)}
+        {labelPos.map((a: any) => (
+          <g class="lab">
+            <text x={a.p[0]} y={a.p[1] - 4} text-anchor="middle" class="l1">{a.label}</text>
+            <text x={a.p[0]} y={a.p[1] + 22} text-anchor="middle" class={`l2 ${tone(a.score)}`} data-count={a.score}>0</text>
+          </g>
+        ))}
+      </svg>
+    </div>
+    <p class="sc-foot">점수 = 항목별 90분당 백분위의 평균 (자체 산식)</p>
+  </section>
+
+  <!-- 3. 시즌 기록 -->
+  <section class="sc-card rv">
+    <span class="sc-asof">{d.asOf} 기준</span>
+    <h2>분데스리가 2026/27 <small>같은 포지션 대비 백분위</small></h2>
+    <div class="sc-tiles light">
+      {d.record.map(([v, l]: string[]) => <div><b><span data-count={v}>0</span></b><i>{l}</i></div>)}
+    </div>
+    {d.bars.map(([group, rows]: any) => (
+      <div class="sc-bars">
+        <h3>{group}</h3>
+        {rows.map(([label, value, pct]: any, i: number) => (
+          <div class="sc-bar">
+            <span class="n">{label}</span>
+            <span class="v">{value}</span>
+            <span class="t"><span class={`f ${tone(pct)}`} style={`--w:${pct}%;--d:${i * 90}ms`}></span></span>
+            <b class={tone(pct)}><span data-count={pct}>0</span></b>
+          </div>
+        ))}
+      </div>
+    ))}
+  </section>
+
+  <!-- 4. 활동 구역 -->
+  <section class="sc-card rv" data-heat>
+    <span class="sc-asof">{d.asOf} 기준</span>
+    <h2>활동 구역 <small>실제 터치 위치 {heatPayload.total.toLocaleString()}개</small></h2>
+    <div class="sc-pitch">
+      <canvas width="1050" height="680" aria-label="터치 히트맵"></canvas>
+      <svg viewBox="0 0 105 68" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="none" stroke="#fff" stroke-opacity=".9" stroke-width=".35">
+          <rect x="0" y="0" width="105" height="68" />
+          <path d="M52.5 0V68" /><circle cx="52.5" cy="34" r="9.15" />
+          <rect x="0" y="13.84" width="16.5" height="40.32" /><rect x="88.5" y="13.84" width="16.5" height="40.32" />
+          <rect x="0" y="24.84" width="5.5" height="18.32" /><rect x="99.5" y="24.84" width="5.5" height="18.32" />
+          <path d="M16.5 26.69A9.15 9.15 0 0 1 16.5 41.31M88.5 26.69A9.15 9.15 0 0 0 88.5 41.31" />
+        </g>
+        <g fill="#fff"><circle cx="11" cy="34" r=".5" /><circle cx="52.5" cy="34" r=".5" /><circle cx="94" cy="34" r=".5" /></g>
+      </svg>
+      <span class="dir">공격 방향 →</span>
+    </div>
+    <div class="sc-tiles light three">
+      {heatPayload.share.map(([v, l]: string[]) => <div><b><span data-count={parseInt(v)} data-suf="%">0</span></b><i>{l}</i></div>)}
+    </div>
+    <button type="button" class="sc-replay" data-replay>다시 보기</button>
+    <p class="sc-foot">낮은 위치부터 상대 코너까지 왼쪽 라인을 오갑니다. 중앙과 반대편 측면을 합쳐도 터치의 13%입니다.</p>
+  </section>
+
+  <!-- 5. 후보 비교 -->
+  <section class="sc-card rv">
+    <span class="sc-asof">{d.asOf} 기준</span>
+    <h2>후보 비교 <small>90분당 · 라움 vs</small></h2>
+    <div class="sc-chips" role="tablist">
+      {rivals.map((r: any, i: number) => <button type="button" role="tab" data-rival={i} aria-selected={i === 0 ? 'true' : 'false'}>{r.name}</button>)}
+    </div>
+    <div class="sc-vs" id="vs"></div>
+    <p class="sc-foot">{d.rivals.note}</p>
+    <div class="sc-eval">
+      <div class="pro"><b>장점</b><p>시즌 초 기회 창출 리그 1위, 활동량도 확실. 단, 상당 부분이 코너·프리킥에서 나옴</p></div>
+      <div class="con"><b>약점</b><p>전진한 뒤 뒷공간, 약한 경합이 문제</p></div>
+      <p class="src">출처: <a href="https://rblive.de/spieler-trainer/rb-leipzig-ist-nationalspieler-david-raum-teil-der-aktuellen-ergebniskrise-4325079" rel="noopener" target="_blank">RB-Live 분석(9/23, 시즌 초 기준)</a> 요약</p>
+    </div>
+  </section>
+
+  <!-- 6. 이적료 -->
+  <section class="sc-card rv">
+    <span class="sc-asof">{d.asOf} 기준</span>
+    <h2>이적료 기준 <small>얼마면 살 만할까?</small></h2>
+    {d.fees.map(([group, rows]: any, g: number) => (
+      <div class="sc-fee">
+        <h3>{group}</h3>
+        {rows.map(([label, v, text]: any, i: number) => (
+          <div class="row">
+            <span class="n">{label}</span>
+            <span class="t">
+              <span class={`f g${g}`} style={`--w:${(v / feeMax) * 100}%;--d:${(g * 3 + i) * 80}ms`}></span>
+              {g === 0 && i === 0 && <span class="fair" style={`left:${fairPct}%`}><em>적정 약 €20m</em></span>}
+            </span>
+            <b>{text}</b>
+          </div>
+        ))}
+      </div>
+    ))}
+    <div class="sc-callout"><span>계약 6개월을 앞둔 1월이라면</span><b>€2000만 안팎이 적정, £30m은 비쌈</b></div>
+    <p class="sc-foot">보도 금액은 몇 달 전 보도 기준, 적정가는 해축레이더 의견. £ 환산은 대략치입니다. 출처: ESPN 여름 이적 평가, FotMob, 영국 매체 보도.</p>
+  </section>
+
+  <!-- 7. 판정 -->
+  <section class="sc-card rv">
+    <span class="sc-asof">{d.asOf} 기준</span>
+    <h2>해축레이더 판정 <small>즉시 전력감, 만능은 아님</small></h2>
+    <div class="sc-verdict">
+      {verdict.map(([label, score, why]: any, i: number) => (
+        <div class="vrow">
+          <span class="n">{label}</span>
+          <span class="cells">{[0, 1, 2, 3, 4].map((k) => <i class={k < score ? `on ${score >= 4 ? 'good' : score === 3 ? 'mid' : 'bad'}` : ''} style={`--d:${i * 140 + k * 60}ms`}></i>)}</span>
+          <p>{why}</p>
+        </div>
+      ))}
+    </div>
+    <p class="sc-foot">적합도는 위 자료를 바탕으로 한 해축레이더 의견입니다.</p>
+  </section>
+
+  <!-- 8. 의견 남기기 -->
+  <section class="sc-cta rv">
+    <h2>구독과 댓글 남겨주세요</h2>
+    <ul><li>Q1. 맨유 온다 vs 안 온다</li><li>Q2. 팀에 맞다 vs 안 맞다</li><li>Q3. 나라면 얼마까지?</li></ul>
+    <a class="btn" href="https://www.instagram.com/p/DgnI_NDj4Em/" target="_blank" rel="noopener">인스타그램에서 의견 남기기</a>
+  </section>
+
+  <p class="sc-src">
+    출처: FotMob(시즌 지표·터치 좌표), ESPN·영국 매체 보도(이적료·이적 상황), RB-Live·Sports Mole(평가·재계약). 기준일 {d.asOf}.
+    백분위와 종합 점수는 해축레이더 자체 산식, 판정·적정가는 의견이며 투자·도박 조언이 아닙니다.
+  </p>
+</Layout>
+
+<style is:global>
+  .sc-proto { margin: 0 0 14px; padding: 8px 12px; border: 1px dashed var(--orange); border-radius: 4px; color: var(--orange); font-size: 13px; font-weight: 700; }
+  .sc-hero, .sc-card, .sc-cta { margin: 0 0 16px; }
+  .sc-hero { background: var(--hero); color: #fff; border-radius: 20px; overflow: hidden; }
+  .sc-hero .ph { position: relative; min-height: clamp(380px, 92vw, 520px); padding: 16px 22px 22px; display: flex; flex-direction: column; justify-content: space-between; background-size: cover; background-position: 50% 12%; }
+  .sc-hero .ph::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(36,46,60,.35) 0%, rgba(36,46,60,.05) 30%, rgba(36,46,60,.75) 72%, var(--hero) 100%); }
+  .sc-hero .ph > * { position: relative; }
+  .sc-hero .hb { padding: 0 22px 18px; }
+  .asof-big { align-self: flex-start; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 8px 14px; border-radius: 10px; background: #fff; color: #141414; box-shadow: 0 2px 10px rgba(0,0,0,.25); }
+  .asof-big b { font-size: 17px; font-weight: 900; letter-spacing: -.02em; } .asof-big span { font-size: 12.5px; font-weight: 700; color: #555; }
+  .asof-big.warn { background: #ffd84d; } .asof-big.warn span { color: #4a3b00; } .asof-big.stale { background: #ff5a4f; color: #fff; } .asof-big.stale span { color: #fff; }
+  .sc-hero .credit { margin: 12px 0 0; font-size: 12px; line-height: 1.5; color: #c3cde0; } .sc-hero .credit a { color: #e6edf7; text-decoration: underline; }
+  .sc-asof { position: absolute; top: 18px; right: 16px; padding: 3px 9px; border-radius: 99px; background: var(--subtle); border: 1px solid var(--line-strong); color: var(--text-2); font-size: 11.5px; font-weight: 800; }
+  .sc-card { position: relative; } .sc-card h2 { padding-right: 96px; }
+  .sc-kicker { margin: 0 0 8px; color: #6bbcff; font-size: 13px; font-weight: 800; letter-spacing: .04em; }
+  .sc-hero h1 { margin: 0 0 8px; font-size: clamp(34px, 9vw, 52px); line-height: 1.12; letter-spacing: -.035em; font-weight: 900; }
+  .sc-sub { margin: 0; color: #c7d0dc; }
+  .sc-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .sc-tiles > div { background: rgba(255,255,255,.08); border-radius: 8px; padding: 14px 6px; text-align: center; }
+  .sc-tiles b { display: block; font-size: clamp(18px, 5vw, 26px); font-weight: 900; font-variant-numeric: tabular-nums; }
+  .sc-tiles i { display: block; margin-top: 2px; font-style: normal; font-size: 12px; color: #a8b3c2; }
+  .sc-tiles.light > div { background: var(--box); border: 1px solid var(--line); }
+  .sc-tiles.light b { color: var(--text); } .sc-tiles.light i { color: var(--text-2); }
+  .sc-tiles.three { grid-template-columns: repeat(3, 1fr); margin-top: 12px; }
+  .sc-stage { margin-top: 12px; padding: 14px; border-radius: 8px; background: rgba(255,255,255,.06); }
+  .sc-stage p { margin: 0 0 10px; font-size: 13px; color: #a8b3c2; } .sc-stage em { font-style: normal; color: #fff; font-weight: 700; margin-left: 6px; }
+  .sc-stage ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; font-size: 13px; text-align: center; color: #a8b3c2; }
+  .sc-stage li span { display: block; height: 6px; border-radius: 3px; background: rgba(255,255,255,.18); margin-bottom: 6px; }
+  .sc-stage li.on { color: #fff; font-weight: 800; } .sc-stage li.on span { background: var(--blue); transform-origin: left; transform: scaleX(0); transition: transform .9s .5s cubic-bezier(.2,.7,.2,1); }
+  .in .sc-stage li.on span { transform: scaleX(1); }
+  .sc-stage .sc-note { margin: 10px 0 0; color: #fff; font-weight: 700; }
+
+  .sc-card { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 20px 18px; }
+  .sc-card h2 { margin: 0 0 14px; font-size: 20px; font-weight: 800; } .sc-card h2 small { display: block; margin-top: 2px; font-size: 13px; color: var(--text-2); font-weight: 600; }
+  .sc-card h3 { margin: 18px 0 8px; font-size: 14px; color: var(--blue); font-weight: 800; }
+  .sc-foot { margin: 12px 0 0; font-size: 12.5px; color: var(--text-2); }
+  .good { --c: var(--green); color: var(--green); } .mid { --c: var(--orange); color: var(--orange); } .bad { --c: var(--red); color: var(--red); }
+
+  .sc-radar-wrap { position: relative; } .sc-overall { position: absolute; left: 0; top: 0; z-index: 1; } .sc-overall b { font-size: 52px; font-weight: 900; line-height: 1; } .sc-overall i { display: block; font-style: normal; font-size: 12px; color: var(--text-2); }
+  .sc-radar { width: 100%; height: auto; display: block; }
+  .sc-radar .grid { fill: none; stroke: var(--line-strong); stroke-width: 1.2; }
+  .sc-radar .shape { fill: color-mix(in srgb, var(--blue) 30%, transparent); stroke: var(--blue); stroke-width: 3; transform-origin: 260px 230px; transform: scale(0); transition: transform 1s cubic-bezier(.2,.8,.2,1); }
+  .sc-radar .dot { fill: var(--blue); opacity: 0; transition: opacity .3s .9s; }
+  .in .sc-radar .shape { transform: scale(1); } .in .sc-radar .dot { opacity: 1; }
+  .sc-radar .l1 { fill: var(--text-2); font-size: 15px; font-weight: 700; } .sc-radar .l2 { font-size: 22px; font-weight: 900; fill: currentColor; }
+  .sc-radar .l2.good { fill: var(--green); } .sc-radar .l2.mid { fill: var(--orange); } .sc-radar .l2.bad { fill: var(--red); }
+
+  .sc-bar { display: grid; grid-template-columns: 96px 1fr 38px; grid-template-areas: "n t b" "v t b"; column-gap: 10px; align-items: center; margin: 0 0 12px; }
+  .sc-bar .n { grid-area: n; font-weight: 700; font-size: 14px; } .sc-bar .v { grid-area: v; font-size: 12px; color: var(--text-2); }
+  .sc-bar .t { grid-area: t; display: block; height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; }
+  .sc-bar .f { display: block; height: 100%; width: 0; border-radius: 5px; background: var(--c); transition: width 1s var(--d, 0ms) cubic-bezier(.2,.8,.2,1); }
+  .in .sc-bar .f { width: var(--w); } .sc-bar b { grid-area: b; text-align: right; font-weight: 900; font-variant-numeric: tabular-nums; }
+
+  .sc-pitch { position: relative; aspect-ratio: 105 / 68; border-radius: 6px; overflow: hidden; background: repeating-linear-gradient(90deg, #378b39 0 10%, #2f7d32 10% 20%); }
+  .sc-pitch canvas, .sc-pitch svg { position: absolute; inset: 0; width: 100%; height: 100%; } .sc-pitch .dir { position: absolute; right: 8px; bottom: 6px; font-size: 12px; font-weight: 800; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.5); }
+  .sc-replay { margin: 12px 0 0; padding: 7px 14px; border: 1px solid var(--line-strong); border-radius: 99px; background: transparent; color: var(--text); font: inherit; font-weight: 700; font-size: 13px; cursor: pointer; }
+
+  .sc-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .sc-chips button { padding: 7px 16px; border: 1px solid var(--line-strong); border-radius: 99px; background: transparent; color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+  .sc-chips button[aria-selected=true] { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .sc-vs .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+  .sc-vs .facts div { background: var(--box); border: 1px solid var(--line); border-radius: 4px; padding: 8px; text-align: center; font-size: 12px; color: var(--text-2); }
+  .sc-vs .facts b { display: block; color: var(--text); font-size: 14px; } .sc-vs .facts s { text-decoration: none; color: var(--blue); }
+  .sc-vs .m { margin: 0 0 14px; } .sc-vs .m > span { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; margin-bottom: 4px; }
+  .sc-vs .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; } .sc-vs .pair > i { display: block; height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; display: flex; }
+  .sc-vs .pair > i:first-child { justify-content: flex-end; }
+  .sc-vs .pair u { display: block; height: 100%; width: 0; border-radius: 5px; background: var(--line-strong); transition: width .7s cubic-bezier(.2,.8,.2,1); }
+  .sc-vs .pair u.win { background: var(--blue); } .sc-vs .pair i:last-child u.win { background: var(--orange); }
+  .sc-vs .nums { display: flex; justify-content: space-between; font-size: 13px; font-variant-numeric: tabular-nums; } .sc-vs .nums b.win { color: var(--blue); } .sc-vs .nums b.win.r { color: var(--orange); }
+  .sc-eval { margin-top: 18px; display: grid; gap: 8px; } .sc-eval > div { border: 1px solid var(--line); background: var(--box); border-radius: 4px; padding: 10px 12px; }
+  .sc-eval b { font-size: 13px; } .sc-eval .pro b { color: var(--green); } .sc-eval .con b { color: var(--red); } .sc-eval p { margin: 2px 0 0; } .sc-eval .src { font-size: 12.5px; color: var(--text-2); margin: 0; }
+
+  .sc-fee .row { display: grid; grid-template-columns: 112px 1fr auto; gap: 10px; align-items: center; margin: 0 0 9px; font-size: 13.5px; }
+  .sc-fee .n { font-weight: 700; } .sc-fee b { font-variant-numeric: tabular-nums; font-size: 13px; text-align: right; min-width: 78px; }
+  .sc-fee .t { position: relative; display: block; height: 12px; background: var(--line); border-radius: 6px; }
+  .sc-fee .f { display: block; height: 100%; width: 0; border-radius: 6px; transition: width 1s var(--d, 0ms) cubic-bezier(.2,.8,.2,1); }
+  .in .sc-fee .f { width: var(--w); } .sc-fee .g0 { background: var(--blue); } .sc-fee .g1 { background: var(--navy); } .sc-fee .g2 { background: var(--orange); }
+  .sc-fee .fair { position: absolute; top: -6px; bottom: -6px; border-left: 2px dashed var(--red); opacity: 0; transition: opacity .4s 1.1s; } .in .sc-fee .fair { opacity: 1; }
+  .sc-fee .fair em { position: absolute; left: 6px; top: -16px; font-style: normal; font-size: 11px; font-weight: 800; color: var(--red); white-space: nowrap; }
+  .sc-callout { margin-top: 18px; padding: 14px; border-radius: 8px; background: var(--hero); color: #fff; text-align: center; } .sc-callout span { display: block; font-size: 13px; color: #a8b3c2; } .sc-callout b { font-size: 19px; font-weight: 900; }
+
+  .sc-verdict .vrow { display: grid; grid-template-columns: 76px 1fr; gap: 4px 12px; align-items: center; margin-bottom: 14px; }
+  .sc-verdict .n { font-weight: 800; } .sc-verdict .cells { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
+  .sc-verdict .cells i { height: 14px; border-radius: 4px; background: var(--line); transition: background .3s var(--d, 0ms); }
+  .in .sc-verdict .cells i.on { background: var(--c); } .sc-verdict p { grid-column: 2; margin: 0; font-size: 12.5px; color: var(--text-2); }
+
+  .sc-cta { border: 2px solid var(--blue); border-radius: 4px; padding: 22px 18px; text-align: center; }
+  .sc-cta h2 { margin: 0 0 10px; font-size: 24px; font-weight: 900; color: var(--blue); } .sc-cta ul { list-style: none; margin: 0 0 16px; padding: 0; font-weight: 800; line-height: 30px; }
+  .sc-cta .btn { display: inline-block; padding: 10px 20px; border-radius: 99px; background: var(--blue); color: #fff; font-weight: 800; text-decoration: none; }
+  .sc-src { margin: 20px 0 0; font-size: 12px; color: var(--text-3); }
+
+  .rv { opacity: 0; transform: translateY(18px); transition: opacity .6s, transform .6s cubic-bezier(.2,.8,.2,1); } .rv.in { opacity: 1; transform: none; }
+  @media (max-width: 767px) { .sc-bar { grid-template-columns: 84px 1fr 36px; } .sc-fee .row { grid-template-columns: 1fr; gap: 3px; } .sc-fee b { text-align: left; } .sc-radar .l1 { font-size: 17px; } }
+  @media (prefers-reduced-motion: reduce) { .rv, .sc-radar .shape, .sc-stage li.on span, .sc-bar .f, .sc-fee .f, .sc-vs .pair u { transition: none !important; } }
+</style>
+
+<script is:inline define:vars={{ rivals, rivalFacts0: rivals[0].facts0, bins: heatPayload.bins }}>
+  (function () {
+    (function () {
+      var box = document.getElementById('asof'); if (!box) return;
+      var p = box.getAttribute('data-asof').split('.'), base = Date.UTC(+p[0], +p[1] - 1, +p[2]);
+      var now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+      var days = Math.max(0, Math.round((today - base) / 86400000)), age = document.getElementById('asof-age');
+      age.textContent = (days === 0 ? '오늘 기준' : days + '일 전 데이터') + ' · 이후 경기·보도는 반영되지 않았습니다';
+      if (days >= 5) box.classList.add('stale'); else if (days >= 3) box.classList.add('warn');
+    })();
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var ease = function (t) { return 1 - Math.pow(1 - t, 3); };
+
+    function count(el) {
+      var to = parseFloat(el.getAttribute('data-count')), pre = el.getAttribute('data-pre') || '', suf = el.getAttribute('data-suf') || '';
+      if (isNaN(to)) return;
+      if (reduce) { el.textContent = pre + to + suf; return; }
+      var t0 = performance.now(), dur = 1100;
+      (function step(now) {
+        var k = Math.min(1, (now - t0) / dur);
+        el.textContent = pre + Math.round(to * ease(k)) + suf;
+        if (k < 1) requestAnimationFrame(step);
+      })(t0);
+    }
+
+    // 히트맵: 1.5m 격자 가우시안 밀도 → 초록·노랑·주황·빨강
+    var heat = null;
+    function buildHeat() {
+      if (heat) return heat;
+      var cells = [], max = 0, s2 = 2 * 3.2 * 3.2;
+      for (var gx = 0.75; gx < 105; gx += 1.5) for (var gy = 0.75; gy < 68; gy += 1.5) {
+        var v = 0;
+        for (var i = 0; i < bins.length; i++) { var dx = gx - bins[i][0] * 3 - 1.5, dy = gy - bins[i][1] * 3 - 1.5; v += bins[i][2] * Math.exp(-(dx * dx + dy * dy) / s2); }
+        cells.push([gx, gy, v]); if (v > max) max = v;
+      }
+      heat = { cells: cells, max: max };
+      return heat;
+    }
+    var stops = [[0.1, [170, 230, 60]], [0.35, [255, 230, 40]], [0.65, [255, 140, 20]], [1, [225, 30, 30]]];
+    function color(q) {
+      var j = 1; while (j < stops.length - 1 && stops[j][0] < q) j++;
+      var a = stops[j - 1], b = stops[j], f = Math.min(1, Math.max(0, (q - a[0]) / (b[0] - a[0])));
+      return 'rgb(' + a[1].map(function (c, i) { return Math.round(c + (b[1][i] - c) * f); }).join(',') + ')';
+    }
+    function drawHeat(canvas, p) {
+      var h = buildHeat(), g = canvas.getContext('2d'), k = canvas.width / 105;
+      g.clearRect(0, 0, canvas.width, canvas.height);
+      g.filter = 'blur(' + Math.round(canvas.width / 117) + 'px)';
+      for (var i = 0; i < h.cells.length; i++) {
+        var c = h.cells[i], q = Math.pow(c[2] / h.max, 0.7) * p;
+        if (q < 0.1) continue;
+        g.globalAlpha = Math.min(0.92, 0.25 + q * 1.6);
+        g.fillStyle = color(q);
+        g.fillRect((c[0] - 0.75) * k, (c[1] - 0.75) * k, 1.5 * k + 1, 1.5 * k + 1);
+      }
+      g.filter = 'none'; g.globalAlpha = 1;
+    }
+    function playHeat(sec) {
+      var canvas = sec.querySelector('canvas');
+      if (reduce) return drawHeat(canvas, 1);
+      var t0 = performance.now(), dur = 1800;
+      (function step(now) { var k = Math.min(1, (now - t0) / dur); drawHeat(canvas, ease(k)); if (k < 1) requestAnimationFrame(step); })(t0);
+    }
+
+    function activate(el) {
+      el.classList.add('in');
+      el.querySelectorAll('[data-count]').forEach(count);
+      if (el.hasAttribute('data-heat')) playHeat(el);
+    }
+    var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { activate(e.target); io.unobserve(e.target); } });
+    }, { threshold: 0.2 }) : null;
+    document.querySelectorAll('.rv').forEach(function (el) { if (reduce || !io) activate(el); else io.observe(el); });
+    var rep = document.querySelector('[data-replay]');
+    if (rep) rep.addEventListener('click', function () { playHeat(rep.closest('[data-heat]')); });
+
+    // 후보 비교 (칩을 누르면 막대가 다시 움직임)
+    var vs = document.getElementById('vs'), chips = document.querySelectorAll('[data-rival]');
+    function fmt(x) { return x >= 10 ? x.toFixed(1) : x.toFixed(2); }
+    function renderRival(i) {
+      var r = rivals[i], html = '<div class="facts">';
+      r.facts.forEach(function (f, k) { html += '<div>' + f[0] + '<b><s>' + rivalFacts0[k][1] + '</s> · ' + f[1] + '</b></div>'; });
+      html += '</div>';
+      r.metrics.forEach(function (m) {
+        var mx = Math.max(m[1], m[2]), wa = m[1] > m[2], wb = m[2] > m[1];
+        html += '<div class="m"><span><em style="font-style:normal">' + m[0] + '</em></span><div class="pair"><i><u class="' + (wa ? 'win' : '') + '" data-w="' + (m[1] / mx * 100) + '"></u></i><i><u class="' + (wb ? 'win' : '') + '" data-w="' + (m[2] / mx * 100) + '"></u></i></div>'
+          + '<div class="nums"><b class="' + (wa ? 'win' : '') + '">라움 ' + fmt(m[1]) + '</b><b class="' + (wb ? 'win r' : '') + '">' + r.name + ' ' + fmt(m[2]) + '</b></div></div>';
+      });
+      vs.innerHTML = html;
+      requestAnimationFrame(function () { requestAnimationFrame(function () { vs.querySelectorAll('u').forEach(function (u) { u.style.width = u.getAttribute('data-w') + '%'; }); }); });
+    }
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () { chips.forEach(function (x) { x.setAttribute('aria-selected', x === c ? 'true' : 'false'); }); renderRival(+c.getAttribute('data-rival')); });
+    });
+    renderRival(0);
+  })();
+</script>
