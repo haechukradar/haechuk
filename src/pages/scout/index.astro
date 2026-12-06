@@ -1,0 +1,56 @@
+---
+// 스카우팅 리포트 목록. data/scout/*.json 마다 카드 하나 (최신 기준일 먼저).
+import Layout from '../../layouts/Layout.astro';
+
+const files: any = import.meta.glob('../../../data/scout/*.json', { eager: true });
+const mean = (a: number[]) => a.reduce((x, y) => x + y, 0) / a.length;
+const reports = Object.entries(files)
+  .map(([p, m]: any) => {
+    const d = m.default;
+    const axes = d.axes.map((a: any) => Math.round(mean(a.pct)));
+    return {
+      slug: p.split('/').pop()!.replace('.json', ''),
+      title: d.web.h1.join(' '),
+      name: d.player.name,
+      sub: `${d.player.club} · ${d.player.pos}`,
+      asOf: d.asOf,
+      overall: Math.round(mean(axes)),
+      kicker: d.web.cardSub,
+      verdict: d.web.verdictSub,
+    };
+  })
+  .sort((a, b) => b.asOf.localeCompare(a.asOf));
+---
+
+<Layout title="스카우팅 리포트" description="이적설 선수와 포지션 현황을 기록·활동 구역·이적료로 정리한 스카우팅 리포트">
+  <h1 class="page-title">스카우팅 리포트 <small>기록·히트맵·이적료 비교</small></h1>
+  <p class="muted small">FotMob 기록을 바탕으로 선수 한 명을 같은 틀로 정리합니다. 종합 점수는 해축레이더 자체 산식이고, 판정은 의견입니다.</p>
+  <div class="sc-list">
+    {reports.map((r) => (
+      <a class="sc-li" href={`/scout/${r.slug}`}>
+        <span class="sc-li-score"><b>{r.overall}</b><i>종합</i></span>
+        <span class="sc-li-body">
+          <b>{r.title}</b>
+          <span>{r.name} · {r.sub}</span>
+          <span class="sc-li-v">{r.verdict}</span>
+        </span>
+        <span class="sc-li-date">{r.asOf} 기준</span>
+      </a>
+    ))}
+  </div>
+</Layout>
+
+<style is:global>
+  .sc-list { display: grid; gap: 10px; margin-top: 14px; }
+  .sc-li { display: flex; align-items: center; gap: 14px; padding: 14px; background: var(--box); border: 1px solid var(--line); border-radius: 4px; color: var(--text); text-decoration: none; }
+  .sc-li:hover { border-color: var(--blue); }
+  .sc-li-score { flex: none; width: 56px; text-align: center; }
+  .sc-li-score b { display: block; font-size: 28px; line-height: 1.1; color: var(--blue); }
+  .sc-li-score i { font-style: normal; font-size: 11px; color: var(--text-2); }
+  .sc-li-body { flex: 1; min-width: 0; display: grid; gap: 2px; }
+  .sc-li-body b { font-size: 16px; }
+  .sc-li-body span { font-size: 13px; color: var(--text-2); }
+  .sc-li-body .sc-li-v { color: var(--text); }
+  .sc-li-date { flex: none; font-size: 12px; color: var(--text-2); }
+  @media (max-width: 520px) { .sc-li { flex-wrap: wrap; } .sc-li-date { width: 100%; } }
+</style>

@@ -79,6 +79,7 @@ const path = Astro.url.pathname;
           <a href="/clubs" class:list={{ on: path.startsWith('/club') }}>클럽</a>
           <a href="/players" class:list={{ on: path.startsWith('/korean') || path.startsWith('/player') }}>선수</a>
           <a href="/transfers" class:list={{ on: path.startsWith('/transfers') }}>이적 현황</a>
+          <a href="/scout" class:list={{ on: path.startsWith('/scout') }}><span class="nv-l">스카우팅 리포트</span><span class="nv-s">스카우팅</span></a>
           <a href="/quiz" class:list={{ on: path.startsWith('/quiz') || path.startsWith('/me') }}>퀴즈</a>
           <a href="/archive" class:list={['nav-archive', { on: path.startsWith('/archive') }]}>아카이브</a>
         </nav>
@@ -87,6 +88,7 @@ const path = Astro.url.pathname;
         {PAGE_CLUBS.map((c) => <a href={`/club/${c.slug}`} data-club={c.slug} class:list={{ on: path === `/club/${c.slug}` }}>{c.ko}</a>)}
       </div>
     </header>
+    <style is:global>.nv-s{display:none}@media(max-width:640px){.nv-s{display:inline}.nv-l{display:none}}</style>
 
     <main class="wrap">
       {wide ? <slot /> : <div class="page"><slot /></div>}
