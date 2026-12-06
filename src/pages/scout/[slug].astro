@@ -1,7 +1,13 @@
 ---
-// 시안(로컬 전용): 스카우팅 리포트 웹 버전. 데이터는 data/scout/raum.json (캐러셀과 같은 파일).
+// 스카우팅 리포트 웹 버전. 데이터는 data/scout/{slug}.json (캐러셀의 scout.json 에 web 블록을 더한 것).
 import Layout from '../../layouts/Layout.astro';
-import d from '../../../data/scout/raum.json';
+
+export async function getStaticPaths() {
+  const files: any = import.meta.glob('../../../data/scout/*.json', { eager: true });
+  return Object.entries(files).map(([p, m]: any) => ({ params: { slug: p.split('/').pop()!.replace('.json', '') }, props: { d: m.default } }));
+}
+const { d } = Astro.props as any;
+const w = d.web;
 
 const mean = (a: number[]) => a.reduce((x, y) => x + y, 0) / a.length;
 const axes = d.axes.map((a: any) => ({ label: a.label, score: Math.round(mean(a.pct)) }));
@@ -24,64 +30,51 @@ const factRows = d.rivals.rows.slice(0, 3);
 const rivals = rivalNames.slice(1).map((n: string, k: number) => ({
   name: n,
   facts: factRows.map((r: any) => [r[0], r[1][k + 1]]),
-  metrics: metricRows.map((r: any) => [r[0], parseFloat(r[1][0]), parseFloat(r[1][k + 1])]),
+  metrics: metricRows.map((r: any) => [r[0], parseFloat(r[1][0]), Number.isNaN(parseFloat(r[1][k + 1])) ? null : parseFloat(r[1][k + 1])]),
   facts0: factRows.map((r: any) => [r[0], r[1][0]]),
 }));
 
 const feeMax = Math.max(...d.fees.flatMap((g: any) => g[1].map((r: any) => r[1])));
-const fairPct = (20 / feeMax) * 100;
-const verdict = [
-  ['공격 지원', 5, '기회 창출 90분당 3.10회, 같은 포지션 상위 7%'],
-  ['세트피스', 5, '코너·프리킥을 도맡는 왼발 키커 (RB-Live 분석)'],
-  ['가성비', 3, '추정 가치 €16m, 보도 £30m, 계약 6개월 남음'],
-  ['수비 안정', 2, '태클 백분위 13, 경합 승률 백분위 5'],
-  ['장기 투자', 2, '28세, 계약 2027.6 만료'],
-];
+const fairPct = w.fair ? (w.fair / feeMax) * 100 : 0;
+const verdict = w.verdict;
+const stages: string[] = d.stages ?? ['관심', '협상', '합의', '확정'];
 const heatPayload = d.heat;
 ---
 
-<Layout title="스카우팅 리포트 · 라움, 맨유에 맞을까?" description="다비드 라움의 기록·활동 구역·이적료를 한눈에 정리한 스카우팅 리포트">
+<Layout title={w.title} description={w.desc}>
 
   <!-- 1. 히어로 -->
   <section class="sc-hero rv">
-    <div class="ph" style="background-image:url(/scout/raum-bg.jpg)">
+    <div class={w.photo ? 'ph' : 'ph np'} style={w.photo ? `background-image:url(${w.photo.url})` : undefined}>
       <div class="asof-big" id="asof" data-asof={d.asOf}>
         <b>기준일 {d.asOf}</b>
         <span id="asof-age">이후 경기·보도는 반영되지 않았습니다</span>
       </div>
       <div class="ttl">
         <p class="sc-kicker">SCOUTING REPORT · {d.player.en}</p>
-        <h1>라움,<br />맨유에 맞을까?</h1>
+        <h1>{w.h1[0]}<br />{w.h1[1]}</h1>
         <p class="sc-sub">{d.player.club} · {d.player.pos}</p>
       </div>
     </div>
     <div class="hb">
       <div class="sc-tiles">
-        <div><b><span data-count="28" data-suf="세">0</span></b><i>1998.04.22</i></div>
-        <div><b><span data-count="180" data-suf="cm">0</span></b><i>왼발</i></div>
-        <div><b>2027.6</b><i>계약 만료</i></div>
-        <div><b><span data-count="16" data-pre="€" data-suf="m">0</span></b><i>추정 가치</i></div>
+        {w.tiles.map((t: any) => <div><b>{t.text ? t.text : <span data-count={t.count} data-pre={t.pre} data-suf={t.suf}>0</span>}</b><i>{t.label}</i></div>)}
       </div>
       <div class="sc-stage">
-        <p>이적설 단계 <em>{d.status}</em></p>
+        <p>{d.stageLabel ?? '이적설 단계'} <em>{d.status}</em></p>
         <ol>
-          <li class="on"><span></span>관심</li><li><span></span>협상</li><li><span></span>합의</li><li><span></span>확정</li>
+          {stages.map((n: string, i: number) => <li class={i === (w.stage ?? 0) ? 'on' : ''}><span></span>{n}</li>)}
         </ol>
-        <p class="sc-note">재계약 제안을 받았지만 아직 미서명</p>
+        <p class="sc-note">{w.stageNote}</p>
       </div>
-      <p class="credit">
-        사진: “<a href="https://commons.wikimedia.org/wiki/File:David_Raum_Ecuador_v_Germany_25_June_2026-117.jpg" target="_blank" rel="noopener">David Raum, Ecuador v Germany, 25 June 2026</a>”
-        © Bryan Berlin / WikiPortraits, 위키미디어 공용 ·
-        <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a> ·
-        원본을 잘라내고 어둡게 처리해 변경했으며, 이 변경본도 같은 라이선스로 제공합니다. 저작자가 이 사이트를 보증하지 않습니다.
-      </p>
+      {w.photo && <p class="credit" set:html={w.photo.credit} />}
     </div>
   </section>
 
   <!-- 2. 스카우트 카드 -->
   <section class="sc-card rv">
     <span class="sc-asof">{d.asOf} 기준</span>
-    <h2>스카우트 카드 <small>만드는 건 최상급, 버티는 건 물음표</small></h2>
+    <h2>스카우트 카드 <small>{w.cardSub}</small></h2>
     <div class="sc-radar-wrap">
       <div class="sc-overall"><b><span data-count={overall}>0</span></b><i>종합</i></div>
       <svg viewBox="0 0 520 460" class="sc-radar" role="img" aria-label={`레이더 차트: ${axes.map((a: any) => `${a.label} ${a.score}`).join(', ')}`}>
@@ -103,7 +96,7 @@ const heatPayload = d.heat;
   <!-- 3. 시즌 기록 -->
   <section class="sc-card rv">
     <span class="sc-asof">{d.asOf} 기준</span>
-    <h2>분데스리가 2026/27 <small>같은 포지션 대비 백분위</small></h2>
+    <h2>{w.recordTitle[0]} <small>{w.recordTitle[1]}</small></h2>
     <div class="sc-tiles light">
       {d.record.map(([v, l]: string[]) => <div><b><span data-count={v}>0</span></b><i>{l}</i></div>)}
     </div>
@@ -144,22 +137,22 @@ const heatPayload = d.heat;
       {heatPayload.share.map(([v, l]: string[]) => <div><b><span data-count={parseInt(v)} data-suf="%">0</span></b><i>{l}</i></div>)}
     </div>
     <button type="button" class="sc-replay" data-replay>다시 보기</button>
-    <p class="sc-foot">낮은 위치부터 상대 코너까지 왼쪽 라인을 오갑니다. 중앙과 반대편 측면을 합쳐도 터치의 13%입니다.</p>
+    <p class="sc-foot">{w.heatNote}</p>
   </section>
 
   <!-- 5. 후보 비교 -->
   <section class="sc-card rv">
     <span class="sc-asof">{d.asOf} 기준</span>
-    <h2>후보 비교 <small>90분당 · 라움 vs</small></h2>
+    <h2>후보 비교 <small>90분당 · {rivalNames[0]} vs</small></h2>
     <div class="sc-chips" role="tablist">
       {rivals.map((r: any, i: number) => <button type="button" role="tab" data-rival={i} aria-selected={i === 0 ? 'true' : 'false'}>{r.name}</button>)}
     </div>
     <div class="sc-vs" id="vs"></div>
     <p class="sc-foot">{d.rivals.note}</p>
     <div class="sc-eval">
-      <div class="pro"><b>장점</b><p>시즌 초 기회 창출 리그 1위, 활동량도 확실. 단, 상당 부분이 코너·프리킥에서 나옴</p></div>
-      <div class="con"><b>약점</b><p>전진한 뒤 뒷공간, 약한 경합이 문제</p></div>
-      <p class="src">출처: <a href="https://rblive.de/spieler-trainer/rb-leipzig-ist-nationalspieler-david-raum-teil-der-aktuellen-ergebniskrise-4325079" rel="noopener" target="_blank">RB-Live 분석(9/23, 시즌 초 기준)</a> 요약</p>
+      <div class="pro"><b>장점</b><p>{w.pros}</p></div>
+      <div class="con"><b>약점</b><p>{w.cons}</p></div>
+      <p class="src" set:html={w.evalSrc} />
     </div>
   </section>
 
@@ -175,21 +168,21 @@ const heatPayload = d.heat;
             <span class="n">{label}</span>
             <span class="t">
               <span class={`f g${g}`} style={`--w:${(v / feeMax) * 100}%;--d:${(g * 3 + i) * 80}ms`}></span>
-              {g === 0 && i === 0 && <span class="fair" style={`left:${fairPct}%`}><em>적정 약 €20m</em></span>}
+              {w.fair && g === 0 && i === 0 && <span class="fair" style={`left:${fairPct}%`}><em>{w.fairLabel}</em></span>}
             </span>
             <b>{text}</b>
           </div>
         ))}
       </div>
     ))}
-    <div class="sc-callout"><span>계약 6개월을 앞둔 1월이라면</span><b>€2000만 안팎이 적정, £30m은 비쌈</b></div>
-    <p class="sc-foot">보도 금액은 몇 달 전 보도 기준, 적정가는 해축레이더 의견. £ 환산은 대략치입니다. 출처: ESPN 여름 이적 평가, FotMob, 영국 매체 보도.</p>
+    <div class="sc-callout"><span>{w.callout[0]}</span><b>{w.callout[1]}</b></div>
+    <p class="sc-foot">{w.feeFoot}</p>
   </section>
 
   <!-- 7. 판정 -->
   <section class="sc-card rv">
     <span class="sc-asof">{d.asOf} 기준</span>
-    <h2>해축레이더 판정 <small>즉시 전력감, 만능은 아님</small></h2>
+    <h2>해축레이더 판정 <small>{w.verdictSub}</small></h2>
     <div class="sc-verdict">
       {verdict.map(([label, score, why]: any, i: number) => (
         <div class="vrow">
@@ -205,17 +198,18 @@ const heatPayload = d.heat;
   <!-- 8. 의견 남기기 -->
   <section class="sc-cta rv">
     <h2>구독과 댓글 남겨주세요</h2>
-    <ul><li>Q1. 맨유 온다 vs 안 온다</li><li>Q2. 팀에 맞다 vs 안 맞다</li><li>Q3. 나라면 얼마까지?</li></ul>
-    <a class="btn" href="https://www.instagram.com/p/DgnI_NDj4Em/" target="_blank" rel="noopener">인스타그램에서 의견 남기기</a>
+    <ul>{w.cta.map((q: string) => <li>{q}</li>)}</ul>
+    {w.instagram && <a class="btn" href={w.instagram} target="_blank" rel="noopener">인스타그램에서 의견 남기기</a>}
   </section>
 
   <p class="sc-src">
-    출처: FotMob(시즌 지표·터치 좌표), ESPN·영국 매체 보도(이적료·이적 상황), RB-Live·Sports Mole(평가·재계약). 기준일 {d.asOf}.
+    출처: {w.srcFoot}. 기준일 {d.asOf}.
     백분위와 종합 점수는 해축레이더 자체 산식, 판정·적정가는 의견이며 투자·도박 조언이 아닙니다.
   </p>
 </Layout>
 
 <style is:global>
+  .sc-hero .ph.np { min-height: 220px; }
   .sc-proto { margin: 0 0 14px; padding: 8px 12px; border: 1px dashed var(--orange); border-radius: 4px; color: var(--orange); font-size: 13px; font-weight: 700; }
   .sc-hero, .sc-card, .sc-cta { margin: 0 0 16px; }
   .sc-hero { background: var(--hero); color: #fff; border-radius: 20px; overflow: hidden; }
@@ -311,7 +305,7 @@ const heatPayload = d.heat;
   @media (prefers-reduced-motion: reduce) { .rv, .sc-radar .shape, .sc-stage li.on span, .sc-bar .f, .sc-fee .f, .sc-vs .pair u { transition: none !important; } }
 </style>
 
-<script is:inline define:vars={{ rivals, rivalFacts0: rivals[0].facts0, bins: heatPayload.bins }}>
+<script is:inline define:vars={{ rivals, rivalNames, rivalFacts0: rivals[0].facts0, bins: heatPayload.bins }}>
   (function () {
     (function () {
       var box = document.getElementById('asof'); if (!box) return;
@@ -391,13 +385,14 @@ const heatPayload = d.heat;
     var vs = document.getElementById('vs'), chips = document.querySelectorAll('[data-rival]');
     function fmt(x) { return x >= 10 ? x.toFixed(1) : x.toFixed(2); }
     function renderRival(i) {
-      var r = rivals[i], html = '<div class="facts">';
+      var r = rivals[i], html = '<div class="facts">'; var NA = rivalNames[0];
       r.facts.forEach(function (f, k) { html += '<div>' + f[0] + '<b><s>' + rivalFacts0[k][1] + '</s> · ' + f[1] + '</b></div>'; });
       html += '</div>';
       r.metrics.forEach(function (m) {
+        if (m[2] === null) { html += '<div class="m"><span><em style="font-style:normal">' + m[0] + '</em></span><div class="nums"><b>' + NA + ' ' + fmt(m[1]) + '</b><b class="r">' + r.name + ' 자료 부족</b></div></div>'; return; }
         var mx = Math.max(m[1], m[2]), wa = m[1] > m[2], wb = m[2] > m[1];
         html += '<div class="m"><span><em style="font-style:normal">' + m[0] + '</em></span><div class="pair"><i><u class="' + (wa ? 'win' : '') + '" data-w="' + (m[1] / mx * 100) + '"></u></i><i><u class="' + (wb ? 'win' : '') + '" data-w="' + (m[2] / mx * 100) + '"></u></i></div>'
-          + '<div class="nums"><b class="' + (wa ? 'win' : '') + '">라움 ' + fmt(m[1]) + '</b><b class="' + (wb ? 'win r' : '') + '">' + r.name + ' ' + fmt(m[2]) + '</b></div></div>';
+          + '<div class="nums"><b class="' + (wa ? 'win' : '') + '">' + NA + ' ' + fmt(m[1]) + '</b><b class="' + (wb ? 'win r' : '') + '">' + r.name + ' ' + fmt(m[2]) + '</b></div></div>';
       });
       vs.innerHTML = html;
       requestAnimationFrame(function () { requestAnimationFrame(function () { vs.querySelectorAll('u').forEach(function (u) { u.style.width = u.getAttribute('data-w') + '%'; }); }); });
