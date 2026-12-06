@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-06T07:58:34.050Z",
+ "updatedAt": "2026-12-06T09:34:40.635Z",
  "hot": [
-  "chelsea-liverpool-2026-12-03",
-  "brentford-man-city-2026-12-05",
   "man-utd-affairs-training-ground-protest",
-  "man-utd-affairs-beckham-takeover",
-  "schalke-dortmund-2026-12-03"
+  "chelsea-liverpool-2026-12-03",
+  "tottenham-arsenal-2026-12-03",
+  "man-utd-affairs-glazer-purchase",
+  "brentford-man-city-2026-12-05"
  ],
  "days": [
   "2026-10-18",
@@ -59,8 +59,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 68,
-   "added": 3,
+   "items": 73,
+   "added": 4,
    "authorRate": 0
   },
   "guardian": {
@@ -94,7 +94,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 14,
+   "added": 8,
    "authorRate": 100
   },
   "gazzetta": {
@@ -106,37 +106,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 4,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 9,
-   "authorRate": 86
+   "added": 5,
+   "authorRate": 84
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 88
   },
   "waz": {
@@ -154,13 +154,13 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 11,
    "authorRate": 0
   },
   "fotomac": {
@@ -172,13 +172,13 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
    "items": 17,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
@@ -190,7 +190,7 @@
   "sun": {
    "ok": true,
    "items": 27,
-   "added": 1,
+   "added": 5,
    "authorRate": 96
   },
   "star": {
@@ -202,12 +202,12 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 3,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 5,
+   "items": 10,
    "added": 5,
    "authorRate": 0
   }
@@ -219,7 +219,7 @@
   },
   {
    "name": "프레스티아니",
-   "count": 70
+   "count": 71
   },
   {
    "name": "JJ 가브리엘",
@@ -258,12 +258,12 @@
    "count": 41
   },
   {
-   "name": "바르콜라",
+   "name": "웨인 루니",
    "count": 40
   },
   {
-   "name": "웨인 루니",
-   "count": 39
+   "name": "바르콜라",
+   "count": 40
   },
   {
    "name": "그릴리시",
@@ -335,36 +335,32 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 153,
-  "singleArticleRate": 37,
+  "recentIssues": 148,
+  "singleArticleRate": 36,
   "broad": [
    {
     "slug": "chelsea-liverpool-2026-12-03",
     "count": 40
    },
    {
-    "slug": "pochettino-man-utd-manager-future",
-    "count": 37
-   },
-   {
     "slug": "man-utd-coventry-2026-12-05",
     "count": 36
    },
    {
-    "slug": "tottenham-arsenal-2026-12-03",
-    "count": 23
+    "slug": "pochettino-man-utd-manager-future",
+    "count": 32
    },
    {
     "slug": "newcastle-sunderland-2026-12-06",
-    "count": 22
+    "count": 25
+   },
+   {
+    "slug": "tottenham-arsenal-2026-12-03",
+    "count": 25
    },
    {
     "slug": "man-utd-affairs-training-ground-protest",
-    "count": 18
-   },
-   {
-    "slug": "tottenham-fulham-2026-12-01",
-    "count": 15
+    "count": 20
    }
   ]
  },
@@ -375,7 +371,7 @@
    "variants": [
     {
      "ko": "야이슬레",
-     "count": 7
+     "count": 5
     },
     {
      "ko": "마티아스 야이슬레",
@@ -448,6 +444,20 @@
    ]
   },
   {
+   "en": "Blessin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "블레신",
+     "count": 5
+    },
+    {
+     "ko": "블레싱",
+     "count": 2
+    }
+   ]
+  },
+  {
    "en": "Frank Lampard",
    "dictionary": null,
    "variants": [
@@ -466,20 +476,6 @@
     {
      "ko": "람파드",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Blessin",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "블레신",
-     "count": 4
-    },
-    {
-     "ko": "블레싱",
-     "count": 2
     }
    ]
   },
@@ -598,11 +594,11 @@
      "count": 1
     },
     {
-     "ko": "토르업",
+     "ko": "토프업",
      "count": 1
     },
     {
-     "ko": "토프업",
+     "ko": "토르업",
      "count": 1
     }
    ]
@@ -650,34 +646,6 @@
    ]
   },
   {
-   "en": "José Cautela",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "주제 카우텔라",
-     "count": 2
-    },
-    {
-     "ko": "조제 카우텔라",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Radja Nainggolan",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "라자 나잉골란",
-     "count": 2
-    },
-    {
-     "ko": "라디야 나잉골란",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Milos Kerkez",
    "dictionary": null,
    "variants": [
@@ -709,6 +677,34 @@
     },
     {
      "ko": "막시 아라우주",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Avram Glazer",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아브람 글레이저",
+     "count": 2
+    },
+    {
+     "ko": "애브럼 글레이저",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Sander",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "잔더",
+     "count": 2
+    },
+    {
+     "ko": "잰더",
      "count": 1
     }
    ]
@@ -770,15 +766,15 @@
    ]
   },
   {
-   "en": "Jelle Driessen",
+   "en": "José Cautela",
    "dictionary": null,
    "variants": [
     {
-     "ko": "옐 드리센",
+     "ko": "조제 카우텔라",
      "count": 1
     },
     {
-     "ko": "젤레 드리센",
+     "ko": "주제 카우텔라",
      "count": 1
     }
    ]
@@ -924,15 +920,29 @@
    ]
   },
   {
-   "en": "Sander",
+   "en": "Andy Robertson",
    "dictionary": null,
    "variants": [
     {
-     "ko": "잔더",
+     "ko": "앤드루 로버트슨",
      "count": 1
     },
     {
-     "ko": "잰더",
+     "ko": "앤디 로버트슨",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Aubameyang",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아우바메양",
+     "count": 1
+    },
+    {
+     "ko": "오바메양",
      "count": 1
     }
    ]
@@ -1088,8 +1098,8 @@
    "llm": 715
   },
   "2026-12-06": {
-   "collected": 467,
-   "llm": 467
+   "collected": 522,
+   "llm": 522
   }
  },
  "llmErrors": []
