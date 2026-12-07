@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-07T02:12:33.712Z",
+ "updatedAt": "2026-12-07T04:16:06.953Z",
  "hot": [
   "tottenham-arsenal-2026-12-03",
   "atletico-betis-2026-12-06",
-  "man-city-affairs-charges",
   "tottenham-manager-future",
-  "everton-fulham-2026-12-06"
+  "everton-fulham-2026-12-06",
+  "lazio-atalanta-2026-12-06"
  ],
  "days": [
   "2026-10-18",
@@ -61,7 +61,7 @@
   "bbc": {
    "ok": true,
    "items": 76,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -71,7 +71,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
@@ -83,7 +83,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -107,13 +107,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 7,
+   "added": 0,
    "authorRate": 84
   },
   "fblondon": {
@@ -125,7 +125,7 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
@@ -161,19 +161,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 12,
+   "added": 1,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 10,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -336,7 +336,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 157,
+  "recentIssues": 158,
   "singleArticleRate": 42,
   "broad": [
    {
@@ -345,7 +345,7 @@
    },
    {
     "slug": "man-city-affairs-charges",
-    "count": 41
+    "count": 42
    },
    {
     "slug": "chelsea-liverpool-2026-12-03",
@@ -455,20 +455,6 @@
    ]
   },
   {
-   "en": "Stefan Borson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "스테판 보슨",
-     "count": 4
-    },
-    {
-     "ko": "스테판 보르손",
-     "count": 2
-    }
-   ]
-  },
-  {
    "en": "Schick",
    "dictionary": null,
    "variants": [
@@ -479,6 +465,24 @@
     {
      "ko": "슈크",
      "count": 1
+    },
+    {
+     "ko": "파트리크 쉬크",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보슨",
+     "count": 4
+    },
+    {
+     "ko": "스테판 보르손",
+     "count": 2
     }
    ]
   },
@@ -937,6 +941,48 @@
    ]
   },
   {
+   "en": "Höjbjerg",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "회비에르",
+     "count": 1
+    },
+    {
+     "ko": "호이비에르",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Futkeu",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "푸트케우",
+     "count": 1
+    },
+    {
+     "ko": "푸트쿠",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Schroers",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "슈뢰어스",
+     "count": 1
+    },
+    {
+     "ko": "슈뢰르스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Ardon Jashari",
    "dictionary": null,
    "variants": [
@@ -960,20 +1006,6 @@
     },
     {
      "ko": "피에르에밀 회예르비에르",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Schroers",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "슈뢰르스",
-     "count": 1
-    },
-    {
-     "ko": "슈뢰어스",
      "count": 1
     }
    ]
@@ -1035,20 +1067,6 @@
    ]
   },
   {
-   "en": "Futkeu",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "푸트쿠",
-     "count": 1
-    },
-    {
-     "ko": "푸트케우",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Dele-Bashiru",
    "dictionary": null,
    "variants": [
@@ -1058,20 +1076,6 @@
     },
     {
      "ko": "델레-바쉴루",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Höjbjerg",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "회비에르",
-     "count": 1
-    },
-    {
-     "ko": "호이비에르",
      "count": 1
     }
    ]
@@ -1231,8 +1235,8 @@
    "llm": 614
   },
   "2026-12-07": {
-   "collected": 438,
-   "llm": 438
+   "collected": 450,
+   "llm": 450
   }
  },
  "llmErrors": []
