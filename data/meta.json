@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-07T04:16:06.953Z",
+ "updatedAt": "2026-12-07T05:22:35.643Z",
  "hot": [
+  "man-city-affairs-charges",
   "tottenham-arsenal-2026-12-03",
   "atletico-betis-2026-12-06",
-  "tottenham-manager-future",
-  "everton-fulham-2026-12-06",
-  "lazio-atalanta-2026-12-06"
+  "man-utd-affairs-protest-bus-blocked",
+  "tottenham-manager-future"
  ],
  "days": [
   "2026-10-18",
@@ -71,7 +71,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -83,7 +83,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 3,
    "authorRate": 0
   },
   "marca": {
@@ -113,7 +113,7 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 3,
    "authorRate": 84
   },
   "fblondon": {
@@ -131,13 +131,13 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 1,
    "authorRate": 88
   },
   "waz": {
@@ -149,7 +149,7 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "rp": {
@@ -161,19 +161,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 2,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 10,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
@@ -327,11 +327,11 @@
    "count": 26
   },
   {
-   "name": "트레솔디",
+   "name": "파블리디스",
    "count": 24
   },
   {
-   "name": "웨슬리 포파나",
+   "name": "트레솔디",
    "count": 24
   }
  ],
@@ -341,23 +341,23 @@
   "broad": [
    {
     "slug": "tottenham-arsenal-2026-12-03",
-    "count": 54
+    "count": 53
    },
    {
     "slug": "man-city-affairs-charges",
-    "count": 42
+    "count": 43
    },
    {
     "slug": "chelsea-liverpool-2026-12-03",
     "count": 39
    },
    {
-    "slug": "newcastle-sunderland-2026-12-06",
+    "slug": "man-utd-coventry-2026-12-05",
     "count": 37
    },
    {
-    "slug": "man-utd-coventry-2026-12-05",
-    "count": 37
+    "slug": "newcastle-sunderland-2026-12-06",
+    "count": 36
    },
    {
     "slug": "pochettino-man-utd-manager-future",
@@ -410,10 +410,14 @@
     },
     {
      "ko": "모예스",
-     "count": 6
+     "count": 5
     },
     {
      "ko": "데이비드 모이스",
+     "count": 1
+    },
+    {
+     "ko": "모이스",
      "count": 1
     }
    ]
@@ -726,20 +730,6 @@
     },
     {
      "ko": "맥이네스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Tyler Dibling",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "타일러 딜링",
-     "count": 1
-    },
-    {
-     "ko": "타일러 디블링",
      "count": 1
     }
    ]
@@ -1235,8 +1225,8 @@
    "llm": 614
   },
   "2026-12-07": {
-   "collected": 450,
-   "llm": 450
+   "collected": 467,
+   "llm": 467
   }
  },
  "llmErrors": []
