@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-06T23:07:03.649Z",
+ "updatedAt": "2026-12-07T02:12:33.712Z",
  "hot": [
   "tottenham-arsenal-2026-12-03",
   "atletico-betis-2026-12-06",
   "man-city-affairs-charges",
-  "everton-fulham-2026-12-06",
-  "athletic-real-madrid-2026-12-06"
+  "tottenham-manager-future",
+  "everton-fulham-2026-12-06"
  ],
  "days": [
   "2026-10-18",
@@ -61,7 +61,7 @@
   "bbc": {
    "ok": true,
    "items": 76,
-   "added": 0,
+   "added": 6,
    "authorRate": 0
   },
   "guardian": {
@@ -71,7 +71,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "espn": {
@@ -83,7 +83,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "marca": {
@@ -107,13 +107,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 3,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 7,
    "authorRate": 84
   },
   "fblondon": {
@@ -161,7 +161,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 12,
    "authorRate": 0
   },
   "fotomac": {
@@ -173,7 +173,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -208,7 +208,7 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 8,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -336,7 +336,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 158,
+  "recentIssues": 157,
   "singleArticleRate": 42,
   "broad": [
    {
@@ -965,6 +965,20 @@
    ]
   },
   {
+   "en": "Schroers",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "슈뢰르스",
+     "count": 1
+    },
+    {
+     "ko": "슈뢰어스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Gary Neville",
    "dictionary": null,
    "variants": [
@@ -1021,6 +1035,20 @@
    ]
   },
   {
+   "en": "Futkeu",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "푸트쿠",
+     "count": 1
+    },
+    {
+     "ko": "푸트케우",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Dele-Bashiru",
    "dictionary": null,
    "variants": [
@@ -1030,6 +1058,20 @@
     },
     {
      "ko": "델레-바쉴루",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Höjbjerg",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "회비에르",
+     "count": 1
+    },
+    {
+     "ko": "호이비에르",
      "count": 1
     }
    ]
@@ -1189,8 +1231,8 @@
    "llm": 614
   },
   "2026-12-07": {
-   "collected": 405,
-   "llm": 405
+   "collected": 438,
+   "llm": 438
   }
  },
  "llmErrors": []
