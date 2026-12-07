@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-07T11:36:36.902Z",
+ "updatedAt": "2026-12-07T14:46:38.002Z",
  "hot": [
+  "liverpool-affairs-bezos-stake",
   "man-city-affairs-charges",
+  "yoro-injury",
   "man-utd-affairs-saudi-bid",
-  "everton-fulham-2026-12-06",
-  "atletico-betis-2026-12-06",
-  "dedic-discipline"
+  "man-utd-leipzig-2026-12-09"
  ],
  "days": [
   "2026-10-18",
@@ -60,7 +60,7 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 80,
+   "items": 79,
    "added": 6,
    "authorRate": 0
   },
@@ -71,7 +71,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 8,
    "authorRate": 0
   },
   "espn": {
@@ -83,7 +83,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 4,
+   "added": 9,
    "authorRate": 0
   },
   "marca": {
@@ -95,7 +95,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -107,25 +107,25 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 10,
+   "added": 18,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 11,
-   "authorRate": 84
+   "added": 4,
+   "authorRate": 80
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 7,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 8,
    "authorRate": 100
   },
   "lecho": {
@@ -138,7 +138,7 @@
    "ok": true,
    "items": 40,
    "added": 4,
-   "authorRate": 88
+   "authorRate": 85
   },
   "waz": {
    "ok": true,
@@ -161,37 +161,37 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 18,
+   "added": 20,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 7,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 18,
-   "added": 0,
+   "items": 19,
+   "added": 1,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 4,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 28,
-   "added": 6,
+   "items": 30,
+   "added": 9,
    "authorRate": 100
   },
   "star": {
@@ -203,13 +203,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 8,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 14,
-   "added": 14,
+   "items": 18,
+   "added": 17,
    "authorRate": 0
   }
  },
@@ -259,6 +259,10 @@
    "count": 42
   },
   {
+   "name": "요로",
+   "count": 42
+  },
+  {
    "name": "오워노",
    "count": 41
   },
@@ -267,15 +271,11 @@
    "count": 41
   },
   {
-   "name": "그릴리시",
-   "count": 39
-  },
-  {
-   "name": "요로",
-   "count": 39
-  },
-  {
    "name": "마누엘 노이어",
+   "count": 40
+  },
+  {
+   "name": "그릴리시",
    "count": 39
   },
   {
@@ -292,7 +292,7 @@
   },
   {
    "name": "루카 윌리엄스-바넷",
-   "count": 32
+   "count": 34
   },
   {
    "name": "주앙 펠릭스",
@@ -303,11 +303,11 @@
    "count": 30
   },
   {
-   "name": "포파나",
-   "count": 29
+   "name": "반 다이크",
+   "count": 30
   },
   {
-   "name": "반 다이크",
+   "name": "포파나",
    "count": 29
   },
   {
@@ -336,19 +336,23 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 160,
-  "singleArticleRate": 39,
+  "recentIssues": 165,
+  "singleArticleRate": 41,
   "broad": [
    {
-    "slug": "tottenham-arsenal-2026-12-03",
+    "slug": "man-city-affairs-charges",
     "count": 53
    },
    {
-    "slug": "man-city-affairs-charges",
+    "slug": "tottenham-arsenal-2026-12-03",
     "count": 52
    },
    {
     "slug": "chelsea-liverpool-2026-12-03",
+    "count": 40
+   },
+   {
+    "slug": "newcastle-sunderland-2026-12-06",
     "count": 39
    },
    {
@@ -356,20 +360,16 @@
     "count": 38
    },
    {
-    "slug": "newcastle-sunderland-2026-12-06",
-    "count": 36
-   },
-   {
     "slug": "man-utd-affairs-training-ground-protest",
     "count": 25
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 23
+    "count": 21
    },
    {
     "slug": "man-utd-affairs-protest-bus-blocked",
-    "count": 15
+    "count": 16
    }
   ]
  },
@@ -406,14 +406,10 @@
     },
     {
      "ko": "마티아스 야이슬레",
-     "count": 3
+     "count": 4
     },
     {
      "ko": "재이슬",
-     "count": 1
-    },
-    {
-     "ko": "마티아스 야슬레",
      "count": 1
     },
     {
@@ -463,6 +459,20 @@
    ]
   },
   {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보슨",
+     "count": 4
+    },
+    {
+     "ko": "스테판 보르손",
+     "count": 3
+    }
+   ]
+  },
+  {
    "en": "Schick",
    "dictionary": null,
    "variants": [
@@ -481,30 +491,24 @@
    ]
   },
   {
-   "en": "Marvin Compper",
+   "en": "Leny Yoro",
    "dictionary": null,
    "variants": [
     {
-     "ko": "마르빈 콤퍼",
-     "count": 5
+     "ko": "레니 요로",
+     "count": 3
     },
     {
-     "ko": "마빈 콤퍼",
+     "ko": "레니 욘로",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Stefan Borson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "스테판 보슨",
-     "count": 4
     },
     {
-     "ko": "스테판 보르손",
-     "count": 2
+     "ko": "요로",
+     "count": 1
+    },
+    {
+     "ko": "렌 요로",
+     "count": 1
     }
    ]
   },
@@ -517,11 +521,11 @@
      "count": 4
     },
     {
-     "ko": "데디치",
+     "ko": "디데치",
      "count": 1
     },
     {
-     "ko": "디데치",
+     "ko": "데디치",
      "count": 1
     }
    ]
@@ -541,7 +545,7 @@
    ]
   },
   {
-   "en": "Tchouaméni",
+   "en": "Tchouameni",
    "dictionary": null,
    "variants": [
     {
@@ -549,11 +553,25 @@
      "count": 3
     },
     {
-     "ko": "오렐리앵 추아메니",
+     "ko": "츠아메니",
      "count": 1
     },
     {
-     "ko": "츠아메니",
+     "ko": "오렐리앵 추아메니",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Andy Robertson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "앤디 로버트슨",
+     "count": 3
+    },
+    {
+     "ko": "앤드루 로버트슨",
      "count": 1
     }
    ]
@@ -599,11 +617,25 @@
      "count": 2
     },
     {
-     "ko": "자샤리",
+     "ko": "야리시",
      "count": 1
     },
     {
-     "ko": "야리시",
+     "ko": "자샤리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Marvin Compper",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르빈 콤퍼",
+     "count": 3
+    },
+    {
+     "ko": "마빈 콤퍼",
      "count": 1
     }
    ]
@@ -765,15 +797,15 @@
    ]
   },
   {
-   "en": "Leny Yoro",
+   "en": "Finn Dahmen",
    "dictionary": null,
    "variants": [
     {
-     "ko": "레니 요로",
+     "ko": "핀 다멘",
      "count": 2
     },
     {
-     "ko": "레니 욘로",
+     "ko": "핀 달멘",
      "count": 1
     }
    ]
@@ -792,6 +824,24 @@
     },
     {
      "ko": "호이비에르",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Gary Neville",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "게리 네빌",
+     "count": 1
+    },
+    {
+     "ko": "개리 네빌",
+     "count": 1
+    },
+    {
+     "ko": "네빌",
      "count": 1
     }
    ]
@@ -979,20 +1029,6 @@
    ]
   },
   {
-   "en": "Andy Robertson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "앤디 로버트슨",
-     "count": 1
-    },
-    {
-     "ko": "앤드루 로버트슨",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Jamie Redknapp",
    "dictionary": null,
    "variants": [
@@ -1016,6 +1052,20 @@
     },
     {
      "ko": "토르업",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Harvey Barnes",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "바너스",
+     "count": 1
+    },
+    {
+     "ko": "하비 반스",
      "count": 1
     }
    ]
@@ -1063,85 +1113,43 @@
    ]
   },
   {
+   "en": "Estéban Lepaul",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "이스테방 파울로",
+     "count": 1
+    },
+    {
+     "ko": "에스테반 르포",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Clement",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "클레멘트",
+     "count": 1
+    },
+    {
+     "ko": "클레망",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Marc Coucke",
    "dictionary": null,
    "variants": [
     {
-     "ko": "마크 쿠케",
-     "count": 1
-    },
-    {
      "ko": "마르크 쿠케",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Futkeu",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "푸트케우",
-     "count": 1
     },
     {
-     "ko": "푸트쿠",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Schroers",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "슈뢰어스",
-     "count": 1
-    },
-    {
-     "ko": "슈뢰르스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Ardon Jashari",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아르돈 야쉬아리",
-     "count": 1
-    },
-    {
-     "ko": "아르돈 야시리",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Pierre-Emile Höjbjerg",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "피에르에밀 회이에르",
-     "count": 1
-    },
-    {
-     "ko": "피에르에밀 회예르비에르",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Gary Neville",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "게리 네빌",
-     "count": 1
-    },
-    {
-     "ko": "개리 네빌",
+     "ko": "마크 쿠케",
      "count": 1
     }
    ]
@@ -1301,8 +1309,8 @@
    "llm": 614
   },
   "2026-12-07": {
-   "collected": 656,
-   "llm": 656
+   "collected": 794,
+   "llm": 794
   }
  },
  "llmErrors": []
