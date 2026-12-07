@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-07T05:22:35.643Z",
+ "updatedAt": "2026-12-07T08:26:39.009Z",
  "hot": [
   "man-city-affairs-charges",
-  "tottenham-arsenal-2026-12-03",
   "atletico-betis-2026-12-06",
+  "tottenham-manager-future",
   "man-utd-affairs-protest-bus-blocked",
-  "tottenham-manager-future"
+  "marseille-nice-2026-12-06"
  ],
  "days": [
   "2026-10-18",
@@ -60,8 +60,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 76,
-   "added": 0,
+   "items": 78,
+   "added": 6,
    "authorRate": 0
   },
   "guardian": {
@@ -71,7 +71,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 5,
    "authorRate": 0
   },
   "espn": {
@@ -83,7 +83,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 3,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -95,7 +95,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 8,
    "authorRate": 100
   },
   "gazzetta": {
@@ -107,38 +107,38 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 12,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 3,
-   "authorRate": 84
+   "added": 4,
+   "authorRate": 82
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 3,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
    "added": 1,
-   "authorRate": 88
+   "authorRate": 85
   },
   "waz": {
    "ok": true,
@@ -149,7 +149,7 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "rp": {
@@ -161,19 +161,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 7,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "stoke": {
@@ -185,31 +185,31 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 27,
-   "added": 0,
+   "items": 28,
+   "added": 2,
    "authorRate": 96
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 0,
-   "added": 0,
+   "items": 3,
+   "added": 3,
    "authorRate": 0
   }
  },
@@ -315,12 +315,12 @@
    "count": 28
   },
   {
-   "name": "알리송",
+   "name": "티에르노 배리",
    "count": 27
   },
   {
-   "name": "티에르노 배리",
-   "count": 26
+   "name": "알리송",
+   "count": 27
   },
   {
    "name": "트루빈",
@@ -336,7 +336,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 158,
+  "recentIssues": 157,
   "singleArticleRate": 42,
   "broad": [
    {
@@ -345,61 +345,31 @@
    },
    {
     "slug": "man-city-affairs-charges",
-    "count": 43
+    "count": 46
    },
    {
     "slug": "chelsea-liverpool-2026-12-03",
     "count": 39
    },
    {
+    "slug": "newcastle-sunderland-2026-12-06",
+    "count": 37
+   },
+   {
     "slug": "man-utd-coventry-2026-12-05",
     "count": 37
    },
    {
-    "slug": "newcastle-sunderland-2026-12-06",
-    "count": 36
+    "slug": "man-utd-affairs-training-ground-protest",
+    "count": 24
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 24
-   },
-   {
-    "slug": "man-utd-affairs-training-ground-protest",
-    "count": 24
+    "count": 22
    }
   ]
  },
  "nameReport": [
-  {
-   "en": "Matthias Jaissle",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "야이슬레",
-     "count": 6
-    },
-    {
-     "ko": "마티아스 야이슬레",
-     "count": 4
-    },
-    {
-     "ko": "마티아스 야일레",
-     "count": 2
-    },
-    {
-     "ko": "재이슬",
-     "count": 1
-    },
-    {
-     "ko": "마티아스 야슬레",
-     "count": 1
-    },
-    {
-     "ko": "하이슬",
-     "count": 1
-    }
-   ]
-  },
   {
    "en": "David Moyes",
    "dictionary": null,
@@ -423,6 +393,32 @@
    ]
   },
   {
+   "en": "Matthias Jaissle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "야이슬레",
+     "count": 5
+    },
+    {
+     "ko": "마티아스 야이슬레",
+     "count": 3
+    },
+    {
+     "ko": "마티아스 야일레",
+     "count": 2
+    },
+    {
+     "ko": "재이슬",
+     "count": 1
+    },
+    {
+     "ko": "마티아스 야슬레",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Thierno Barry",
    "dictionary": null,
    "variants": [
@@ -431,11 +427,11 @@
      "count": 4
     },
     {
-     "ko": "바리",
-     "count": 1
+     "ko": "티에르노 배리",
+     "count": 2
     },
     {
-     "ko": "티에르노 배리",
+     "ko": "바리",
      "count": 1
     },
     {
@@ -455,6 +451,10 @@
     {
      "ko": "애브럼 글레이저",
      "count": 2
+    },
+    {
+     "ko": "에이브럼 글레이저",
+     "count": 1
     }
    ]
   },
@@ -501,24 +501,6 @@
     {
      "ko": "에밀리우 페이샤",
      "count": 2
-    }
-   ]
-  },
-  {
-   "en": "Frank Lampard",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "램파드",
-     "count": 2
-    },
-    {
-     "ko": "프랭크 램파드",
-     "count": 1
-    },
-    {
-     "ko": "람파드",
-     "count": 1
     }
    ]
   },
@@ -597,20 +579,6 @@
    ]
   },
   {
-   "en": "Jonathan David",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "조나단 데이비드",
-     "count": 2
-    },
-    {
-     "ko": "호나단 다비드",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Milos Kerkez",
    "dictionary": null,
    "variants": [
@@ -642,6 +610,24 @@
     },
     {
      "ko": "막시 아라우주",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Frank Lampard",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "프랭크 램파드",
+     "count": 1
+    },
+    {
+     "ko": "램파드",
+     "count": 1
+    },
+    {
+     "ko": "람파드",
      "count": 1
     }
    ]
@@ -707,6 +693,38 @@
    ]
   },
   {
+   "en": "Höjbjerg",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "회비에르",
+     "count": 1
+    },
+    {
+     "ko": "호이비에르",
+     "count": 1
+    },
+    {
+     "ko": "회르비에르",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jashari",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "야리가",
+     "count": 2
+    },
+    {
+     "ko": "자샤리",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Hütter",
    "dictionary": null,
    "variants": [
@@ -721,20 +739,6 @@
    ]
   },
   {
-   "en": "Derek McInnes",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "데릭 매키니스",
-     "count": 1
-    },
-    {
-     "ko": "맥이네스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Metecan Birsen",
    "dictionary": null,
    "variants": [
@@ -744,6 +748,20 @@
     },
     {
      "ko": "메테칸 비르센",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jonathan David",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "조나단 데이비드",
+     "count": 1
+    },
+    {
+     "ko": "호나단 다비드",
      "count": 1
     }
    ]
@@ -777,6 +795,20 @@
    ]
   },
   {
+   "en": "Van der Gaag",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "반 더르 흐하흐",
+     "count": 1
+    },
+    {
+     "ko": "반 더 가크",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Filipe Luis",
    "dictionary": null,
    "variants": [
@@ -786,6 +818,20 @@
     },
     {
      "ko": "필리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Cesc",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "세스크 파브레가스",
+     "count": 1
+    },
+    {
+     "ko": "세스크",
      "count": 1
     }
    ]
@@ -926,20 +972,6 @@
     },
     {
      "ko": "셰이언",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Höjbjerg",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "회비에르",
-     "count": 1
-    },
-    {
-     "ko": "호이비에르",
      "count": 1
     }
    ]
@@ -1225,8 +1257,8 @@
    "llm": 614
   },
   "2026-12-07": {
-   "collected": 467,
-   "llm": 467
+   "collected": 536,
+   "llm": 536
   }
  },
  "llmErrors": []
