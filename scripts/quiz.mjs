@@ -1,5 +1,6 @@
-// 주간 뉴스 퀴즈 출제 — 최근 7일 수집 기록(언급 횟수·이슈 규모·확정 이적·부상·징계·감독 거취·이적설·수상)과 확인된 선수 소속에서만 문제를 만든다.
-// "어느 매체가 먼저 보도했나" 같은 사이트 내부 정보가 아니라, 그 주에 무슨 일이 있었는지를 묻는다.
+// 주간 뉴스 퀴즈 출제 — 최근 7일 수집 기록(확정 이적·부상·징계·이적설·수상)과 확인된 선수 소속에서만 문제를 만든다.
+// 나중에 풀어도 뜻이 통해야 하므로 "이번 주"·"최근 7일" 대신 시점(연·월)과 사건 내용을 문제에 적는다.
+// 언급 횟수·보도 매체 수 순위처럼 그 주가 지나면 의미가 없는 문제는 내지 않는다.
 // LLM이 사실을 지어내지 않도록 정답은 모두 데이터에서 계산. 주(월요일 시작, KST)마다 1회 생성.
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -68,38 +69,18 @@ export function buildQuiz({ issues, articles, now = Date.now(), id = weekId(now)
   const recentIssues = issues.filter((i) => Date.parse(i.updatedAt) >= since);
   const title = (i) => i.titleKo || i.headline;
 
-  // 1) 최근 7일 가장 많이 언급된 선수
-  const counts = {};
-  for (const a of recent) for (const p of a.playerTags ?? []) counts[p] = (counts[p] ?? 0) + 1;
-  const ranked = Object.entries(counts).sort((x, y) => y[1] - x[1]);
-  if (ranked.length >= 4 && ranked[0][1] >= 3 && ranked[0][1] > ranked[1][1]) {
-    const [top, n] = ranked[0];
-    add(
-      '최근 7일 동안 해외 매체 기사 제목에 가장 많이 등장한 선수는?',
-      PLAYER_BY_SLUG[top].ko,
-      ranked.slice(1, 12).map(([s]) => PLAYER_BY_SLUG[s]?.ko),
-      `${PLAYER_BY_SLUG[top].ko} 선수가 ${n}건으로 가장 많았어요. (2위 ${PLAYER_BY_SLUG[ranked[1][0]].ko} ${ranked[1][1]}건)`,
-      `/player/${top}`,
-    );
-  }
-
-  // 2) 가장 많은 매체가 동시에 다룬 이슈
+  // 사건이 보도된 시점 (KST 연·월)
+  const when = (i) => {
+    const k = new Date(Date.parse(i.updatedAt) + 9 * H);
+    return `${k.getUTCFullYear()}년 ${k.getUTCMonth() + 1}월`;
+  };
   const big = [...recentIssues].filter((i) => i.sourceCount >= 2).sort((a, b) => b.sourceCount - a.sourceCount);
-  if (big.length >= 4 && big[0].sourceCount > big[1].sourceCount) {
-    add(
-      '최근 7일 동안 가장 많은 해외 매체가 다룬 이슈는?',
-      title(big[0]),
-      big.slice(1, 10).map(title),
-      `${big[0].sourceCount}개 매체가 보도했어요.`,
-      `/issue/${big[0].slug}`,
-    );
-  }
 
   // 3) 확정된 이적의 행선지 (1~2티어 매체 기준으로 종료 판정된 이슈만)
   const clubNames = CLUBS.map((c) => c.ko);
   for (const i of recentIssues.filter((x) => x.sourceCount >= 2 && x.resolution?.result === 'done' && !x.resolution.inferred && x.transfer?.player && x.transfer?.to).slice(0, 2)) {
     add(
-      `이번 주 ${i.transfer.player}의 이적이 확정됐다. 행선지는?`,
+      `${when(i)}에 확정된 ${i.transfer.player}의 이적, 행선지는?`,
       i.transfer.to,
       clubNames.filter((c) => c !== i.transfer.from),
       `${i.transfer.from ? `${i.transfer.from} → ` : ''}${i.transfer.to}. 첫 보도 후 ${Math.max(1, Math.round(i.resolution.durationDays))}일 만에 확정됐어요.`,
@@ -107,10 +88,10 @@ export function buildQuiz({ issues, articles, now = Date.now(), id = weekId(now)
     );
   }
 
-  // 5) 코리안리거 소속 (소속을 확인한 한국인 선수만)
+  // 코리안리거 소속 (소속을 확인한 한국인 선수만)
   for (const p of pick(KOREAN_PLAYERS, 2)) {
     add(
-      `${p.ko} 선수의 현재 소속팀은?`,
+      `2026-27 시즌 ${p.ko} 선수의 소속팀은?`,
       p.team.replace(/\s*\(.+\)$/, ''),
       KOREAN_PLAYERS.filter((x) => x.slug !== p.slug).map((x) => x.team.replace(/\s*\(.+\)$/, '')),
       `${p.team} 소속이에요. (2026-27 시즌 기준)`,
@@ -118,7 +99,7 @@ export function buildQuiz({ issues, articles, now = Date.now(), id = weekId(now)
     );
   }
 
-  // ── 이번 주 사건 문제 (Claude가 분류한 사건 유형 기준, 2개 이상 매체가 다룬 이슈만) ──
+  // ── 사건 문제 (Claude가 분류한 사건 유형 기준, 2개 이상 매체가 다룬 이슈만) ──
   const kind = (i) => i.slug.replace(/-\d{8}$/, '');
   const ofType = (suffix) => big.filter((i) => kind(i).endsWith(suffix));
   // 이슈의 주인공: 기사들에 가장 많이 나온 인물 (선수 또는 감독)
@@ -135,40 +116,42 @@ export function buildQuiz({ issues, articles, now = Date.now(), id = weekId(now)
   const othersThan = (answer, pool) => pool.filter((n) => n !== answer && !n.endsWith(' ' + answer) && !answer.endsWith(' ' + n));
   const article = (i) => `‘${title(i)}’`;
 
-  // 4) 부상 소식의 주인공
-  for (const i of ofType('-injury').slice(0, 1)) {
-    const who = subjectOf(i);
-    if (who) add('이번 주 부상 소식이 여러 매체에 보도된 선수는?', who, othersThan(who, popularNames).slice(0, 15), `${article(i)} — ${i.sourceCount}개 매체가 다뤘어요.`, `/issue/${i.slug}`);
-  }
-
-  // 5) 퇴장·징계 논란의 주인공
-  for (const i of ofType('-discipline').slice(0, 1)) {
-    const who = subjectOf(i);
-    if (who) add('이번 주 퇴장·징계 논란으로 화제가 된 선수는?', who, othersThan(who, popularNames).slice(0, 15), `${article(i)} — ${i.sourceCount}개 매체가 다뤘어요.`, `/issue/${i.slug}`);
-  }
-
-  // 6) 감독 거취 보도가 가장 많았던 클럽
-  const mf = ofType('-manager-future');
-  if (mf.length) {
-    const i = mf[0];
-    const club = CLUBS.find((c) => kind(i).replace(/-manager-future$/, '').endsWith(c.slug));
-    if (club)
-      add(
-        '이번 주 감독 거취(경질·후임) 보도가 가장 많았던 클럽은?',
-        club.ko,
-        CLUBS.filter((c) => c.page && c.slug !== club.slug).map((c) => c.ko),
+  // 부상·징계: 제목에서 선수 이름을 가려 사건 내용 자체를 문제로 낸다
+  const clubKo = (i) => (i.clubs ?? []).map((s) => CLUBS.find((c) => c.slug === s)?.ko).filter(Boolean).slice(0, 2);
+  const addBlank = (suffix, label) => {
+    let made = 0;
+    for (const i of ofType(suffix)) {
+      if (made >= 2) break;
+      const who = subjectOf(i);
+      if (!who) continue;
+      // 같은 선수의 표기 변형("요로"·"레니 요로") 중 제목에 있는 가장 긴 것을 가린다
+      const name = i.articles
+        .flatMap((a) => a.players ?? [])
+        .filter((n) => (n === who || n.endsWith(' ' + who) || who.endsWith(' ' + n)) && title(i).includes(n))
+        .sort((a, b) => b.length - a.length)[0];
+      if (!name) continue;
+      const clubs = clubKo(i);
+      const context = clubs.length ? ` (관련 팀: ${clubs.join('·')})` : '';
+      const ok = add(
+        `${when(i)} ${label} 뉴스 ‘${title(i).replaceAll(name, '○○○')}’${context}. ○○○은 누구?`,
+        name,
+        othersThan(name, popularNames).slice(0, 15),
         `${article(i)} — ${i.sourceCount}개 매체가 다뤘어요.`,
         `/issue/${i.slug}`,
       );
-  }
+      if (ok) made++;
+    }
+  };
+  addBlank('-injury', '부상');
+  addBlank('-discipline', '징계·판정');
 
   // 7) 진행 중인 이적설의 행선지 (종료 전, 행선지가 확인된 이슈)
-  for (const i of ofType('-transfer').filter((x) => !x.resolution && ['interest', 'negotiation', 'agreement'].includes(x.stage) && x.transfer?.player && x.transfer?.to).slice(0, 1)) {
+  for (const i of ofType('-transfer').filter((x) => !x.resolution && ['interest', 'negotiation', 'agreement'].includes(x.stage) && x.transfer?.player && x.transfer?.to).slice(0, 2)) {
     add(
-      `이번 주 ${i.transfer.player}의 이적설에서 거론된 행선지는?`,
+      `${when(i)} ${i.transfer.player}${i.transfer.from ? `(당시 ${i.transfer.from})` : ''}의 이적설에서 거론된 행선지는?`,
       i.transfer.to,
       CLUBS.map((c) => c.ko).filter((c) => c !== i.transfer.from && c.replace(/\s/g, '') !== i.transfer.to.replace(/\s/g, '')),
-      `${article(i)} — 현재 단계: ${{ interest: '관심', negotiation: '협상', agreement: '합의', done: '확정', collapsed: '결렬' }[i.stage] ?? '관심'}, ${i.sourceCount}개 매체 보도.`,
+      `${article(i)} — 당시 단계: ${{ interest: '관심', negotiation: '협상', agreement: '합의', done: '확정', collapsed: '결렬' }[i.stage] ?? '관심'}, ${i.sourceCount}개 매체 보도.`,
       `/issue/${i.slug}`,
     );
   }
@@ -183,7 +166,7 @@ export function buildQuiz({ issues, articles, now = Date.now(), id = weekId(now)
     const player = PLAYERS.find((p) => p.slug.split('-').includes(token) || p.short.some((x) => x.toLowerCase() === token));
     if (player && (i.playerTags ?? []).includes(player.slug))
       add(
-        `이번 주 ${AWARDS[awardSlug]} 소식으로 가장 많이 보도된 선수는?`,
+        `${when(i)} ${AWARDS[awardSlug]} 소식의 주인공은?`,
         player.ko,
         othersThan(player.ko, [...(i.playerTags ?? []).map((t) => PLAYER_BY_SLUG[t]?.ko).filter(Boolean), ...popularNames]).slice(0, 12),
         `${article(i)} — ${i.sourceCount}개 매체가 다뤘어요.`,
@@ -196,7 +179,7 @@ export function buildQuiz({ issues, articles, now = Date.now(), id = weekId(now)
     id,
     title: `${kst.getUTCMonth() + 1}월 ${kst.getUTCDate()}일 주간 해외축구 퀴즈`,
     createdAt: new Date(now).toISOString(),
-    basis: '최근 7일 수집 기록 기준',
+    basis: `${kst.getUTCFullYear()}년 ${kst.getUTCMonth() + 1}월 ${kst.getUTCDate()}일 직전 7일의 뉴스 기준`,
     questions: shuffle(questions).slice(0, GAME.quizSize),
   };
 }
