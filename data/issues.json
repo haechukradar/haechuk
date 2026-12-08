@@ -1,170 +1,204 @@
 [
  {
-  "slug": "man-city-barcelona-transfer",
+  "slug": "bernardo-silva-transfer",
   "mode": "llm",
-  "titleKo": "맨시티-바르셀로나 거래 당혹",
-  "createdAt": "2026-12-08T04:00:00.000Z",
-  "updatedAt": "2026-12-08T04:00:00.000Z",
+  "titleKo": "베르나르두 실바 거취 향방",
+  "createdAt": "2026-12-08T08:16:52.000Z",
+  "updatedAt": "2026-12-08T08:16:52.000Z",
   "category": "transfer",
   "stage": "interest",
-  "clubs": [
-   "barcelona",
-   "man-city"
+  "clubs": [],
+  "players": [
+   "베르나르두 실바"
   ],
-  "players": [],
-  "sig": [],
+  "sig": [
+   "bernardo",
+   "silva"
+  ],
   "articles": [
    {
-    "id": "80c00ee75669",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/barcelona-disbelief-over-man-city-35023648",
-    "title": "Barcelona in disbelief over Man City deal they did not need or expect",
-    "ko": "바르셀로나, 기대하지 않았던 맨시티 거래에 당혹감",
-    "source": "men",
-    "publishedAt": "2026-12-08T04:00:00.000Z",
+    "id": "0235ca2049e2",
+    "url": "https://as.com/futbol/primera/que-pasa-con-bernardo-silva-f202612-n/",
+    "title": "¿Qué pasa con Bernardo Silva?",
+    "ko": "베르나르두 실바의 거취는 어떻게 되나",
+    "source": "as",
+    "publishedAt": "2026-12-08T08:16:52.000Z",
     "credited": null,
-    "clubs": [
-     "barcelona",
-     "man-city"
-    ],
+    "clubs": [],
     "category": "transfer",
-    "stage": "done",
-    "players": [],
+    "stage": "interest",
+    "players": [
+     "베르나르두 실바"
+    ],
     "playerTags": [],
-    "author": "Simon Bajkowski",
-    "transfer": null
+    "author": "Fernando S. Tavero",
+    "transfer": {
+     "player": "베르나르두 실바",
+     "from": "레알 마드리드",
+     "to": null
+    }
    }
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.72,
+  "score": 1.96,
   "topTier": 2,
   "stageHistory": [
    {
-    "id": "80c00ee75669",
-    "at": "2026-12-08T04:00:00.000Z",
-    "source": "men",
+    "id": "0235ca2049e2",
+    "at": "2026-12-08T08:16:52.000Z",
+    "source": "as",
     "from": null,
     "to": "interest"
    }
   ],
   "stageChange": null,
   "playerTags": [],
-  "transfer": null,
+  "transfer": {
+   "player": "베르나르두 실바",
+   "from": "레알 마드리드",
+   "to": null
+  },
   "firstReport": {
-   "name": "Manchester Evening News",
-   "source": "men",
-   "at": "2026-12-08T04:00:00.000Z",
+   "name": "AS",
+   "source": "as",
+   "at": "2026-12-08T08:16:52.000Z",
    "viaQuote": false
   },
-  "headline": "Barcelona in disbelief over Man City deal they did not need or expect"
+  "headline": "¿Qué pasa con Bernardo Silva?"
  },
  {
-  "slug": "sporting-roma-incident",
+  "slug": "rice-contract-20261208",
   "mode": "llm",
-  "titleKo": "스포르팅·로마 서포터 이탈리아 충돌",
-  "createdAt": "2026-12-08T01:10:00.000Z",
-  "updatedAt": "2026-12-08T01:10:00.000Z",
-  "category": "other",
-  "stage": null,
+  "titleKo": "데클란 라이스 아스널 장기 재계약",
+  "createdAt": "2026-12-08T08:11:06.000Z",
+  "updatedAt": "2026-12-08T08:11:06.000Z",
+  "category": "transfer",
+  "stage": "done",
   "clubs": [
-   "roma"
+   "arsenal"
   ],
-  "players": [],
+  "players": [
+   "데클란 라이스"
+  ],
   "sig": [
-   "sporting",
-   "itália"
+   "rice"
   ],
   "articles": [
    {
-    "id": "78c1dc100615",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/ultras-de-sporting-e-roma-envolvidos-em-confrontos-em-italia",
-    "title": "Ultras de Sporting e Roma envolvidos em confrontos em Itália",
-    "ko": "스포르팅·로마 울트라스, 이탈리아서 충돌",
-    "source": "record",
-    "publishedAt": "2026-12-08T01:10:00.000Z",
+    "id": "817c1f1ea9fa",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+    "title": "Arsenal midfielder Rice commits to new long-term contract",
+    "ko": "라이스, 아스널과 장기 재계약에 합의",
+    "source": "bbc",
+    "publishedAt": "2026-12-08T08:11:06.000Z",
     "credited": null,
     "clubs": [
-     "roma"
+     "arsenal"
     ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
+    "category": "transfer",
+    "stage": "done",
+    "players": [
+     "데클란 라이스"
+    ],
+    "playerTags": [
+     "declan-rice"
+    ],
     "author": null,
-    "transfer": null
+    "transfer": {
+     "player": "데클란 라이스",
+     "from": "아스널",
+     "to": null
+    }
    }
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.05,
-  "topTier": 2,
-  "stageHistory": [],
+  "score": 2.89,
+  "topTier": 1,
+  "stageHistory": [
+   {
+    "id": "817c1f1ea9fa",
+    "at": "2026-12-08T08:11:06.000Z",
+    "source": "bbc",
+    "from": null,
+    "to": "done"
+   }
+  ],
   "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
+  "playerTags": [
+   "declan-rice"
+  ],
+  "transfer": {
+   "player": "데클란 라이스",
+   "from": "아스널",
+   "to": null
+  },
   "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-08T01:10:00.000Z",
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-12-08T08:11:06.000Z",
    "viaQuote": false
   },
-  "headline": "Ultras de Sporting e Roma envolvidos em confrontos em Itália"
+  "headline": "Arsenal midfielder Rice commits to new long-term contract"
  },
  {
-  "slug": "jardim-flamengo-manager-future",
+  "slug": "allegri-juventus-manager-future",
   "mode": "llm",
-  "titleKo": "자르딤 플라멩구 감독 이별",
-  "createdAt": "2026-12-07T23:04:45.000Z",
-  "updatedAt": "2026-12-07T23:04:45.000Z",
+  "titleKo": "알레그리 유벤투스 감독 거취",
+  "createdAt": "2026-12-08T08:01:10.000Z",
+  "updatedAt": "2026-12-08T08:01:10.000Z",
   "category": "manager",
   "stage": null,
-  "clubs": [],
+  "clubs": [
+   "juventus"
+  ],
   "players": [],
   "sig": [
-   "jardim",
-   "flamengo",
-   "agradeço"
+   "allegri"
   ],
   "articles": [
    {
-    "id": "8343f67db111",
-    "url": "https://www.record.pt/internacional/paises/brasil/detalhe/leonardo-jardim-despede-se-do-flamengo-agradeco-a-todos-os-que-ajudaram-a-ganhar-o-decacampeonato",
-    "title": "Leonardo Jardim despede-se do Flamengo: «Agradeço a todos os que ajudaram a ganhar o decacampeonato»",
-    "ko": "레오나르두 자르딤, 플라멩구 작별 인사",
-    "source": "record",
-    "publishedAt": "2026-12-07T23:04:45.000Z",
+    "id": "139adec5593c",
+    "url": "https://as.com/futbol/champions/ultimatum-a-allegri-f202612-n/",
+    "title": "Ultimátum a Allegri",
+    "ko": "유벤투스, 알레그리에게 최후통첩",
+    "source": "as",
+    "publishedAt": "2026-12-08T08:01:10.000Z",
     "credited": null,
-    "clubs": [],
+    "clubs": [
+     "juventus"
+    ],
     "category": "manager",
     "stage": null,
     "players": [],
     "playerTags": [],
-    "author": null,
+    "author": "Sabrina Uccello",
     "transfer": null
    }
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.73,
+  "score": 1.87,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [],
   "transfer": null,
   "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-07T23:04:45.000Z",
+   "name": "AS",
+   "source": "as",
+   "at": "2026-12-08T08:01:10.000Z",
    "viaQuote": false
   },
-  "headline": "Leonardo Jardim despede-se do Flamengo: «Agradeço a todos os que ajudaram a ganhar o decacampeonato»"
+  "headline": "Ultimátum a Allegri"
  },
  {
   "slug": "barcelona-man-city-2026-12-09",
   "mode": "llm",
   "titleKo": "바르셀로나 대 맨시티 챔피언스리그 경기",
   "createdAt": "2026-12-06T13:55:07.000Z",
-  "updatedAt": "2026-12-07T23:00:04.000Z",
+  "updatedAt": "2026-12-08T08:00:00.000Z",
   "category": "match",
   "stage": null,
   "clubs": [
@@ -174,7 +208,9 @@
   "players": [
    "로드리",
    "제레미 도쿠",
-   "가비"
+   "가비",
+   "홀란",
+   "도쿠"
   ],
   "sig": [
    "clément",
@@ -307,18 +343,82 @@
     ],
     "author": "Redactie",
     "transfer": null
+   },
+   {
+    "id": "0894f3f74504",
+    "url": "https://www.hln.be/champions-league/live-dollen-op-training-bij-man-city-voor-clash-tegen-barcelona-erling-haaland-haalt-beste-imitatie-van-jeremy-doku-boven~a0e452e4/",
+    "title": "LIVE. Dollen op training bij Man City voor clash tegen Barcelona: Erling Haaland haalt beste imitatie van Jeremy Doku boven",
+    "ko": "맨시티 바르셀로나전 앞둔 훈련 현장, 홀란 도쿠 흉내 화제",
+    "source": "hln",
+    "publishedAt": "2026-12-08T05:32:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "barcelona"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "홀란",
+     "도쿠"
+    ],
+    "playerTags": [
+     "erling-haaland",
+     "jeremy-doku"
+    ],
+    "author": "Redactie",
+    "transfer": null
+   },
+   {
+    "id": "b2c12de33079",
+    "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-barcelone-manchester-city-en-ligue-des-champions/1749016#at_medium=RSS_feeds",
+    "title": "À quelle heure et sur quelle chaîne voir Barcelone - Manchester City en Ligue des champions ?",
+    "ko": "바르셀로나 대 맨시티 챔피언스리그 경기 중계 일정",
+    "source": "lequipe",
+    "publishedAt": "2026-12-08T06:55:00.000Z",
+    "credited": null,
+    "clubs": [
+     "barcelona",
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Lucas Pérès",
+    "transfer": null
+   },
+   {
+    "id": "8ef426f3be56",
+    "url": "https://www.thesun.co.uk/sport/41295429/barcelona-man-city-champions-league-predictions/",
+    "title": "Barcelona vs Man City | Champions League predictions, preview and free bets",
+    "ko": "바르셀로나 대 맨시티 챔피언스리그 예측과 프리뷰",
+    "source": "sun",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "barcelona",
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Craig Mahood",
+    "transfer": null
    }
   ],
-  "recentSources": 3,
-  "sourceCount": 4,
-  "score": 1.44,
+  "recentSources": 5,
+  "sourceCount": 5,
+  "score": 2.89,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [
    "rodri",
    "gavi",
-   "jeremy-doku"
+   "jeremy-doku",
+   "erling-haaland"
   ],
   "transfer": null,
   "firstReport": {
@@ -327,639 +427,242 @@
    "at": "2026-12-06T13:55:07.000Z",
    "viaQuote": false
   },
-  "headline": "Antevisão do Barcelona-Man. City: cimeira de gigantes"
+  "headline": "À quelle heure et sur quelle chaîne voir Barcelone - Manchester City en Ligue des champions ?"
  },
  {
-  "slug": "porto-affairs-communication-dispute",
+  "slug": "man-utd-leipzig-2026-12-09",
   "mode": "llm",
-  "titleKo": "포르투 커뮤니케이션 게릴라전 논쟁",
-  "createdAt": "2026-12-07T23:00:00.000Z",
-  "updatedAt": "2026-12-07T23:00:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "almeida",
-   "gonçalves"
-  ],
-  "articles": [
-   {
-    "id": "4636b528fed3",
-    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/vitor-almeida-goncalves-e-o-pedido-do-fc-porto-o-que-esta-aqui-em-causa-e-uma-guerrilha-de-comunicacao",
-    "title": "Vítor Almeida Gonçalves e o pedido do FC Porto: «O que está aqui em causa é uma 'guerrilha' de comunicação»",
-    "ko": "FC 포르투 측 \"커뮤니케이션 게릴라전\" 주장, 비트르 알메이다 곤설베스 발언",
-    "source": "record",
-    "publishedAt": "2026-12-07T23:00:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 0.72,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-07T23:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Vítor Almeida Gonçalves e o pedido do FC Porto: «O que está aqui em causa é uma 'guerrilha' de comunicação»"
- },
- {
-  "slug": "bayern-prague-2026-12-09",
-  "mode": "llm",
-  "titleKo": "바이에른 대 프라하 경기 선발 구상",
-  "createdAt": "2026-12-07T12:26:47.000Z",
-  "updatedAt": "2026-12-07T22:46:16.000Z",
+  "titleKo": "맨유 대 라이프치히 챔피언스리그 경기",
+  "createdAt": "2026-12-07T12:14:53.000Z",
+  "updatedAt": "2026-12-08T08:00:00.000Z",
   "category": "match",
   "stage": null,
   "clubs": [
-   "bayern"
+   "leipzig",
+   "man-utd"
   ],
   "players": [
-   "알폰소 데이비스",
-   "울라이히",
-   "우파메카노"
+   "자이발트",
+   "에스테베"
   ],
   "sig": [
-   "aufstellung",
-   "prag",
-   "kompany",
-   "davies",
-   "comeback",
-   "aussicht"
+   "seiwald",
+   "esteve"
   ],
   "articles": [
    {
-    "id": "ffe2b84a991e",
-    "url": "https://www.tz.de/sport/fc-bayern/bayern-aufstellung-gegen-prag-kompany-verkuendet-davies-rueckkehr-zr-94626556.html",
-    "title": "Bayern-Aufstellung gegen Prag: Kompany stellt Davies-Comeback in Aussicht",
-    "ko": "바이에른 프라하전 선발 구상, 콤파니 데이비스 복귀 시사",
-    "source": "tz",
-    "publishedAt": "2026-12-07T12:26:47.000Z",
+    "id": "de07cf79bde1",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-27-man-training-35020068",
+    "title": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
+    "ko": "맨유, 라이프치히전 훈련 명단 발표…핵심 선수 결장",
+    "source": "men",
+    "publishedAt": "2026-12-07T12:06:02.000Z",
     "credited": null,
     "clubs": [
-     "bayern"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "알폰소 데이비스"
-    ],
-    "playerTags": [],
-    "author": "Maximilian Bohne",
-    "transfer": null
-   },
-   {
-    "id": "bce92be6b04c",
-    "url": "https://www.tz.de/sport/fc-bayern/fc-bayern-droht-gegen-slavia-prag-millionen-verlust-94627328.html",
-    "title": "Bayern droht gegen Slavia Prag erneuter Millionen-Verlust in der Champions League",
-    "ko": "바이에른, 슬라비아 프라하전서 챔피언스리그 재정 손실 우려",
-    "source": "tz",
-    "publishedAt": "2026-12-07T14:48:04.000Z",
-    "credited": null,
-    "clubs": [
-     "bayern"
+     "man-utd"
     ],
     "category": "match",
     "stage": null,
     "players": [],
     "playerTags": [],
-    "author": "Manuel Bonke, Hanna Raif",
+    "author": "Tyrone Marshall",
     "transfer": null
    },
    {
-    "id": "178f616c2ee5",
-    "url": "https://www.tz.de/sport/fc-bayern/david-jarolim-warnt-fc-bayern-vor-cl-stolperstein-slavia-prag-94627426.html",
-    "title": "Bayern muss aufpassen: Slavia-Kenner warnt vor Champions-League-Stolperstein",
-    "ko": "바이에른, 슬라비아 프라하 상대 챔피언스리그 복병 경계",
-    "source": "tz",
-    "publishedAt": "2026-12-07T15:20:32.000Z",
-    "credited": null,
-    "clubs": [
-     "bayern"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "323bc3a14c59",
-    "url": "https://www.lequipe.fr/Football/Actualites/Sven-ulreich-pressenti-dayot-upamecano-incertain-le-bayern-munich-se-presente-encore-avec-un-groupe-reduit-en-ligue-des-champions/1749162#at_medium=RSS_feeds",
-    "title": "Sven Ulreich pressenti, Dayot Upamecano incertain : le Bayern Munich se présente encore avec un groupe réduit en Ligue des champions",
-    "ko": "바이에른, 울라이히 복귀 가능성 속 우파메카노 불투명한 채 챔스 명단 축소",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T17:49:57.000Z",
-    "credited": null,
-    "clubs": [
-     "bayern"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "울라이히",
-     "우파메카노"
-    ],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   },
-   {
-    "id": "67ece5bb37a9",
-    "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/antevisao-do-bayern-slavia-bavaros-sao-super-favoritos",
-    "title": "Antevisão do Bayern-Slavia: Bávaros são super favoritos",
-    "ko": "바이에른 대 슬라비아 프라하 경기 미리보기, 바이에른 압도적 우세",
-    "source": "record",
-    "publishedAt": "2026-12-07T22:46:16.000Z",
-    "credited": null,
-    "clubs": [
-     "bayern"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 2,
-  "sourceCount": 3,
-  "score": 0.99,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "tz (바이에른)",
-   "source": "tz",
-   "at": "2026-12-07T12:26:47.000Z",
-   "viaQuote": false
-  },
-  "headline": "Antevisão do Bayern-Slavia: Bávaros são super favoritos"
- },
- {
-  "slug": "sevilla-malaga-2026-12-06",
-  "mode": "llm",
-  "titleKo": "세비야 대 말라가 경기 결과 요약",
-  "createdAt": "2026-12-07T22:16:19.000Z",
-  "updatedAt": "2026-12-07T22:43:46.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "유소프 포파나",
-   "바르가스"
-  ],
-  "sig": [
-   "fofana",
-   "séville",
-   "malaga"
-  ],
-  "articles": [
-   {
-    "id": "04c9208ddc92",
-    "url": "https://www.lequipe.fr/Football/Actualites/Youssouf-fofana-encore-buteur-seville-etrille-malaga/1749226#at_medium=RSS_feeds",
-    "title": "Youssouf Fofana encore buteur, Séville étrille Malaga",
-    "ko": "유소프 포파나, 세비야 대 말라가 경기서 골",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T22:16:19.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "유소프 포파나"
-    ],
-    "playerTags": [],
-    "author": "Némir Chelhot",
-    "transfer": null
-   },
-   {
-    "id": "bf461e7e95c4",
-    "url": "https://www.kicker.de/doppelpack-vargas-sevilla-schraubt-malaga-mit-6-1-auseinander-1279048/video#omrss",
-    "title": "Doppelpack Vargas: Sevilla schraubt Malaga mit 6:1 auseinander",
-    "ko": "바르가스 멀티골, 세비야 말라가를 6대1로 대파",
+    "id": "2c75e8e57f42",
+    "url": "https://www.kicker.de/leipzig-muss-im-old-trafford-auf-seiwald-und-esteve-verzichten-1278897/artikel#omrss",
+    "title": "Leipzig muss im Old Trafford auf Seiwald und Esteve verzichten",
+    "ko": "라이프치히, 올드트래퍼드 원정에 자이발트·에스테베 결장",
     "source": "kicker",
-    "publishedAt": "2026-12-07T22:37:50.000Z",
+    "publishedAt": "2026-12-07T12:14:53.000Z",
     "credited": null,
-    "clubs": [],
+    "clubs": [
+     "leipzig",
+     "man-utd"
+    ],
     "category": "match",
     "stage": null,
     "players": [
-     "바르가스"
+     "자이발트",
+     "에스테베"
     ],
     "playerTags": [],
     "author": null,
     "transfer": null
    },
    {
-    "id": "bdad468f5352",
-    "url": "https://as.com/futbol/videos/resumen-y-goles-del-sevilla-vs-malaga-jornada-15-de-laliga-ea-sports-f202612-v/",
-    "title": "Resumen y goles del Sevilla vs. Málaga, jornada 15 de LaLiga EA Sports",
-    "ko": "세비야 대 말라가 6대1 경기 요약과 골 장면 정리",
-    "source": "as",
-    "publishedAt": "2026-12-07T22:43:46.000Z",
+    "id": "c7502442de9d",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-without-nine-35021980",
+    "title": "Manchester United could be without NINE first-team players vs RB Leipzig",
+    "ko": "맨유, 라이프치히전 주전 9명 결장 가능성",
+    "source": "men",
+    "publishedAt": "2026-12-07T15:18:17.000Z",
     "credited": null,
-    "clubs": [],
+    "clubs": [
+     "man-utd"
+    ],
     "category": "match",
     "stage": null,
     "players": [],
     "playerTags": [],
-    "author": "LALIGA",
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "7da426448834",
+    "url": "https://www.kicker.de/gastspiel-bei-united-ist-eine-internationale-reifepruefung-fuer-rb-1279027/video#omrss",
+    "title": "Gastspiel bei United \"ist eine internationale Reifeprüfung für RB\"",
+    "ko": "RB 라이프치히, 맨유 원정은 '국제 무대 시험대'",
+    "source": "kicker",
+    "publishedAt": "2026-12-07T20:23:04.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "leipzig"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "79a533102535",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35020056",
+    "title": "How Manchester United should line up vs RB Leipzig in Champions League fixture",
+    "ko": "맨유, 라이프치히전 라인업 구상",
+    "source": "men",
+    "publishedAt": "2026-12-08T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "leipzig"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall, Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "f0b144827efe",
+    "url": "https://www.kicker.de/wer-uebertraegt-manchester-united-gegen-rb-leipzig-heute-live-im-tv-stream-1278961/artikel#omrss",
+    "title": "Wer überträgt Manchester United gegen RB Leipzig heute live im TV & Stream?",
+    "ko": "맨유 대 라이프치히 TV·스트리밍 중계 정보",
+    "source": "kicker",
+    "publishedAt": "2026-12-08T05:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "leipzig"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d1e6a4fa62a1",
+    "url": "https://www.thesun.co.uk/sport/41296658/man-utd-rb-leipzig-champions-league-predictions-bets/",
+    "title": "Man Utd vs RB Leipzig | Champions League predictions, preview and free bets",
+    "ko": "맨유 대 라이프치히 챔피언스리그 예측과 프리뷰",
+    "source": "sun",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "leipzig"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Craig Mahood",
     "transfer": null
    }
   ],
   "recentSources": 3,
   "sourceCount": 3,
-  "score": 2,
+  "score": 2.88,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [],
   "transfer": null,
   "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-07T22:16:19.000Z",
+   "name": "Manchester Evening News",
+   "source": "men",
+   "at": "2026-12-07T12:06:02.000Z",
    "viaQuote": false
   },
-  "headline": "Resumen y goles del Sevilla vs. Málaga, jornada 15 de LaLiga EA Sports"
+  "headline": "Wer überträgt Manchester United gegen RB Leipzig heute live im TV & Stream?"
  },
  {
-  "slug": "aston-villa-psg-2026-12-09",
+  "slug": "fonte-sunderland-transfer",
   "mode": "llm",
-  "titleKo": "아스톤 빌라 대 PSG 챔피언스리그 경기",
-  "createdAt": "2026-12-06T19:51:01.000Z",
-  "updatedAt": "2026-12-07T22:40:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "aston-villa",
-   "psg"
-  ],
-  "players": [
-   "파비안 루이스",
-   "음바예",
-   "누노 멘데스",
-   "이브라힘 음바예"
-  ],
-  "sig": [
-   "fabian",
-   "ruiz",
-   "ligue"
-  ],
-  "articles": [
-   {
-    "id": "b9fdf39c488d",
-    "url": "https://www.lequipe.fr/Football/Actualites/Toujours-un-doute-concernant-fabian-ruiz-avant-aston-villa-psg-en-ligue-des-champions/1748950#at_medium=RSS_feeds",
-    "title": "Toujours un doute concernant Fabian Ruiz avant Aston Villa-PSG en Ligue des champions",
-    "ko": "아스톤 빌라-PSG 챔피언스리그 앞두고 파비안 루이스 출전 여부 여전히 불투명",
-    "source": "lequipe",
-    "publishedAt": "2026-12-06T19:51:01.000Z",
-    "credited": null,
-    "clubs": [
-     "aston-villa",
-     "psg"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "파비안 루이스"
-    ],
-    "playerTags": [],
-    "author": "Jules Beaucamp",
-    "transfer": null
-   },
-   {
-    "id": "9d646f25f4e9",
-    "url": "https://www.lequipe.fr/Football/Actualites/Fabian-ruiz-forfait-le-groupe-du-psg-pour-le-deplacement-a-aston-villa-en-ligue-des-champions/1749052#at_medium=RSS_feeds",
-    "title": "Fabian Ruiz forfait : le groupe du PSG pour le déplacement à Aston Villa en Ligue des champions",
-    "ko": "PSG, 아스톤 빌라 원정 명단 발표…파비안 루이스 제외",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T11:22:11.000Z",
-    "credited": null,
-    "clubs": [
-     "psg",
-     "aston-villa"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "파비안 루이스"
-    ],
-    "playerTags": [],
-    "author": "Vincent Miffon",
-    "transfer": null
-   },
-   {
-    "id": "8fb4967f8e6d",
-    "url": "https://www.lequipe.fr/Football/Actualites/Unai-emery-a-propos-d-ibrahim-mbaye-avant-aston-villa-psg-en-ligue-des-champions-par-rapport-a-mes-attentes-il-est-a-50/1749109#at_medium=RSS_feeds",
-    "title": "Unai Emery à propos d'Ibrahim Mbaye, avant Aston Villa-PSG en Ligue des champions : « Par rapport à mes attentes, il est à 50 % »",
-    "ko": "에메리, 음바예 기대치 50%라며 애스턴 빌라-PSG전 언급",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T15:39:34.000Z",
-    "credited": null,
-    "clubs": [
-     "aston-villa",
-     "psg"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "이브라힘 음바예"
-    ],
-    "playerTags": [],
-    "author": "Régis Dupont",
-    "transfer": null
-   },
-   {
-    "id": "3d11b6776b6d",
-    "url": "https://www.lequipe.fr/Football/Actualites/Nuno-mendes-avant-d-affronter-aston-villa-en-ligue-des-champions-au-psg-une-defaite-n-est-jamais-acceptable/1749169#at_medium=RSS_feeds",
-    "title": "Nuno Mendes avant d'affronter Aston Villa en Ligue des champions : « Au PSG, une défaite n'est jamais acceptable »",
-    "ko": "누노 멘데스, 애스턴 빌라전 앞두고 PSG 패배 용납 불가 강조",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T18:05:25.000Z",
-    "credited": null,
-    "clubs": [
-     "psg",
-     "aston-villa"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "누노 멘데스"
-    ],
-    "playerTags": [],
-    "author": "Régis Dupont",
-    "transfer": null
-   },
-   {
-    "id": "b5d6c29cacf4",
-    "url": "https://www.lequipe.fr/Football/Actualites/Mayulu-ou-ferran-mbaye-contre-ses-ex-les-dernieres-indiscretions-a-la-veille-d-aston-villa-psg/1749186#at_medium=RSS_feeds",
-    "title": "Mayulu ou Ferran ? Mbaye contre ses ex ? Les dernières indiscrétions à la veille d'Aston Villa-PSG",
-    "ko": "마율루 아니면 페란? 음바예 전 소속팀 상대 논란, 아스톤 빌라 대 PSG 전날 정보",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T19:29:45.000Z",
-    "credited": null,
-    "clubs": [
-     "aston-villa",
-     "psg"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "음바예"
-    ],
-    "playerTags": [],
-    "author": "Régis Dupont",
-    "transfer": null
-   },
-   {
-    "id": "7bfbe2441171",
-    "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/antevisao-do-aston-villa-psg-bicampeao-quer-puxar-dos-galoes",
-    "title": "Antevisão do Aston Villa-PSG: bicampeão quer puxar dos galões",
-    "ko": "아스톤 빌라 대 PSG 경기 미리보기, 2연패 노리는 PSG 기세 과시",
-    "source": "record",
-    "publishedAt": "2026-12-07T22:40:00.000Z",
-    "credited": null,
-    "clubs": [
-     "aston-villa",
-     "psg"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 2,
-  "sourceCount": 2,
-  "score": 0.99,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-06T19:51:01.000Z",
-   "viaQuote": false
-  },
-  "headline": "Antevisão do Aston Villa-PSG: bicampeão quer puxar dos galões"
- },
- {
-  "slug": "haaland-barcelona-transfer-20261207",
-  "mode": "llm",
-  "titleKo": "홀란 바르셀로나 이적 희망",
-  "createdAt": "2026-12-07T22:36:44.000Z",
-  "updatedAt": "2026-12-07T22:36:44.000Z",
+  "titleKo": "선덜랜드 조제 폰테 영입 제안 경쟁",
+  "createdAt": "2026-12-08T08:00:00.000Z",
+  "updatedAt": "2026-12-08T08:00:00.000Z",
   "category": "transfer",
-  "stage": "interest",
-  "clubs": [
-   "barcelona",
-   "man-city"
-  ],
-  "players": [
-   "엘링 홀란"
-  ],
-  "sig": [
-   "erling",
-   "haaland"
-  ],
-  "articles": [
-   {
-    "id": "e7003db70a9a",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
-    "title": "Haaland wants to join Barcelona - Tuesday's gossip",
-    "ko": "홀란, 바르셀로나 이적 원한다는 보도",
-    "source": "bbc",
-    "publishedAt": "2026-12-07T21:16:15.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "엘링 홀란"
-    ],
-    "playerTags": [
-     "erling-haaland"
-    ],
-    "author": null,
-    "transfer": {
-     "player": "엘링 홀란",
-     "from": "맨체스터 시티",
-     "to": "바르셀로나"
-    }
-   },
-   {
-    "id": "e53ed6894ace",
-    "url": "https://www.mirror.co.uk/sport/football/transfer-news/erling-haaland-barcelona-man-city-37954488",
-    "title": "Barcelona boss opens door to Erling Haaland transfer amid Man City turmoil",
-    "ko": "바르셀로나 감독, 맨시티 혼란 속 엘링 홀란 영입 여지 열어",
-    "source": "mirror",
-    "publishedAt": "2026-12-07T22:36:44.000Z",
-    "credited": null,
-    "clubs": [
-     "barcelona",
-     "man-city"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "엘링 홀란"
-    ],
-    "playerTags": [
-     "erling-haaland"
-    ],
-    "author": "Dan Marsh",
-    "transfer": {
-     "player": "엘링 홀란",
-     "from": "맨체스터 시티",
-     "to": "바르셀로나"
-    }
-   }
-  ],
-  "recentSources": 2,
-  "sourceCount": 2,
-  "score": 0.36,
-  "topTier": 4,
-  "stageHistory": [
-   {
-    "id": "e7003db70a9a",
-    "at": "2026-12-07T21:16:15.000Z",
-    "source": "bbc",
-    "from": null,
-    "to": "interest"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [
-   "erling-haaland"
-  ],
-  "transfer": {
-   "player": "엘링 홀란",
-   "from": "맨체스터 시티",
-   "to": "바르셀로나"
-  },
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-12-07T21:16:15.000Z",
-   "viaQuote": false
-  },
-  "headline": "Barcelona boss opens door to Erling Haaland transfer amid Man City turmoil"
- },
- {
-  "slug": "real-madrid-affairs-var-criticism",
-  "mode": "llm",
-  "titleKo": "레알 무리뉴 VAR 판정 비판",
-  "createdAt": "2026-12-07T11:31:46.000Z",
-  "updatedAt": "2026-12-07T22:16:42.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "real-madrid"
-  ],
+  "stage": "negotiation",
+  "clubs": [],
   "players": [],
   "sig": [
-   "var"
+   "fonte",
+   "sunderland"
   ],
   "articles": [
    {
-    "id": "dcd278d24840",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cr62pjd87gz6o?at_medium=RSS&at_campaign=rss",
-    "title": "Mourinho criticises VAR officials after Real red card",
-    "ko": "무리뉴, 레알 레드카드 후 VAR 심판진 비판",
-    "source": "bbc",
-    "publishedAt": "2026-12-07T11:31:46.000Z",
-    "credited": null,
-    "clubs": [
-     "real-madrid"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "ef5b0a54e0f9",
-    "url": "https://as.com/futbol/los-datos-que-indignan-al-madrid-f202612-n/",
-    "title": "Los datos que indignan al Madrid",
-    "ko": "레알 마드리드를 분노케 하는 수치들",
-    "source": "as",
-    "publishedAt": "2026-12-07T12:46:32.000Z",
-    "credited": null,
-    "clubs": [
-     "real-madrid"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Carlos Forjanes",
-    "transfer": null
-   },
-   {
-    "id": "10c96848f2aa",
-    "url": "https://as.com/futbol/baptista-si-te-arbitran-mal-es-normal-que-mourinho-lo-diga-f202612-n/",
-    "title": "Baptista: “Si te arbitran mal, es normal que Mourinho lo diga”",
-    "ko": "바티스타, 잘못된 판정 나오면 무리뉴가 말하는 건 당연하다",
-    "source": "as",
-    "publishedAt": "2026-12-07T22:16:42.000Z",
+    "id": "ac3938398e2b",
+    "url": "https://www.chroniclelive.co.uk/sport/football/transfer-news/sunderland-transfers-geny-catamo-fonte-35023926",
+    "title": "Jose Fonte 'convinces' Sunderland to make third offer as club ready to smash transfer record",
+    "ko": "선덜랜드, 조제 폰테 설득으로 세 번째 제안 준비",
+    "source": "chronicle",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
     "credited": null,
     "clubs": [],
-    "category": "manager",
-    "stage": null,
+    "category": "transfer",
+    "stage": "negotiation",
     "players": [],
     "playerTags": [],
-    "author": "Tomás Roncero",
+    "author": "Jordan Seward",
     "transfer": null
    }
   ],
   "recentSources": 1,
-  "sourceCount": 2,
-  "score": 0.64,
-  "topTier": 1,
-  "stageHistory": [],
+  "sourceCount": 1,
+  "score": 1.12,
+  "topTier": 3,
+  "stageHistory": [
+   {
+    "id": "ac3938398e2b",
+    "at": "2026-12-08T08:00:00.000Z",
+    "source": "chronicle",
+    "from": null,
+    "to": "negotiation"
+   }
+  ],
   "stageChange": null,
   "playerTags": [],
   "transfer": null,
   "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-12-07T11:31:46.000Z",
+   "name": "Chronicle Live (뉴캐슬)",
+   "source": "chronicle",
+   "at": "2026-12-08T08:00:00.000Z",
    "viaQuote": false
   },
-  "headline": "Mourinho criticises VAR officials after Real red card"
+  "headline": "Jose Fonte 'convinces' Sunderland to make third offer as club ready to smash transfer record"
  },
  {
   "slug": "man-city-affairs-charges",
   "mode": "llm",
   "titleKo": "맨시티 혐의 판결 여파 확산",
   "createdAt": "2026-11-24T08:12:16.000Z",
-  "updatedAt": "2026-12-07T22:10:56.000Z",
+  "updatedAt": "2026-12-08T07:57:59.000Z",
   "category": "other",
   "stage": null,
   "clubs": [
@@ -2977,11 +2680,83 @@
     "playerTags": [],
     "author": "Dan Marsh",
     "transfer": null
+   },
+   {
+    "id": "0c82c28640bc",
+    "url": "https://www.nytimes.com/athletic/7841265/2026/12/08/manchester-city-simon-pearce-architect-investigation/",
+    "title": "Who is the real Simon Pearce, the 'architect' of Manchester City's 'sham payments'?",
+    "ko": null,
+    "source": "athletic",
+    "publishedAt": "2026-12-08T05:15:46.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d6b6d6be26c5",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-city-premier-league-charges-35024057",
+    "title": "Man City charges latest: Premier League chief's leaked text and Enzo Maresca exit clause update",
+    "ko": "맨시티 혐의 소식: 프리미어리그 수장 유출 문자와 마레스카 이탈 조항 업데이트",
+    "source": "men",
+    "publishedAt": "2026-12-08T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jordan Seward",
+    "transfer": null
+   },
+   {
+    "id": "e76f0ae8423e",
+    "url": "https://www.lequipe.fr/Football/Article/Infractions-financieres-et-affaire-des-115-charges-manchester-city-cherche-encore-a-eviter-les-sanctions/1749236#at_medium=RSS_feeds",
+    "title": "Infractions financières et affaire des « 115 charges » : Manchester City cherche encore à éviter les sanctions",
+    "ko": "맨시티, 재정 위반과 115개 혐의 사건서 제재 피하려 계속 노력",
+    "source": "lequipe",
+    "publishedAt": "2026-12-08T07:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Pierre-Étienne Minonzio",
+    "transfer": null
+   },
+   {
+    "id": "e948a06242eb",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-city-officials-future-regulator-37954760",
+    "title": "Man City chiefs face being booted out of English football as regulator powers put to test",
+    "ko": "맨시티 수뇌부, 규제 기관 권한 시험대에 올라 잉글랜드 축구 퇴출 위기",
+    "source": "mirror",
+    "publishedAt": "2026-12-08T07:57:59.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Meade",
+    "transfer": null
    }
   ],
-  "recentSources": 4,
+  "recentSources": 6,
   "sourceCount": 16,
-  "score": 1.46,
+  "score": 4.37,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -2997,7 +2772,2713 @@
    "at": "2026-11-24T08:12:16.000Z",
    "viaQuote": true
   },
-  "headline": "The unexpected and surprising details in the 958-page Man City document"
+  "headline": "Who is the real Simon Pearce, the 'architect' of Manchester City's 'sham payments'?"
+ },
+ {
+  "slug": "man-utd-affairs-saudi-bid",
+  "mode": "llm",
+  "titleKo": "맨유 인수 움직임, 사우디 컨소시엄 검토설",
+  "createdAt": "2026-12-07T08:19:27.000Z",
+  "updatedAt": "2026-12-08T07:39:01.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-utd",
+   "newcastle"
+  ],
+  "players": [
+   "베컴"
+  ],
+  "sig": [
+   "saudi"
+  ],
+  "articles": [
+   {
+    "id": "0f5428fa0940",
+    "url": "https://www.thesun.co.uk/sport/41291333/man-utd-saudi-takeover-bid-joel-avram-glazer/",
+    "title": "Man Utd takeover latest as Saudi consortium ‘consider bid’ for Premier League giants",
+    "ko": "사우디 컨소시엄, 맨유 인수 검토 보도",
+    "source": "sun",
+    "publishedAt": "2026-12-07T08:19:27.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Oli Gamp",
+    "transfer": null
+   },
+   {
+    "id": "8b8d0afcee9b",
+    "url": "https://www.dailystar.co.uk/sport/football/two-rival-bidders-plotting-man-37951328",
+    "title": "Two rival bidders plotting Man Utd takeover with club declared 'up for sale'",
+    "ko": "맨유 인수 경쟁 두 입찰자 물밑 작업, 구단 매각 대상으로 공식화",
+    "source": "star",
+    "publishedAt": "2026-12-07T09:21:33.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Will Schofield",
+    "transfer": null
+   },
+   {
+    "id": "fd631e7f70cc",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/man--united/detalhe/consorcio-da-arabia-saudita-pondera-avancar-com-proposta-para-comprar-manchester-united",
+    "title": "Consórcio da Arábia Saudita pondera avançar com proposta para comprar Manchester United",
+    "ko": "사우디 컨소시엄, 맨유 인수 제안 검토 가능성",
+    "source": "record",
+    "publishedAt": "2026-12-07T10:10:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "6007c27b6254",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/saudi-consortium-exploring-man-united-35020741",
+    "title": "Saudi consortium 'exploring Man United bid' after David Beckham approval",
+    "ko": "사우디 컨소시엄, 베컴 승인 후 맨유 인수 검토 보도",
+    "source": "men",
+    "publishedAt": "2026-12-07T13:31:28.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "베컴"
+    ],
+    "playerTags": [],
+    "author": "Jack Flintham",
+    "transfer": null
+   },
+   {
+    "id": "fbf49f50bc4a",
+    "url": "https://www.dailystar.co.uk/sport/football/man-utds-eye-watering-takeover-37953699",
+    "title": "Man Utd's eye-watering takeover price set with key deadline approaching as bidders circle",
+    "ko": "맨유 인수가 기한 임박, 입찰자들 주시",
+    "source": "star",
+    "publishedAt": "2026-12-07T16:31:29.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Will Schofield",
+    "transfer": null
+   },
+   {
+    "id": "3e4e178b31fb",
+    "url": "https://www.chroniclelive.co.uk/sport/football/football-news/saudi-consortium-explores-man-utd-35021024",
+    "title": "Saudi consortium explores Man Utd takeover as PIF stance clear amid Newcastle United sale fear",
+    "ko": "사우디 컨소시엄, 맨유 인수 검토 움직임",
+    "source": "chronicle",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "newcastle"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Will Schofield, Claire Schofield",
+    "transfer": null
+   },
+   {
+    "id": "38f9bfe3e8b4",
+    "url": "https://www.footballinsider247.com/manchester-united/man-uniteds-would-be-saudi-owners-told-to-take-different-approach-to-newcastle",
+    "title": "Man United's would-be Saudi owners told to take different approach to Newcastle",
+    "ko": "맨유 사우디 인수 측, 뉴캐슬과 다른 접근법 필요",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-07T19:43:11.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "newcastle"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "021eccbf0c89",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/saudi-arabia-takeover-links-manchester-35020683",
+    "title": "Saudi Arabia takeover links at Manchester United prove one thing",
+    "ko": "맨유 사우디 인수설, 이번에도 현실성 논란",
+    "source": "men",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "334fc3693107",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-glazers-35024363",
+    "title": "Man United news LIVE: Two bidders eye takeover as Pochettino points finger at Premier League",
+    "ko": "맨유 실시간: 두 입찰자 인수 노려, 포체티노 프리미어리그 탓",
+    "source": "men",
+    "publishedAt": "2026-12-08T07:39:01.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jordan Seward",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 6,
+  "score": 1.32,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "The Sun",
+   "source": "sun",
+   "at": "2026-12-07T08:19:27.000Z",
+   "viaQuote": false
+  },
+  "headline": "Saudi Arabia takeover links at Manchester United prove one thing"
+ },
+ {
+  "slug": "ghedjemis-besiktas-transfer-20261208",
+  "mode": "llm",
+  "titleKo": "베식타스 파레스 게젬이스 영입 추진",
+  "createdAt": "2026-12-08T07:30:32.000Z",
+  "updatedAt": "2026-12-08T07:30:32.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "besiktas"
+  ],
+  "players": [
+   "파레스 게젬이스"
+  ],
+  "sig": [
+   "fares",
+   "ghedjemis",
+   "ara"
+  ],
+  "articles": [
+   {
+    "id": "07705a77006d",
+    "url": "https://www.fotomac.com.tr/besiktas/2026/12/08/besiktastan-fares-ghedjemis-harekati-ara-transfer-doneminde",
+    "title": "Beşiktaş'tan Fares Ghedjemis harekatı! Ara transfer döneminde...",
+    "ko": "베식타스, 파레스 게젬이스 작전 가동 중 — 겨울 이적시장",
+    "source": "fotomac",
+    "publishedAt": "2026-12-08T07:30:32.000Z",
+    "credited": null,
+    "clubs": [
+     "besiktas"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "파레스 게젬이스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "파레스 게젬이스",
+     "from": null,
+     "to": "베식타스"
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.71,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "07705a77006d",
+    "at": "2026-12-08T07:30:32.000Z",
+    "source": "fotomac",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "파레스 게젬이스",
+   "from": null,
+   "to": "베식타스"
+  },
+  "firstReport": {
+   "name": "포토마치 (베식타스)",
+   "source": "fotomac",
+   "at": "2026-12-08T07:30:32.000Z",
+   "viaQuote": false
+  },
+  "headline": "Beşiktaş'tan Fares Ghedjemis harekatı! Ara transfer döneminde..."
+ },
+ {
+  "slug": "liverpool-affairs-bezos-stake",
+  "mode": "llm",
+  "titleKo": "리버풀 베조스 컨소시엄 지분 인수 승인",
+  "createdAt": "2026-12-07T11:09:03.000Z",
+  "updatedAt": "2026-12-08T07:29:29.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "liverpool"
+  ],
+  "players": [],
+  "sig": [
+   "konsortium"
+  ],
+  "articles": [
+   {
+    "id": "56a199774889",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
+    "title": "Bezos consortium wins approval to buy Liverpool stake",
+    "ko": "베조스 컨소시엄, 리버풀 지분 인수 승인 받아",
+    "source": "bbc",
+    "publishedAt": "2026-12-07T11:09:03.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "7107ca46efa6",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/breaking-liverpool-fc-formally-complete-35021040",
+    "title": "Liverpool FC formally complete £2billion investment deal",
+    "ko": "리버풀, 20억 파운드 투자 계약 공식 완료",
+    "source": "lecho",
+    "publishedAt": "2026-12-07T11:32:46.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "9f663f7d3b47",
+    "url": "https://www.mirror.co.uk/sport/football/news/liverpools-2bn-investment-deal-complete-37952286",
+    "title": "Liverpool's £2bn investment deal complete after Independent Football Regulator approval",
+    "ko": "리버풀 21억 파운드 투자 계약 완료…독립 축구 규제기관 승인",
+    "source": "mirror",
+    "publishedAt": "2026-12-07T11:57:26.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "3c20dbf03440",
+    "url": "https://www.skysports.com/football/news/12040/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake",
+    "title": "Liverpool's Bezos deal: All the key questions answered",
+    "ko": "리버풀 베조스 인수 거래, 핵심 쟁점 정리",
+    "source": "sky",
+    "publishedAt": "2026-12-07T12:51:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "67e582f15439",
+    "url": "https://www.kicker.de/bezos-konsortium-steigt-beim-fc-liverpool-ein-1278930/artikel#omrss",
+    "title": "Bezos-Konsortium steigt beim FC Liverpool ein",
+    "ko": "베조스 컨소시엄, 리버풀 지분 인수에 나서",
+    "source": "kicker",
+    "publishedAt": "2026-12-07T13:25:12.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "abfc39526e6c",
+    "url": "https://as.com/futbol/internacional/la-premier-da-luz-verde-a-amazon-para-comprar-parte-del-liverpool-f202612-n/",
+    "title": "La Premier da luz verde a Amazon para comprar parte del Liverpool",
+    "ko": "프리미어리그, 아마존의 리버풀 지분 인수에 청신호",
+    "source": "as",
+    "publishedAt": "2026-12-07T13:46:02.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Pablo Montaño",
+    "transfer": null
+   },
+   {
+    "id": "cf98b1f4cb40",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/liverpool/detalhe/consorcio-de-jeff-bezos-recebe-luz-verde-para-comprar-38-do-liverpool",
+    "title": "Consórcio de Jeff Bezos recebe luz verde para comprar 38% do Liverpool",
+    "ko": "베조스 컨소시엄, 리버풀 지분 38% 매입 승인",
+    "source": "record",
+    "publishedAt": "2026-12-07T15:21:27.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "transfer",
+    "stage": "done",
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d814281d3016",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jeff-bezos-net-worth-liverpool-35022719",
+    "title": "Jeff Bezos' staggering net worth as Liverpool complete £2billion investment deal",
+    "ko": "제프 베조스 자산 규모 주목…리버풀 20억 파운드 투자 합의 완료",
+    "source": "lecho",
+    "publishedAt": "2026-12-07T15:33:07.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jack Flintham",
+    "transfer": null
+   },
+   {
+    "id": "98e48e8cad15",
+    "url": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
+    "title": "Billionaire Jeff Bezos-backed consortium gets approval to buy Liverpool stake",
+    "ko": "베조스 지원 컨소시엄, 리버풀 지분 인수 승인 받아",
+    "source": "espn",
+    "publishedAt": "2026-12-07T15:43:09.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Beth Lindop",
+    "transfer": null
+   },
+   {
+    "id": "7317d65f7084",
+    "url": "https://www.lequipe.fr/Football/Actualites/Feu-vert-pour-l-entree-du-fondateur-d-amazon-jeff-bezos-au-capital-de-liverpool/1749170#at_medium=RSS_feeds",
+    "title": "Feu vert pour l'entrée du fondateur d'Amazon Jeff Bezos au capital de Liverpool",
+    "ko": "아마존 창업자 베이조스, 리버풀 지분 투자 허가 떨어져",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T18:09:29.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Némir Chelhot",
+    "transfer": null
+   },
+   {
+    "id": "512d5d471c63",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jeff-bezos-consortium-tipped-full-35024351",
+    "title": "Jeff Bezos consortium tipped for full Liverpool takeover as transfer warning issued after £2bn deal",
+    "ko": "베조스 컨소시엄, 리버풀 전면 인수 유력…거액 딜 뒤 이적 경고",
+    "source": "lecho",
+    "publishedAt": "2026-12-08T07:29:29.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Wheelock",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 9,
+  "score": 1.71,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-12-07T11:09:03.000Z",
+   "viaQuote": false
+  },
+  "headline": "Bezos consortium wins approval to buy Liverpool stake"
+ },
+ {
+  "slug": "aston-villa-psg-2026-12-09",
+  "mode": "llm",
+  "titleKo": "아스톤 빌라 대 PSG 챔피언스리그 경기",
+  "createdAt": "2026-12-06T19:51:01.000Z",
+  "updatedAt": "2026-12-08T07:15:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "aston-villa",
+   "psg"
+  ],
+  "players": [
+   "파비안 루이스",
+   "음바예",
+   "누노 멘데스",
+   "이브라힘 음바예",
+   "데지레 두에",
+   "흐비차 크바라츠헬리아"
+  ],
+  "sig": [
+   "fabian",
+   "ruiz",
+   "ligue"
+  ],
+  "articles": [
+   {
+    "id": "b9fdf39c488d",
+    "url": "https://www.lequipe.fr/Football/Actualites/Toujours-un-doute-concernant-fabian-ruiz-avant-aston-villa-psg-en-ligue-des-champions/1748950#at_medium=RSS_feeds",
+    "title": "Toujours un doute concernant Fabian Ruiz avant Aston Villa-PSG en Ligue des champions",
+    "ko": "아스톤 빌라-PSG 챔피언스리그 앞두고 파비안 루이스 출전 여부 여전히 불투명",
+    "source": "lequipe",
+    "publishedAt": "2026-12-06T19:51:01.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa",
+     "psg"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "파비안 루이스"
+    ],
+    "playerTags": [],
+    "author": "Jules Beaucamp",
+    "transfer": null
+   },
+   {
+    "id": "9d646f25f4e9",
+    "url": "https://www.lequipe.fr/Football/Actualites/Fabian-ruiz-forfait-le-groupe-du-psg-pour-le-deplacement-a-aston-villa-en-ligue-des-champions/1749052#at_medium=RSS_feeds",
+    "title": "Fabian Ruiz forfait : le groupe du PSG pour le déplacement à Aston Villa en Ligue des champions",
+    "ko": "PSG, 아스톤 빌라 원정 명단 발표…파비안 루이스 제외",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T11:22:11.000Z",
+    "credited": null,
+    "clubs": [
+     "psg",
+     "aston-villa"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "파비안 루이스"
+    ],
+    "playerTags": [],
+    "author": "Vincent Miffon",
+    "transfer": null
+   },
+   {
+    "id": "8fb4967f8e6d",
+    "url": "https://www.lequipe.fr/Football/Actualites/Unai-emery-a-propos-d-ibrahim-mbaye-avant-aston-villa-psg-en-ligue-des-champions-par-rapport-a-mes-attentes-il-est-a-50/1749109#at_medium=RSS_feeds",
+    "title": "Unai Emery à propos d'Ibrahim Mbaye, avant Aston Villa-PSG en Ligue des champions : « Par rapport à mes attentes, il est à 50 % »",
+    "ko": "에메리, 음바예 기대치 50%라며 애스턴 빌라-PSG전 언급",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T15:39:34.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa",
+     "psg"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "이브라힘 음바예"
+    ],
+    "playerTags": [],
+    "author": "Régis Dupont",
+    "transfer": null
+   },
+   {
+    "id": "3d11b6776b6d",
+    "url": "https://www.lequipe.fr/Football/Actualites/Nuno-mendes-avant-d-affronter-aston-villa-en-ligue-des-champions-au-psg-une-defaite-n-est-jamais-acceptable/1749169#at_medium=RSS_feeds",
+    "title": "Nuno Mendes avant d'affronter Aston Villa en Ligue des champions : « Au PSG, une défaite n'est jamais acceptable »",
+    "ko": "누노 멘데스, 애스턴 빌라전 앞두고 PSG 패배 용납 불가 강조",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T18:05:25.000Z",
+    "credited": null,
+    "clubs": [
+     "psg",
+     "aston-villa"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "누노 멘데스"
+    ],
+    "playerTags": [],
+    "author": "Régis Dupont",
+    "transfer": null
+   },
+   {
+    "id": "b5d6c29cacf4",
+    "url": "https://www.lequipe.fr/Football/Actualites/Mayulu-ou-ferran-mbaye-contre-ses-ex-les-dernieres-indiscretions-a-la-veille-d-aston-villa-psg/1749186#at_medium=RSS_feeds",
+    "title": "Mayulu ou Ferran ? Mbaye contre ses ex ? Les dernières indiscrétions à la veille d'Aston Villa-PSG",
+    "ko": "마율루 아니면 페란? 음바예 전 소속팀 상대 논란, 아스톤 빌라 대 PSG 전날 정보",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T19:29:45.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa",
+     "psg"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "음바예"
+    ],
+    "playerTags": [],
+    "author": "Régis Dupont",
+    "transfer": null
+   },
+   {
+    "id": "7bfbe2441171",
+    "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/antevisao-do-aston-villa-psg-bicampeao-quer-puxar-dos-galoes",
+    "title": "Antevisão do Aston Villa-PSG: bicampeão quer puxar dos galões",
+    "ko": "아스톤 빌라 대 PSG 경기 미리보기, 2연패 노리는 PSG 기세 과시",
+    "source": "record",
+    "publishedAt": "2026-12-07T22:40:00.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa",
+     "psg"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "c1b37473b5c6",
+    "url": "https://www.lequipe.fr/Football/Article/Le-psg-sans-doue-ni-kvaratskhelia-va-pouvoir-mesurer-sa-force-sur-la-pelouse-d-aston-villa-un-des-adversaires-qui-l-ont-le-plus-bouscule-depuis-deux-saisons/1749183#at_medium=RSS_feeds",
+    "title": "Le PSG, sans Doué ni Kvaratskhelia, va pouvoir mesurer sa force sur la pelouse d'Aston Villa, un des adversaires qui l'ont le plus bousculé depuis deux saisons",
+    "ko": "도에·크바라츠헬리아 없이 PSG, 애스턴 빌라 원정 나서",
+    "source": "lequipe",
+    "publishedAt": "2026-12-08T06:45:00.000Z",
+    "credited": null,
+    "clubs": [
+     "psg",
+     "aston-villa"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "데지레 두에",
+     "흐비차 크바라츠헬리아"
+    ],
+    "playerTags": [
+     "khvicha-kvaratskhelia",
+     "desire-doue"
+    ],
+    "author": "Vincent Duluc",
+    "transfer": null
+   },
+   {
+    "id": "a901e20edd57",
+    "url": "https://www.lequipe.fr/Football/Video/Ligue-des-champions-aston-villa-unai-emery-avant-d-affronter-le-psg-ce-sera-un-match-different-des-precedents/20247217#at_medium=RSS_feeds",
+    "title": "Emery avant d'affronter le PSG : « Ce sera un match différent des précédents »",
+    "ko": "에메리 감독, PSG전 앞두고 이전과 다른 경기가 될 것이라 언급",
+    "source": "lequipe",
+    "publishedAt": "2026-12-08T06:49:00.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa",
+     "psg"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "04f69ecee4f3",
+    "url": "https://www.thesun.co.uk/sport/41294771/aston-villa-psg-champions-league-predictions/",
+    "title": "Aston Villa vs PSG | Champions League predictions, preview and free bets",
+    "ko": "아스톤 빌라 대 PSG 챔피언스리그 경기 예측과 프리뷰",
+    "source": "sun",
+    "publishedAt": "2026-12-08T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa",
+     "psg"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Craig Mahood",
+    "transfer": null
+   },
+   {
+    "id": "c2f5c47d60c0",
+    "url": "https://www.thesun.co.uk/sport/41295190/aston-villa-psg-free-bets-bet-builder/",
+    "title": "Aston Villa vs PSG: Get £50 in free bets, plus our 10/1 BuildABet tip | Sky Bet",
+    "ko": "아스톤 빌라 대 PSG 경기 무료 베팅과 추천 픽",
+    "source": "sun",
+    "publishedAt": "2026-12-08T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa",
+     "psg"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Craig Mahood",
+    "transfer": null
+   },
+   {
+    "id": "59f276741766",
+    "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-aston-villa-psg-en-ligue-des-champions/1749019#at_medium=RSS_feeds",
+    "title": "À quelle heure et sur quelle chaîne voir Aston Villa - PSG en Ligue des champions ?",
+    "ko": "아스톤 빌라 대 PSG 챔피언스리그 경기 중계 정보",
+    "source": "lequipe",
+    "publishedAt": "2026-12-08T07:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa",
+     "psg"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Lucas Pérès",
+    "transfer": null
+   }
+  ],
+  "recentSources": 3,
+  "sourceCount": 3,
+  "score": 2.34,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "khvicha-kvaratskhelia",
+   "desire-doue"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-06T19:51:01.000Z",
+   "viaQuote": false
+  },
+  "headline": "À quelle heure et sur quelle chaîne voir Aston Villa - PSG en Ligue des champions ?"
+ },
+ {
+  "slug": "everton-manager-future-20261208",
+  "mode": "llm",
+  "titleKo": "에버턴 모예스 감독 거취 논란",
+  "createdAt": "2026-12-08T07:15:00.000Z",
+  "updatedAt": "2026-12-08T07:15:00.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "everton"
+  ],
+  "players": [],
+  "sig": [
+   "moyes"
+  ],
+  "articles": [
+   {
+    "id": "9e3b442133eb",
+    "url": "https://www.footballinsider247.com/everton/david-moyes-has-given-evertons-next-owners-another-reason-to-ditch-him",
+    "title": "David Moyes has given Everton's next owners another reason to ditch him",
+    "ko": "모예스, 에버턴 차기 구단주에게 자신을 경질할 또 다른 이유 제공",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-08T07:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "everton"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.49,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-08T07:15:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "David Moyes has given Everton's next owners another reason to ditch him"
+ },
+ {
+  "slug": "van-breemen-injury",
+  "mode": "llm",
+  "titleKo": "판 브레멘 발목 부상 검사 결과",
+  "createdAt": "2026-12-08T07:05:00.000Z",
+  "updatedAt": "2026-12-08T07:05:00.000Z",
+  "category": "injury",
+  "stage": null,
+  "clubs": [],
+  "players": [
+   "핀 판 브레멘"
+  ],
+  "sig": [
+   "breemen"
+  ],
+  "articles": [
+   {
+    "id": "4c0a205e1230",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/famalicao/detalhe/finn-van-breemen-sem-fratura-no-tornozelo-direito",
+    "title": "Finn van Breemen sem fratura no tornozelo direito",
+    "ko": "핀 판 브레멘, 오른쪽 발목 골절 없음 확인",
+    "source": "record",
+    "publishedAt": "2026-12-08T07:05:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "핀 판 브레멘"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.59,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-08T07:05:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Finn van Breemen sem fratura no tornozelo direito"
+ },
+ {
+  "slug": "ligue1-affairs-tv-rights-tender",
+  "mode": "llm",
+  "titleKo": "리그1 TV 중계권 입찰 협상",
+  "createdAt": "2026-12-03T06:15:00.000Z",
+  "updatedAt": "2026-12-08T07:01:41.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "ligue",
+   "vincent",
+   "labrune"
+  ],
+  "articles": [
+   {
+    "id": "6b81b6ad2b73",
+    "url": "https://www.lequipe.fr/Football/Article/Comment-vincent-labrune-s-est-implique-dans-cet-appel-d-offres-des-droits-tv-de-la-ligue-1/1748041#at_medium=RSS_feeds",
+    "title": "Anticipation et tractations : l'appel d'offres des droits TV de la Ligue 1 2027-2032, le baroud d'honneur de Vincent Labrune",
+    "ko": "리그1 2027~2032 TV 중계권 입찰 줄다리기",
+    "source": "lequipe",
+    "publishedAt": "2026-12-03T06:15:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Arnaud Hermant",
+    "transfer": null
+   },
+   {
+    "id": "9f5c15c1f312",
+    "url": "https://www.lequipe.fr/Medias/Actualites/Offres-envoyees-par-mail-comite-de-pilotage-protocole-de-deux-jours-et-resultat-vendredi-tout-savoir-sur-l-appel-d-offres-de-la-ligue-1/1748022#at_medium=RSS_feeds",
+    "title": "Offres envoyées par mail, comité de pilotage, protocole de deux jours et résultat vendredi : tout savoir sur l'appel d'offres de la Ligue 1",
+    "ko": "리그1 TV 중계권 입찰 제안서 메일 발송, 금요일 결과 발표 예정",
+    "source": "lequipe",
+    "publishedAt": "2026-12-03T06:30:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Etienne Moatti",
+    "transfer": null
+   },
+   {
+    "id": "25655fb512b1",
+    "url": "https://www.lequipe.fr/Medias/Actualites/Canal-n-a-pas-transmis-d-offre-a-la-lfp-pour-les-droits-de-la-ligue-1-bein-sports-oui/1748123#at_medium=RSS_feeds",
+    "title": "Canal+ n'a pas transmis d'offre à la LFP pour les droits de la Ligue 1, beIN Sports oui",
+    "ko": "칼플러스, 리그1 중계권 제안서 미제출…beIN 스포츠는 제출",
+    "source": "lequipe",
+    "publishedAt": "2026-12-03T10:53:53.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Etienne Moatti",
+    "transfer": null
+   },
+   {
+    "id": "7aa2c62c86c7",
+    "url": "https://www.lequipe.fr/Medias/Actualites/Rmc-sport-n-a-pas-candidate-a-l-acquisition-des-droits-tv-de-la-ligue-1/1748147#at_medium=RSS_feeds",
+    "title": "RMC Sport n'a pas candidaté à l'acquisition des droits TV de la Ligue 1",
+    "ko": "RMC 스포츠, 리그1 TV 중계권 인수 신청 안 해",
+    "source": "lequipe",
+    "publishedAt": "2026-12-03T12:44:21.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Etienne Moatti",
+    "transfer": null
+   },
+   {
+    "id": "03c557b69b58",
+    "url": "https://as.com/futbol/internacional/lio-televisivo-en-francia-f202612-n/",
+    "title": "Lío televisivo en Francia",
+    "ko": "프랑스 TV 중계 혼란 논란",
+    "source": "as",
+    "publishedAt": "2026-12-03T16:39:08.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Andrés Onrubia",
+    "transfer": null
+   },
+   {
+    "id": "40294d5079e4",
+    "url": "https://www.lequipe.fr/Medias/Actualites/-ils-ne-sont-pas-prets-le-conseil-d-administration-de-la-lfp-pour-les-droits-tv-de-la-ligue-1-repousse-apres-21-heures/1748505#at_medium=RSS_feeds",
+    "title": "« Ils ne sont pas prêts » : le conseil d'administration de la LFP pour les droits TV de la Ligue 1 repoussé après 21 heures",
+    "ko": "LFP 이사회, 리그1 TV 중계권 논의 21시 이후로 연기",
+    "source": "lequipe",
+    "publishedAt": "2026-12-04T17:57:18.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Sacha Nokovitch",
+    "transfer": null
+   },
+   {
+    "id": "7cad1db0f6db",
+    "url": "https://www.lequipe.fr/Medias/Actualites/La-lfp-repousse-sa-decision-pour-l-attribution-ou-non-des-droits-de-la-ligue-1-pour-2027-2032/1748556#at_medium=RSS_feeds",
+    "title": "La LFP repousse sa décision pour l'attribution ou non des droits de la Ligue 1 pour 2027-2032",
+    "ko": "프랑스 리그1 2027~2032 중계권 배분 결정이 연기됨",
+    "source": "lequipe",
+    "publishedAt": "2026-12-04T21:36:12.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Sacha Nokovitch",
+    "transfer": null
+   },
+   {
+    "id": "91a2622c4445",
+    "url": "https://www.record.pt/internacional/paises/franca/detalhe/liga-francesa-adia-decisao-sobre-os-direitos-de-tv-da-ligue-1",
+    "title": "Liga francesa adia decisão sobre os direitos de TV da Ligue 1",
+    "ko": "프랑스 리그, 리그1 TV 중계권 결정 연기",
+    "source": "record",
+    "publishedAt": "2026-12-04T22:42:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "fe3767108aea",
+    "url": "https://www.lequipe.fr/Medias/Article/Dans-le-match-entre-disney-et-bein-pour-les-droits-tv-de-la-ligue-1-la-lfp-joue-la-prolongation/1748583#at_medium=RSS_feeds",
+    "title": "La LFP joue la prolongation",
+    "ko": "프랑스 리그, TV 중계권 협상 연장",
+    "source": "lequipe",
+    "publishedAt": "2026-12-04T23:16:42.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Sacha Nokovitch",
+    "transfer": null
+   },
+   {
+    "id": "8fb70a2fd79b",
+    "url": "https://www.lequipe.fr/Football/Article/-je-suis-vaccine-on-apprend-tout-dans-les-journaux-apres-un-enieme-appel-d-offres-pour-les-droits-du-championnat-le-fatalisme-regne-chez-les-employes-de-ligue-1/1748567#at_medium=RSS_feeds",
+    "title": "« On apprend tout dans les journaux » : le fatalisme règne chez les employés de Ligue 1+ en attendant le résultat de l'appel d'offres sur les droits du Championnat",
+    "ko": "리그1 TV 중계권 입찰 결과 대기 속 직원들 체념",
+    "source": "lequipe",
+    "publishedAt": "2026-12-05T04:45:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Arnaud Hermant",
+    "transfer": null
+   },
+   {
+    "id": "907363878d2b",
+    "url": "https://www.lequipe.fr/Medias/Actualites/-on-va-encore-passer-pour-des-rigolos-les-dirigeants-de-ligue-1-et-de-ligue-2-en-salle-d-attente-apres-le-report-de-la-decision-pour-l-attribution-des-droits-tele-du-championnat/1748587#at_medium=RSS_feeds",
+    "title": "« On va encore passer pour des rigolos » : les dirigeants de Ligue 1 et de Ligue 2 en salle d'attente après le report de la décision pour l'attribution des droits télé du Championnat",
+    "ko": "리그1·리그2 TV 중계권 결정 또 연기, 구단 당국자들 대기",
+    "source": "lequipe",
+    "publishedAt": "2026-12-05T05:15:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Arnaud Hermant",
+    "transfer": null
+   },
+   {
+    "id": "20bf8ad562ce",
+    "url": "https://www.lequipe.fr/Football/Article/Du-milliard-au-marasme-la-chute-des-droits-tv-de-la-ligue-1-un-echec-constant-signe-vincent-labrune-qui-ne-profite-qu-au-psg/1748992#at_medium=RSS_feeds",
+    "title": "Du milliard au marasme : la chute des droits TV de la Ligue 1, un échec constant signé Vincent Labrune qui ne profite qu'au PSG",
+    "ko": "리그1 TV 중계권 하락, 빈센트 라브륀 실패 지적",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T05:25:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Vincent Duluc",
+    "transfer": null
+   },
+   {
+    "id": "0b7b820ec677",
+    "url": "https://www.lequipe.fr/Medias/Actualites/Droits-tv-de-la-ligue-1-un-conseil-d-administration-de-la-lfp-reuni-ce-lundi/1749036#at_medium=RSS_feeds",
+    "title": "Droits TV de la Ligue 1 : un conseil d'administration de la LFP réuni ce lundi",
+    "ko": "리그1 TV 중계권 관련 LFP 이사회 월요일 소집",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T09:30:22.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Etienne Moatti",
+    "transfer": null
+   },
+   {
+    "id": "aa2cb42ef2af",
+    "url": "https://www.lequipe.fr/Medias/Actualites/Bein-sports-a-formule-une-nouvelle-offre-pour-les-droits-tv-de-la-ligue-1/1749078#at_medium=RSS_feeds",
+    "title": "beIN Sports a formulé une nouvelle offre pour les droits TV de la Ligue 1",
+    "ko": "beIN 스포츠, 리그1 TV 중계권에 새 제안",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T13:16:09.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Sacha Nokovitch",
+    "transfer": null
+   },
+   {
+    "id": "ba282b368a64",
+    "url": "https://www.lequipe.fr/Medias/Actualites/Disney-a-aussi-rehausse-son-offre-et-presente-un-plan-pour-elargir-le-public-de-la-ligue-1/1749089#at_medium=RSS_feeds",
+    "title": "Disney+ a aussi rehaussé son offre et présenté un plan pour élargir le public de la Ligue 1",
+    "ko": "디즈니+, 리그1 시청 확대 위해 제안 상향",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T14:01:16.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Loïc Tanzi",
+    "transfer": null
+   },
+   {
+    "id": "1e512aa513c5",
+    "url": "https://www.lequipe.fr/Medias/Actualites/Malgre-de-nouvelles-offres-de-bein-sports-et-disney-la-lfp-veut-patienter-pour-trancher/1749172#at_medium=RSS_feeds",
+    "title": "Malgré de nouvelles offres de beIN Sports et Disney+, la LFP veut patienter pour trancher",
+    "ko": "beIN·디즈니+ 새 제안에도 LFP, 결정 미루며 신중 모드",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T18:26:27.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Sacha Nokovitch",
+    "transfer": null
+   },
+   {
+    "id": "5d4762327274",
+    "url": "https://www.lequipe.fr/Football/Actualites/La-lfp-a-convoque-un-nouveau-conseil-d-administration-ce-mardi-a-16h30-pour-attribuer-les-droits-tv-de-la-ligue-1/1749245#at_medium=RSS_feeds",
+    "title": "Fin du suspense ? La LFP a convoqué un nouveau conseil d'administration ce mardi à 16h30 pour attribuer les droits TV de la Ligue 1",
+    "ko": "프랑스 리그1 이사회, 오늘 16시30분 TV 중계권 배분 결정 위해 소집",
+    "source": "lequipe",
+    "publishedAt": "2026-12-08T07:01:41.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Arnaud Hermant",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 3,
+  "score": 1.58,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-03T06:15:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Fin du suspense ? La LFP a convoqué un nouveau conseil d'administration ce mardi à 16h30 pour attribuer les droits TV de la Ligue 1"
+ },
+ {
+  "slug": "arsenal-real-madrid-2026-12-09",
+  "mode": "llm",
+  "titleKo": "아스널 대 레알 마드리드 챔피언스리그 경기",
+  "createdAt": "2026-12-04T15:16:38.000Z",
+  "updatedAt": "2026-12-08T07:00:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "arsenal",
+   "real-madrid",
+   "tottenham"
+  ],
+  "players": [
+   "데이비드 라야",
+   "데클란 라이스"
+  ],
+  "sig": [
+   "mikel"
+  ],
+  "articles": [
+   {
+    "id": "8b566cc02472",
+    "url": "https://www.football.london/arsenal-fc/news/arsenal-real-madrid-tickets-champions-35010809",
+    "title": "'Limited' Arsenal vs Real Madrid tickets on sale for huge Champions League clash",
+    "ko": "아스널 대 레알 마드리드 챔피언스리그 빅매치 티켓 제한 판매",
+    "source": "fblondon",
+    "publishedAt": "2026-12-04T15:16:38.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "real-madrid"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jake Hackney",
+    "transfer": null
+   },
+   {
+    "id": "4a26ef32955a",
+    "url": "https://www.football.london/arsenal-fc/fixtures-results/arsenal-lose-real-madrid-mikel-35019697",
+    "title": "Arsenal will lose to Real Madrid if Mikel Arteta makes Tottenham mistake again",
+    "ko": "아르테타, 토트넘 실수 반복하면 아스널 레알전 패배 우려",
+    "source": "fblondon",
+    "publishedAt": "2026-12-07T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "real-madrid",
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tom Canton",
+    "transfer": null
+   },
+   {
+    "id": "8e8c5305a505",
+    "url": "https://www.football.london/arsenal-fc/news/david-raya-sets-declan-rice-35020750",
+    "title": "David Raya sets Declan Rice goalscoring target for huge Arsenal vs Real Madrid clash",
+    "ko": "라야, 아스널-레알 마드리드 대결 앞두고 데클란 라이스 득점 목표 제시",
+    "source": "fblondon",
+    "publishedAt": "2026-12-07T12:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "real-madrid"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "데이비드 라야",
+     "데클란 라이스"
+    ],
+    "playerTags": [
+     "declan-rice"
+    ],
+    "author": "Tom Canton",
+    "transfer": null
+   },
+   {
+    "id": "80d788c2f2a7",
+    "url": "https://www.thesun.co.uk/sport/41294473/arsenal-real-madrid-champions-league-sky-bet-boost/",
+    "title": "Arsenal vs Real Madrid: Get 50/1 for Gunners OR 60/1 Los Blancos to win Champions League tie with Sky Bet",
+    "ko": "아스널 대 레알 마드리드 챔피언스리그 배당 안내",
+    "source": "sun",
+    "publishedAt": "2026-12-07T15:22:53.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "real-madrid"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Craig Mahood",
+    "transfer": null
+   },
+   {
+    "id": "67bc1135225a",
+    "url": "https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle",
+    "title": "Arteta: Madrid tie 'best way' for Arsenal to break cycle of poor results",
+    "ko": "아르테타 \"레알전이 아스널의 부진 고리 끊을 최선의 기회\"",
+    "source": "espn",
+    "publishedAt": "2026-12-07T15:43:09.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "real-madrid"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "James Olley",
+    "transfer": null
+   },
+   {
+    "id": "e738c45cca6d",
+    "url": "https://www.football.london/arsenal-fc/arsenal-real-madrid-mbappe-injury-35023494",
+    "title": "Real Madrid get Arsenal injury boost in double update before Champions League clash",
+    "ko": "레알 마드리드, 챔피언스리그 아스널전 앞두고 아스널 부상 소식에 웃음",
+    "source": "fblondon",
+    "publishedAt": "2026-12-08T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "real-madrid",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ryan Taylor",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 3,
+  "score": 1.57,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "declan-rice"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football.London",
+   "source": "fblondon",
+   "at": "2026-12-04T15:16:38.000Z",
+   "viaQuote": false
+  },
+  "headline": "Real Madrid get Arsenal injury boost in double update before Champions League clash"
+ },
+ {
+  "slug": "livramento-injury",
+  "mode": "llm",
+  "titleKo": "리브라멘토 부상 상태 새 차질",
+  "createdAt": "2026-12-08T07:00:00.000Z",
+  "updatedAt": "2026-12-08T07:00:00.000Z",
+  "category": "injury",
+  "stage": null,
+  "clubs": [
+   "newcastle"
+  ],
+  "players": [
+   "티노 리브라멘토"
+  ],
+  "sig": [
+   "tino",
+   "livramento"
+  ],
+  "articles": [
+   {
+    "id": "41c2a672f0e5",
+    "url": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-learn-tino-livramento-35021409",
+    "title": "Newcastle United learn Tino Livramento injury fate after new setback",
+    "ko": "리브라멘토 부상 상태 새 차질 소식, 뉴캐슬 우려",
+    "source": "chronicle",
+    "publishedAt": "2026-12-08T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "티노 리브라멘토"
+    ],
+    "playerTags": [],
+    "author": "Stuart Jamieson",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.57,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Chronicle Live (뉴캐슬)",
+   "source": "chronicle",
+   "at": "2026-12-08T07:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Newcastle United learn Tino Livramento injury fate after new setback"
+ },
+ {
+  "slug": "man-utd-affairs-finance-windfall",
+  "mode": "llm",
+  "titleKo": "맨유 재정 호재, 추가 1억 파운드 확보",
+  "createdAt": "2026-12-08T06:50:00.000Z",
+  "updatedAt": "2026-12-08T06:50:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [],
+  "sig": [
+   "borson"
+  ],
+  "articles": [
+   {
+    "id": "d03d42a320d3",
+    "url": "https://www.footballinsider247.com/manchester-united/stefan-borson-man-united-having-great-year-financially-after-landing-extra-100m",
+    "title": "Stefan Borson: Man United having 'great year financially' after landing extra '£100m'",
+    "ko": "맨유, 재정 호재로 추가 1억 파운드 확보했다는 보도",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-08T06:50:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.46,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-08T06:50:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Stefan Borson: Man United having 'great year financially' after landing extra '£100m'"
+ },
+ {
+  "slug": "newcastle-affairs-pif-takeover",
+  "mode": "llm",
+  "titleKo": "PIF 뉴캐슬 행보, 인수 발판 분석",
+  "createdAt": "2026-12-08T06:50:00.000Z",
+  "updatedAt": "2026-12-08T06:50:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "newcastle"
+  ],
+  "players": [],
+  "sig": [],
+  "articles": [
+   {
+    "id": "7039d909969f",
+    "url": "https://www.footballinsider247.com/newcastle-united/finance/pifs-latest-newcastle-move-has-built-staircase-to-2bn-takeover-club-adviser",
+    "title": "PIF's latest Newcastle move has built 'staircase' to £2bn takeover - Club adviser",
+    "ko": "PIF 뉴캐슬 행보, 20억 파운드 인수 발판 될 수 있다는 분석",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-08T06:50:00.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.46,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-08T06:50:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "PIF's latest Newcastle move has built 'staircase' to £2bn takeover - Club adviser"
+ },
+ {
+  "slug": "newcastle-affairs-finance-gap",
+  "mode": "llm",
+  "titleKo": "뉴캐슬 2억 5천만 파운드 재정 구멍",
+  "createdAt": "2026-12-08T06:50:00.000Z",
+  "updatedAt": "2026-12-08T06:50:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "newcastle"
+  ],
+  "players": [],
+  "sig": [],
+  "articles": [
+   {
+    "id": "cae3a3f6638e",
+    "url": "https://www.footballinsider247.com/newcastle-united/newcastles-250m-black-hole-laid-bare-it-could-cost-them-for-years-to-come",
+    "title": "Newcastle's £250m black hole laid bare, it could cost them for years to come",
+    "ko": "뉴캐슬 2억 5천만 파운드 재정 구멍, 수년간 부담 우려",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-08T06:50:00.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.46,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-08T06:50:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Newcastle's £250m black hole laid bare, it could cost them for years to come"
+ },
+ {
+  "slug": "liverpool-manager-future",
+  "mode": "llm",
+  "titleKo": "리버풀 이라올라 감독 선택 논란",
+  "createdAt": "2026-12-03T08:56:07.000Z",
+  "updatedAt": "2026-12-08T06:44:06.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "liverpool",
+   "chelsea"
+  ],
+  "players": [
+   "이삭",
+   "도미니크 소보슬러이"
+  ],
+  "sig": [
+   "iraola",
+   "alonso"
+  ],
+  "articles": [
+   {
+    "id": "4d451c45a881",
+    "url": "https://www.espn.com/soccer/story/_/id/50664323/liverpool-manager-chelsea-andoni-iraola-xabi-alonso",
+    "title": "Were Liverpool right to pick Iraola over Alonso? A win over Chelsea would confirm it",
+    "ko": "리버풀, 알론소 대신 이라올라 선택 정당성 첼시전이 가른다",
+    "source": "espn",
+    "publishedAt": "2026-12-03T08:56:07.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool",
+     "chelsea"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Beth Lindop",
+    "transfer": null
+   },
+   {
+    "id": "c4f57c025ee2",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-decision-andoni-iraola-35006538",
+    "title": "Alexander Isak decision that Andoni Iraola can't avoid is staring Liverpool in the face",
+    "ko": "이삭 결정 임박…이라올라 리버풀 선택 피할 수 없어",
+    "source": "lecho",
+    "publishedAt": "2026-12-04T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak"
+    ],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "25a4099db7a5",
+    "url": "https://www.mirror.co.uk/sport/football/news/iroala-liverpool-goal-sunderland-wirtz-37944345",
+    "title": "Andoni Iraola responds after Pro Ref admit 'mistake' in controversial Liverpool goal",
+    "ko": "이라올라, 리버풀 논란 골 판정 실수 인정에 반응",
+    "source": "mirror",
+    "publishedAt": "2026-12-04T11:17:57.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Nathan Ridley",
+    "transfer": null
+   },
+   {
+    "id": "2c35b6e95339",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alonso-iraola-chelsea-liverpool-manager-35010338",
+    "title": "Xabi Alonso was my first choice for Liverpool boss - here's what I think of Andoni Iraola",
+    "ko": "호르헤 발락 대신 이라올라 평가…알론소가 1순위였다는 증언",
+    "source": "lecho",
+    "publishedAt": "2026-12-04T12:46:01.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Aaron Morris",
+    "transfer": null
+   },
+   {
+    "id": "e7e77e383e69",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-take-blame-chelsea-35014565",
+    "title": "Andoni Iraola has to take blame at Chelsea as standout Liverpool attacker says it all",
+    "ko": "이라올라 첼시전 책임론, 리버풀 공격수 발언 주목",
+    "source": "lecho",
+    "publishedAt": "2026-12-06T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool",
+     "chelsea"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ian Doyle",
+    "transfer": null
+   },
+   {
+    "id": "c4db384bba50",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-faces-major-dominik-35018509",
+    "title": "Andoni Iraola faces major Dominik Szoboszlai decision as Liverpool issue exposed",
+    "ko": "이라올라, 소보슬라이 결정 직면…리버풀 문제 드러나",
+    "source": "lecho",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "도미니크 소보슬라이"
+    ],
+    "playerTags": [
+     "dominik-szoboszlai"
+    ],
+    "author": "Ian Doyle",
+    "transfer": null
+   },
+   {
+    "id": "eeefa611df8e",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-biggest-problem-against-chelsea-35018084",
+    "title": "Liverpool's biggest problem against Chelsea wasn't fatigue - it was Andoni Iraola's setup",
+    "ko": "리버풀, 첼시전 패배 원인은 피로 아닌 이라올라의 전술 세팅",
+    "source": "lecho",
+    "publishedAt": "2026-12-07T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool",
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Morgan King",
+    "transfer": null
+   },
+   {
+    "id": "13c426ef4438",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-now-take-champions-35021316",
+    "title": "Andoni Iraola now has to take Champions League gamble to help lethargic Liverpool",
+    "ko": "이라올라, 무기력한 리버풀 위해 챔피언스리그 도박 필요",
+    "source": "lecho",
+    "publishedAt": "2026-12-07T15:14:06.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "937a1f90850c",
+    "url": "https://www.mirror.co.uk/sport/football/news/liverpool-steven-gerrard-andoni-iraola-37954736",
+    "title": "Steven Gerrard points finger at Andoni Iraola and sends demand to Liverpool boss",
+    "ko": "제라드, 리버풀 이라올라 감독 향해 요구 전달",
+    "source": "mirror",
+    "publishedAt": "2026-12-08T06:44:06.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Meade",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 3,
+  "score": 0.45,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "alexander-isak",
+   "dominik-szoboszlai"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "ESPN",
+   "source": "espn",
+   "at": "2026-12-03T08:56:07.000Z",
+   "viaQuote": false
+  },
+  "headline": "Andoni Iraola now has to take Champions League gamble to help lethargic Liverpool"
+ },
+ {
+  "slug": "havertz-odegaard-contract",
+  "mode": "llm",
+  "titleKo": "하베르츠·외데고르 재계약 협상",
+  "createdAt": "2026-12-08T06:00:00.000Z",
+  "updatedAt": "2026-12-08T06:00:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "arsenal"
+  ],
+  "players": [
+   "하베르츠",
+   "외데고르"
+  ],
+  "sig": [
+   "havertz",
+   "martin",
+   "odegaard",
+   "mikel"
+  ],
+  "articles": [
+   {
+    "id": "f66a277b0818",
+    "url": "https://www.football.london/arsenal-fc/transfer-news/kai-havertz-martin-odegaard-contract-35023122",
+    "title": "Kai Havertz and Martin Odegaard contract renewals will be Mikel Arteta and Arsenal’s biggest test",
+    "ko": "하베르츠·외데고르 재계약, 아르테타와 아스널 최대 시험대",
+    "source": "fblondon",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "하베르츠",
+     "외데고르"
+    ],
+    "playerTags": [
+     "martin-odegaard"
+    ],
+    "author": "Tom Canton",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.32,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "martin-odegaard"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football.London",
+   "source": "fblondon",
+   "at": "2026-12-08T06:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Kai Havertz and Martin Odegaard contract renewals will be Mikel Arteta and Arsenal’s biggest test"
+ },
+ {
+  "slug": "liverpool-affairs-new-ceo",
+  "mode": "llm",
+  "titleKo": "리버풀 신임 최고책임자 비사티아 면담 의미",
+  "createdAt": "2026-12-08T06:00:00.000Z",
+  "updatedAt": "2026-12-08T06:00:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "liverpool"
+  ],
+  "players": [],
+  "sig": [
+   "amit",
+   "bhatia",
+   "fsg"
+  ],
+  "articles": [
+   {
+    "id": "366e9626496b",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ive-met-new-liverpool-chief-35022749",
+    "title": "I've met new Liverpool chief Amit Bhatia - £2billion FSG deal could signal new transfer era",
+    "ko": "리버풀 신임 최고책임자 비사티아 면담, FSG 20억 파운드 거래 의미는",
+    "source": "lecho",
+    "publishedAt": "2026-12-08T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "John Aldridge, Paul Gorst",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.32,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Liverpool Echo",
+   "source": "lecho",
+   "at": "2026-12-08T06:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "I've met new Liverpool chief Amit Bhatia - £2billion FSG deal could signal new transfer era"
+ },
+ {
+  "slug": "arsenal-affairs-finances",
+  "mode": "llm",
+  "titleKo": "아스널 재정 분석",
+  "createdAt": "2026-12-08T05:12:35.000Z",
+  "updatedAt": "2026-12-08T05:12:35.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "arsenal"
+  ],
+  "players": [],
+  "sig": [
+   "kroenkes"
+  ],
+  "articles": [
+   {
+    "id": "ce32062effe8",
+    "url": "https://www.nytimes.com/athletic/7844772/2026/12/08/arsenal-finances-contracts-transfers-kroenke-loan/",
+    "title": "Arsenal finances: New contracts, redundancies and Kroenkes loan explained",
+    "ko": null,
+    "source": "athletic",
+    "publishedAt": "2026-12-08T05:12:35.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.73,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "디 애슬레틱",
+   "source": "athletic",
+   "at": "2026-12-08T05:12:35.000Z",
+   "viaQuote": false
+  },
+  "headline": "Arsenal finances: New contracts, redundancies and Kroenkes loan explained"
+ },
+ {
+  "slug": "bayern-prague-2026-12-09",
+  "mode": "llm",
+  "titleKo": "바이에른 대 프라하 경기",
+  "createdAt": "2026-12-07T12:26:47.000Z",
+  "updatedAt": "2026-12-08T05:00:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "bayern"
+  ],
+  "players": [
+   "알폰소 데이비스",
+   "울라이히",
+   "우파메카노"
+  ],
+  "sig": [
+   "aufstellung",
+   "prag",
+   "kompany",
+   "davies",
+   "comeback",
+   "aussicht"
+  ],
+  "articles": [
+   {
+    "id": "ffe2b84a991e",
+    "url": "https://www.tz.de/sport/fc-bayern/bayern-aufstellung-gegen-prag-kompany-verkuendet-davies-rueckkehr-zr-94626556.html",
+    "title": "Bayern-Aufstellung gegen Prag: Kompany stellt Davies-Comeback in Aussicht",
+    "ko": "바이에른 프라하전 선발 구상, 콤파니 데이비스 복귀 시사",
+    "source": "tz",
+    "publishedAt": "2026-12-07T12:26:47.000Z",
+    "credited": null,
+    "clubs": [
+     "bayern"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "알폰소 데이비스"
+    ],
+    "playerTags": [],
+    "author": "Maximilian Bohne",
+    "transfer": null
+   },
+   {
+    "id": "bce92be6b04c",
+    "url": "https://www.tz.de/sport/fc-bayern/fc-bayern-droht-gegen-slavia-prag-millionen-verlust-94627328.html",
+    "title": "Bayern droht gegen Slavia Prag erneuter Millionen-Verlust in der Champions League",
+    "ko": "바이에른, 슬라비아 프라하전서 챔피언스리그 재정 손실 우려",
+    "source": "tz",
+    "publishedAt": "2026-12-07T14:48:04.000Z",
+    "credited": null,
+    "clubs": [
+     "bayern"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Manuel Bonke, Hanna Raif",
+    "transfer": null
+   },
+   {
+    "id": "178f616c2ee5",
+    "url": "https://www.tz.de/sport/fc-bayern/david-jarolim-warnt-fc-bayern-vor-cl-stolperstein-slavia-prag-94627426.html",
+    "title": "Bayern muss aufpassen: Slavia-Kenner warnt vor Champions-League-Stolperstein",
+    "ko": "바이에른, 슬라비아 프라하 상대 챔피언스리그 복병 경계",
+    "source": "tz",
+    "publishedAt": "2026-12-07T15:20:32.000Z",
+    "credited": null,
+    "clubs": [
+     "bayern"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "323bc3a14c59",
+    "url": "https://www.lequipe.fr/Football/Actualites/Sven-ulreich-pressenti-dayot-upamecano-incertain-le-bayern-munich-se-presente-encore-avec-un-groupe-reduit-en-ligue-des-champions/1749162#at_medium=RSS_feeds",
+    "title": "Sven Ulreich pressenti, Dayot Upamecano incertain : le Bayern Munich se présente encore avec un groupe réduit en Ligue des champions",
+    "ko": "바이에른, 울라이히 복귀 가능성 속 우파메카노 불투명한 채 챔스 명단 축소",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T17:49:57.000Z",
+    "credited": null,
+    "clubs": [
+     "bayern"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "울라이히",
+     "우파메카노"
+    ],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "67ece5bb37a9",
+    "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/antevisao-do-bayern-slavia-bavaros-sao-super-favoritos",
+    "title": "Antevisão do Bayern-Slavia: Bávaros são super favoritos",
+    "ko": "바이에른 대 슬라비아 프라하 경기 미리보기, 바이에른 압도적 우세",
+    "source": "record",
+    "publishedAt": "2026-12-07T22:46:16.000Z",
+    "credited": null,
+    "clubs": [
+     "bayern"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "cdc5f0374c3e",
+    "url": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-slavia-prag-heute-live-im-tv-stream-1278850/artikel#omrss",
+    "title": "Wer überträgt FC Bayern München gegen Slavia Prag heute live im TV & Stream?",
+    "ko": "바이에른 뮌헨 대 슬라비아 프라하 경기 TV·스트리밍 중계 정보",
+    "source": "kicker",
+    "publishedAt": "2026-12-08T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "bayern"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 4,
+  "score": 1.49,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "tz (바이에른)",
+   "source": "tz",
+   "at": "2026-12-07T12:26:47.000Z",
+   "viaQuote": false
+  },
+  "headline": "Wer überträgt FC Bayern München gegen Slavia Prag heute live im TV & Stream?"
+ },
+ {
+  "slug": "liverpool-porto-2026-12-09",
+  "mode": "llm",
+  "titleKo": "리버풀 대 포르투 챔피언스리그 경기",
+  "createdAt": "2026-12-07T12:39:00.000Z",
+  "updatedAt": "2026-12-08T04:53:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "liverpool",
+   "porto"
+  ],
+  "players": [],
+  "sig": [
+   "gözübüyük"
+  ],
+  "articles": [
+   {
+    "id": "7d5d43dec015",
+    "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/serdar-gozubuyuk-vai-arbitrar-liverpool-fc-porto",
+    "title": "Serdar Gözübüyük vai arbitrar Liverpool-FC Porto",
+    "ko": "구쥐뒤위 심판, 리버풀-포르투 경기 주심 배정",
+    "source": "record",
+    "publishedAt": "2026-12-07T12:39:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool",
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "433233e5530b",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/tres-mil-vozes-apoiam-o-fc-porto-em-anfield",
+    "title": "Três mil vozes apoiam o FC Porto em Anfield",
+    "ko": "3만 명의 목소리, 안필드에서 FC 포르투 지지",
+    "source": "record",
+    "publishedAt": "2026-12-08T04:53:00.000Z",
+    "credited": null,
+    "clubs": [
+     "porto",
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.09,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-07T12:39:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Três mil vozes apoiam o FC Porto em Anfield"
+ },
+ {
+  "slug": "man-city-barcelona-transfer",
+  "mode": "llm",
+  "titleKo": "맨시티-바르셀로나 거래 당혹",
+  "createdAt": "2026-12-08T04:00:00.000Z",
+  "updatedAt": "2026-12-08T04:00:00.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "barcelona",
+   "man-city"
+  ],
+  "players": [],
+  "sig": [],
+  "articles": [
+   {
+    "id": "80c00ee75669",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/barcelona-disbelief-over-man-city-35023648",
+    "title": "Barcelona in disbelief over Man City deal they did not need or expect",
+    "ko": "바르셀로나, 기대하지 않았던 맨시티 거래에 당혹감",
+    "source": "men",
+    "publishedAt": "2026-12-08T04:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "barcelona",
+     "man-city"
+    ],
+    "category": "transfer",
+    "stage": "done",
+    "players": [],
+    "playerTags": [],
+    "author": "Simon Bajkowski",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.93,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "80c00ee75669",
+    "at": "2026-12-08T04:00:00.000Z",
+    "source": "men",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Manchester Evening News",
+   "source": "men",
+   "at": "2026-12-08T04:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Barcelona in disbelief over Man City deal they did not need or expect"
+ },
+ {
+  "slug": "sporting-roma-incident",
+  "mode": "llm",
+  "titleKo": "스포르팅·로마 서포터 이탈리아 충돌",
+  "createdAt": "2026-12-08T01:10:00.000Z",
+  "updatedAt": "2026-12-08T01:10:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "roma"
+  ],
+  "players": [],
+  "sig": [
+   "sporting",
+   "itália"
+  ],
+  "articles": [
+   {
+    "id": "78c1dc100615",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/ultras-de-sporting-e-roma-envolvidos-em-confrontos-em-italia",
+    "title": "Ultras de Sporting e Roma envolvidos em confrontos em Itália",
+    "ko": "스포르팅·로마 울트라스, 이탈리아서 충돌",
+    "source": "record",
+    "publishedAt": "2026-12-08T01:10:00.000Z",
+    "credited": null,
+    "clubs": [
+     "roma"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.57,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-08T01:10:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Ultras de Sporting e Roma envolvidos em confrontos em Itália"
+ },
+ {
+  "slug": "jardim-flamengo-manager-future",
+  "mode": "llm",
+  "titleKo": "자르딤 플라멩구 감독 이별",
+  "createdAt": "2026-12-07T23:04:45.000Z",
+  "updatedAt": "2026-12-07T23:04:45.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "jardim",
+   "flamengo",
+   "agradeço"
+  ],
+  "articles": [
+   {
+    "id": "8343f67db111",
+    "url": "https://www.record.pt/internacional/paises/brasil/detalhe/leonardo-jardim-despede-se-do-flamengo-agradeco-a-todos-os-que-ajudaram-a-ganhar-o-decacampeonato",
+    "title": "Leonardo Jardim despede-se do Flamengo: «Agradeço a todos os que ajudaram a ganhar o decacampeonato»",
+    "ko": "레오나르두 자르딤, 플라멩구 작별 인사",
+    "source": "record",
+    "publishedAt": "2026-12-07T23:04:45.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.4,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-07T23:04:45.000Z",
+   "viaQuote": false
+  },
+  "headline": "Leonardo Jardim despede-se do Flamengo: «Agradeço a todos os que ajudaram a ganhar o decacampeonato»"
+ },
+ {
+  "slug": "porto-affairs-communication-dispute",
+  "mode": "llm",
+  "titleKo": "포르투 커뮤니케이션 게릴라전 논쟁",
+  "createdAt": "2026-12-07T23:00:00.000Z",
+  "updatedAt": "2026-12-07T23:00:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "almeida",
+   "gonçalves"
+  ],
+  "articles": [
+   {
+    "id": "4636b528fed3",
+    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/vitor-almeida-goncalves-e-o-pedido-do-fc-porto-o-que-esta-aqui-em-causa-e-uma-guerrilha-de-comunicacao",
+    "title": "Vítor Almeida Gonçalves e o pedido do FC Porto: «O que está aqui em causa é uma 'guerrilha' de comunicação»",
+    "ko": "FC 포르투 측 \"커뮤니케이션 게릴라전\" 주장, 비트르 알메이다 곤설베스 발언",
+    "source": "record",
+    "publishedAt": "2026-12-07T23:00:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.39,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-07T23:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Vítor Almeida Gonçalves e o pedido do FC Porto: «O que está aqui em causa é uma 'guerrilha' de comunicação»"
+ },
+ {
+  "slug": "sevilla-malaga-2026-12-06",
+  "mode": "llm",
+  "titleKo": "세비야 대 말라가 경기 결과 요약",
+  "createdAt": "2026-12-07T22:16:19.000Z",
+  "updatedAt": "2026-12-07T22:43:46.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [],
+  "players": [
+   "유소프 포파나",
+   "바르가스"
+  ],
+  "sig": [
+   "fofana",
+   "séville",
+   "malaga"
+  ],
+  "articles": [
+   {
+    "id": "04c9208ddc92",
+    "url": "https://www.lequipe.fr/Football/Actualites/Youssouf-fofana-encore-buteur-seville-etrille-malaga/1749226#at_medium=RSS_feeds",
+    "title": "Youssouf Fofana encore buteur, Séville étrille Malaga",
+    "ko": "유소프 포파나, 세비야 대 말라가 경기서 골",
+    "source": "lequipe",
+    "publishedAt": "2026-12-07T22:16:19.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "유소프 포파나"
+    ],
+    "playerTags": [],
+    "author": "Némir Chelhot",
+    "transfer": null
+   },
+   {
+    "id": "bf461e7e95c4",
+    "url": "https://www.kicker.de/doppelpack-vargas-sevilla-schraubt-malaga-mit-6-1-auseinander-1279048/video#omrss",
+    "title": "Doppelpack Vargas: Sevilla schraubt Malaga mit 6:1 auseinander",
+    "ko": "바르가스 멀티골, 세비야 말라가를 6대1로 대파",
+    "source": "kicker",
+    "publishedAt": "2026-12-07T22:37:50.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "바르가스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "bdad468f5352",
+    "url": "https://as.com/futbol/videos/resumen-y-goles-del-sevilla-vs-malaga-jornada-15-de-laliga-ea-sports-f202612-v/",
+    "title": "Resumen y goles del Sevilla vs. Málaga, jornada 15 de LaLiga EA Sports",
+    "ko": "세비야 대 말라가 6대1 경기 요약과 골 장면 정리",
+    "source": "as",
+    "publishedAt": "2026-12-07T22:43:46.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "LALIGA",
+    "transfer": null
+   }
+  ],
+  "recentSources": 3,
+  "sourceCount": 3,
+  "score": 1.09,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-07T22:16:19.000Z",
+   "viaQuote": false
+  },
+  "headline": "Resumen y goles del Sevilla vs. Málaga, jornada 15 de LaLiga EA Sports"
+ },
+ {
+  "slug": "south-africa-footballer-murder-incident",
+  "mode": "llm",
+  "titleKo": "전 남아공 축구선수 살해 사건",
+  "createdAt": "2026-12-07T17:16:57.000Z",
+  "updatedAt": "2026-12-07T22:40:57.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "south",
+   "africa",
+   "johannesburg"
+  ],
+  "articles": [
+   {
+    "id": "1f68eb1fa968",
+    "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+    "title": "Former South Africa footballer found murdered in Johannesburg",
+    "ko": "전 남아공 축구선수, 요하네스버그서 살해된 채 발견",
+    "source": "bbc",
+    "publishedAt": "2026-12-07T17:16:57.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "960dc9d2c0e9",
+    "url": "https://www.dailystar.co.uk/sport/football/thando-mngomeni-south-africa-dead-37954508",
+    "title": "Murder probe as international footballer found stabbed to death in street",
+    "ko": "국제대표 선수 길거리 피살, 살인 수사 착수",
+    "source": "star",
+    "publishedAt": "2026-12-07T22:40:57.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tom McGhie",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 2,
+  "score": 0.11,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-12-07T17:16:57.000Z",
+   "viaQuote": false
+  },
+  "headline": "Former South Africa footballer found murdered in Johannesburg"
+ },
+ {
+  "slug": "haaland-barcelona-transfer-20261207",
+  "mode": "llm",
+  "titleKo": "홀란 바르셀로나 이적 희망",
+  "createdAt": "2026-12-07T22:36:44.000Z",
+  "updatedAt": "2026-12-07T22:36:44.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "barcelona",
+   "man-city"
+  ],
+  "players": [
+   "엘링 홀란"
+  ],
+  "sig": [
+   "erling",
+   "haaland"
+  ],
+  "articles": [
+   {
+    "id": "e7003db70a9a",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
+    "title": "Haaland wants to join Barcelona - Tuesday's gossip",
+    "ko": "홀란, 바르셀로나 이적 원한다는 보도",
+    "source": "bbc",
+    "publishedAt": "2026-12-07T21:16:15.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "엘링 홀란"
+    ],
+    "playerTags": [
+     "erling-haaland"
+    ],
+    "author": null,
+    "transfer": {
+     "player": "엘링 홀란",
+     "from": "맨체스터 시티",
+     "to": "바르셀로나"
+    }
+   },
+   {
+    "id": "e53ed6894ace",
+    "url": "https://www.mirror.co.uk/sport/football/transfer-news/erling-haaland-barcelona-man-city-37954488",
+    "title": "Barcelona boss opens door to Erling Haaland transfer amid Man City turmoil",
+    "ko": "바르셀로나 감독, 맨시티 혼란 속 엘링 홀란 영입 여지 열어",
+    "source": "mirror",
+    "publishedAt": "2026-12-07T22:36:44.000Z",
+    "credited": null,
+    "clubs": [
+     "barcelona",
+     "man-city"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "엘링 홀란"
+    ],
+    "playerTags": [
+     "erling-haaland"
+    ],
+    "author": "Dan Marsh",
+    "transfer": {
+     "player": "엘링 홀란",
+     "from": "맨체스터 시티",
+     "to": "바르셀로나"
+    }
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 0.2,
+  "topTier": 4,
+  "stageHistory": [
+   {
+    "id": "e7003db70a9a",
+    "at": "2026-12-07T21:16:15.000Z",
+    "source": "bbc",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [
+   "erling-haaland"
+  ],
+  "transfer": {
+   "player": "엘링 홀란",
+   "from": "맨체스터 시티",
+   "to": "바르셀로나"
+  },
+  "firstReport": {
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-12-07T21:16:15.000Z",
+   "viaQuote": false
+  },
+  "headline": "Barcelona boss opens door to Erling Haaland transfer amid Man City turmoil"
+ },
+ {
+  "slug": "real-madrid-affairs-var-criticism",
+  "mode": "llm",
+  "titleKo": "레알 무리뉴 VAR 판정 비판",
+  "createdAt": "2026-12-07T11:31:46.000Z",
+  "updatedAt": "2026-12-07T22:16:42.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "real-madrid"
+  ],
+  "players": [],
+  "sig": [
+   "var"
+  ],
+  "articles": [
+   {
+    "id": "dcd278d24840",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cr62pjd87gz6o?at_medium=RSS&at_campaign=rss",
+    "title": "Mourinho criticises VAR officials after Real red card",
+    "ko": "무리뉴, 레알 레드카드 후 VAR 심판진 비판",
+    "source": "bbc",
+    "publishedAt": "2026-12-07T11:31:46.000Z",
+    "credited": null,
+    "clubs": [
+     "real-madrid"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ef5b0a54e0f9",
+    "url": "https://as.com/futbol/los-datos-que-indignan-al-madrid-f202612-n/",
+    "title": "Los datos que indignan al Madrid",
+    "ko": "레알 마드리드를 분노케 하는 수치들",
+    "source": "as",
+    "publishedAt": "2026-12-07T12:46:32.000Z",
+    "credited": null,
+    "clubs": [
+     "real-madrid"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Carlos Forjanes",
+    "transfer": null
+   },
+   {
+    "id": "10c96848f2aa",
+    "url": "https://as.com/futbol/baptista-si-te-arbitran-mal-es-normal-que-mourinho-lo-diga-f202612-n/",
+    "title": "Baptista: “Si te arbitran mal, es normal que Mourinho lo diga”",
+    "ko": "바티스타, 잘못된 판정 나오면 무리뉴가 말하는 건 당연하다",
+    "source": "as",
+    "publishedAt": "2026-12-07T22:16:42.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tomás Roncero",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 2,
+  "score": 0.35,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-12-07T11:31:46.000Z",
+   "viaQuote": false
+  },
+  "headline": "Mourinho criticises VAR officials after Real red card"
  },
  {
   "slug": "sevilla-malaga-2026-12-07",
@@ -3183,7 +5664,7 @@
   ],
   "recentSources": 3,
   "sourceCount": 3,
-  "score": 1.67,
+  "score": 0.92,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3239,7 +5720,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.58,
+  "score": 0.32,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3290,7 +5771,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.58,
+  "score": 0.31,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3353,7 +5834,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.54,
+  "score": 0.29,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3402,7 +5883,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.56,
+  "score": 0.3,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3467,7 +5948,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 1.09,
+  "score": 0.59,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4888,7 +7369,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 13,
-  "score": 0.15,
+  "score": 0.08,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -4947,7 +7428,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.15,
+  "score": 0.08,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -5035,7 +7516,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.44,
+  "score": 0.26,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5048,121 +7529,6 @@
    "viaQuote": false
   },
   "headline": "Fiorentina - Cagliari: Tor zum 2:1 durch Pellegrino in der 44. Minute"
- },
- {
-  "slug": "man-utd-leipzig-2026-12-09",
-  "mode": "llm",
-  "titleKo": "맨유 대 라이프치히 챔피언스리그 경기",
-  "createdAt": "2026-12-07T12:14:53.000Z",
-  "updatedAt": "2026-12-07T20:23:04.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "leipzig",
-   "man-utd"
-  ],
-  "players": [
-   "자이발트",
-   "에스테베"
-  ],
-  "sig": [
-   "seiwald",
-   "esteve"
-  ],
-  "articles": [
-   {
-    "id": "de07cf79bde1",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-27-man-training-35020068",
-    "title": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
-    "ko": "맨유, 라이프치히전 훈련 명단 발표…핵심 선수 결장",
-    "source": "men",
-    "publishedAt": "2026-12-07T12:06:02.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "2c75e8e57f42",
-    "url": "https://www.kicker.de/leipzig-muss-im-old-trafford-auf-seiwald-und-esteve-verzichten-1278897/artikel#omrss",
-    "title": "Leipzig muss im Old Trafford auf Seiwald und Esteve verzichten",
-    "ko": "라이프치히, 올드트래퍼드 원정에 자이발트·에스테베 결장",
-    "source": "kicker",
-    "publishedAt": "2026-12-07T12:14:53.000Z",
-    "credited": null,
-    "clubs": [
-     "leipzig",
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "자이발트",
-     "에스테베"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "c7502442de9d",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-without-nine-35021980",
-    "title": "Manchester United could be without NINE first-team players vs RB Leipzig",
-    "ko": "맨유, 라이프치히전 주전 9명 결장 가능성",
-    "source": "men",
-    "publishedAt": "2026-12-07T15:18:17.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "7da426448834",
-    "url": "https://www.kicker.de/gastspiel-bei-united-ist-eine-internationale-reifepruefung-fuer-rb-1279027/video#omrss",
-    "title": "Gastspiel bei United \"ist eine internationale Reifeprüfung für RB\"",
-    "ko": "RB 라이프치히, 맨유 원정은 '국제 무대 시험대'",
-    "source": "kicker",
-    "publishedAt": "2026-12-07T20:23:04.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "leipzig"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 2,
-  "score": 0.46,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Manchester Evening News",
-   "source": "men",
-   "at": "2026-12-07T12:06:02.000Z",
-   "viaQuote": false
-  },
-  "headline": "Gastspiel bei United \"ist eine internationale Reifeprüfung für RB\""
  },
  {
   "slug": "newcastle-sunderland-2026-12-06",
@@ -6039,9 +8405,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 7,
-  "score": 0.12,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -6090,9 +8456,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.64,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -6150,9 +8516,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.12,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [
    {
@@ -6177,172 +8543,6 @@
    "viaQuote": false
   },
   "headline": "Sources: Man United set sights on signing Fikayo Tomori in January"
- },
- {
-  "slug": "man-utd-affairs-saudi-bid",
-  "mode": "llm",
-  "titleKo": "맨유 인수 움직임, 사우디 컨소시엄 검토설",
-  "createdAt": "2026-12-07T08:19:27.000Z",
-  "updatedAt": "2026-12-07T19:43:11.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "man-utd",
-   "newcastle"
-  ],
-  "players": [
-   "베컴"
-  ],
-  "sig": [
-   "saudi"
-  ],
-  "articles": [
-   {
-    "id": "0f5428fa0940",
-    "url": "https://www.thesun.co.uk/sport/41291333/man-utd-saudi-takeover-bid-joel-avram-glazer/",
-    "title": "Man Utd takeover latest as Saudi consortium ‘consider bid’ for Premier League giants",
-    "ko": "사우디 컨소시엄, 맨유 인수 검토 보도",
-    "source": "sun",
-    "publishedAt": "2026-12-07T08:19:27.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Oli Gamp",
-    "transfer": null
-   },
-   {
-    "id": "8b8d0afcee9b",
-    "url": "https://www.dailystar.co.uk/sport/football/two-rival-bidders-plotting-man-37951328",
-    "title": "Two rival bidders plotting Man Utd takeover with club declared 'up for sale'",
-    "ko": "맨유 인수 경쟁 두 입찰자 물밑 작업, 구단 매각 대상으로 공식화",
-    "source": "star",
-    "publishedAt": "2026-12-07T09:21:33.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Will Schofield",
-    "transfer": null
-   },
-   {
-    "id": "fd631e7f70cc",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/man--united/detalhe/consorcio-da-arabia-saudita-pondera-avancar-com-proposta-para-comprar-manchester-united",
-    "title": "Consórcio da Arábia Saudita pondera avançar com proposta para comprar Manchester United",
-    "ko": "사우디 컨소시엄, 맨유 인수 제안 검토 가능성",
-    "source": "record",
-    "publishedAt": "2026-12-07T10:10:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "6007c27b6254",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/saudi-consortium-exploring-man-united-35020741",
-    "title": "Saudi consortium 'exploring Man United bid' after David Beckham approval",
-    "ko": "사우디 컨소시엄, 베컴 승인 후 맨유 인수 검토 보도",
-    "source": "men",
-    "publishedAt": "2026-12-07T13:31:28.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "베컴"
-    ],
-    "playerTags": [],
-    "author": "Jack Flintham",
-    "transfer": null
-   },
-   {
-    "id": "fbf49f50bc4a",
-    "url": "https://www.dailystar.co.uk/sport/football/man-utds-eye-watering-takeover-37953699",
-    "title": "Man Utd's eye-watering takeover price set with key deadline approaching as bidders circle",
-    "ko": "맨유 인수가 기한 임박, 입찰자들 주시",
-    "source": "star",
-    "publishedAt": "2026-12-07T16:31:29.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Will Schofield",
-    "transfer": null
-   },
-   {
-    "id": "3e4e178b31fb",
-    "url": "https://www.chroniclelive.co.uk/sport/football/football-news/saudi-consortium-explores-man-utd-35021024",
-    "title": "Saudi consortium explores Man Utd takeover as PIF stance clear amid Newcastle United sale fear",
-    "ko": "사우디 컨소시엄, 맨유 인수 검토 움직임",
-    "source": "chronicle",
-    "publishedAt": "2026-12-07T18:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "newcastle"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Will Schofield, Claire Schofield",
-    "transfer": null
-   },
-   {
-    "id": "38f9bfe3e8b4",
-    "url": "https://www.footballinsider247.com/manchester-united/man-uniteds-would-be-saudi-owners-told-to-take-different-approach-to-newcastle",
-    "title": "Man United's would-be Saudi owners told to take different approach to Newcastle",
-    "ko": "맨유 사우디 인수 측, 뉴캐슬과 다른 접근법 필요",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-07T19:43:11.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "newcastle"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 2,
-  "sourceCount": 6,
-  "score": 0.43,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "The Sun",
-   "source": "sun",
-   "at": "2026-12-07T08:19:27.000Z",
-   "viaQuote": false
-  },
-  "headline": "Saudi consortium explores Man Utd takeover as PIF stance clear amid Newcastle United sale fear"
  },
  {
   "slug": "chelsea-liverpool-2026-12-03",
@@ -7368,9 +9568,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 12,
-  "score": 0.12,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -7438,9 +9638,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.33,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -7455,295 +9655,6 @@
    "viaQuote": false
   },
   "headline": "Rayan Cherki, malade, s'est entraîné à part ce lundi avant le match de Ligue des champions entre le Barça et Manchester City"
- },
- {
-  "slug": "ligue1-affairs-tv-rights-tender",
-  "mode": "llm",
-  "titleKo": "리그1 TV 중계권 입찰 협상",
-  "createdAt": "2026-12-03T06:15:00.000Z",
-  "updatedAt": "2026-12-07T18:26:27.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "ligue",
-   "vincent",
-   "labrune"
-  ],
-  "articles": [
-   {
-    "id": "6b81b6ad2b73",
-    "url": "https://www.lequipe.fr/Football/Article/Comment-vincent-labrune-s-est-implique-dans-cet-appel-d-offres-des-droits-tv-de-la-ligue-1/1748041#at_medium=RSS_feeds",
-    "title": "Anticipation et tractations : l'appel d'offres des droits TV de la Ligue 1 2027-2032, le baroud d'honneur de Vincent Labrune",
-    "ko": "리그1 2027~2032 TV 중계권 입찰 줄다리기",
-    "source": "lequipe",
-    "publishedAt": "2026-12-03T06:15:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Arnaud Hermant",
-    "transfer": null
-   },
-   {
-    "id": "9f5c15c1f312",
-    "url": "https://www.lequipe.fr/Medias/Actualites/Offres-envoyees-par-mail-comite-de-pilotage-protocole-de-deux-jours-et-resultat-vendredi-tout-savoir-sur-l-appel-d-offres-de-la-ligue-1/1748022#at_medium=RSS_feeds",
-    "title": "Offres envoyées par mail, comité de pilotage, protocole de deux jours et résultat vendredi : tout savoir sur l'appel d'offres de la Ligue 1",
-    "ko": "리그1 TV 중계권 입찰 제안서 메일 발송, 금요일 결과 발표 예정",
-    "source": "lequipe",
-    "publishedAt": "2026-12-03T06:30:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Etienne Moatti",
-    "transfer": null
-   },
-   {
-    "id": "25655fb512b1",
-    "url": "https://www.lequipe.fr/Medias/Actualites/Canal-n-a-pas-transmis-d-offre-a-la-lfp-pour-les-droits-de-la-ligue-1-bein-sports-oui/1748123#at_medium=RSS_feeds",
-    "title": "Canal+ n'a pas transmis d'offre à la LFP pour les droits de la Ligue 1, beIN Sports oui",
-    "ko": "칼플러스, 리그1 중계권 제안서 미제출…beIN 스포츠는 제출",
-    "source": "lequipe",
-    "publishedAt": "2026-12-03T10:53:53.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Etienne Moatti",
-    "transfer": null
-   },
-   {
-    "id": "7aa2c62c86c7",
-    "url": "https://www.lequipe.fr/Medias/Actualites/Rmc-sport-n-a-pas-candidate-a-l-acquisition-des-droits-tv-de-la-ligue-1/1748147#at_medium=RSS_feeds",
-    "title": "RMC Sport n'a pas candidaté à l'acquisition des droits TV de la Ligue 1",
-    "ko": "RMC 스포츠, 리그1 TV 중계권 인수 신청 안 해",
-    "source": "lequipe",
-    "publishedAt": "2026-12-03T12:44:21.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Etienne Moatti",
-    "transfer": null
-   },
-   {
-    "id": "03c557b69b58",
-    "url": "https://as.com/futbol/internacional/lio-televisivo-en-francia-f202612-n/",
-    "title": "Lío televisivo en Francia",
-    "ko": "프랑스 TV 중계 혼란 논란",
-    "source": "as",
-    "publishedAt": "2026-12-03T16:39:08.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Andrés Onrubia",
-    "transfer": null
-   },
-   {
-    "id": "40294d5079e4",
-    "url": "https://www.lequipe.fr/Medias/Actualites/-ils-ne-sont-pas-prets-le-conseil-d-administration-de-la-lfp-pour-les-droits-tv-de-la-ligue-1-repousse-apres-21-heures/1748505#at_medium=RSS_feeds",
-    "title": "« Ils ne sont pas prêts » : le conseil d'administration de la LFP pour les droits TV de la Ligue 1 repoussé après 21 heures",
-    "ko": "LFP 이사회, 리그1 TV 중계권 논의 21시 이후로 연기",
-    "source": "lequipe",
-    "publishedAt": "2026-12-04T17:57:18.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Sacha Nokovitch",
-    "transfer": null
-   },
-   {
-    "id": "7cad1db0f6db",
-    "url": "https://www.lequipe.fr/Medias/Actualites/La-lfp-repousse-sa-decision-pour-l-attribution-ou-non-des-droits-de-la-ligue-1-pour-2027-2032/1748556#at_medium=RSS_feeds",
-    "title": "La LFP repousse sa décision pour l'attribution ou non des droits de la Ligue 1 pour 2027-2032",
-    "ko": "프랑스 리그1 2027~2032 중계권 배분 결정이 연기됨",
-    "source": "lequipe",
-    "publishedAt": "2026-12-04T21:36:12.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Sacha Nokovitch",
-    "transfer": null
-   },
-   {
-    "id": "91a2622c4445",
-    "url": "https://www.record.pt/internacional/paises/franca/detalhe/liga-francesa-adia-decisao-sobre-os-direitos-de-tv-da-ligue-1",
-    "title": "Liga francesa adia decisão sobre os direitos de TV da Ligue 1",
-    "ko": "프랑스 리그, 리그1 TV 중계권 결정 연기",
-    "source": "record",
-    "publishedAt": "2026-12-04T22:42:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "fe3767108aea",
-    "url": "https://www.lequipe.fr/Medias/Article/Dans-le-match-entre-disney-et-bein-pour-les-droits-tv-de-la-ligue-1-la-lfp-joue-la-prolongation/1748583#at_medium=RSS_feeds",
-    "title": "La LFP joue la prolongation",
-    "ko": "프랑스 리그, TV 중계권 협상 연장",
-    "source": "lequipe",
-    "publishedAt": "2026-12-04T23:16:42.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Sacha Nokovitch",
-    "transfer": null
-   },
-   {
-    "id": "8fb70a2fd79b",
-    "url": "https://www.lequipe.fr/Football/Article/-je-suis-vaccine-on-apprend-tout-dans-les-journaux-apres-un-enieme-appel-d-offres-pour-les-droits-du-championnat-le-fatalisme-regne-chez-les-employes-de-ligue-1/1748567#at_medium=RSS_feeds",
-    "title": "« On apprend tout dans les journaux » : le fatalisme règne chez les employés de Ligue 1+ en attendant le résultat de l'appel d'offres sur les droits du Championnat",
-    "ko": "리그1 TV 중계권 입찰 결과 대기 속 직원들 체념",
-    "source": "lequipe",
-    "publishedAt": "2026-12-05T04:45:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Arnaud Hermant",
-    "transfer": null
-   },
-   {
-    "id": "907363878d2b",
-    "url": "https://www.lequipe.fr/Medias/Actualites/-on-va-encore-passer-pour-des-rigolos-les-dirigeants-de-ligue-1-et-de-ligue-2-en-salle-d-attente-apres-le-report-de-la-decision-pour-l-attribution-des-droits-tele-du-championnat/1748587#at_medium=RSS_feeds",
-    "title": "« On va encore passer pour des rigolos » : les dirigeants de Ligue 1 et de Ligue 2 en salle d'attente après le report de la décision pour l'attribution des droits télé du Championnat",
-    "ko": "리그1·리그2 TV 중계권 결정 또 연기, 구단 당국자들 대기",
-    "source": "lequipe",
-    "publishedAt": "2026-12-05T05:15:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Arnaud Hermant",
-    "transfer": null
-   },
-   {
-    "id": "20bf8ad562ce",
-    "url": "https://www.lequipe.fr/Football/Article/Du-milliard-au-marasme-la-chute-des-droits-tv-de-la-ligue-1-un-echec-constant-signe-vincent-labrune-qui-ne-profite-qu-au-psg/1748992#at_medium=RSS_feeds",
-    "title": "Du milliard au marasme : la chute des droits TV de la Ligue 1, un échec constant signé Vincent Labrune qui ne profite qu'au PSG",
-    "ko": "리그1 TV 중계권 하락, 빈센트 라브륀 실패 지적",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T05:25:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Vincent Duluc",
-    "transfer": null
-   },
-   {
-    "id": "0b7b820ec677",
-    "url": "https://www.lequipe.fr/Medias/Actualites/Droits-tv-de-la-ligue-1-un-conseil-d-administration-de-la-lfp-reuni-ce-lundi/1749036#at_medium=RSS_feeds",
-    "title": "Droits TV de la Ligue 1 : un conseil d'administration de la LFP réuni ce lundi",
-    "ko": "리그1 TV 중계권 관련 LFP 이사회 월요일 소집",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T09:30:22.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Etienne Moatti",
-    "transfer": null
-   },
-   {
-    "id": "aa2cb42ef2af",
-    "url": "https://www.lequipe.fr/Medias/Actualites/Bein-sports-a-formule-une-nouvelle-offre-pour-les-droits-tv-de-la-ligue-1/1749078#at_medium=RSS_feeds",
-    "title": "beIN Sports a formulé une nouvelle offre pour les droits TV de la Ligue 1",
-    "ko": "beIN 스포츠, 리그1 TV 중계권에 새 제안",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T13:16:09.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Sacha Nokovitch",
-    "transfer": null
-   },
-   {
-    "id": "ba282b368a64",
-    "url": "https://www.lequipe.fr/Medias/Actualites/Disney-a-aussi-rehausse-son-offre-et-presente-un-plan-pour-elargir-le-public-de-la-ligue-1/1749089#at_medium=RSS_feeds",
-    "title": "Disney+ a aussi rehaussé son offre et présenté un plan pour élargir le public de la Ligue 1",
-    "ko": "디즈니+, 리그1 시청 확대 위해 제안 상향",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T14:01:16.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Loïc Tanzi",
-    "transfer": null
-   },
-   {
-    "id": "1e512aa513c5",
-    "url": "https://www.lequipe.fr/Medias/Actualites/Malgre-de-nouvelles-offres-de-bein-sports-et-disney-la-lfp-veut-patienter-pour-trancher/1749172#at_medium=RSS_feeds",
-    "title": "Malgré de nouvelles offres de beIN Sports et Disney+, la LFP veut patienter pour trancher",
-    "ko": "beIN·디즈니+ 새 제안에도 LFP, 결정 미루며 신중 모드",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T18:26:27.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Sacha Nokovitch",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 3,
-  "score": 0.33,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-03T06:15:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Malgré de nouvelles offres de beIN Sports et Disney+, la LFP veut patienter pour trancher"
  },
  {
   "slug": "kilmarnock-manager-future",
@@ -7856,9 +9767,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.49,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -7925,9 +9836,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.32,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -7940,219 +9851,6 @@
    "viaQuote": false
   },
   "headline": "Ponce mete a España en semifinales"
- },
- {
-  "slug": "liverpool-affairs-bezos-stake",
-  "mode": "llm",
-  "titleKo": "리버풀 베조스 컨소시엄 지분 인수 승인",
-  "createdAt": "2026-12-07T11:09:03.000Z",
-  "updatedAt": "2026-12-07T18:09:29.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "liverpool"
-  ],
-  "players": [],
-  "sig": [
-   "konsortium"
-  ],
-  "articles": [
-   {
-    "id": "56a199774889",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
-    "title": "Bezos consortium wins approval to buy Liverpool stake",
-    "ko": "베조스 컨소시엄, 리버풀 지분 인수 승인 받아",
-    "source": "bbc",
-    "publishedAt": "2026-12-07T11:09:03.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "7107ca46efa6",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/breaking-liverpool-fc-formally-complete-35021040",
-    "title": "Liverpool FC formally complete £2billion investment deal",
-    "ko": "리버풀, 20억 파운드 투자 계약 공식 완료",
-    "source": "lecho",
-    "publishedAt": "2026-12-07T11:32:46.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "9f663f7d3b47",
-    "url": "https://www.mirror.co.uk/sport/football/news/liverpools-2bn-investment-deal-complete-37952286",
-    "title": "Liverpool's £2bn investment deal complete after Independent Football Regulator approval",
-    "ko": "리버풀 21억 파운드 투자 계약 완료…독립 축구 규제기관 승인",
-    "source": "mirror",
-    "publishedAt": "2026-12-07T11:57:26.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "3c20dbf03440",
-    "url": "https://www.skysports.com/football/news/12040/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake",
-    "title": "Liverpool's Bezos deal: All the key questions answered",
-    "ko": "리버풀 베조스 인수 거래, 핵심 쟁점 정리",
-    "source": "sky",
-    "publishedAt": "2026-12-07T12:51:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "67e582f15439",
-    "url": "https://www.kicker.de/bezos-konsortium-steigt-beim-fc-liverpool-ein-1278930/artikel#omrss",
-    "title": "Bezos-Konsortium steigt beim FC Liverpool ein",
-    "ko": "베조스 컨소시엄, 리버풀 지분 인수에 나서",
-    "source": "kicker",
-    "publishedAt": "2026-12-07T13:25:12.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "abfc39526e6c",
-    "url": "https://as.com/futbol/internacional/la-premier-da-luz-verde-a-amazon-para-comprar-parte-del-liverpool-f202612-n/",
-    "title": "La Premier da luz verde a Amazon para comprar parte del Liverpool",
-    "ko": "프리미어리그, 아마존의 리버풀 지분 인수에 청신호",
-    "source": "as",
-    "publishedAt": "2026-12-07T13:46:02.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Pablo Montaño",
-    "transfer": null
-   },
-   {
-    "id": "cf98b1f4cb40",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/liverpool/detalhe/consorcio-de-jeff-bezos-recebe-luz-verde-para-comprar-38-do-liverpool",
-    "title": "Consórcio de Jeff Bezos recebe luz verde para comprar 38% do Liverpool",
-    "ko": "베조스 컨소시엄, 리버풀 지분 38% 매입 승인",
-    "source": "record",
-    "publishedAt": "2026-12-07T15:21:27.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "transfer",
-    "stage": "done",
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "d814281d3016",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jeff-bezos-net-worth-liverpool-35022719",
-    "title": "Jeff Bezos' staggering net worth as Liverpool complete £2billion investment deal",
-    "ko": "제프 베조스 자산 규모 주목…리버풀 20억 파운드 투자 합의 완료",
-    "source": "lecho",
-    "publishedAt": "2026-12-07T15:33:07.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Jack Flintham",
-    "transfer": null
-   },
-   {
-    "id": "98e48e8cad15",
-    "url": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
-    "title": "Billionaire Jeff Bezos-backed consortium gets approval to buy Liverpool stake",
-    "ko": "베조스 지원 컨소시엄, 리버풀 지분 인수 승인 받아",
-    "source": "espn",
-    "publishedAt": "2026-12-07T15:43:09.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Beth Lindop",
-    "transfer": null
-   },
-   {
-    "id": "7317d65f7084",
-    "url": "https://www.lequipe.fr/Football/Actualites/Feu-vert-pour-l-entree-du-fondateur-d-amazon-jeff-bezos-au-capital-de-liverpool/1749170#at_medium=RSS_feeds",
-    "title": "Feu vert pour l'entrée du fondateur d'Amazon Jeff Bezos au capital de Liverpool",
-    "ko": "아마존 창업자 베이조스, 리버풀 지분 투자 허가 떨어져",
-    "source": "lequipe",
-    "publishedAt": "2026-12-07T18:09:29.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Némir Chelhot",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 9,
-  "score": 0.31,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-12-07T11:09:03.000Z",
-   "viaQuote": false
-  },
-  "headline": "Bezos consortium wins approval to buy Liverpool stake"
  },
  {
   "slug": "dieng-injury",
@@ -8187,9 +9885,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.3,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -8393,9 +10091,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 4,
-  "score": 0.29,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -8462,9 +10160,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.29,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -8535,9 +10233,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.42,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -8550,55 +10248,6 @@
    "viaQuote": false
   },
   "headline": "Sheff Utd win appeal against Tanganga red card"
- },
- {
-  "slug": "south-africa-footballer-murder-incident",
-  "mode": "llm",
-  "titleKo": "전 남아공 축구선수 살해 사건",
-  "createdAt": "2026-12-07T17:16:57.000Z",
-  "updatedAt": "2026-12-07T17:16:57.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "south",
-   "africa",
-   "johannesburg"
-  ],
-  "articles": [
-   {
-    "id": "1f68eb1fa968",
-    "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-    "title": "Former South Africa footballer found murdered in Johannesburg",
-    "ko": "전 남아공 축구선수, 요하네스버그서 살해된 채 발견",
-    "source": "bbc",
-    "publishedAt": "2026-12-07T17:16:57.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 0.4,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-12-07T17:16:57.000Z",
-   "viaQuote": false
-  },
-  "headline": "Former South Africa footballer found murdered in Johannesburg"
  },
  {
   "slug": "yeo-cardiac-arrest-death-incident",
@@ -8638,9 +10287,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.26,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -8694,9 +10343,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.15,
+  "score": 0,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -21069,147 +22718,6 @@
   "headline": "Pochettino: Man United pre-match plans unchanged after fan protest"
  },
  {
-  "slug": "arsenal-real-madrid-2026-12-09",
-  "mode": "llm",
-  "titleKo": "아스널 대 레알 마드리드 챔피언스리그 경기",
-  "createdAt": "2026-12-04T15:16:38.000Z",
-  "updatedAt": "2026-12-07T15:43:09.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "arsenal",
-   "real-madrid",
-   "tottenham"
-  ],
-  "players": [
-   "데이비드 라야",
-   "데클란 라이스"
-  ],
-  "sig": [
-   "mikel"
-  ],
-  "articles": [
-   {
-    "id": "8b566cc02472",
-    "url": "https://www.football.london/arsenal-fc/news/arsenal-real-madrid-tickets-champions-35010809",
-    "title": "'Limited' Arsenal vs Real Madrid tickets on sale for huge Champions League clash",
-    "ko": "아스널 대 레알 마드리드 챔피언스리그 빅매치 티켓 제한 판매",
-    "source": "fblondon",
-    "publishedAt": "2026-12-04T15:16:38.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "real-madrid"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Jake Hackney",
-    "transfer": null
-   },
-   {
-    "id": "4a26ef32955a",
-    "url": "https://www.football.london/arsenal-fc/fixtures-results/arsenal-lose-real-madrid-mikel-35019697",
-    "title": "Arsenal will lose to Real Madrid if Mikel Arteta makes Tottenham mistake again",
-    "ko": "아르테타, 토트넘 실수 반복하면 아스널 레알전 패배 우려",
-    "source": "fblondon",
-    "publishedAt": "2026-12-07T06:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "real-madrid",
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tom Canton",
-    "transfer": null
-   },
-   {
-    "id": "8e8c5305a505",
-    "url": "https://www.football.london/arsenal-fc/news/david-raya-sets-declan-rice-35020750",
-    "title": "David Raya sets Declan Rice goalscoring target for huge Arsenal vs Real Madrid clash",
-    "ko": "라야, 아스널-레알 마드리드 대결 앞두고 데클란 라이스 득점 목표 제시",
-    "source": "fblondon",
-    "publishedAt": "2026-12-07T12:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "real-madrid"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "데이비드 라야",
-     "데클란 라이스"
-    ],
-    "playerTags": [
-     "declan-rice"
-    ],
-    "author": "Tom Canton",
-    "transfer": null
-   },
-   {
-    "id": "80d788c2f2a7",
-    "url": "https://www.thesun.co.uk/sport/41294473/arsenal-real-madrid-champions-league-sky-bet-boost/",
-    "title": "Arsenal vs Real Madrid: Get 50/1 for Gunners OR 60/1 Los Blancos to win Champions League tie with Sky Bet",
-    "ko": "아스널 대 레알 마드리드 챔피언스리그 배당 안내",
-    "source": "sun",
-    "publishedAt": "2026-12-07T15:22:53.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "real-madrid"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Craig Mahood",
-    "transfer": null
-   },
-   {
-    "id": "67bc1135225a",
-    "url": "https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle",
-    "title": "Arteta: Madrid tie 'best way' for Arsenal to break cycle of poor results",
-    "ko": "아르테타 \"레알전이 아스널의 부진 고리 끊을 최선의 기회\"",
-    "source": "espn",
-    "publishedAt": "2026-12-07T15:43:09.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "real-madrid"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "James Olley",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 3,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "declan-rice"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "Football.London",
-   "source": "fblondon",
-   "at": "2026-12-04T15:16:38.000Z",
-   "viaQuote": false
-  },
-  "headline": "Arteta: Madrid tie 'best way' for Arsenal to break cycle of poor results"
- },
- {
   "slug": "man-utd-coventry-2026-12-05",
   "mode": "llm",
   "titleKo": "맨유 대 코번트리 경기",
@@ -23305,202 +24813,6 @@
   "headline": "Maintenir Sébastien Tambouret ou recruter un entraîneur plus expérimenté : Rennes en pleine réflexion"
  },
  {
-  "slug": "liverpool-manager-future",
-  "mode": "llm",
-  "titleKo": "리버풀 이라올라 감독 선택 논란",
-  "createdAt": "2026-12-03T08:56:07.000Z",
-  "updatedAt": "2026-12-07T15:14:06.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "liverpool",
-   "chelsea"
-  ],
-  "players": [
-   "이삭",
-   "도미니크 소보슬러이"
-  ],
-  "sig": [
-   "iraola",
-   "alonso"
-  ],
-  "articles": [
-   {
-    "id": "4d451c45a881",
-    "url": "https://www.espn.com/soccer/story/_/id/50664323/liverpool-manager-chelsea-andoni-iraola-xabi-alonso",
-    "title": "Were Liverpool right to pick Iraola over Alonso? A win over Chelsea would confirm it",
-    "ko": "리버풀, 알론소 대신 이라올라 선택 정당성 첼시전이 가른다",
-    "source": "espn",
-    "publishedAt": "2026-12-03T08:56:07.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool",
-     "chelsea"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Beth Lindop",
-    "transfer": null
-   },
-   {
-    "id": "c4f57c025ee2",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-decision-andoni-iraola-35006538",
-    "title": "Alexander Isak decision that Andoni Iraola can't avoid is staring Liverpool in the face",
-    "ko": "이삭 결정 임박…이라올라 리버풀 선택 피할 수 없어",
-    "source": "lecho",
-    "publishedAt": "2026-12-04T05:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "이삭"
-    ],
-    "playerTags": [
-     "alexander-isak"
-    ],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "25a4099db7a5",
-    "url": "https://www.mirror.co.uk/sport/football/news/iroala-liverpool-goal-sunderland-wirtz-37944345",
-    "title": "Andoni Iraola responds after Pro Ref admit 'mistake' in controversial Liverpool goal",
-    "ko": "이라올라, 리버풀 논란 골 판정 실수 인정에 반응",
-    "source": "mirror",
-    "publishedAt": "2026-12-04T11:17:57.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Nathan Ridley",
-    "transfer": null
-   },
-   {
-    "id": "2c35b6e95339",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alonso-iraola-chelsea-liverpool-manager-35010338",
-    "title": "Xabi Alonso was my first choice for Liverpool boss - here's what I think of Andoni Iraola",
-    "ko": "호르헤 발락 대신 이라올라 평가…알론소가 1순위였다는 증언",
-    "source": "lecho",
-    "publishedAt": "2026-12-04T12:46:01.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Aaron Morris",
-    "transfer": null
-   },
-   {
-    "id": "e7e77e383e69",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-take-blame-chelsea-35014565",
-    "title": "Andoni Iraola has to take blame at Chelsea as standout Liverpool attacker says it all",
-    "ko": "이라올라 첼시전 책임론, 리버풀 공격수 발언 주목",
-    "source": "lecho",
-    "publishedAt": "2026-12-06T05:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool",
-     "chelsea"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Ian Doyle",
-    "transfer": null
-   },
-   {
-    "id": "c4db384bba50",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-faces-major-dominik-35018509",
-    "title": "Andoni Iraola faces major Dominik Szoboszlai decision as Liverpool issue exposed",
-    "ko": "이라올라, 소보슬라이 결정 직면…리버풀 문제 드러나",
-    "source": "lecho",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "도미니크 소보슬라이"
-    ],
-    "playerTags": [
-     "dominik-szoboszlai"
-    ],
-    "author": "Ian Doyle",
-    "transfer": null
-   },
-   {
-    "id": "eeefa611df8e",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-biggest-problem-against-chelsea-35018084",
-    "title": "Liverpool's biggest problem against Chelsea wasn't fatigue - it was Andoni Iraola's setup",
-    "ko": "리버풀, 첼시전 패배 원인은 피로 아닌 이라올라의 전술 세팅",
-    "source": "lecho",
-    "publishedAt": "2026-12-07T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool",
-     "chelsea"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Morgan King",
-    "transfer": null
-   },
-   {
-    "id": "13c426ef4438",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-now-take-champions-35021316",
-    "title": "Andoni Iraola now has to take Champions League gamble to help lethargic Liverpool",
-    "ko": "이라올라, 무기력한 리버풀 위해 챔피언스리그 도박 필요",
-    "source": "lecho",
-    "publishedAt": "2026-12-07T15:14:06.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Gorst",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 3,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "alexander-isak",
-   "dominik-szoboszlai"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "ESPN",
-   "source": "espn",
-   "at": "2026-12-03T08:56:07.000Z",
-   "viaQuote": false
-  },
-  "headline": "Andoni Iraola now has to take Champions League gamble to help lethargic Liverpool"
- },
- {
   "slug": "estoril-amadora-gil-vicente-2026-12-06",
   "mode": "llm",
   "titleKo": "에스토릴 아모라 대 질 비센테 경기",
@@ -23875,59 +25187,6 @@
    "viaQuote": false
   },
   "headline": "Scott Parker has been 'set up to fail' at West Ham - ex-Irons employee"
- },
- {
-  "slug": "liverpool-porto-2026-12-09",
-  "mode": "llm",
-  "titleKo": "리버풀 대 포르투 챔피언스리그 경기",
-  "createdAt": "2026-12-07T12:39:00.000Z",
-  "updatedAt": "2026-12-07T12:39:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "liverpool",
-   "porto"
-  ],
-  "players": [],
-  "sig": [
-   "gözübüyük"
-  ],
-  "articles": [
-   {
-    "id": "7d5d43dec015",
-    "url": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/serdar-gozubuyuk-vai-arbitrar-liverpool-fc-porto",
-    "title": "Serdar Gözübüyük vai arbitrar Liverpool-FC Porto",
-    "ko": "구쥐뒤위 심판, 리버풀-포르투 경기 주심 배정",
-    "source": "record",
-    "publishedAt": "2026-12-07T12:39:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool",
-     "porto"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-07T12:39:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Serdar Gözübüyük vai arbitrar Liverpool-FC Porto"
  },
  {
   "slug": "man-city-affairs-council-relationship",
@@ -119866,59 +121125,6 @@
    "viaQuote": false
   },
   "headline": "Transfer rumors, news: PSG eye Estêvão and Luis Díaz amid injury woes"
- },
- {
-  "slug": "hsv-affairs-property-damage",
-  "mode": "llm",
-  "titleKo": "베르더 브레멘, 기물 파손 비용 HSV에 청구",
-  "createdAt": "2026-11-24T08:23:35.000Z",
-  "updatedAt": "2026-11-24T08:23:35.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "augsburg"
-  ],
-  "players": [],
-  "sig": [
-   "sachbeschädigung",
-   "kosten",
-   "hsv"
-  ],
-  "articles": [
-   {
-    "id": "c96e3a9d54a8",
-    "url": "https://www.kicker.de/werder-nennt-sachbeschaedigung-inakzeptabel-und-reicht-kosten-an-den-hsv-weiter-1274489/artikel#omrss",
-    "title": "Werder nennt Sachbeschädigung \"inakzeptabel\" - und reicht Kosten an den HSV weiter",
-    "ko": "베르더 브레멘, 기물 파손 행위에 비용 HSV에 청구",
-    "source": "kicker",
-    "publishedAt": "2026-11-24T08:23:35.000Z",
-    "credited": null,
-    "clubs": [
-     "augsburg"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-11-24T08:23:35.000Z",
-   "viaQuote": false
-  },
-  "headline": "Werder nennt Sachbeschädigung \"inakzeptabel\" - und reicht Kosten an den HSV weiter"
  },
  {
   "slug": "atalanta-inter-2026-11-22",
