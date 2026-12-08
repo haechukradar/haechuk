@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-08T02:13:57.040Z",
+ "updatedAt": "2026-12-08T04:52:48.922Z",
  "hot": [
   "sevilla-malaga-2026-12-06",
   "sevilla-malaga-2026-12-07",
+  "man-city-affairs-charges",
   "barcelona-man-city-2026-12-09",
-  "bayern-prague-2026-12-09",
   "botafogo-manager-future"
  ],
  "days": [
@@ -62,7 +62,7 @@
   "bbc": {
    "ok": true,
    "items": 78,
-   "added": 8,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -72,7 +72,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
@@ -114,7 +114,7 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 2,
    "authorRate": 86
   },
   "fblondon": {
@@ -126,7 +126,7 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
@@ -162,19 +162,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 3,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 6,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -192,7 +192,7 @@
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "star": {
@@ -337,7 +337,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 174,
+  "recentIssues": 175,
   "singleArticleRate": 44,
   "broad": [
    {
@@ -964,6 +964,20 @@
    ]
   },
   {
+   "en": "Murillo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "무릴로",
+     "count": 1
+    },
+    {
+     "ko": "무리요",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Estéban Lepaul",
    "dictionary": null,
    "variants": [
@@ -1113,20 +1127,6 @@
     },
     {
      "ko": "알 다킬",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Dele-Bashiru",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "델레-바시루",
-     "count": 1
-    },
-    {
-     "ko": "델레-바쉴루",
      "count": 1
     }
    ]
@@ -1290,8 +1290,8 @@
    "llm": 794
   },
   "2026-12-08": {
-   "collected": 284,
-   "llm": 284
+   "collected": 297,
+   "llm": 297
   }
  },
  "llmErrors": []
