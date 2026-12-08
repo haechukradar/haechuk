@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-07T23:03:57.095Z",
+ "updatedAt": "2026-12-08T02:13:57.040Z",
  "hot": [
   "sevilla-malaga-2026-12-06",
   "sevilla-malaga-2026-12-07",
-  "liverpool-affairs-bezos-stake",
+  "barcelona-man-city-2026-12-09",
   "bayern-prague-2026-12-09",
-  "man-city-affairs-charges"
+  "botafogo-manager-future"
  ],
  "days": [
   "2026-10-18",
@@ -61,8 +61,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 77,
-   "added": 9,
+   "items": 78,
+   "added": 8,
    "authorRate": 0
   },
   "guardian": {
@@ -72,7 +72,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 11,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -84,7 +84,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -96,7 +96,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 18,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -108,37 +108,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 32,
+   "added": 1,
    "authorRate": 86
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 83
   },
   "waz": {
@@ -150,19 +150,19 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 14,
    "authorRate": 0
   },
   "fotomac": {
@@ -174,43 +174,43 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 7,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 21,
-   "added": 1,
+   "items": 19,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 8,
+   "added": 2,
    "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 13,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 7,
-   "added": 7,
+   "items": 0,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -337,8 +337,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 173,
-  "singleArticleRate": 43,
+  "recentIssues": 174,
+  "singleArticleRate": 44,
   "broad": [
    {
     "slug": "man-city-affairs-charges",
@@ -358,7 +358,7 @@
    },
    {
     "slug": "newcastle-sunderland-2026-12-06",
-    "count": 38
+    "count": 37
    },
    {
     "slug": "man-utd-affairs-training-ground-protest",
@@ -768,20 +768,6 @@
    ]
   },
   {
-   "en": "Luis Guilherme",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "루이스 길헤르메",
-     "count": 1
-    },
-    {
-     "ko": "루이스 귈헤르미",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Burnham",
    "dictionary": null,
    "variants": [
@@ -1130,6 +1116,20 @@
      "count": 1
     }
    ]
+  },
+  {
+   "en": "Dele-Bashiru",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "델레-바시루",
+     "count": 1
+    },
+    {
+     "ko": "델레-바쉴루",
+     "count": 1
+    }
+   ]
   }
  ],
  "daily": {
@@ -1290,8 +1290,8 @@
    "llm": 794
   },
   "2026-12-08": {
-   "collected": 257,
-   "llm": 257
+   "collected": 284,
+   "llm": 284
   }
  },
  "llmErrors": []
