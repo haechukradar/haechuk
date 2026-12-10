@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-10T02:13:27.701Z",
+ "updatedAt": "2026-12-10T05:10:13.552Z",
  "hot": [
   "arsenal-real-madrid-2026-12-09",
   "liverpool-porto-2026-12-09",
   "dortmund-inter-2026-12-08",
-  "liverpool-affairs-jota-tribute",
-  "bayern-prague-2026-12-09"
+  "bayern-prague-2026-12-09",
+  "aek-galatasaray-2026-12-09"
  ],
  "days": [
   "2026-10-18",
@@ -64,7 +64,7 @@
   "bbc": {
    "ok": true,
    "items": 70,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -74,7 +74,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -98,7 +98,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -110,25 +110,25 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 10,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 12,
+   "added": 3,
    "authorRate": 100
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
@@ -164,13 +164,13 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 17,
+   "added": 3,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 4,
    "authorRate": 0
   },
   "hln": {
@@ -194,7 +194,7 @@
   "sun": {
    "ok": true,
    "items": 17,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "star": {
@@ -206,12 +206,12 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 3,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -306,6 +306,10 @@
    "count": 31
   },
   {
+   "name": "반 다이크",
+   "count": 31
+  },
+  {
    "name": "포파나",
    "count": 30
   },
@@ -322,10 +326,6 @@
    "count": 30
   },
   {
-   "name": "반 다이크",
-   "count": 30
-  },
-  {
    "name": "트루빈",
    "count": 26
   },
@@ -339,8 +339,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 174,
-  "singleArticleRate": 49,
+  "recentIssues": 175,
+  "singleArticleRate": 50,
   "broad": [
    {
     "slug": "arsenal-real-madrid-2026-12-09",
@@ -348,11 +348,11 @@
    },
    {
     "slug": "man-city-affairs-charges",
-    "count": 46
+    "count": 45
    },
    {
     "slug": "liverpool-porto-2026-12-09",
-    "count": 41
+    "count": 42
    },
    {
     "slug": "barcelona-man-city-2026-12-09",
@@ -377,28 +377,14 @@
    {
     "slug": "ligue1-affairs-tv-rights-tender",
     "count": 19
+   },
+   {
+    "slug": "pochettino-man-utd-manager-future",
+    "count": 15
    }
   ]
  },
  "nameReport": [
-  {
-   "en": "David Moyes",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "데이비드 모예스",
-     "count": 5
-    },
-    {
-     "ko": "모예스",
-     "count": 4
-    },
-    {
-     "ko": "모이스",
-     "count": 1
-    }
-   ]
-  },
   {
    "en": "Diogo Jota",
    "dictionary": null,
@@ -537,20 +523,6 @@
     },
     {
      "ko": "재이슬",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Tyler Dibling",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "타일러 디블링",
-     "count": 3
-    },
-    {
-     "ko": "다이블링",
      "count": 1
     }
    ]
@@ -708,6 +680,20 @@
    ]
   },
   {
+   "en": "Tyler Dibling",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "타일러 디블링",
+     "count": 2
+    },
+    {
+     "ko": "다이블링",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Ethan Galbraith",
    "dictionary": null,
    "variants": [
@@ -820,6 +806,20 @@
    ]
   },
   {
+   "en": "Estéban Lepaul",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "이스테방 파울로",
+     "count": 1
+    },
+    {
+     "ko": "이스테방 레푸알",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Merson",
    "dictionary": null,
    "variants": [
@@ -843,20 +843,6 @@
     },
     {
      "ko": "추아메니",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marc Coucke",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르크 쿠케",
-     "count": 1
-    },
-    {
-     "ko": "마크 쿠케",
      "count": 1
     }
    ]
@@ -1238,8 +1224,8 @@
    "llm": 671
   },
   "2026-12-10": {
-   "collected": 319,
-   "llm": 319
+   "collected": 336,
+   "llm": 336
   }
  },
  "llmErrors": []
