@@ -7,22 +7,31 @@
   "publishedAt": "2026-12-09T14:58:00.000Z",
   "author": "Theo Squires",
   "collectedAt": "2026-12-09T23:03:28.529Z",
-  "ko": null,
+  "ko": "칼버트르윈, 에버턴 떠난 뒤 심경 밝혀 '아무도 나를 찾지 않았다'",
   "category": "other",
   "stage": null,
   "clubs": [
    "everton"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "도미닉 칼버트르윈"
+  ],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Dominic Calvert-Lewin",
+    "도미닉 칼버트르윈"
+   ]
+  ]
  },
  {
   "id": "8a2b53bf6b17",
@@ -32,20 +41,30 @@
   "publishedAt": "2026-12-09T14:47:45.000Z",
   "author": "Ben Crawford",
   "collectedAt": "2026-12-09T23:03:28.529Z",
-  "ko": null,
-  "category": "match",
+  "ko": "웨인 루니, 'I'm A Celeb' 우승 후 이미지 변화 화제",
+  "category": "other",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "웨인 루니"
+  ],
   "managers": [],
   "league": null,
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Wayne Rooney",
+    "웨인 루니"
+   ]
+  ],
+  "offTopic": true
  },
  {
   "id": "78e79c24d965",
@@ -55,7 +74,7 @@
   "publishedAt": "2026-12-09T14:44:10.000Z",
   "author": null,
   "collectedAt": "2026-12-09T23:03:28.529Z",
-  "ko": null,
+  "ko": "맨시티 스캔들에 아부다비 침묵으로 일관하는 이유",
   "category": "other",
   "stage": null,
   "clubs": [
@@ -66,11 +85,12 @@
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "man-city-affairs-charges",
+  "promptVersion": 8
  },
  {
   "id": "ec5a8e903266",
@@ -81,19 +101,20 @@
   "author": null,
   "collectedAt": "2026-12-09T23:03:28.529Z",
   "ko": null,
-  "category": "transfer",
-  "stage": "interest",
+  "category": "other",
+  "stage": null,
   "clubs": [],
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "ligue1",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "ligue1-affairs-tv-rights-tender",
+  "promptVersion": 8
  },
  {
   "id": "c76e04073b4e",
@@ -103,22 +124,25 @@
   "publishedAt": "2026-12-09T14:38:28.000Z",
   "author": "Hanna Raif, Manuel Bonke",
   "collectedAt": "2026-12-09T23:03:28.529Z",
-  "ko": null,
+  "ko": "바이에른, 트레솔디 등 겨울 이적 단기 결정 시사",
   "category": "other",
   "stage": null,
   "clubs": [
    "bayern"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "트레솔디"
+  ],
   "managers": [],
-  "league": "bundesliga",
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "2d775aa41bbf",
@@ -128,22 +152,25 @@
   "publishedAt": "2026-12-09T14:34:52.000Z",
   "author": null,
   "collectedAt": "2026-12-09T23:03:28.529Z",
-  "ko": null,
+  "ko": "조타 아내, 안필드서 추모 헌사",
   "category": "other",
   "stage": null,
   "clubs": [
    "liverpool"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "디오고 조타"
+  ],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "liverpool-affairs-jota-tribute",
+  "promptVersion": 8
  },
  {
   "id": "dd766f1444f5",
@@ -153,22 +180,32 @@
   "publishedAt": "2026-12-09T14:34:33.000Z",
   "author": null,
   "collectedAt": "2026-12-09T23:03:28.529Z",
-  "ko": null,
-  "category": "other",
+  "ko": "이탈리아노, 레버쿠젠전 목표는 조별 탈락 면하기",
+  "category": "match",
   "stage": null,
   "clubs": [
+   "besiktas",
    "leverkusen"
   ],
   "otherClubs": [],
   "players": [],
-  "managers": [],
-  "league": "bundesliga",
+  "managers": [
+   "이탈리아노"
+  ],
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": "leverkusen-besiktas-2026-12-09",
+  "promptVersion": 8,
+  "names": [
+   [
+    "Italiano",
+    "이탈리아노"
+   ]
+  ]
  },
  {
   "id": "c4d66f7f2c0a",
@@ -178,7 +215,7 @@
   "publishedAt": "2026-12-09T14:30:00.000Z",
   "author": "Lee Ryder",
   "collectedAt": "2026-12-09T23:03:28.529Z",
-  "ko": null,
+  "ko": "뉴캐슬 볼테마데, 유벤투스 이적에 왕실 축복 받아",
   "category": "other",
   "stage": null,
   "clubs": [
@@ -186,15 +223,24 @@
    "juventus"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "니크 볼테마데"
+  ],
   "managers": [],
-  "league": "epl",
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Nick Woltemade",
+    "니크 볼테마데"
+   ]
+  ]
  },
  {
   "id": "7958c5a27709",
@@ -204,22 +250,31 @@
   "publishedAt": "2026-12-09T14:16:38.000Z",
   "author": "Cameron Winstanley",
   "collectedAt": "2026-12-09T23:03:28.529Z",
-  "ko": null,
+  "ko": "루니, 맨유 충격적 성적 소식에 황당한 반응",
   "category": "other",
   "stage": null,
   "clubs": [
    "man-utd"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "웨인 루니"
+  ],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Wayne Rooney",
+    "웨인 루니"
+   ]
+  ]
  },
  {
   "id": "3d75fdac91b2",
@@ -1508,20 +1563,31 @@
   "publishedAt": "2026-12-09T13:00:49.000Z",
   "author": null,
   "collectedAt": "2026-12-09T23:03:28.529Z",
-  "ko": null,
-  "category": "other",
+  "ko": "윌킨슨 웨일스 코치, 대표팀 떠나",
+  "category": "manager",
   "stage": null,
   "clubs": [],
-  "otherClubs": [],
+  "otherClubs": [
+   "Wales"
+  ],
   "players": [],
-  "managers": [],
-  "league": null,
+  "managers": [
+   "윌킨슨"
+  ],
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Wilkinson",
+    "윌킨슨"
+   ]
+  ]
  },
  {
   "id": "0f215d190189",
@@ -1667,20 +1733,31 @@
   "publishedAt": "2026-12-09T12:59:00.000Z",
   "author": "Redactie",
   "collectedAt": "2026-12-09T23:03:28.529Z",
-  "ko": null,
-  "category": "other",
+  "ko": "다비드 휘베르트, 리옹전 앞두고 전력 점검 발언",
+  "category": "match",
   "stage": null,
   "clubs": [],
-  "otherClubs": [],
-  "players": [],
+  "otherClubs": [
+   "Lyon"
+  ],
+  "players": [
+   "다비드 휘베르트"
+  ],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "David Hubert",
+    "다비드 휘베르트"
+   ]
+  ]
  },
  {
   "id": "6b5ba1981de7",
@@ -6774,7 +6851,7 @@
     "엘리엇 앤더슨"
    ]
   ],
-  "issue": "man-city-barcelona-2026-12-09"
+  "issue": "barcelona-man-city-2026-12-09"
  },
  {
   "id": "1017c3f3e95e",
@@ -7584,7 +7661,7 @@
     "클레망 튀르팽"
    ]
   ],
-  "issue": "man-city-barcelona-2026-12-09"
+  "issue": "barcelona-man-city-2026-12-09"
  },
  {
   "id": "daf8ed2fbcfd",
