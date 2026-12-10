@@ -382,12 +382,12 @@
   "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [
-   "son-heung-min",
-   "lionel-messi"
+   "lionel-messi",
+   "son-heung-min"
   ],
   "playerVia": {
-   "son-heung-min": "fullname(desc)",
-   "lionel-messi": "short"
+   "lionel-messi": "short",
+   "son-heung-min": "fullname(desc)"
   },
   "promptVersion": 8,
   "names": [
@@ -6191,9 +6191,9 @@
   "publishedAt": "2026-12-10T08:48:03.000Z",
   "author": "Rob Dawson",
   "collectedAt": "2026-12-10T20:52:38.992Z",
-  "ko": null,
-  "category": "transfer",
-  "stage": "interest",
+  "ko": "맨유, 1월 이적시장서 전력 보강 압박",
+  "category": "other",
+  "stage": null,
   "clubs": [
    "man-utd"
   ],
@@ -6202,11 +6202,12 @@
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "e49eec1157a9",
@@ -6412,20 +6413,21 @@
   "publishedAt": "2026-12-10T08:28:00.000Z",
   "author": null,
   "collectedAt": "2026-12-10T20:52:38.992Z",
-  "ko": null,
+  "ko": "챔피언스리그 옐로카드 경고 누적 임계 선수는?",
   "category": "other",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "cdce64dbbb49",
@@ -6499,20 +6501,21 @@
   "publishedAt": "2026-12-10T08:19:24.000Z",
   "author": "Jeff Carlisle and Joseph Lowery",
   "collectedAt": "2026-12-10T20:52:38.992Z",
-  "ko": null,
-  "category": "other",
+  "ko": "MLS 컨퍼런스 결승 승부 예측",
+  "category": "match",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "dce30fbc33bc",
@@ -6522,20 +6525,21 @@
   "publishedAt": "2026-12-10T08:19:24.000Z",
   "author": "Lizzy Becherano and Cesar Hernandez",
   "collectedAt": "2026-12-10T20:52:38.992Z",
-  "ko": null,
-  "category": "other",
+  "ko": "MLS 컨퍼런스 준결승 핵심 쟁점 정리",
+  "category": "match",
   "stage": null,
   "clubs": [],
   "otherClubs": [],
   "players": [],
   "managers": [],
-  "league": null,
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "71d32e6d48d0",
@@ -6749,18 +6753,20 @@
   "publishedAt": "2026-12-10T08:07:12.000Z",
   "author": "Beth Lindop",
   "collectedAt": "2026-12-10T20:52:38.992Z",
-  "ko": null,
-  "category": "other",
+  "ko": "비르츠 빛났지만 리버풀 공격 부진은 여전한 우려",
+  "category": "match",
   "stage": null,
   "clubs": [
    "liverpool"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "비르츠"
+  ],
   "managers": [],
   "league": "epl",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [
    "florian-wirtz"
@@ -6768,7 +6774,14 @@
   "playerVia": {
    "florian-wirtz": "short"
   },
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Wirtz",
+    "비르츠"
+   ]
+  ]
  },
  {
   "id": "14e690d004b1",
@@ -6778,7 +6791,7 @@
   "publishedAt": "2026-12-10T08:07:12.000Z",
   "author": "Sam Marsden and Mark Ogden",
   "collectedAt": "2026-12-10T20:52:38.992Z",
-  "ko": null,
+  "ko": "로드리, 바르셀로나전 승리로 맨시티가 잃은 것 상기시켜",
   "category": "match",
   "stage": null,
   "clubs": [
@@ -6786,11 +6799,13 @@
    "barcelona"
   ],
   "otherClubs": [],
-  "players": [],
+  "players": [
+   "로드리"
+  ],
   "managers": [],
-  "league": "epl",
+  "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [
    "rodri"
@@ -6798,7 +6813,14 @@
   "playerVia": {
    "rodri": "short"
   },
-  "issue": null
+  "issue": null,
+  "promptVersion": 8,
+  "names": [
+   [
+    "Rodri",
+    "로드리"
+   ]
+  ]
  },
  {
   "id": "7913409e53b2",
@@ -7198,8 +7220,8 @@
   "publishedAt": "2026-12-10T07:52:38.000Z",
   "author": null,
   "collectedAt": "2026-12-10T20:52:38.992Z",
-  "ko": null,
-  "category": "other",
+  "ko": "베식타스 경기 생중계 채널과 무료 시청 여부",
+  "category": "match",
   "stage": null,
   "clubs": [
    "besiktas"
@@ -7209,11 +7231,12 @@
   "managers": [],
   "league": "other",
   "credited": null,
-  "enrichedBy": "rule",
+  "enrichedBy": "llm",
   "transfer": null,
   "playerTags": [],
   "playerVia": {},
-  "issue": null
+  "issue": null,
+  "promptVersion": 8
  },
  {
   "id": "52a095e35d4a",
@@ -11427,6 +11450,48 @@
   "playerTags": [],
   "playerVia": {},
   "promptVersion": 8,
+  "issue": null
+ },
+ {
+  "id": "fab8ea06482c",
+  "url": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+  "title": "Papers: Arsenal drop Vini Jr move",
+  "source": "sky",
+  "publishedAt": "2026-12-09T23:22:00.000Z",
+  "author": null,
+  "collectedAt": "2026-12-10T23:02:16.594Z",
+  "ko": "아스널, 비니시우스 영입 포기설",
+  "category": "transfer",
+  "stage": "collapsed",
+  "clubs": [
+   "arsenal"
+  ],
+  "otherClubs": [],
+  "players": [
+   "비니시우스 주니오르"
+  ],
+  "managers": [],
+  "league": "epl",
+  "credited": null,
+  "enrichedBy": "llm",
+  "transfer": {
+   "player": "비니시우스 주니오르",
+   "from": "레알 마드리드",
+   "to": "아스널"
+  },
+  "playerTags": [
+   "vinicius-junior"
+  ],
+  "playerVia": {
+   "vinicius-junior": "short"
+  },
+  "promptVersion": 8,
+  "names": [
+   [
+    "Vini Jr",
+    "비니시우스 주니오르"
+   ]
+  ],
   "issue": null
  },
  {
@@ -17323,6 +17388,46 @@
   "promptVersion": 8,
   "offTopic": true,
   "issue": null
+ },
+ {
+  "id": "3a5fa9bf553b",
+  "url": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+  "title": "Sunderland latest: Sadiki injury adds to Le Bris' woes",
+  "source": "sky",
+  "publishedAt": "2026-12-09T19:50:00.000Z",
+  "author": null,
+  "collectedAt": "2026-12-10T23:02:16.594Z",
+  "ko": "선덜랜드 사디키 부상으로 르 브리스 고민 깊어져",
+  "category": "injury",
+  "stage": null,
+  "clubs": [],
+  "otherClubs": [
+   "Sunderland"
+  ],
+  "players": [
+   "사디키"
+  ],
+  "managers": [
+   "르 브리스"
+  ],
+  "league": "epl",
+  "credited": null,
+  "enrichedBy": "llm",
+  "transfer": null,
+  "playerTags": [],
+  "playerVia": {},
+  "promptVersion": 8,
+  "names": [
+   [
+    "Sadiki",
+    "사디키"
+   ],
+   [
+    "Le Bris",
+    "르 브리스"
+   ]
+  ],
+  "issue": "sadiki-injury"
  },
  {
   "id": "d0229d7a1e66",
