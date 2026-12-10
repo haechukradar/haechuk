@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-10T13:00:34.120Z",
+ "updatedAt": "2026-12-10T20:52:38.992Z",
  "hot": [
-  "emery-aston-villa-contract",
+  "leverkusen-besiktas-2026-12-09",
   "arsenal-real-madrid-2026-12-09",
-  "liverpool-porto-2026-12-09",
-  "mbappe-konsa-relationship",
-  "palmer-rogers-incident"
+  "ligue1-affairs-tv-rights-tender",
+  "bournemouth-plzen-2026-12-10",
+  "emery-aston-villa-contract"
  ],
  "days": [
   "2026-10-18",
@@ -58,13 +58,14 @@
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 73,
-   "added": 3,
+   "items": 78,
+   "added": 11,
    "authorRate": 0
   },
   "guardian": {
@@ -74,19 +75,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 9,
+   "added": 18,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 26,
+   "added": 25,
+   "authorRate": 88
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 6,
+   "added": 5,
    "authorRate": 0
   },
   "marca": {
@@ -110,19 +111,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 11,
+   "added": 20,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 10,
-   "authorRate": 80
+   "added": 42,
+   "authorRate": 92
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 4,
    "authorRate": 100
   },
   "men": {
@@ -134,14 +135,14 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 8,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
-   "authorRate": 85
+   "added": 4,
+   "authorRate": 88
   },
   "waz": {
    "ok": true,
@@ -152,50 +153,50 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 3,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 19,
+   "added": 20,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 6,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 8,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 23,
+   "items": 24,
    "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 6,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 28,
-   "added": 7,
-   "authorRate": 96
+   "items": 29,
+   "added": 18,
+   "authorRate": 97
   },
   "star": {
    "ok": true,
@@ -206,64 +207,56 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 9,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 12,
-   "added": 10,
+   "items": 17,
+   "added": 17,
    "authorRate": 0
   }
  },
  "playerCandidates": [
   {
    "name": "프레스티아니",
-   "count": 73
-  },
-  {
-   "name": "JJ 가브리엘",
-   "count": 67
+   "count": 64
   },
   {
    "name": "루카쿠",
-   "count": 60
+   "count": 59
   },
   {
    "name": "노이어",
-   "count": 56
+   "count": 48
   },
   {
-   "name": "헤수스 데 미겔",
-   "count": 54
+   "name": "JJ 가브리엘",
+   "count": 48
   },
   {
    "name": "웨인 루니",
-   "count": 54
-  },
-  {
-   "name": "이스테방",
-   "count": 51
-  },
-  {
-   "name": "잭 그릴리시",
-   "count": 51
-  },
-  {
-   "name": "바르콜라",
-   "count": 47
-  },
-  {
-   "name": "베르나르두 실바",
-   "count": 47
+   "count": 48
   },
   {
    "name": "다비드 라야",
    "count": 47
   },
   {
-   "name": "요로",
+   "name": "이스테방",
+   "count": 45
+  },
+  {
+   "name": "베르나르두 실바",
+   "count": 45
+  },
+  {
+   "name": "바르콜라",
    "count": 44
+  },
+  {
+   "name": "요로",
+   "count": 43
   },
   {
    "name": "레니 요로",
@@ -278,27 +271,19 @@
    "count": 41
   },
   {
-   "name": "니코 파스",
-   "count": 40
-  },
-  {
-   "name": "오워노",
-   "count": 35
+   "name": "잭 그릴리시",
+   "count": 38
   },
   {
    "name": "루카 윌리엄스-바넷",
    "count": 35
   },
   {
+   "name": "니코 파스",
+   "count": 35
+  },
+  {
    "name": "브래들리 바르콜라",
-   "count": 33
-  },
-  {
-   "name": "그릴리시",
-   "count": 32
-  },
-  {
-   "name": "알리송",
    "count": 31
   },
   {
@@ -306,45 +291,61 @@
    "count": 31
   },
   {
-   "name": "주앙 펠릭스",
-   "count": 30
-  },
-  {
    "name": "루이스 홀",
-   "count": 30
-  },
-  {
-   "name": "트레솔디",
-   "count": 30
+   "count": 29
   },
   {
    "name": "포파나",
    "count": 29
   },
   {
-   "name": "트루빈",
-   "count": 26
+   "name": "주앙 펠릭스",
+   "count": 29
   },
   {
-   "name": "맥스 다우먼",
+   "name": "트레솔디",
+   "count": 25
+  },
+  {
+   "name": "알리송",
+   "count": 25
+  },
+  {
+   "name": "파블리디스",
+   "count": 25
+  },
+  {
+   "name": "트루빈",
+   "count": 24
+  },
+  {
+   "name": "웨슬리 포파나",
    "count": 24
   },
   {
    "name": "토마스 뮐러",
-   "count": 24
+   "count": 22
   },
   {
-   "name": "파블리디스",
-   "count": 24
+   "name": "도미니크 소보슬라이",
+   "count": 21
+  },
+  {
+   "name": "뮐러",
+   "count": 21
+  },
+  {
+   "name": "아르다 귈러",
+   "count": 20
   }
  ],
  "issueHealth": {
-  "recentIssues": 164,
-  "singleArticleRate": 51,
+  "recentIssues": 184,
+  "singleArticleRate": 59,
   "broad": [
    {
     "slug": "arsenal-real-madrid-2026-12-09",
-    "count": 81
+    "count": 85
    },
    {
     "slug": "liverpool-porto-2026-12-09",
@@ -352,31 +353,31 @@
    },
    {
     "slug": "barcelona-man-city-2026-12-09",
-    "count": 33
-   },
-   {
-    "slug": "man-city-affairs-charges",
-    "count": 31
+    "count": 32
    },
    {
     "slug": "man-utd-leipzig-2026-12-09",
-    "count": 30
+    "count": 28
    },
    {
     "slug": "bayern-prague-2026-12-09",
-    "count": 27
+    "count": 24
+   },
+   {
+    "slug": "man-city-affairs-charges",
+    "count": 22
    },
    {
     "slug": "aston-villa-psg-2026-12-09",
-    "count": 23
-   },
-   {
-    "slug": "roma-sporting-2026-12-09",
     "count": 20
    },
    {
+    "slug": "roma-sporting-2026-12-09",
+    "count": 18
+   },
+   {
     "slug": "ligue1-affairs-tv-rights-tender",
-    "count": 17
+    "count": 16
    }
   ]
  },
@@ -414,6 +415,24 @@
    ]
   },
   {
+   "en": "Philippe Clement",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "클레망",
+     "count": 5
+    },
+    {
+     "ko": "필리프 클망",
+     "count": 1
+    },
+    {
+     "ko": "필립 클레망",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Coates",
    "dictionary": null,
    "variants": [
@@ -442,15 +461,41 @@
    ]
   },
   {
-   "en": "Philippe Clement",
+   "en": "Matthias Jaissle",
    "dictionary": null,
    "variants": [
     {
-     "ko": "클레망",
-     "count": 5
+     "ko": "야이슬레",
+     "count": 4
     },
     {
-     "ko": "필리프 클망",
+     "ko": "재이슬",
+     "count": 1
+    },
+    {
+     "ko": "자이슬",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Antonio Nusa",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "누사",
+     "count": 2
+    },
+    {
+     "ko": "안토니우 누사",
+     "count": 1
+    },
+    {
+     "ko": "안토니 누사",
+     "count": 1
+    },
+    {
+     "ko": "안토니오 누사",
      "count": 1
     }
    ]
@@ -465,52 +510,6 @@
     },
     {
      "ko": "베이어",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Jeff Bezos",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "제프 베조스",
-     "count": 4
-    },
-    {
-     "ko": "제프 베이조스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Diogo Costa",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "디오고 코스타",
-     "count": 3
-    },
-    {
-     "ko": "디오구 코스타",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Antonio Nusa",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "안토니우 누사",
-     "count": 2
-    },
-    {
-     "ko": "안토니 누사",
-     "count": 1
-    },
-    {
-     "ko": "안토니오 누사",
      "count": 1
     }
    ]
@@ -548,48 +547,6 @@
    ]
   },
   {
-   "en": "Urbig",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "우르빅",
-     "count": 2
-    },
-    {
-     "ko": "우르비히",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Glazers",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "글레이저",
-     "count": 2
-    },
-    {
-     "ko": "글레이저 가문",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Ethan Galbraith",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "에단 갈브레이스",
-     "count": 2
-    },
-    {
-     "ko": "에단 갤브레이스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Froholdt",
    "dictionary": null,
    "variants": [
@@ -604,20 +561,6 @@
    ]
   },
   {
-   "en": "Matthias Jaissle",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "야이슬레",
-     "count": 2
-    },
-    {
-     "ko": "재이슬",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Marco Silva",
    "dictionary": null,
    "variants": [
@@ -627,6 +570,20 @@
     },
     {
      "ko": "마르쿠 실바",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Thiago Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "티아고 시우바",
+     "count": 2
+    },
+    {
+     "ko": "티아고 실바",
      "count": 1
     }
    ]
@@ -650,29 +607,65 @@
    ]
   },
   {
-   "en": "Lemaître",
+   "en": "Olivier Cloarec",
    "dictionary": null,
    "variants": [
     {
-     "ko": "레마이트르",
+     "ko": "올리비에 클라레크",
      "count": 1
     },
     {
-     "ko": "르메트르",
+     "ko": "올리비에 클로아렉",
+     "count": 1
+    },
+    {
+     "ko": "올리비에 클로아레크",
      "count": 1
     }
    ]
   },
   {
-   "en": "Tammy Abraham",
+   "en": "Diogo Costa",
    "dictionary": null,
    "variants": [
     {
-     "ko": "태미 아브라함",
+     "ko": "디오고 코스타",
+     "count": 2
+    },
+    {
+     "ko": "디오구 코스타",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Regis Le Bris",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "레 브리스",
      "count": 1
     },
     {
-     "ko": "타미 아브라함",
+     "ko": "레지 르 브리",
+     "count": 1
+    },
+    {
+     "ko": "르 브리스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Glazers",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "글레이저 가문",
+     "count": 1
+    },
+    {
+     "ko": "글레이저",
      "count": 1
     }
    ]
@@ -762,20 +755,6 @@
    ]
   },
   {
-   "en": "Thiago Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "티아고 실바",
-     "count": 1
-    },
-    {
-     "ko": "티아고 시우바",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Dominic Calvert-Lewin",
    "dictionary": null,
    "variants": [
@@ -818,6 +797,34 @@
    ]
   },
   {
+   "en": "Gianluigi Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "돈나룸마",
+     "count": 1
+    },
+    {
+     "ko": "잔루이지 도나룸마",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Milos Kerkez",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "밀로스 케르케즈",
+     "count": 1
+    },
+    {
+     "ko": "밀로시 케르케즈",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Keith Wyness",
    "dictionary": null,
    "variants": [
@@ -841,6 +848,20 @@
     },
     {
      "ko": "라먼스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Thierno Barry",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "테리 배리",
+     "count": 1
+    },
+    {
+     "ko": "티에르노 배리",
      "count": 1
     }
    ]
@@ -902,6 +923,20 @@
    ]
   },
   {
+   "en": "Iñigo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "이니고 마르티네스",
+     "count": 1
+    },
+    {
+     "ko": "이냐키 이녜스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Didier Digard",
    "dictionary": null,
    "variants": [
@@ -930,15 +965,29 @@
    ]
   },
   {
-   "en": "Regis Le Bris",
+   "en": "Matthieu Louis-Jean",
    "dictionary": null,
    "variants": [
     {
-     "ko": "레지 르 브리",
+     "ko": "마티외 루이장",
      "count": 1
     },
     {
-     "ko": "레 브리스",
+     "ko": "마티외 루이 장",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Abel Ferreira",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아벨 페헤이라",
+     "count": 1
+    },
+    {
+     "ko": "아벨 페레이라",
      "count": 1
     }
    ]
@@ -1112,6 +1161,10 @@
   "2026-12-10": {
    "collected": 599,
    "llm": 599
+  },
+  "2026-12-11": {
+   "collected": 251,
+   "llm": 240
   }
  },
  "llmErrors": []
