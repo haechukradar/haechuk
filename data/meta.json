@@ -1,11 +1,9 @@
 {
- "updatedAt": "2026-12-11T10:47:22.656Z",
+ "updatedAt": "2026-12-11T14:01:00.177Z",
  "hot": [
-  "man-city-affairs-charges",
   "pochettino-man-utd-manager-future",
-  "sunderland-ac-milan-2026-12-10",
-  "bournemouth-plzen-2026-12-10",
-  "lyon-usg-2026-12-10"
+  "man-city-affairs-charges",
+  "man-utd-affairs-beckham-takeover"
  ],
  "days": [
   "2026-10-18",
@@ -64,8 +62,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 80,
-   "added": 9,
+   "items": 81,
+   "added": 6,
    "authorRate": 0
   },
   "guardian": {
@@ -75,7 +73,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 10,
+   "added": 8,
    "authorRate": 0
   },
   "espn": {
@@ -87,7 +85,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 3,
+   "added": 2,
    "authorRate": 0
   },
   "marca": {
@@ -99,7 +97,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 22,
+   "added": 11,
    "authorRate": 100
   },
   "gazzetta": {
@@ -111,25 +109,25 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 17,
+   "added": 14,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 11,
-   "authorRate": 88
+   "added": 9,
+   "authorRate": 90
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 6,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 6,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
@@ -141,8 +139,8 @@
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 6,
-   "authorRate": 90
+   "added": 3,
+   "authorRate": 93
   },
   "waz": {
    "ok": true,
@@ -153,13 +151,13 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
@@ -171,56 +169,56 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 6,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 23,
+   "items": 24,
    "added": 1,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 3,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 4,
+   "added": 7,
    "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 4,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 20,
-   "added": 19,
+   "items": 11,
+   "added": 9,
    "authorRate": 0
   }
  },
  "playerCandidates": [
   {
    "name": "프레스티아니",
-   "count": 66
+   "count": 67
   },
   {
    "name": "루카쿠",
@@ -228,7 +226,7 @@
   },
   {
    "name": "노이어",
-   "count": 49
+   "count": 50
   },
   {
    "name": "JJ 가브리엘",
@@ -283,11 +281,11 @@
    "count": 35
   },
   {
-   "name": "브래들리 바르콜라",
-   "count": 31
+   "name": "반 다이크",
+   "count": 32
   },
   {
-   "name": "반 다이크",
+   "name": "브래들리 바르콜라",
    "count": 31
   },
   {
@@ -304,7 +302,7 @@
   },
   {
    "name": "파블리디스",
-   "count": 26
+   "count": 27
   },
   {
    "name": "트레솔디",
@@ -340,12 +338,12 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 172,
-  "singleArticleRate": 49,
+  "recentIssues": 180,
+  "singleArticleRate": 52,
   "broad": [
    {
     "slug": "arsenal-real-madrid-2026-12-09",
-    "count": 81
+    "count": 79
    },
    {
     "slug": "liverpool-porto-2026-12-09",
@@ -353,10 +351,6 @@
    },
    {
     "slug": "barcelona-man-city-2026-12-09",
-    "count": 25
-   },
-   {
-    "slug": "man-utd-leipzig-2026-12-09",
     "count": 23
    },
    {
@@ -364,19 +358,23 @@
     "count": 22
    },
    {
+    "slug": "man-utd-leipzig-2026-12-09",
+    "count": 22
+   },
+   {
     "slug": "leverkusen-besiktas-2026-12-09",
     "count": 18
    },
    {
-    "slug": "roma-sporting-2026-12-09",
-    "count": 18
-   },
-   {
-    "slug": "man-city-affairs-charges",
+    "slug": "pochettino-man-utd-manager-future",
     "count": 17
    },
    {
-    "slug": "pochettino-man-utd-manager-future",
+    "slug": "roma-sporting-2026-12-09",
+    "count": 17
+   },
+   {
+    "slug": "man-city-affairs-charges",
     "count": 15
    },
    {
@@ -395,7 +393,51 @@
      "count": 6
     },
     {
+     "ko": "폰세카",
+     "count": 3
+    },
+    {
      "ko": "파울로 폰세카",
+     "count": 1
+    },
+    {
+     "ko": "포폴루카",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Marco Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르코 실바",
+     "count": 6
+    },
+    {
+     "ko": "마르쿠 실바",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Matthias Jaissle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "야이슬레",
+     "count": 4
+    },
+    {
+     "ko": "재이슬",
+     "count": 1
+    },
+    {
+     "ko": "자이슬",
+     "count": 1
+    },
+    {
+     "ko": "야이슬",
      "count": 1
     }
    ]
@@ -446,7 +488,7 @@
     },
     {
      "ko": "코테스",
-     "count": 2
+     "count": 1
     }
    ]
   },
@@ -456,42 +498,10 @@
    "variants": [
     {
      "ko": "에미 마르티네스",
-     "count": 5
-    },
-    {
-     "ko": "에밀리아노 마르티네스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 실바",
-     "count": 5
-    },
-    {
-     "ko": "마르쿠 실바",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Matthias Jaissle",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "야이슬레",
      "count": 4
     },
     {
-     "ko": "재이슬",
-     "count": 1
-    },
-    {
-     "ko": "자이슬",
+     "ko": "에밀리아노 마르티네스",
      "count": 1
     }
    ]
@@ -501,33 +511,15 @@
    "dictionary": null,
    "variants": [
     {
+     "ko": "안토니오 누사",
+     "count": 2
+    },
+    {
      "ko": "누사",
      "count": 2
     },
     {
-     "ko": "안토니우 누사",
-     "count": 1
-    },
-    {
      "ko": "안토니 누사",
-     "count": 1
-    },
-    {
-     "ko": "안토니오 누사",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Beier",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "바이어",
-     "count": 4
-    },
-    {
-     "ko": "베이어",
      "count": 1
     }
    ]
@@ -583,6 +575,34 @@
    ]
   },
   {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보르손",
+     "count": 3
+    },
+    {
+     "ko": "스테판 보슨",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Beier",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "바이어",
+     "count": 3
+    },
+    {
+     "ko": "베이어",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Nübel",
    "dictionary": null,
    "variants": [
@@ -607,20 +627,6 @@
     {
      "ko": "아슬라니",
      "count": 2
-    }
-   ]
-  },
-  {
-   "en": "Vini Jr",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "비니시우스 주니오르",
-     "count": 2
-    },
-    {
-     "ko": "비니시우스",
-     "count": 1
     }
    ]
   },
@@ -661,6 +667,20 @@
    ]
   },
   {
+   "en": "Keith Wyness",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "키스 와이네스",
+     "count": 2
+    },
+    {
+     "ko": "키스 와이니스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Thierno Barry",
    "dictionary": null,
    "variants": [
@@ -669,11 +689,25 @@
      "count": 1
     },
     {
-     "ko": "티에르노 배리",
+     "ko": "티에르노 바리",
      "count": 1
     },
     {
-     "ko": "티에르노 바리",
+     "ko": "티에르노 배리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Lankshear",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "랭크셔",
+     "count": 2
+    },
+    {
+     "ko": "랭커셔",
      "count": 1
     }
    ]
@@ -720,34 +754,6 @@
     },
     {
      "ko": "글레이저",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Gakpo",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "가크포",
-     "count": 1
-    },
-    {
-     "ko": "각포",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Gravenberch",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "그라벤베르흐",
-     "count": 1
-    },
-    {
-     "ko": "그라베베르흐",
      "count": 1
     }
    ]
@@ -818,20 +824,6 @@
     },
     {
      "ko": "밀로시 케르케즈",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Keith Wyness",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "키스 와이니스",
-     "count": 1
-    },
-    {
-     "ko": "키스 와이네스",
      "count": 1
     }
    ]
@@ -935,6 +927,34 @@
    ]
   },
   {
+   "en": "Jocelyn Gourvennec",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "쿠르방",
+     "count": 1
+    },
+    {
+     "ko": "구르벤네크",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Vini Jr",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "비니시우스",
+     "count": 1
+    },
+    {
+     "ko": "비니시우스 주니오르",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Hoeneß",
    "dictionary": null,
    "variants": [
@@ -944,6 +964,20 @@
     },
     {
      "ko": "회너스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Undav",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "운다프",
+     "count": 1
+    },
+    {
+     "ko": "운디프",
      "count": 1
     }
    ]
@@ -991,15 +1025,43 @@
    ]
   },
   {
+   "en": "Gonçalo Ramos",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "곤살루 하무스",
+     "count": 1
+    },
+    {
+     "ko": "곤칼루 하무스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Fredy Guarin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "프레디 과린",
+     "count": 1
+    },
+    {
+     "ko": "프레디 구아린",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Jonas De Roeck",
    "dictionary": null,
    "variants": [
     {
-     "ko": "조나스 데 로이크",
+     "ko": "조나스 데 로크",
      "count": 1
     },
     {
-     "ko": "조나스 데 로크",
+     "ko": "조나스 데 로이크",
      "count": 1
     }
    ]
@@ -1019,15 +1081,15 @@
    ]
   },
   {
-   "en": "Gonçalo Ramos",
+   "en": "Wissam Ben Yedder",
    "dictionary": null,
    "variants": [
     {
-     "ko": "곤칼루 하무스",
+     "ko": "위삼 벤 예데르",
      "count": 1
     },
     {
-     "ko": "곤살루 하무스",
+     "ko": "벤 예디에",
      "count": 1
     }
    ]
@@ -1203,8 +1265,8 @@
    "llm": 599
   },
   "2026-12-11": {
-   "collected": 549,
-   "llm": 545
+   "collected": 663,
+   "llm": 659
   }
  },
  "llmErrors": []
