@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-11T02:12:18.851Z",
+ "updatedAt": "2026-12-11T05:22:18.765Z",
  "hot": [
   "bournemouth-plzen-2026-12-10",
+  "man-utd-affairs-glazer-sale-outlook",
   "sunderland-ac-milan-2026-12-10",
   "leverkusen-besiktas-2026-12-09",
-  "liverpool-manager-future",
   "real-sociedad-torreense-2026-12-10"
  ],
  "days": [
@@ -65,7 +65,7 @@
   "bbc": {
    "ok": true,
    "items": 79,
-   "added": 4,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -75,7 +75,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -87,7 +87,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 4,
    "authorRate": 0
   },
   "marca": {
@@ -111,14 +111,14 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 1,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 8,
-   "authorRate": 84
+   "added": 3,
+   "authorRate": 86
   },
   "fblondon": {
    "ok": true,
@@ -129,13 +129,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
@@ -165,19 +165,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 4,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 21,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -195,7 +195,7 @@
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "star": {
@@ -341,7 +341,7 @@
  ],
  "issueHealth": {
   "recentIssues": 176,
-  "singleArticleRate": 55,
+  "singleArticleRate": 54,
   "broad": [
    {
     "slug": "arsenal-real-madrid-2026-12-09",
@@ -349,7 +349,7 @@
    },
    {
     "slug": "liverpool-porto-2026-12-09",
-    "count": 54
+    "count": 53
    },
    {
     "slug": "barcelona-man-city-2026-12-09",
@@ -357,15 +357,15 @@
    },
    {
     "slug": "man-utd-leipzig-2026-12-09",
-    "count": 28
+    "count": 27
    },
    {
     "slug": "bayern-prague-2026-12-09",
-    "count": 23
+    "count": 22
    },
    {
     "slug": "man-city-affairs-charges",
-    "count": 20
+    "count": 19
    },
    {
     "slug": "aston-villa-psg-2026-12-09",
@@ -387,29 +387,15 @@
  },
  "nameReport": [
   {
-   "en": "Diogo Jota",
+   "en": "Paulo Fonseca",
    "dictionary": null,
    "variants": [
     {
-     "ko": "디오고 조타",
-     "count": 8
-    },
-    {
-     "ko": "디오구 조타",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 실바",
+     "ko": "파울루 폰세카",
      "count": 6
     },
     {
-     "ko": "마르쿠 실바",
+     "ko": "파울로 폰세카",
      "count": 1
     }
    ]
@@ -497,15 +483,15 @@
    ]
   },
   {
-   "en": "Paulo Fonseca",
+   "en": "Marco Silva",
    "dictionary": null,
    "variants": [
     {
-     "ko": "파울루 폰세카",
+     "ko": "마르코 실바",
      "count": 5
     },
     {
-     "ko": "파울로 폰세카",
+     "ko": "마르쿠 실바",
      "count": 1
     }
    ]
@@ -621,6 +607,24 @@
    ]
   },
   {
+   "en": "Dominic Calvert-Lewin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "도미닉 칼버트르윈",
+     "count": 1
+    },
+    {
+     "ko": "칼버트-루이스",
+     "count": 1
+    },
+    {
+     "ko": "칼버트르윈",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Clement",
    "dictionary": null,
    "variants": [
@@ -684,6 +688,20 @@
     },
     {
      "ko": "르 브리스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Nübel",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "누벨",
+     "count": 2
+    },
+    {
+     "ko": "뇌벨",
      "count": 1
     }
    ]
@@ -754,20 +772,6 @@
     },
     {
      "ko": "스테판 보르손",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Dominic Calvert-Lewin",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "도미닉 칼버트르윈",
-     "count": 1
-    },
-    {
-     "ko": "칼버트-루이스",
      "count": 1
     }
    ]
@@ -1001,11 +1005,11 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "에단 디오프",
+     "ko": "에단 디옵",
      "count": 1
     },
     {
-     "ko": "에단 디옵",
+     "ko": "에단 디오프",
      "count": 1
     }
    ]
@@ -1181,8 +1185,8 @@
    "llm": 599
   },
   "2026-12-11": {
-   "collected": 359,
-   "llm": 355
+   "collected": 397,
+   "llm": 393
   }
  },
  "llmErrors": []
