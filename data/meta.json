@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-10T23:02:16.594Z",
+ "updatedAt": "2026-12-11T02:12:18.851Z",
  "hot": [
-  "leverkusen-besiktas-2026-12-09",
   "bournemouth-plzen-2026-12-10",
-  "real-sociedad-torreense-2026-12-10",
-  "arsenal-real-madrid-2026-12-09",
-  "monaco-brighton-2026-12-11"
+  "sunderland-ac-milan-2026-12-10",
+  "leverkusen-besiktas-2026-12-09",
+  "liverpool-manager-future",
+  "real-sociedad-torreense-2026-12-10"
  ],
  "days": [
   "2026-10-18",
@@ -64,8 +64,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 78,
-   "added": 2,
+   "items": 79,
+   "added": 4,
    "authorRate": 0
   },
   "guardian": {
@@ -75,7 +75,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
@@ -87,7 +87,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -99,7 +99,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 7,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -111,31 +111,31 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 5,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
    "added": 8,
-   "authorRate": 90
+   "authorRate": 84
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
@@ -165,24 +165,24 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 16,
+   "added": 20,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 9,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 3,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 24,
+   "items": 22,
    "added": 0,
    "authorRate": 100
   },
@@ -195,7 +195,7 @@
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "star": {
@@ -207,12 +207,12 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 10,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -340,8 +340,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 174,
-  "singleArticleRate": 56,
+  "recentIssues": 176,
+  "singleArticleRate": 55,
   "broad": [
    {
     "slug": "arsenal-real-madrid-2026-12-09",
@@ -396,6 +396,20 @@
     },
     {
      "ko": "디오구 조타",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Marco Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르코 실바",
+     "count": 6
+    },
+    {
+     "ko": "마르쿠 실바",
      "count": 1
     }
    ]
@@ -478,20 +492,6 @@
     },
     {
      "ko": "자이슬",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 실바",
-     "count": 5
-    },
-    {
-     "ko": "마르쿠 실바",
      "count": 1
     }
    ]
@@ -583,11 +583,11 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "아슬라니",
+     "ko": "아스라니",
      "count": 2
     },
     {
-     "ko": "아스라니",
+     "ko": "아슬라니",
      "count": 2
     }
    ]
@@ -754,20 +754,6 @@
     },
     {
      "ko": "스테판 보르손",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Vasco Botelho da Costa",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "바스쿠 보텔류 다 코스타",
-     "count": 1
-    },
-    {
-     "ko": "바스코 보텔류 다 코스타",
      "count": 1
     }
    ]
@@ -1009,6 +995,20 @@
      "count": 1
     }
    ]
+  },
+  {
+   "en": "Edan Diop",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에단 디오프",
+     "count": 1
+    },
+    {
+     "ko": "에단 디옵",
+     "count": 1
+    }
+   ]
   }
  ],
  "daily": {
@@ -1181,8 +1181,8 @@
    "llm": 599
   },
   "2026-12-11": {
-   "collected": 316,
-   "llm": 312
+   "collected": 359,
+   "llm": 355
   }
  },
  "llmErrors": []
