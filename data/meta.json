@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-12T07:06:33.734Z",
+ "updatedAt": "2026-12-12T10:16:26.285Z",
  "hot": [
-  "arsenal-everton-2026-12-13",
-  "pochettino-man-utd-manager-future",
-  "parkinson-wrexham-2026-12-11",
-  "hsv-schalke-2026-12-11",
-  "auxerre-toulouse-2026-12-11"
+  "psg-paris-fc-2026-12-13",
+  "man-city-chelsea-2026-12-13",
+  "arsenal-bournemouth-2026-12-11",
+  "parkinson-wrexham-2026-12-11"
  ],
  "days": [
   "2026-10-18",
@@ -66,7 +65,7 @@
   "bbc": {
    "ok": true,
    "items": 74,
-   "added": 2,
+   "added": 5,
    "authorRate": 0
   },
   "guardian": {
@@ -76,7 +75,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 2,
    "authorRate": 0
   },
   "espn": {
@@ -100,7 +99,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "gazzetta": {
@@ -112,36 +111,38 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 10,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 17,
-   "authorRate": 90
+   "added": 10,
+   "authorRate": 94
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 2,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 7,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "items": 40,
+   "added": 0,
+   "authorRate": 90
   },
   "waz": {
    "ok": true,
@@ -164,7 +165,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 10,
+   "added": 16,
    "authorRate": 0
   },
   "fotomac": {
@@ -176,7 +177,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
@@ -188,13 +189,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 4,
    "authorRate": 100
   },
   "star": {
@@ -206,13 +207,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 0,
-   "added": 0,
+   "items": 16,
+   "added": 16,
    "authorRate": 0
   }
  },
@@ -339,24 +340,28 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 180,
+  "recentIssues": 185,
   "singleArticleRate": 48,
   "broad": [
    {
     "slug": "arsenal-real-madrid-2026-12-09",
-    "count": 66
+    "count": 64
    },
    {
     "slug": "liverpool-porto-2026-12-09",
-    "count": 49
+    "count": 47
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 20
+    "count": 18
    },
    {
     "slug": "leverkusen-besiktas-2026-12-09",
-    "count": 18
+    "count": 17
+   },
+   {
+    "slug": "man-city-affairs-charges",
+    "count": 15
    }
   ]
  },
@@ -367,11 +372,11 @@
    "variants": [
     {
      "ko": "모예스",
-     "count": 7
+     "count": 8
     },
     {
      "ko": "데이비드 모예스",
-     "count": 4
+     "count": 5
     },
     {
      "ko": "무이스",
@@ -398,6 +403,20 @@
     {
      "ko": "포폴루카",
      "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보슨",
+     "count": 5
+    },
+    {
+     "ko": "스테판 보르손",
+     "count": 3
     }
    ]
   },
@@ -463,34 +482,6 @@
     },
     {
      "ko": "필립 클레망",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Emi Martinez",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "에미 마르티네스",
-     "count": 4
-    },
-    {
-     "ko": "에밀리아노 마르티네스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Stefan Borson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "스테판 보르손",
-     "count": 3
-    },
-    {
-     "ko": "스테판 보슨",
      "count": 1
     }
    ]
@@ -570,6 +561,24 @@
    ]
   },
   {
+   "en": "Nick Woltemade",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "니크 볼테마데",
+     "count": 1
+    },
+    {
+     "ko": "닉 볼테마데",
+     "count": 1
+    },
+    {
+     "ko": "볼테마데",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Clement",
    "dictionary": null,
    "variants": [
@@ -629,6 +638,20 @@
     },
     {
      "ko": "르 브리스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Matthieu Louis-Jean",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마티외 루이장",
+     "count": 2
+    },
+    {
+     "ko": "마티외 루이 장",
      "count": 1
     }
    ]
@@ -740,20 +763,6 @@
    ]
   },
   {
-   "en": "Nick Woltemade",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "니크 볼테마데",
-     "count": 1
-    },
-    {
-     "ko": "닉 볼테마데",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Langeneke",
    "dictionary": null,
    "variants": [
@@ -824,48 +833,6 @@
    ]
   },
   {
-   "en": "Milos Kerkez",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "밀로스 케르케즈",
-     "count": 1
-    },
-    {
-     "ko": "밀로시 케르케즈",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Keith Wyness",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "키스 와이니스",
-     "count": 1
-    },
-    {
-     "ko": "키스 와이네스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Max Eberl",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "맥스 에베를",
-     "count": 1
-    },
-    {
-     "ko": "막스 에베를",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Hicham Boudaoui",
    "dictionary": null,
    "variants": [
@@ -894,6 +861,20 @@
    ]
   },
   {
+   "en": "Emi Martinez",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에미 마르티네스",
+     "count": 1
+    },
+    {
+     "ko": "에밀리아노 마르티네스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Hoeneß",
    "dictionary": null,
    "variants": [
@@ -917,20 +898,6 @@
     },
     {
      "ko": "운디프",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Matthieu Louis-Jean",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마티외 루이장",
-     "count": 1
-    },
-    {
-     "ko": "마티외 루이 장",
      "count": 1
     }
    ]
@@ -973,6 +940,20 @@
     },
     {
      "ko": "로지네어",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Keith Wyness",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "키스 와이네스",
+     "count": 1
+    },
+    {
+     "ko": "키스 위니스",
      "count": 1
     }
    ]
@@ -1029,6 +1010,20 @@
     },
     {
      "ko": "장미셸 오라스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Hugo Máximo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "위고 마시무",
+     "count": 1
+    },
+    {
+     "ko": "위고 마시모",
      "count": 1
     }
    ]
@@ -1208,8 +1203,8 @@
    "llm": 659
   },
   "2026-12-12": {
-   "collected": 311,
-   "llm": 311
+   "collected": 389,
+   "llm": 389
   }
  },
  "llmErrors": []
