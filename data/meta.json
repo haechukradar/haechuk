@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T23:29:09.597Z",
+ "updatedAt": "2026-12-12T00:01:11.121Z",
  "hot": [
   "parkinson-wrexham-2026-12-11",
   "hsv-schalke-2026-12-11",
@@ -66,7 +66,7 @@
   "bbc": {
    "ok": true,
    "items": 74,
-   "added": 20,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -76,7 +76,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 18,
+   "added": 3,
    "authorRate": 0
   },
   "espn": {
@@ -88,7 +88,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -100,7 +100,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 22,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -112,37 +112,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 19,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 48,
+   "added": 0,
    "authorRate": 84
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 7,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 7,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 3,
+   "added": 0,
    "authorRate": 90
   },
   "waz": {
@@ -154,67 +154,67 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 5,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 16,
+   "added": 0,
    "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 6,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 6,
-   "added": 6,
+   "items": 4,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -341,7 +341,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 181,
+  "recentIssues": 179,
   "singleArticleRate": 50,
   "broad": [
    {
@@ -966,6 +966,20 @@
    ]
   },
   {
+   "en": "Rosenior",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "로즈니어",
+     "count": 1
+    },
+    {
+     "ko": "로지네어",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Wissam Ben Yedder",
    "dictionary": null,
    "variants": [
@@ -1003,20 +1017,6 @@
     },
     {
      "ko": "에단 디오프",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Rosenior",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "로지네어",
-     "count": 1
-    },
-    {
-     "ko": "로즈니어",
      "count": 1
     }
    ]
@@ -1210,8 +1210,8 @@
    "llm": 659
   },
   "2026-12-12": {
-   "collected": 220,
-   "llm": 220
+   "collected": 229,
+   "llm": 229
   }
  },
  "llmErrors": []
