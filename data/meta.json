@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-12T03:57:09.166Z",
+ "updatedAt": "2026-12-12T07:06:33.734Z",
  "hot": [
+  "arsenal-everton-2026-12-13",
+  "pochettino-man-utd-manager-future",
   "parkinson-wrexham-2026-12-11",
   "hsv-schalke-2026-12-11",
-  "pochettino-man-utd-manager-future",
-  "auxerre-toulouse-2026-12-11",
-  "man-city-affairs-charges"
+  "auxerre-toulouse-2026-12-11"
  ],
  "days": [
   "2026-10-18",
@@ -66,7 +66,7 @@
   "bbc": {
    "ok": true,
    "items": 74,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "guardian": {
@@ -76,7 +76,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 6,
    "authorRate": 0
   },
   "espn": {
@@ -88,7 +88,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -112,38 +112,36 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
-   "authorRate": 84
+   "added": 17,
+   "authorRate": 90
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 4,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 7,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 4,
    "authorRate": 100
   },
   "tz": {
-   "ok": true,
-   "items": 40,
-   "added": 0,
-   "authorRate": 90
+   "ok": false,
+   "error": "fetch failed"
   },
   "waz": {
    "ok": true,
@@ -166,19 +164,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 12,
+   "added": 10,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 5,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -190,13 +188,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "star": {
@@ -208,7 +206,7 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
@@ -240,12 +238,12 @@
    "count": 48
   },
   {
-   "name": "다비드 라야",
+   "name": "이스테방",
    "count": 47
   },
   {
-   "name": "이스테방",
-   "count": 46
+   "name": "다비드 라야",
+   "count": 47
   },
   {
    "name": "베르나르두 실바",
@@ -285,7 +283,7 @@
   },
   {
    "name": "반 다이크",
-   "count": 32
+   "count": 33
   },
   {
    "name": "브래들리 바르콜라",
@@ -341,20 +339,20 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 183,
-  "singleArticleRate": 51,
+  "recentIssues": 180,
+  "singleArticleRate": 48,
   "broad": [
    {
     "slug": "arsenal-real-madrid-2026-12-09",
-    "count": 70
+    "count": 66
    },
    {
     "slug": "liverpool-porto-2026-12-09",
-    "count": 50
+    "count": 49
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 22
+    "count": 20
    },
    {
     "slug": "leverkusen-besiktas-2026-12-09",
@@ -369,7 +367,7 @@
    "variants": [
     {
      "ko": "모예스",
-     "count": 5
+     "count": 7
     },
     {
      "ko": "데이비드 모예스",
@@ -387,7 +385,7 @@
    "variants": [
     {
      "ko": "폰세카",
-     "count": 3
+     "count": 4
     },
     {
      "ko": "파울루 폰세카",
@@ -404,30 +402,12 @@
    ]
   },
   {
-   "en": "Philippe Clement",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "클레망",
-     "count": 5
-    },
-    {
-     "ko": "필리프 클망",
-     "count": 1
-    },
-    {
-     "ko": "필립 클레망",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Hugo Lloris",
    "dictionary": null,
    "variants": [
     {
      "ko": "위고 요리스",
-     "count": 2
+     "count": 3
     },
     {
      "ko": "요리스",
@@ -462,6 +442,28 @@
     {
      "ko": "자이슬",
      "count": 1
+    },
+    {
+     "ko": "자이슬레",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Philippe Clement",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "클레망",
+     "count": 5
+    },
+    {
+     "ko": "필리프 클망",
+     "count": 1
+    },
+    {
+     "ko": "필립 클레망",
+     "count": 1
     }
    ]
   },
@@ -475,24 +477,6 @@
     },
     {
      "ko": "에밀리아노 마르티네스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Thierno Barry",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "티에르노 배리",
-     "count": 2
-    },
-    {
-     "ko": "테리 배리",
-     "count": 1
-    },
-    {
-     "ko": "티에르노 바리",
      "count": 1
     }
    ]
@@ -659,6 +643,20 @@
     },
     {
      "ko": "프레디 구아린",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Thierno Barry",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "티에르노 배리",
+     "count": 2
+    },
+    {
+     "ko": "티에르노 바리",
      "count": 1
     }
    ]
@@ -1210,8 +1208,8 @@
    "llm": 659
   },
   "2026-12-12": {
-   "collected": 251,
-   "llm": 251
+   "collected": 311,
+   "llm": 311
   }
  },
  "llmErrors": []
