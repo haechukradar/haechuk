@@ -64,3 +64,44 @@ export const nameKey = (en) =>
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
     .replace(/[^a-z]/g, '');
+
+// ── 요약이 제목에 없는 사전 인물로 이름을 바꿔 쓴 경우 교정 ──
+// 예: 제목 "Xabi Alonso holds talks..." → 요약 "슬롯, 팔머·로저스 ..." (알론소가 슬롯으로 바뀜)
+// 제목에 없는 사전 인물이 요약에 딱 한 명 나오고, 제목의 사전 인물 중 요약에 빠진 사람이 딱 한 명이면 그 자리를 맞바꾼다.
+// 둘 이상이거나 애매하면 건드리지 않는다.
+const HANGUL = /[가-힣]/;
+const JOSA = '은는이가을를의와과도에로께만';   // 인명 뒤에 붙는 조사. 그 밖의 한글이 붙으면 다른 낱말이다 (캐릭터, 노하우)
+// 제목에서는 성(마지막 낱말)으로만 찾는다 (이름만 같은 다른 사람과 구별: Jorge Jesus ≠ Jesús de Miguel)
+const enWords = (n) => [...new Set(n.en.map((e) => nameKey(e.split(/\s+/).at(-1))).filter((w) => w.length >= 4))];
+// 감독·구단 인사 구간(래트클리프까지)과 선수 구간은 서로 바꾸지 않는다 — 같은 종류끼리 이름이 바뀐 경우만 교정
+const STAFF_END = NAMES.findIndex((n) => n.ko === '래트클리프');
+const kind = (n) => { const i = NAMES.indexOf(n); return i <= STAFF_END ? 'staff' : i === STAFF_END + 1 ? 'other' : 'player'; };
+const koTokens = (n) => [...new Set([n.ko, n.ko.split(' ').at(-1)])].filter((t) => t.length >= 2).sort((a, b) => b.length - a.length);
+
+// 요약 안에서 이 사람 이름이 나온 자리 (낱말 경계 확인). 없으면 null
+function findKo(text, n) {
+  for (const t of koTokens(n)) {
+    let from = 0;
+    for (let at = text.indexOf(t, from); at !== -1; at = text.indexOf(t, from)) {
+      const before = text[at - 1], after = text[at + t.length];
+      if (!(before && HANGUL.test(before)) && (!after || !HANGUL.test(after) || JOSA.includes(after))) return { at, token: t };
+      from = at + 1;
+    }
+  }
+  return null;
+}
+
+export function fixSwappedNames(title, ko) {
+  if (!title || !ko) return ko;
+  const words = new Set(title.split(/[^\p{L}]+/u).map(nameKey).filter(Boolean));
+  const inTitle = NAMES.filter((n) => enWords(n).some((w) => words.has(w)));
+  if (!inTitle.length) return ko;
+  const inKo = NAMES.map((n) => ({ n, hit: findKo(ko, n) })).filter((x) => x.hit);
+  const wrong = inKo.filter((x) => !inTitle.includes(x.n));
+  const missing = inTitle.filter((n) => !inKo.some((x) => x.n === n));
+  if (wrong.length !== 1 || missing.length !== 1 || kind(wrong[0].n) !== kind(missing[0])) return ko;
+  const { hit } = wrong[0];
+  const full = hit.token === wrong[0].n.ko;
+  const to = full ? missing[0].ko : missing[0].ko.split(' ').at(-1);
+  return ko.slice(0, hit.at) + to + ko.slice(hit.at + hit.token.length);
+}

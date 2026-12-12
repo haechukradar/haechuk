@@ -4,7 +4,7 @@ import path from 'node:path';
 import { SOURCES, SOURCE_BY_ID } from '../config/sources.mjs';
 import { CLUB_BY_SLUG } from '../config/clubs.mjs';
 import { tagPlayersDetailed, unknownPlayers, PLAYERS } from '../config/players.mjs';
-import { NAMES, nameKey, fixNames } from '../config/names.mjs';
+import { NAMES, nameKey, fixNames, fixSwappedNames } from '../config/names.mjs';
 import { ACCURACY, PIPELINE, TRANSFERS } from '../config/site.mjs';
 import { RESOLUTIONS } from '../config/resolutions.mjs';
 import { fetchFeed, normalizeUrl } from './lib/rss.mjs';
@@ -209,7 +209,7 @@ async function main() {
 
   // 표기 사전(config/names.mjs)을 불러온 기사에도 적용 — 사전에 새 표기를 추가하면 기존 요약도 바로 교정
   for (const a of known.values()) {
-    if (a.ko) a.ko = fixNames(a.ko);
+    if (a.ko) a.ko = fixSwappedNames(a.title, fixNames(a.ko));
     if (a.players) a.players = a.players.map(fixNames);
     if (a.transfer?.player) a.transfer.player = fixNames(a.transfer.player);
   }

@@ -80,6 +80,7 @@ const SYSTEM = `너는 해외축구 뉴스 편집 보조다. 해외 매체 기�
 - 제목의 동사·사실 관계를 바꾸지 않는다. "합의·확정·결렬·경질·부상" 같은 표현은 제목에 그 뜻이 있을 때만 쓴다 (예: "leaves after contract dispute" → "계약 분쟁 끝에 팀 떠나", "계약 해지 합의"는 틀림).
 - 숫자·금액·날짜는 계산·환산하지 않고 원래 값을 그대로 옮긴다 (예: £107m → 1억 700만 파운드, €45m → 4500만 유로, $669 → 669달러).
 - 제목의 핵심 인물·대상을 빠뜨리지 않는다.
+- 인명을 다른 사람 이름으로 바꾸지 않는다. 제목에 없는 감독·선수 이름은 요약에 쓰지 않는다 (예: 제목의 Xabi Alonso는 사비 알론소이며 슬롯·아르테타 등 다른 감독으로 쓰면 틀림).
 - 인명은 국내 축구 언론 통용 표기로 통일한다. 아래 "인명 표기" 목록에 있는 사람은 반드시 그 표기를 쓴다(성만 쓸 때도 그 표기의 성 부분). 감독 예: Carrick→캐릭, Arteta→아르테타, Maresca→마레스카, Slot→슬롯, Guardiola→과르디올라, Amorim→아모림, Howe→하우, Ratcliffe→래트클리프.
 
 각 기사에 대해:
@@ -211,7 +212,7 @@ const ISSUE_KEY_RE = /^[a-z0-9]+(-[a-z0-9]+)*-(transfer|contract|manager-future|
 export const validIssueKey = (key) => typeof key === 'string' && ISSUE_KEY_RE.test(key.trim().toLowerCase());
 
 // 지시문 버전: 지시문을 고치면 올린다. --reenrich 는 이전 버전으로 가공된 기사만 다시 가공
-export const PROMPT_VERSION = 8;
+export const PROMPT_VERSION = 9;
 
 let client;
 // 이번 실행의 API 오류 (meta.json 의 llmErrors 로 남겨 원인 확인)
