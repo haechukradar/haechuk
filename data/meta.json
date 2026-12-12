@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-12T10:16:26.285Z",
+ "updatedAt": "2026-12-12T13:26:22.148Z",
  "hot": [
-  "psg-paris-fc-2026-12-13",
+  "bisseck-injury",
+  "malaga-barcelona-2026-12-13",
   "man-city-chelsea-2026-12-13",
-  "arsenal-bournemouth-2026-12-11",
-  "parkinson-wrexham-2026-12-11"
+  "olise-injury",
+  "psg-paris-fc-2026-12-13"
  ],
  "days": [
   "2026-10-18",
@@ -64,8 +65,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 74,
-   "added": 5,
+   "items": 70,
+   "added": 2,
    "authorRate": 0
   },
   "guardian": {
@@ -75,7 +76,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 9,
    "authorRate": 0
   },
   "espn": {
@@ -87,7 +88,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -98,8 +99,8 @@
   },
   "as": {
    "ok": true,
-   "items": 50,
-   "added": 3,
+   "items": 49,
+   "added": 13,
    "authorRate": 100
   },
   "gazzetta": {
@@ -111,37 +112,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 10,
+   "added": 13,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 10,
-   "authorRate": 94
+   "added": 12,
+   "authorRate": 98
   },
   "fblondon": {
-   "ok": true,
-   "items": 25,
-   "added": 2,
-   "authorRate": 100
-  },
-  "men": {
-   "ok": true,
-   "items": 25,
-   "added": 1,
-   "authorRate": 100
-  },
-  "lecho": {
    "ok": true,
    "items": 25,
    "added": 3,
    "authorRate": 100
   },
+  "men": {
+   "ok": true,
+   "items": 25,
+   "added": 2,
+   "authorRate": 100
+  },
+  "lecho": {
+   "ok": true,
+   "items": 25,
+   "added": 2,
+   "authorRate": 100
+  },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 1,
    "authorRate": 90
   },
   "waz": {
@@ -165,13 +166,13 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 16,
+   "added": 20,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
@@ -182,20 +183,20 @@
   },
   "stoke": {
    "ok": true,
-   "items": 20,
-   "added": 0,
+   "items": 21,
+   "added": 1,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 30,
-   "added": 4,
+   "items": 23,
+   "added": 5,
    "authorRate": 100
   },
   "star": {
@@ -212,8 +213,8 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 16,
-   "added": 16,
+   "items": 12,
+   "added": 5,
    "authorRate": 0
   }
  },
@@ -263,12 +264,12 @@
    "count": 43
   },
   {
-   "name": "호나우지뉴",
+   "name": "마누엘 노이어",
    "count": 42
   },
   {
-   "name": "마누엘 노이어",
-   "count": 41
+   "name": "호나우지뉴",
+   "count": 42
   },
   {
    "name": "잭 그릴리시",
@@ -340,27 +341,27 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 185,
-  "singleArticleRate": 48,
+  "recentIssues": 183,
+  "singleArticleRate": 46,
   "broad": [
    {
     "slug": "arsenal-real-madrid-2026-12-09",
-    "count": 64
+    "count": 61
    },
    {
     "slug": "liverpool-porto-2026-12-09",
-    "count": 47
+    "count": 46
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 18
-   },
-   {
-    "slug": "leverkusen-besiktas-2026-12-09",
     "count": 17
    },
    {
     "slug": "man-city-affairs-charges",
+    "count": 15
+   },
+   {
+    "slug": "leverkusen-besiktas-2026-12-09",
     "count": 15
    }
   ]
@@ -372,7 +373,7 @@
    "variants": [
     {
      "ko": "모예스",
-     "count": 8
+     "count": 9
     },
     {
      "ko": "데이비드 모예스",
@@ -380,28 +381,6 @@
     },
     {
      "ko": "무이스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Paulo Fonseca",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "폰세카",
-     "count": 4
-    },
-    {
-     "ko": "파울루 폰세카",
-     "count": 2
-    },
-    {
-     "ko": "파울로 폰세카",
-     "count": 1
-    },
-    {
-     "ko": "포폴루카",
      "count": 1
     }
    ]
@@ -442,6 +421,24 @@
     },
     {
      "ko": "우고 요리스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Paulo Fonseca",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "폰세카",
+     "count": 4
+    },
+    {
+     "ko": "파울루 폰세카",
+     "count": 2
+    },
+    {
+     "ko": "포폴루카",
      "count": 1
     }
    ]
@@ -501,6 +498,24 @@
    ]
   },
   {
+   "en": "Matthieu Louis-Jean",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마티외 루이장",
+     "count": 2
+    },
+    {
+     "ko": "마티외 루이 장",
+     "count": 1
+    },
+    {
+     "ko": "루이장",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Nübel",
    "dictionary": null,
    "variants": [
@@ -529,6 +544,20 @@
    ]
   },
   {
+   "en": "Thierno Barry",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "티에르노 배리",
+     "count": 3
+    },
+    {
+     "ko": "티에르노 바리",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Asllani",
    "dictionary": null,
    "variants": [
@@ -539,6 +568,28 @@
     {
      "ko": "아슬라니",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Hugo Máximo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "위고 마시무",
+     "count": 1
+    },
+    {
+     "ko": "위고 마시모",
+     "count": 1
+    },
+    {
+     "ko": "우고 마시무",
+     "count": 1
+    },
+    {
+     "ko": "위고 막시모",
+     "count": 1
     }
    ]
   },
@@ -574,24 +625,6 @@
     },
     {
      "ko": "볼테마데",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Clement",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "클레먼트",
-     "count": 1
-    },
-    {
-     "ko": "클레멘트",
-     "count": 1
-    },
-    {
-     "ko": "클레망",
      "count": 1
     }
    ]
@@ -643,20 +676,6 @@
    ]
   },
   {
-   "en": "Matthieu Louis-Jean",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마티외 루이장",
-     "count": 2
-    },
-    {
-     "ko": "마티외 루이 장",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Fredy Guarín",
    "dictionary": null,
    "variants": [
@@ -666,20 +685,6 @@
     },
     {
      "ko": "프레디 구아린",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Thierno Barry",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "티에르노 배리",
-     "count": 2
-    },
-    {
-     "ko": "티에르노 바리",
      "count": 1
     }
    ]
@@ -805,34 +810,6 @@
    ]
   },
   {
-   "en": "David Hubert",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "다비드 휘베르트",
-     "count": 1
-    },
-    {
-     "ko": "데이비드 위베르",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Gianluigi Donnarumma",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "돈나룸마",
-     "count": 1
-    },
-    {
-     "ko": "잔루이지 도나룸마",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Hicham Boudaoui",
    "dictionary": null,
    "variants": [
@@ -842,6 +819,20 @@
     },
     {
      "ko": "부다우이",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Barry",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "바리",
+     "count": 1
+    },
+    {
+     "ko": "배리",
      "count": 1
     }
    ]
@@ -912,6 +903,34 @@
     },
     {
      "ko": "아벨 페레이라",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Clement",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "클레멘트",
+     "count": 1
+    },
+    {
+     "ko": "클레망",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Carlos Vicens",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "카를로스 비첸스",
+     "count": 1
+    },
+    {
+     "ko": "카를로스 비셴스",
      "count": 1
     }
    ]
@@ -1001,6 +1020,20 @@
    ]
   },
   {
+   "en": "Neemias Queta",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "퀘타",
+     "count": 1
+    },
+    {
+     "ko": "네미아스 케타",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Jean-Michel Aulas",
    "dictionary": null,
    "variants": [
@@ -1015,15 +1048,15 @@
    ]
   },
   {
-   "en": "Hugo Máximo",
+   "en": "Bisseck",
    "dictionary": null,
    "variants": [
     {
-     "ko": "위고 마시무",
+     "ko": "비제크",
      "count": 1
     },
     {
-     "ko": "위고 마시모",
+     "ko": "비섹",
      "count": 1
     }
    ]
@@ -1203,8 +1236,8 @@
    "llm": 659
   },
   "2026-12-12": {
-   "collected": 389,
-   "llm": 389
+   "collected": 481,
+   "llm": 481
   }
  },
  "llmErrors": []
