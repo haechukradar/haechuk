@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-12T19:22:33.682Z",
+ "updatedAt": "2026-12-13T01:17:05.164Z",
  "hot": [
   "man-city-chelsea-2026-12-13",
-  "liverpool-leeds-2026-12-13",
   "malaga-barcelona-2026-12-13",
-  "liverpool-manager-future",
-  "ipswich-newcastle-2026-12-11"
+  "liverpool-leeds-2026-12-13",
+  "nice-lens-2026-12-11",
+  "gladbach-frankfurt-2026-12-11"
  ],
  "days": [
   "2026-10-18",
@@ -66,8 +66,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 54,
-   "added": 7,
+   "items": 60,
+   "added": 15,
    "authorRate": 0
   },
   "guardian": {
@@ -77,7 +77,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 19,
+   "added": 14,
    "authorRate": 0
   },
   "espn": {
@@ -89,7 +89,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -101,7 +101,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 23,
+   "added": 17,
    "authorRate": 100
   },
   "gazzetta": {
@@ -113,31 +113,31 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 19,
+   "added": 20,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 20,
-   "authorRate": 90
+   "added": 27,
+   "authorRate": 86
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 6,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 5,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
@@ -155,13 +155,13 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 4,
    "authorRate": 100
   },
   "record": {
@@ -173,49 +173,49 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 24,
-   "added": 3,
+   "items": 21,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 14,
-   "added": 14,
-   "authorRate": 100
+   "items": 22,
+   "added": 8,
+   "authorRate": 91
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 5,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 8,
-   "added": 8,
+   "items": 0,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -293,11 +293,11 @@
    "count": 31
   },
   {
-   "name": "루이스 홀",
-   "count": 29
+   "name": "포파나",
+   "count": 30
   },
   {
-   "name": "포파나",
+   "name": "루이스 홀",
    "count": 29
   },
   {
@@ -342,24 +342,24 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 180,
-  "singleArticleRate": 42,
+  "recentIssues": 182,
+  "singleArticleRate": 45,
   "broad": [
    {
-    "slug": "arsenal-real-madrid-2026-12-09",
-    "count": 56
-   },
-   {
-    "slug": "liverpool-porto-2026-12-09",
-    "count": 43
+    "slug": "man-city-chelsea-2026-12-13",
+    "count": 31
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 20
+    "count": 22
+   },
+   {
+    "slug": "arsenal-real-madrid-2026-12-09",
+    "count": 17
    },
    {
     "slug": "liverpool-leeds-2026-12-13",
-    "count": 15
+    "count": 16
    }
   ]
  },
@@ -378,6 +378,24 @@
     },
     {
      "ko": "무이스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Paulo Fonseca",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "폰세카",
+     "count": 9
+    },
+    {
+     "ko": "포폴루카",
+     "count": 1
+    },
+    {
+     "ko": "파울루 폰세카",
      "count": 1
     }
    ]
@@ -413,12 +431,26 @@
    ]
   },
   {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보슨",
+     "count": 5
+    },
+    {
+     "ko": "스테판 보르손",
+     "count": 3
+    }
+   ]
+  },
+  {
    "en": "Matthias Jaissle",
    "dictionary": null,
    "variants": [
     {
      "ko": "야이슬레",
-     "count": 4
+     "count": 3
     },
     {
      "ko": "야이슬",
@@ -439,33 +471,29 @@
    ]
   },
   {
-   "en": "Stefan Borson",
+   "en": "Matthäus",
    "dictionary": null,
    "variants": [
     {
-     "ko": "스테판 보슨",
+     "ko": "마테우스",
      "count": 5
     },
     {
-     "ko": "스테판 보르손",
-     "count": 3
+     "ko": "마타우스",
+     "count": 1
     }
    ]
   },
   {
-   "en": "Paulo Fonseca",
+   "en": "Mohya",
    "dictionary": null,
    "variants": [
     {
-     "ko": "폰세카",
-     "count": 4
+     "ko": "모히아",
+     "count": 3
     },
     {
-     "ko": "포폴루카",
-     "count": 1
-    },
-    {
-     "ko": "파울루 폰세카",
+     "ko": "모야",
      "count": 1
     }
    ]
@@ -499,66 +527,6 @@
    ]
   },
   {
-   "en": "Beier",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "바이어",
-     "count": 3
-    },
-    {
-     "ko": "베이어",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Matthieu Louis-Jean",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마티외 루이장",
-     "count": 2
-    },
-    {
-     "ko": "마티외 루이 장",
-     "count": 1
-    },
-    {
-     "ko": "루이장",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Nübel",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "누벨",
-     "count": 2
-    },
-    {
-     "ko": "뇌벨",
-     "count": 2
-    }
-   ]
-  },
-  {
-   "en": "Matthäus",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마테우스",
-     "count": 3
-    },
-    {
-     "ko": "마타우스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Thierno Barry",
    "dictionary": null,
    "variants": [
@@ -587,6 +555,24 @@
    ]
   },
   {
+   "en": "Burnham",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "번험",
+     "count": 2
+    },
+    {
+     "ko": "번햄",
+     "count": 1
+    },
+    {
+     "ko": "버넘",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Hugo Máximo",
    "dictionary": null,
    "variants": [
@@ -609,6 +595,20 @@
    ]
   },
   {
+   "en": "Zalazar",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "잘라잘",
+     "count": 3
+    },
+    {
+     "ko": "잘라자르",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Olivier Cloarec",
    "dictionary": null,
    "variants": [
@@ -623,38 +623,6 @@
    ]
   },
   {
-   "en": "Diogo Costa",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "디오고 코스타",
-     "count": 2
-    },
-    {
-     "ko": "디오구 코스타",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Regis Le Bris",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "레 브리스",
-     "count": 1
-    },
-    {
-     "ko": "레지 르 브리",
-     "count": 1
-    },
-    {
-     "ko": "르 브리스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Hoeneß",
    "dictionary": null,
    "variants": [
@@ -664,6 +632,38 @@
     },
     {
      "ko": "회네스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Thauvin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "토뱅",
+     "count": 2
+    },
+    {
+     "ko": "토방",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Rosenior",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "로즈니어",
+     "count": 1
+    },
+    {
+     "ko": "로지네어",
+     "count": 1
+    },
+    {
+     "ko": "로지니어",
      "count": 1
     }
    ]
@@ -701,6 +701,20 @@
    ]
   },
   {
+   "en": "Nübel",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "뇌벨",
+     "count": 2
+    },
+    {
+     "ko": "누벨",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Jonas De Roeck",
    "dictionary": null,
    "variants": [
@@ -733,19 +747,19 @@
    ]
   },
   {
-   "en": "Burnham",
+   "en": "Matthieu Louis-Jean",
    "dictionary": null,
    "variants": [
     {
-     "ko": "번햄",
+     "ko": "마티외 루이 장",
      "count": 1
     },
     {
-     "ko": "번험",
+     "ko": "루이장",
      "count": 1
     },
     {
-     "ko": "버넘",
+     "ko": "마티외 루이장",
      "count": 1
     }
    ]
@@ -793,6 +807,38 @@
    ]
   },
   {
+   "en": "Gueye",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "구에예",
+     "count": 1
+    },
+    {
+     "ko": "구에이",
+     "count": 1
+    },
+    {
+     "ko": "게예",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Raphaël Le Guen",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "르 겡",
+     "count": 1
+    },
+    {
+     "ko": "라파엘 르 겐",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Hicham Boudaoui",
    "dictionary": null,
    "variants": [
@@ -835,20 +881,6 @@
    ]
   },
   {
-   "en": "Vini Jr",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "비니시우스",
-     "count": 1
-    },
-    {
-     "ko": "비니시우스 주니오르",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Emi Martinez",
    "dictionary": null,
    "variants": [
@@ -858,6 +890,20 @@
     },
     {
      "ko": "에밀리아노 마르티네스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Regis Le Bris",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "레 브리스",
+     "count": 1
+    },
+    {
+     "ko": "르 브리스",
      "count": 1
     }
    ]
@@ -877,43 +923,29 @@
    ]
   },
   {
+   "en": "Luís Pinto",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "루이스 핀토",
+     "count": 1
+    },
+    {
+     "ko": "루이스 핀투",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Undav",
    "dictionary": null,
    "variants": [
     {
-     "ko": "운다프",
-     "count": 1
-    },
-    {
      "ko": "운디프",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Abel Ferreira",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아벨 페헤이라",
-     "count": 1
     },
     {
-     "ko": "아벨 페레이라",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Rosenior",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "로즈니어",
-     "count": 1
-    },
-    {
-     "ko": "로지네어",
+     "ko": "운데프",
      "count": 1
     }
    ]
@@ -961,6 +993,20 @@
    ]
   },
   {
+   "en": "Abel Ferreira",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아벨 페레이라",
+     "count": 1
+    },
+    {
+     "ko": "아벨 페헤이라",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Iñigo",
    "dictionary": null,
    "variants": [
@@ -1003,6 +1049,20 @@
    ]
   },
   {
+   "en": "Liam Rosenior",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "리앙 로즈니어",
+     "count": 1
+    },
+    {
+     "ko": "리암 로지네",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Bruno Genesio",
    "dictionary": null,
    "variants": [
@@ -1031,20 +1091,6 @@
    ]
   },
   {
-   "en": "Gueye",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "구에예",
-     "count": 1
-    },
-    {
-     "ko": "구에이",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Kai",
    "dictionary": null,
    "variants": [
@@ -1054,6 +1100,34 @@
     },
     {
      "ko": "카이",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Pagis",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "파지",
+     "count": 1
+    },
+    {
+     "ko": "파지스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Valle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "바예",
+     "count": 1
+    },
+    {
+     "ko": "발레",
      "count": 1
     }
    ]
@@ -1237,8 +1311,8 @@
    "llm": 481
   },
   "2026-12-13": {
-   "collected": 159,
-   "llm": 159
+   "collected": 303,
+   "llm": 303
   }
  },
  "llmErrors": []
