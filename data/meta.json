@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T01:17:05.164Z",
+ "updatedAt": "2026-12-13T04:27:05.140Z",
  "hot": [
   "man-city-chelsea-2026-12-13",
   "malaga-barcelona-2026-12-13",
@@ -67,7 +67,7 @@
   "bbc": {
    "ok": true,
    "items": 60,
-   "added": 15,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -77,7 +77,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
@@ -89,7 +89,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 2,
    "authorRate": 0
   },
   "marca": {
@@ -101,7 +101,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 17,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -113,25 +113,25 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 27,
+   "added": 0,
    "authorRate": 86
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 6,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
@@ -161,25 +161,25 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 4,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 7,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -197,19 +197,19 @@
   "sun": {
    "ok": true,
    "items": 22,
-   "added": 8,
+   "added": 0,
    "authorRate": 91
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
@@ -342,8 +342,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 182,
-  "singleArticleRate": 45,
+  "recentIssues": 180,
+  "singleArticleRate": 44,
   "broad": [
    {
     "slug": "man-city-chelsea-2026-12-13",
@@ -485,6 +485,20 @@
    ]
   },
   {
+   "en": "Zalazar",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "잘라잘",
+     "count": 4
+    },
+    {
+     "ko": "잘라자르",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Mohya",
    "dictionary": null,
    "variants": [
@@ -536,6 +550,24 @@
     },
     {
      "ko": "티에르노 바리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Nübel",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "뇌벨",
+     "count": 2
+    },
+    {
+     "ko": "누벨",
+     "count": 1
+    },
+    {
+     "ko": "뉘벨",
      "count": 1
     }
    ]
@@ -595,20 +627,6 @@
    ]
   },
   {
-   "en": "Zalazar",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "잘라잘",
-     "count": 3
-    },
-    {
-     "ko": "잘라자르",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Olivier Cloarec",
    "dictionary": null,
    "variants": [
@@ -618,6 +636,20 @@
     },
     {
      "ko": "올리비에 클로아레크",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Antony",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "안토니",
+     "count": 2
+    },
+    {
+     "ko": "앙투안",
      "count": 1
     }
    ]
@@ -696,20 +728,6 @@
     },
     {
      "ko": "위삼 벤 예디데르",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Nübel",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "뇌벨",
-     "count": 2
-    },
-    {
-     "ko": "누벨",
      "count": 1
     }
    ]
@@ -811,15 +829,15 @@
    "dictionary": null,
    "variants": [
     {
+     "ko": "게예",
+     "count": 1
+    },
+    {
      "ko": "구에예",
      "count": 1
     },
     {
      "ko": "구에이",
-     "count": 1
-    },
-    {
-     "ko": "게예",
      "count": 1
     }
    ]
@@ -1091,15 +1109,15 @@
    ]
   },
   {
-   "en": "Kai",
+   "en": "Vítor Matos",
    "dictionary": null,
    "variants": [
     {
-     "ko": "케이 루니",
+     "ko": "비토르 마토스",
      "count": 1
     },
     {
-     "ko": "카이",
+     "ko": "비토르 마투스",
      "count": 1
     }
    ]
@@ -1109,25 +1127,11 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "파지",
-     "count": 1
-    },
-    {
      "ko": "파지스",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Valle",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "바예",
-     "count": 1
     },
     {
-     "ko": "발레",
+     "ko": "파지",
      "count": 1
     }
    ]
@@ -1311,8 +1315,8 @@
    "llm": 481
   },
   "2026-12-13": {
-   "collected": 303,
-   "llm": 303
+   "collected": 318,
+   "llm": 318
   }
  },
  "llmErrors": []
