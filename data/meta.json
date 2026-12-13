@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-13T07:29:14.033Z",
+ "updatedAt": "2026-12-13T08:06:04.526Z",
  "hot": [
-  "arsenal-bournemouth-2026-12-11",
   "man-city-chelsea-2026-12-13",
-  "ipswich-newcastle-2026-12-11",
-  "liverpool-leeds-2026-12-13",
-  "gladbach-affairs-var-discussion"
+  "arsenal-bournemouth-2026-12-11",
+  "pochettino-man-utd-manager-future",
+  "gladbach-affairs-var-discussion",
+  "gladbach-frankfurt-2026-12-11"
  ],
  "days": [
   "2026-10-18",
@@ -67,7 +67,7 @@
   "bbc": {
    "ok": true,
    "items": 61,
-   "added": 2,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -77,19 +77,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 19,
+   "added": 17,
+   "authorRate": 84
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 4,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -101,7 +101,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -113,37 +113,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 11,
+   "added": 3,
    "authorRate": 92
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 2,
+   "added": 1,
    "authorRate": 90
   },
   "waz": {
@@ -155,19 +155,19 @@
   "augsburger": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 1,
    "authorRate": 0
   },
   "fotomac": {
@@ -185,37 +185,37 @@
   "stoke": {
    "ok": true,
    "items": 22,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 23,
-   "added": 1,
-   "authorRate": 91
+   "items": 25,
+   "added": 2,
+   "authorRate": 92
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 1,
-   "added": 1,
+   "items": 8,
+   "added": 7,
    "authorRate": 0
   }
  },
@@ -342,16 +342,16 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 177,
-  "singleArticleRate": 45,
+  "recentIssues": 179,
+  "singleArticleRate": 46,
   "broad": [
    {
     "slug": "man-city-chelsea-2026-12-13",
-    "count": 32
+    "count": 36
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 23
+    "count": 24
    },
    {
     "slug": "liverpool-leeds-2026-12-13",
@@ -427,6 +427,20 @@
    ]
   },
   {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보슨",
+     "count": 6
+    },
+    {
+     "ko": "스테판 보르손",
+     "count": 2
+    }
+   ]
+  },
+  {
    "en": "Matthias Jaissle",
    "dictionary": null,
    "variants": [
@@ -449,20 +463,6 @@
     {
      "ko": "재이슬",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Stefan Borson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "스테판 보슨",
-     "count": 5
-    },
-    {
-     "ko": "스테판 보르손",
-     "count": 2
     }
    ]
   },
@@ -550,6 +550,20 @@
     },
     {
      "ko": "트리 은뇨마",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Keith Wyness",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "키스 와이네스",
+     "count": 3
+    },
+    {
+     "ko": "키스 위니스",
      "count": 1
     }
    ]
@@ -791,11 +805,11 @@
      "count": 1
     },
     {
-     "ko": "브루노 제네지오",
+     "ko": "브루노 게네시오",
      "count": 1
     },
     {
-     "ko": "브루노 게네시오",
+     "ko": "브루노 제네지오",
      "count": 1
     }
    ]
@@ -968,20 +982,6 @@
     },
     {
      "ko": "운데프",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Keith Wyness",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "키스 와이네스",
-     "count": 1
-    },
-    {
-     "ko": "키스 위니스",
      "count": 1
     }
    ]
@@ -1319,8 +1319,8 @@
    "llm": 481
   },
   "2026-12-13": {
-   "collected": 376,
-   "llm": 376
+   "collected": 412,
+   "llm": 412
   }
  },
  "llmErrors": []
