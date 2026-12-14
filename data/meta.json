@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-14T02:13:57.305Z",
+ "updatedAt": "2026-12-14T05:24:00.459Z",
  "hot": [
   "crystal-palace-man-utd-2026-12-13",
+  "brighton-everton-2026-12-13",
   "real-madrid-osasuna-2026-12-13",
   "pochettino-man-utd-manager-future",
-  "ac-milan-napoli-2026-12-13",
-  "hoffenheim-bayern-2026-12-12"
+  "ac-milan-napoli-2026-12-13"
  ],
  "days": [
   "2026-10-18",
@@ -68,7 +68,7 @@
   "bbc": {
    "ok": true,
    "items": 64,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -78,7 +78,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -90,7 +90,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 2,
    "authorRate": 0
   },
   "marca": {
@@ -102,7 +102,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -120,7 +120,7 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 1,
    "authorRate": 84
   },
   "fblondon": {
@@ -132,19 +132,19 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 1,
    "authorRate": 88
   },
   "waz": {
@@ -168,19 +168,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 6,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 4,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -204,7 +204,7 @@
   "star": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
@@ -343,8 +343,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 162,
-  "singleArticleRate": 43,
+  "recentIssues": 163,
+  "singleArticleRate": 44,
   "broad": [
    {
     "slug": "man-city-chelsea-2026-12-13",
@@ -352,7 +352,7 @@
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 33
+    "count": 34
    },
    {
     "slug": "arsenal-bournemouth-2026-12-11",
@@ -375,7 +375,7 @@
    "variants": [
     {
      "ko": "모예스",
-     "count": 8
+     "count": 9
     },
     {
      "ko": "데이비드 모예스",
@@ -397,7 +397,7 @@
     },
     {
      "ko": "파울루 폰세카",
-     "count": 3
+     "count": 2
     },
     {
      "ko": "포폴루카",
@@ -468,6 +468,20 @@
    ]
   },
   {
+   "en": "Zalazar",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "잘라잘",
+     "count": 4
+    },
+    {
+     "ko": "잘라자르",
+     "count": 3
+    }
+   ]
+  },
+  {
    "en": "Keith Wyness",
    "dictionary": null,
    "variants": [
@@ -514,20 +528,6 @@
    ]
   },
   {
-   "en": "Zalazar",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "잘라잘",
-     "count": 4
-    },
-    {
-     "ko": "잘라자르",
-     "count": 2
-    }
-   ]
-  },
-  {
    "en": "Matthias Jaissle",
    "dictionary": null,
    "variants": [
@@ -568,6 +568,32 @@
    ]
   },
   {
+   "en": "Bruno Genesio",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "게네시오",
+     "count": 1
+    },
+    {
+     "ko": "브루노 게네시오",
+     "count": 1
+    },
+    {
+     "ko": "브루노 제네지오",
+     "count": 1
+    },
+    {
+     "ko": "브루노 즈네시오",
+     "count": 1
+    },
+    {
+     "ko": "제네시오",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Mohya",
    "dictionary": null,
    "variants": [
@@ -599,28 +625,6 @@
     },
     {
      "ko": "위고 마시모",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Bruno Genesio",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "게네시오",
-     "count": 1
-    },
-    {
-     "ko": "브루노 게네시오",
-     "count": 1
-    },
-    {
-     "ko": "브루노 제네지오",
-     "count": 1
-    },
-    {
-     "ko": "브루노 즈네시오",
      "count": 1
     }
    ]
@@ -663,6 +667,24 @@
     },
     {
      "ko": "글레이저 가문",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Ayden Heaven",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에이던 헤이븐",
+     "count": 2
+    },
+    {
+     "ko": "아이든 헤이븐",
+     "count": 1
+    },
+    {
+     "ko": "헤이븐",
      "count": 1
     }
    ]
@@ -825,20 +847,6 @@
     },
     {
      "ko": "트리 은뇨마",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Ayden Heaven",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "에이던 헤이븐",
-     "count": 2
-    },
-    {
-     "ko": "아이든 헤이븐",
      "count": 1
     }
    ]
@@ -1320,8 +1328,8 @@
    "llm": 536
   },
   "2026-12-14": {
-   "collected": 399,
-   "llm": 399
+   "collected": 421,
+   "llm": 421
   }
  },
  "llmErrors": []
