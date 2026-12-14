@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-13T23:47:09.386Z",
+ "updatedAt": "2026-12-14T02:13:57.305Z",
  "hot": [
   "crystal-palace-man-utd-2026-12-13",
-  "ac-milan-napoli-2026-12-13",
-  "hoffenheim-bayern-2026-12-12",
+  "real-madrid-osasuna-2026-12-13",
   "pochettino-man-utd-manager-future",
-  "arsenal-bournemouth-2026-12-11"
+  "ac-milan-napoli-2026-12-13",
+  "hoffenheim-bayern-2026-12-12"
  ],
  "days": [
   "2026-10-18",
@@ -68,7 +68,7 @@
   "bbc": {
    "ok": true,
    "items": 64,
-   "added": 3,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -78,7 +78,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 4,
    "authorRate": 0
   },
   "espn": {
@@ -102,7 +102,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "gazzetta": {
@@ -114,13 +114,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 11,
+   "added": 3,
    "authorRate": 84
   },
   "fblondon": {
@@ -168,7 +168,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 11,
+   "added": 14,
    "authorRate": 0
   },
   "fotomac": {
@@ -185,7 +185,7 @@
   },
   "stoke": {
    "ok": true,
-   "items": 22,
+   "items": 20,
    "added": 0,
    "authorRate": 100
   },
@@ -198,7 +198,7 @@
   "sun": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 92
   },
   "star": {
@@ -215,7 +215,7 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 4,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -343,7 +343,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 163,
+  "recentIssues": 162,
   "singleArticleRate": 43,
   "broad": [
    {
@@ -352,7 +352,7 @@
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 32
+    "count": 33
    },
    {
     "slug": "arsenal-bournemouth-2026-12-11",
@@ -554,20 +554,6 @@
    ]
   },
   {
-   "en": "António Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "안토니우 시우바",
-     "count": 3
-    },
-    {
-     "ko": "안토니우 실바",
-     "count": 2
-    }
-   ]
-  },
-  {
    "en": "Vítor Pinto",
    "dictionary": null,
    "variants": [
@@ -635,6 +621,20 @@
     },
     {
      "ko": "브루노 즈네시오",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "António Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "안토니우 시우바",
+     "count": 3
+    },
+    {
+     "ko": "안토니우 실바",
      "count": 1
     }
    ]
@@ -1320,8 +1320,8 @@
    "llm": 536
   },
   "2026-12-14": {
-   "collected": 373,
-   "llm": 373
+   "collected": 399,
+   "llm": 399
   }
  },
  "llmErrors": []
