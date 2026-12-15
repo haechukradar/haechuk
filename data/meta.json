@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-15T02:12:07.840Z",
+ "updatedAt": "2026-12-15T05:22:19.236Z",
  "hot": [
+  "man-city-affairs-charges",
   "hull-tottenham-2026-12-13",
-  "benfica-sporting-braga-2026-12-13",
   "pochettino-man-utd-manager-future",
-  "tottenham-2026-12-13",
-  "man-city-affairs-charges"
+  "crystal-palace-man-utd-2026-12-13",
+  "benfica-sporting-braga-2026-12-13"
  ],
  "days": [
   "2026-10-18",
@@ -69,7 +69,7 @@
   "bbc": {
    "ok": true,
    "items": 74,
-   "added": 4,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -79,19 +79,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 26,
+   "added": 14,
+   "authorRate": 88
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 3,
    "authorRate": 0
   },
   "marca": {
@@ -115,37 +115,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 6,
+   "added": 2,
    "authorRate": 76
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 5,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 2,
    "authorRate": 93
   },
   "waz": {
@@ -163,19 +163,17 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 20,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 7,
    "authorRate": 0
   },
   "hln": {
@@ -193,13 +191,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 2,
+   "added": 0,
    "authorRate": 97
   },
   "star": {
@@ -216,7 +214,7 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 3,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -276,7 +274,7 @@
   },
   {
    "name": "잭 그릴리시",
-   "count": 37
+   "count": 38
   },
   {
    "name": "루카 윌리엄스-바넷",
@@ -345,7 +343,7 @@
  ],
  "issueHealth": {
   "recentIssues": 162,
-  "singleArticleRate": 51,
+  "singleArticleRate": 52,
   "broad": [
    {
     "slug": "man-city-chelsea-2026-12-13",
@@ -353,19 +351,19 @@
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 33
+    "count": 34
+   },
+   {
+    "slug": "crystal-palace-man-utd-2026-12-13",
+    "count": 28
    },
    {
     "slug": "arsenal-bournemouth-2026-12-11",
     "count": 28
    },
    {
-    "slug": "crystal-palace-man-utd-2026-12-13",
-    "count": 27
-   },
-   {
     "slug": "man-city-affairs-charges",
-    "count": 24
+    "count": 26
    },
    {
     "slug": "liverpool-leeds-2026-12-13",
@@ -403,6 +401,24 @@
     {
      "ko": "잘라자르",
      "count": 3
+    }
+   ]
+  },
+  {
+   "en": "Paulo Fonseca",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "폰세카",
+     "count": 5
+    },
+    {
+     "ko": "파울루 폰세카",
+     "count": 2
+    },
+    {
+     "ko": "파울로 폰세카",
+     "count": 1
     }
    ]
   },
@@ -453,32 +469,6 @@
    ]
   },
   {
-   "en": "Bruno Genesio",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "게네시오",
-     "count": 1
-    },
-    {
-     "ko": "브루노 게네시오",
-     "count": 1
-    },
-    {
-     "ko": "브루노 제네지오",
-     "count": 1
-    },
-    {
-     "ko": "제네시오",
-     "count": 1
-    },
-    {
-     "ko": "브루노 즈네시오",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Glazers",
    "dictionary": null,
    "variants": [
@@ -502,20 +492,6 @@
     },
     {
      "ko": "블레싱",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Hugo Lloris",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "위고 요리스",
-     "count": 3
-    },
-    {
-     "ko": "휴고 요리스",
      "count": 1
     }
    ]
@@ -593,6 +569,42 @@
    ]
   },
   {
+   "en": "Uli Hoeneß",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "울리 회네스",
+     "count": 3
+    },
+    {
+     "ko": "회너스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Bruno Genesio",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "브루노 게네시오",
+     "count": 1
+    },
+    {
+     "ko": "브루노 제네지오",
+     "count": 1
+    },
+    {
+     "ko": "제네시오",
+     "count": 1
+    },
+    {
+     "ko": "브루노 즈네시오",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Walid Regragui",
    "dictionary": null,
    "variants": [
@@ -647,6 +659,20 @@
    ]
   },
   {
+   "en": "Hugo Lloris",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "위고 요리스",
+     "count": 2
+    },
+    {
+     "ko": "휴고 요리스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Jamie Carragher",
    "dictionary": null,
    "variants": [
@@ -656,34 +682,6 @@
     },
     {
      "ko": "제이미 카라거",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Emmanuel Emegha",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "에메냐",
-     "count": 2
-    },
-    {
-     "ko": "엠메냐",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Uli Hoeneß",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "울리 회네스",
-     "count": 2
-    },
-    {
-     "ko": "회너스",
      "count": 1
     }
    ]
@@ -761,11 +759,25 @@
      "count": 1
     },
     {
-     "ko": "요슈아 지르크지",
+     "ko": "조슈아 지르크지",
      "count": 1
     },
     {
-     "ko": "조슈아 지르크지",
+     "ko": "요슈아 지르크지",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jorge Mendes",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "조르제 멘데스",
+     "count": 2
+    },
+    {
+     "ko": "호르헤 멘데스",
      "count": 1
     }
    ]
@@ -808,20 +820,6 @@
     },
     {
      "ko": "카를로스 비센스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Neemias Queta",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "네미아스 케타",
-     "count": 1
-    },
-    {
-     "ko": "퀘타",
      "count": 1
     }
    ]
@@ -906,6 +904,20 @@
     },
     {
      "ko": "리암 로지네",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Emmanuel Emegha",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에메냐",
+     "count": 1
+    },
+    {
+     "ko": "엠메냐",
      "count": 1
     }
    ]
@@ -1119,20 +1131,6 @@
      "count": 1
     }
    ]
-  },
-  {
-   "en": "Jonas De Roeck",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "조나스 데 로크",
-     "count": 1
-    },
-    {
-     "ko": "조나스 드 록",
-     "count": 1
-    }
-   ]
   }
  ],
  "daily": {
@@ -1321,8 +1319,8 @@
    "llm": 742
   },
   "2026-12-15": {
-   "collected": 235,
-   "llm": 235
+   "collected": 273,
+   "llm": 273
   }
  },
  "llmErrors": []
