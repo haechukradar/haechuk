@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-16T02:22:09.333Z",
+ "updatedAt": "2026-12-16T04:49:33.550Z",
  "hot": [
   "man-city-bradford-2026-12-15",
   "barcelona-zaragoza-2026-12-15",
   "cancelo-discipline",
-  "messi-mls-award",
-  "man-utd-affairs-glazer-sale-outlook"
+  "man-utd-affairs-glazer-sale-outlook",
+  "psg-mamelodi-sundowns-2026-12-14"
  ],
  "days": [
   "2026-10-18",
@@ -70,7 +70,7 @@
   "bbc": {
    "ok": true,
    "items": 77,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -80,14 +80,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 25,
-   "added": 14,
-   "authorRate": 84
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
@@ -104,7 +104,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -116,13 +116,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 2,
    "authorRate": 84
   },
   "fblondon": {
@@ -134,7 +134,7 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
@@ -170,18 +170,20 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 17,
+   "added": 7,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 6,
    "authorRate": 0
   },
   "hln": {
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 30,
+   "added": 0,
+   "authorRate": 100
   },
   "stoke": {
    "ok": true,
@@ -204,7 +206,7 @@
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
@@ -215,7 +217,7 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 1,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -343,7 +345,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 182,
+  "recentIssues": 183,
   "singleArticleRate": 56,
   "broad": [
    {
@@ -365,24 +367,6 @@
   ]
  },
  "nameReport": [
-  {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 실바",
-     "count": 5
-    },
-    {
-     "ko": "마르쿠 실바",
-     "count": 4
-    },
-    {
-     "ko": "마르코 시우바",
-     "count": 1
-    }
-   ]
-  },
   {
    "en": "Paulo Fonseca",
    "dictionary": null,
@@ -423,6 +407,24 @@
     },
     {
      "ko": "에이던 헤븐",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Marco Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르쿠 실바",
+     "count": 4
+    },
+    {
+     "ko": "마르코 실바",
+     "count": 3
+    },
+    {
+     "ko": "마르코 시우바",
      "count": 1
     }
    ]
@@ -486,20 +488,16 @@
    ]
   },
   {
-   "en": "Zalazar",
+   "en": "Palhinha",
    "dictionary": null,
    "variants": [
     {
-     "ko": "잘라자르",
-     "count": 2
+     "ko": "팔린하",
+     "count": 3
     },
     {
-     "ko": "잘라잘",
-     "count": 2
-    },
-    {
-     "ko": "잘라라르",
-     "count": 1
+     "ko": "팔리냐",
+     "count": 3
     }
    ]
   },
@@ -600,16 +598,34 @@
    ]
   },
   {
-   "en": "Palhinha",
+   "en": "Zalazar",
    "dictionary": null,
    "variants": [
     {
-     "ko": "팔린하",
+     "ko": "잘라자르",
+     "count": 2
+    },
+    {
+     "ko": "잘라라르",
+     "count": 1
+    },
+    {
+     "ko": "잘라잘",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Leonardo Jardim",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "자르디임",
      "count": 3
     },
     {
-     "ko": "팔리냐",
-     "count": 2
+     "ko": "레오나르두 자르딤",
+     "count": 1
     }
    ]
   },
@@ -1274,8 +1290,8 @@
    "llm": 556
   },
   "2026-12-16": {
-   "collected": 235,
-   "llm": 235
+   "collected": 251,
+   "llm": 251
   }
  },
  "llmErrors": []
