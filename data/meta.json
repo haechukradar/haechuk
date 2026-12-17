@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-17T23:06:25.454Z",
+ "updatedAt": "2026-12-17T23:54:35.335Z",
  "hot": [
+  "bayern-training-ground-incident",
+  "hearts-pafos-2026-12-17",
   "paul-ince-discipline",
   "real-avila-real-madrid-2026-12-17",
-  "bayern-training-ground-incident",
-  "everton-fleetwood-2026-12-17",
-  "arsenal-man-utd-2026-12-16"
+  "om-affairs-dncg-review-20261216"
  ],
  "days": [
   "2026-10-18",
@@ -72,7 +72,7 @@
   "bbc": {
    "ok": true,
    "items": 70,
-   "added": 3,
+   "added": 2,
    "authorRate": 0
   },
   "guardian": {
@@ -82,14 +82,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 23,
+   "added": 7,
+   "authorRate": 83
   },
   "athletic": {
    "ok": true,
@@ -106,7 +106,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 13,
+   "added": 4,
    "authorRate": 100
   },
   "gazzetta": {
@@ -118,14 +118,14 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 8,
-   "authorRate": 94
+   "added": 10,
+   "authorRate": 92
   },
   "fblondon": {
    "ok": true,
@@ -136,13 +136,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
@@ -170,10 +170,8 @@
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 16,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
@@ -184,7 +182,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -202,25 +200,25 @@
   "sun": {
    "ok": true,
    "items": 27,
-   "added": 7,
+   "added": 0,
    "authorRate": 96
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 10,
-   "added": 1,
+   "items": 1,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -294,15 +292,15 @@
    "count": 31
   },
   {
+   "name": "누사",
+   "count": 31
+  },
+  {
    "name": "포파나",
    "count": 30
   },
   {
    "name": "주앙 펠릭스",
-   "count": 30
-  },
-  {
-   "name": "누사",
    "count": 30
   },
   {
@@ -347,7 +345,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 228,
+  "recentIssues": 226,
   "singleArticleRate": 57,
   "broad": [
    {
@@ -360,7 +358,7 @@
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 18
+    "count": 17
    },
    {
     "slug": "man-city-bradford-2026-12-15",
@@ -434,20 +432,6 @@
    ]
   },
   {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 실바",
-     "count": 6
-    },
-    {
-     "ko": "마르쿠 실바",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "David Moyes",
    "dictionary": null,
    "variants": [
@@ -501,6 +485,20 @@
     },
     {
      "ko": "윌리엄 왕세자",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Marco Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르코 실바",
+     "count": 4
+    },
+    {
+     "ko": "마르쿠 실바",
      "count": 1
     }
    ]
@@ -629,24 +627,6 @@
     },
     {
      "ko": "카이 루니",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Ayden Heaven",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "에이든 헤이븐",
-     "count": 1
-    },
-    {
-     "ko": "에이던 헤븐",
-     "count": 1
-    },
-    {
-     "ko": "에이던 헤이븐",
      "count": 1
     }
    ]
@@ -795,6 +775,20 @@
     },
     {
      "ko": "타일러 딜링",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Ayden Heaven",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에이든 헤이븐",
+     "count": 1
+    },
+    {
+     "ko": "에이던 헤븐",
      "count": 1
     }
    ]
@@ -1278,8 +1272,8 @@
    "llm": 613
   },
   "2026-12-18": {
-   "collected": 281,
-   "llm": 281
+   "collected": 305,
+   "llm": 305
   }
  },
  "llmErrors": []
