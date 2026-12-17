@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-17T14:30:21.112Z",
+ "updatedAt": "2026-12-17T16:17:27.207Z",
  "hot": [
-  "mctominay-discipline",
-  "bayern-training-ground-incident",
   "balogun-fifa-affairs-belgian-fa-legal-action",
-  "augsburg-affairs-gouweleeuw-retirement",
-  "man-city-affairs-charges"
+  "bayern-training-ground-incident",
+  "asencio-injury",
+  "mctominay-discipline",
+  "arsenal-man-utd-2026-12-16"
  ],
  "days": [
   "2026-10-18",
@@ -65,13 +65,14 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 69,
-   "added": 5,
+   "items": 71,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -81,19 +82,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 11,
+   "added": 7,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 23,
+   "added": 7,
+   "authorRate": 78
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 3,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -105,7 +106,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 3,
+   "added": 15,
    "authorRate": 100
   },
   "gazzetta": {
@@ -117,38 +118,38 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 10,
+   "added": 8,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 13,
-   "authorRate": 86
+   "added": 8,
+   "authorRate": 82
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 3,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 4,
-   "authorRate": 98
+   "added": 2,
+   "authorRate": 95
   },
   "waz": {
    "ok": true,
@@ -165,31 +166,29 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 20,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 5,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
    "items": 18,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
@@ -201,25 +200,25 @@
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 10,
+   "added": 7,
    "authorRate": 93
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 2,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 13,
-   "added": 10,
+   "items": 10,
+   "added": 1,
    "authorRate": 0
   }
  },
@@ -346,8 +345,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 222,
-  "singleArticleRate": 57,
+  "recentIssues": 231,
+  "singleArticleRate": 59,
   "broad": [
    {
     "slug": "liverpool-bournemouth-2026-12-16",
@@ -364,10 +363,6 @@
    {
     "slug": "man-city-bradford-2026-12-15",
     "count": 16
-   },
-   {
-    "slug": "man-city-affairs-charges",
-    "count": 15
    }
   ]
  },
@@ -569,6 +564,28 @@
    ]
   },
   {
+   "en": "Matthias Jaissle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마티아스 야이슬레",
+     "count": 1
+    },
+    {
+     "ko": "야이슬레",
+     "count": 1
+    },
+    {
+     "ko": "하이슬레",
+     "count": 1
+    },
+    {
+     "ko": "마티아스 야이슬",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Benoît Bastien",
    "dictionary": null,
    "variants": [
@@ -729,24 +746,6 @@
    ]
   },
   {
-   "en": "Matthias Jaissle",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마티아스 야이슬레",
-     "count": 1
-    },
-    {
-     "ko": "야이슬레",
-     "count": 1
-    },
-    {
-     "ko": "하이슬레",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Jorge Mendes",
    "dictionary": null,
    "variants": [
@@ -789,24 +788,6 @@
    ]
   },
   {
-   "en": "Gary Neville",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "게리 네빌",
-     "count": 1
-    },
-    {
-     "ko": "개리 네빌",
-     "count": 1
-    },
-    {
-     "ko": "네빌",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Jardim",
    "dictionary": null,
    "variants": [
@@ -816,20 +797,6 @@
     },
     {
      "ko": "자르딤",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Kessel",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "켓셀",
-     "count": 1
-    },
-    {
-     "ko": "케셀",
      "count": 1
     }
    ]
@@ -872,6 +839,20 @@
     },
     {
      "ko": "타일러 딜링",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Alan Shearer",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "앨런 시어러",
+     "count": 1
+    },
+    {
+     "ko": "앨런 셰리어",
      "count": 1
     }
    ]
@@ -1127,6 +1108,20 @@
      "count": 1
     }
    ]
+  },
+  {
+   "en": "Schlotterbeck",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "슐로터벡",
+     "count": 1
+    },
+    {
+     "ko": "쉴로터베크",
+     "count": 1
+    }
+   ]
   }
  ],
  "daily": {
@@ -1325,6 +1320,10 @@
   "2026-12-17": {
    "collected": 613,
    "llm": 613
+  },
+  "2026-12-18": {
+   "collected": 69,
+   "llm": 69
   }
  },
  "llmErrors": []
