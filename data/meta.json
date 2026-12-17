@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-17T05:05:12.277Z",
+ "updatedAt": "2026-12-17T08:14:55.164Z",
  "hot": [
+  "mctominay-discipline",
+  "vinicius-mourinho-relationship",
   "liverpool-bournemouth-2026-12-16",
   "pochettino-man-utd-manager-future",
-  "bayern-barcelona-2026-12-16",
-  "fifa-affairs-world-cup-2030-slots",
-  "mctominay-discipline"
+  "bayern-barcelona-2026-12-16"
  ],
  "days": [
   "2026-10-18",
@@ -71,7 +71,7 @@
   "bbc": {
    "ok": true,
    "items": 70,
-   "added": 0,
+   "added": 5,
    "authorRate": 0
   },
   "guardian": {
@@ -81,19 +81,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 5,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 23,
-   "added": 13,
-   "authorRate": 87
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 5,
    "authorRate": 0
   },
   "marca": {
@@ -105,7 +105,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 0,
+   "added": 8,
    "authorRate": 100
   },
   "gazzetta": {
@@ -117,25 +117,25 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 6,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 4,
+   "added": 3,
    "authorRate": 88
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 4,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
@@ -147,7 +147,7 @@
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "waz": {
@@ -159,7 +159,7 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "rp": {
@@ -171,19 +171,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 15,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 5,
+   "added": 2,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 4,
    "authorRate": 100
   },
   "stoke": {
@@ -195,13 +195,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 28,
-   "added": 0,
+   "added": 6,
    "authorRate": 96
   },
   "star": {
@@ -218,8 +218,8 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 0,
-   "added": 0,
+   "items": 9,
+   "added": 9,
    "authorRate": 0
   }
  },
@@ -346,20 +346,20 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 207,
-  "singleArticleRate": 55,
+  "recentIssues": 214,
+  "singleArticleRate": 57,
   "broad": [
    {
     "slug": "man-city-affairs-charges",
-    "count": 27
-   },
-   {
-    "slug": "pochettino-man-utd-manager-future",
-    "count": 23
+    "count": 25
    },
    {
     "slug": "psg-mamelodi-sundowns-2026-12-14",
     "count": 23
+   },
+   {
+    "slug": "pochettino-man-utd-manager-future",
+    "count": 22
    },
    {
     "slug": "liverpool-bournemouth-2026-12-16",
@@ -405,20 +405,6 @@
    ]
   },
   {
-   "en": "Glazers",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "글레이저 가문",
-     "count": 5
-    },
-    {
-     "ko": "글레이저",
-     "count": 3
-    }
-   ]
-  },
-  {
    "en": "Marco Silva",
    "dictionary": null,
    "variants": [
@@ -455,16 +441,30 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "모예스",
-     "count": 3
+     "ko": "데이비드 모예스",
+     "count": 4
     },
     {
-     "ko": "데이비드 모예스",
-     "count": 3
+     "ko": "모예스",
+     "count": 2
     },
     {
      "ko": "데이비드 모이스",
      "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Glazers",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "글레이저 가문",
+     "count": 5
+    },
+    {
+     "ko": "글레이저",
+     "count": 2
     }
    ]
   },
@@ -541,6 +541,24 @@
    ]
   },
   {
+   "en": "Maxi Araújo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마시 아라우주",
+     "count": 3
+    },
+    {
+     "ko": "마이 아라우호",
+     "count": 1
+    },
+    {
+     "ko": "막시 아라우호",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Frank McCourt",
    "dictionary": null,
    "variants": [
@@ -554,6 +572,24 @@
     },
     {
      "ko": "프랭크 맥커트",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jorginho",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "호르지뉴",
+     "count": 3
+    },
+    {
+     "ko": "조르징요",
+     "count": 1
+    },
+    {
+     "ko": "조르지뉴",
      "count": 1
     }
    ]
@@ -590,34 +626,6 @@
     },
     {
      "ko": "레그라귀",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Uli Hoeneß",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "울리 회네스",
-     "count": 3
-    },
-    {
-     "ko": "호이네스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Maxi Araújo",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마시 아라우주",
-     "count": 3
-    },
-    {
-     "ko": "마이 아라우호",
      "count": 1
     }
    ]
@@ -687,42 +695,6 @@
    ]
   },
   {
-   "en": "Jonas De Roeck",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "조나스 데 로크",
-     "count": 1
-    },
-    {
-     "ko": "조나스 드 록",
-     "count": 1
-    },
-    {
-     "ko": "드 록",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Zalazar",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "잘라자르",
-     "count": 1
-    },
-    {
-     "ko": "잘라라르",
-     "count": 1
-    },
-    {
-     "ko": "잘라잘",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Reinaldo Teixeira",
    "dictionary": null,
    "variants": [
@@ -760,6 +732,20 @@
     },
     {
      "ko": "카이 루니",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Uli Hoeneß",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "울리 회네스",
+     "count": 2
+    },
+    {
+     "ko": "호이네스",
      "count": 1
     }
    ]
@@ -849,20 +835,6 @@
    ]
   },
   {
-   "en": "Giulian Biancone",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "줄리앙 비앙코네",
-     "count": 1
-    },
-    {
-     "ko": "줄리안 비안코네",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Earps",
    "dictionary": null,
    "variants": [
@@ -900,6 +872,20 @@
     },
     {
      "ko": "주앙 곤칼베스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Zalazar",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "잘라라르",
+     "count": 1
+    },
+    {
+     "ko": "잘라잘",
      "count": 1
     }
    ]
@@ -956,6 +942,20 @@
     },
     {
      "ko": "카이오 산타나",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Hoeneß",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "회네스",
+     "count": 1
+    },
+    {
+     "ko": "회이네스",
      "count": 1
     }
    ]
@@ -1295,8 +1295,8 @@
    "llm": 591
   },
   "2026-12-17": {
-   "collected": 300,
-   "llm": 300
+   "collected": 382,
+   "llm": 382
   }
  },
  "llmErrors": []
