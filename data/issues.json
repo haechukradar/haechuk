@@ -1,15 +1,692 @@
 [
  {
+  "slug": "liverpool-manager-future",
+  "mode": "llm",
+  "titleKo": "리버풀 이라올라 감독 선택 논란",
+  "createdAt": "2026-12-03T08:56:07.000Z",
+  "updatedAt": "2026-12-17T01:00:00.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "liverpool",
+   "chelsea",
+   "bournemouth"
+  ],
+  "players": [
+   "이삭",
+   "도미니크 소보슬러이",
+   "가크포",
+   "그라벤베르흐",
+   "프림퐁",
+   "알렉스 스콧",
+   "트레이 뇨니"
+  ],
+  "sig": [
+   "iraola",
+   "alonso"
+  ],
+  "articles": [
+   {
+    "id": "4d451c45a881",
+    "url": "https://www.espn.com/soccer/story/_/id/50664323/liverpool-manager-chelsea-andoni-iraola-xabi-alonso",
+    "title": "Were Liverpool right to pick Iraola over Alonso? A win over Chelsea would confirm it",
+    "ko": "리버풀, 알론소 대신 이라올라 선택 정당성 첼시전이 가른다",
+    "source": "espn",
+    "publishedAt": "2026-12-03T08:56:07.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool",
+     "chelsea"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Beth Lindop",
+    "transfer": null
+   },
+   {
+    "id": "c4f57c025ee2",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-decision-andoni-iraola-35006538",
+    "title": "Alexander Isak decision that Andoni Iraola can't avoid is staring Liverpool in the face",
+    "ko": "이삭 결정 임박…이라올라 리버풀 선택 피할 수 없어",
+    "source": "lecho",
+    "publishedAt": "2026-12-04T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak"
+    ],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "25a4099db7a5",
+    "url": "https://www.mirror.co.uk/sport/football/news/iroala-liverpool-goal-sunderland-wirtz-37944345",
+    "title": "Andoni Iraola responds after Pro Ref admit 'mistake' in controversial Liverpool goal",
+    "ko": "이라올라, 리버풀 논란 골 판정 실수 인정에 반응",
+    "source": "mirror",
+    "publishedAt": "2026-12-04T11:17:57.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Nathan Ridley",
+    "transfer": null
+   },
+   {
+    "id": "2c35b6e95339",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alonso-iraola-chelsea-liverpool-manager-35010338",
+    "title": "Xabi Alonso was my first choice for Liverpool boss - here's what I think of Andoni Iraola",
+    "ko": "호르헤 발락 대신 이라올라 평가…알론소가 1순위였다는 증언",
+    "source": "lecho",
+    "publishedAt": "2026-12-04T12:46:01.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Aaron Morris",
+    "transfer": null
+   },
+   {
+    "id": "e7e77e383e69",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-take-blame-chelsea-35014565",
+    "title": "Andoni Iraola has to take blame at Chelsea as standout Liverpool attacker says it all",
+    "ko": "이라올라 첼시전 책임론, 리버풀 공격수 발언 주목",
+    "source": "lecho",
+    "publishedAt": "2026-12-06T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool",
+     "chelsea"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ian Doyle",
+    "transfer": null
+   },
+   {
+    "id": "c4db384bba50",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-faces-major-dominik-35018509",
+    "title": "Andoni Iraola faces major Dominik Szoboszlai decision as Liverpool issue exposed",
+    "ko": "이라올라, 소보슬라이 결정 직면…리버풀 문제 드러나",
+    "source": "lecho",
+    "publishedAt": "2026-12-07T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "도미니크 소보슬라이"
+    ],
+    "playerTags": [
+     "dominik-szoboszlai"
+    ],
+    "author": "Ian Doyle",
+    "transfer": null
+   },
+   {
+    "id": "eeefa611df8e",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-biggest-problem-against-chelsea-35018084",
+    "title": "Liverpool's biggest problem against Chelsea wasn't fatigue - it was Andoni Iraola's setup",
+    "ko": "리버풀, 첼시전 패배 원인은 피로 아닌 이라올라의 전술 세팅",
+    "source": "lecho",
+    "publishedAt": "2026-12-07T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool",
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Morgan King",
+    "transfer": null
+   },
+   {
+    "id": "13c426ef4438",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-now-take-champions-35021316",
+    "title": "Andoni Iraola now has to take Champions League gamble to help lethargic Liverpool",
+    "ko": "이라올라, 무기력한 리버풀 위해 챔피언스리그 도박 필요",
+    "source": "lecho",
+    "publishedAt": "2026-12-07T15:14:06.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "937a1f90850c",
+    "url": "https://www.mirror.co.uk/sport/football/news/liverpool-steven-gerrard-andoni-iraola-37954736",
+    "title": "Steven Gerrard points finger at Andoni Iraola and sends demand to Liverpool boss",
+    "ko": "제라드, 리버풀 이라올라 감독 향해 요구 전달",
+    "source": "mirror",
+    "publishedAt": "2026-12-08T06:44:06.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Meade",
+    "transfer": null
+   },
+   {
+    "id": "84fd160caa89",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/iraola-liverpool-press-conference-live-35026083",
+    "title": "Andoni Iraola Liverpool press conference LIVE - Gakpo, Gravenberch, Frimpong updates",
+    "ko": "이라올라 리버풀 기자회견 실시간, 박팍·그라벤베르흐·프림퐁 상태 점검",
+    "source": "lecho",
+    "publishedAt": "2026-12-08T13:01:02.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "가크포",
+     "그라벤베르흐",
+     "프림퐁"
+    ],
+    "playerTags": [],
+    "author": "Mark Jones",
+    "transfer": null
+   },
+   {
+    "id": "de4c18c2971b",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-sends-liverpool-injury-35030329",
+    "title": "Andoni Iraola sends Liverpool injury reminder to rivals as team news hint emerges",
+    "ko": "이라올라, 리버풀 부상 소식에 상대 견제 발언",
+    "source": "lecho",
+    "publishedAt": "2026-12-09T09:56:22.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Wheelock",
+    "transfer": null
+   },
+   {
+    "id": "77d6ed0f7154",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-sends-demanding-message-35033546",
+    "title": "Andoni Iraola sends 'demanding' message to beaten Liverpool stars ahead of Leeds clash",
+    "ko": "이라올라, 리즈전 앞두고 패배한 리버풀 선수단에 강한 메시지",
+    "source": "lecho",
+    "publishedAt": "2026-12-10T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "5a50dc9de510",
+    "url": "https://www.skysports.com/football/news/12040/13622308/why-have-liverpool-not-kicked-on-under-andoni-iraola-after-manchester-united-thrashing-in-november",
+    "title": "Why has Liverpool's uptick stalled under Iraola?",
+    "ko": "리버풀, 이라올라 체제서 상승세 멈춘 이유는?",
+    "source": "sky",
+    "publishedAt": "2026-12-10T15:50:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9ade6bcbb6af",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-faces-major-liverpool-35040312",
+    "title": "Andoni Iraola faces major Liverpool left-back decision as changes to be made in attack",
+    "ko": "이라올라, 리버풀 왼쪽 풀백 결정 앞두고 공격진 변화 예고",
+    "source": "lecho",
+    "publishedAt": "2026-12-11T01:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Wheelock",
+    "transfer": null
+   },
+   {
+    "id": "32eef9850fc6",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/andoni-iraola-could-take-liverpool-35028467",
+    "title": "Andoni Iraola could take Liverpool to next level with January transfer swoop",
+    "ko": "이라올라, 1월 영입으로 리버풀 한 단계 도약 가능",
+    "source": "lecho",
+    "publishedAt": "2026-12-11T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Morgan King",
+    "transfer": null
+   },
+   {
+    "id": "9db6bec291b6",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-dismisses-liverpool-pressure-35042489",
+    "title": "Andoni Iraola dismisses Liverpool pressure but admits 'you want a quick reaction'",
+    "ko": "이라올라, 리버풀 압박 일축 \"빠른 반응 원하지만…\"",
+    "source": "lecho",
+    "publishedAt": "2026-12-11T12:38:01.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Morgan King",
+    "transfer": null
+   },
+   {
+    "id": "b6e440b41d47",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-can-satisfied-liverpool-35043615",
+    "title": "Andoni Iraola can be satisfied with where Liverpool are going - but help has to come soon",
+    "ko": "이라올라, 리버풀이 나아가는 방향에는 만족…도움은 조속히 필요",
+    "source": "lecho",
+    "publishedAt": "2026-12-11T16:02:48.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "615773d482e1",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-pinpoints-red-flag-35045562",
+    "title": "Andoni Iraola pinpoints 'red flag' worry as he seeks Liverpool improvement",
+    "ko": "이라올라, 리버풀 개선 위한 '적신호' 지적",
+    "source": "lecho",
+    "publishedAt": "2026-12-12T01:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "afe657b851b4",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-look-back-started-2026-35046193",
+    "title": "Liverpool look back where they started 2026 as second half Andoni Iraola decision telling",
+    "ko": "리버풀, 2026년 전반기 돌아보며 이라올라 후반기 결정 주목",
+    "source": "lecho",
+    "publishedAt": "2026-12-12T17:56:21.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ian Doyle",
+    "transfer": null
+   },
+   {
+    "id": "99d107c72dc1",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
+    "title": "Liverpool's goal-scoring problems prove costly for Iraola",
+    "ko": "리버풀 득점 부진이 이라올라 감독에게 치명적으로 드러나",
+    "source": "bbc",
+    "publishedAt": "2026-12-12T19:03:24.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "c24b93091db7",
+    "url": "https://www.lequipe.fr/Football/Video/Premier-league-liverpool-andoni-iraola-frustre-par-le-manque-d-efficacite-de-son-equipe/20247582#at_medium=RSS_feeds",
+    "title": "Iraola frustré par le manque d'efficacité de Liverpool",
+    "ko": "이라올라, 리버풀의 결정력 부족에 불만",
+    "source": "lequipe",
+    "publishedAt": "2026-12-13T08:43:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "5b35ffd19250",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-live-scott-35048969",
+    "title": "Liverpool transfer news LIVE: Andoni Iraola gets £47m green light as Alex Scott responds",
+    "ko": "리버풀, 이라올라 영입 청신호…알렉스 스콧 반응 전해",
+    "source": "lecho",
+    "publishedAt": "2026-12-13T11:16:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "transfer",
+    "stage": "agreement",
+    "players": [
+     "알렉스 스콧"
+    ],
+    "playerTags": [],
+    "author": "Jordan Seward",
+    "transfer": {
+     "player": "안드오니 이라올라",
+     "from": null,
+     "to": "리버풀"
+    }
+   },
+   {
+    "id": "7dccd5416306",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/cody-gakpo-makes-telling-liverpool-35049343",
+    "title": "Cody Gakpo makes telling Liverpool admission about Andoni Iraola approach - 'It is something new'",
+    "ko": "가크포, 안도니 이라올라 지도 방식에 대해 '새로운 것' 언급",
+    "source": "lecho",
+    "publishedAt": "2026-12-13T12:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "가크포"
+    ],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "0f6d6752d1d8",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cant-say-publicly-35050168",
+    "title": "Andoni Iraola can't say it publicly but Liverpool boos sent clear message",
+    "ko": "이라올라 공개 발언 못해도 리버풀 야유가 분명한 메시지",
+    "source": "lecho",
+    "publishedAt": "2026-12-13T17:01:01.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool",
+     "bournemouth"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "a963e550dca3",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-considers-surprise-alexander-35049528",
+    "title": "Andoni Iraola considers surprise Alexander Isak alternative as Liverpool boss gets double boost",
+    "ko": "이라올라, 이삭 대안 고려 중…리버풀 감독 이중 호재",
+    "source": "lecho",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak"
+    ],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "85b222d213e4",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-been-unlucky-andoni-iraola-35054414",
+    "title": "Liverpool have been unlucky but Andoni Iraola has to embrace League Cup opportunity",
+    "ko": "이라올라, 리그컵 기회 받아들여야…리버풀 운이 없었다",
+    "source": "lecho",
+    "publishedAt": "2026-12-15T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Morgan King",
+    "transfer": null
+   },
+   {
+    "id": "5bc1c0efee46",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-jurgen-klopp-liverpool-35057071",
+    "title": "Andoni Iraola is having same early Anfield trouble Jurgen Klopp did - but League Cup can help",
+    "ko": "이라올라, 클롭이 겪은 안필드 초반 난관 재현…리그컵이 도움될 수도",
+    "source": "lecho",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mark Jones",
+    "transfer": null
+   },
+   {
+    "id": "46dec16712a5",
+    "url": "https://www.mirror.co.uk/sport/football/andoni-iraola-klopp-liverpool-problem-37980004",
+    "title": "Andoni Iraola has the same problem as Jurgen Klopp - now a chance to win over Anfield awaits",
+    "ko": "이라올라, 클롭과 같은 고민…안필드 설득 기회 앞에 놓여",
+    "source": "mirror",
+    "publishedAt": "2026-12-15T13:01:48.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mark Jones",
+    "transfer": null
+   },
+   {
+    "id": "3d09ee726525",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
+    "title": "Why Liverpool and Iraola must restore Anfield fear factor",
+    "ko": "리버풀·이라올라, 안필드의 공포감 되찾아야",
+    "source": "bbc",
+    "publishedAt": "2026-12-15T16:58:53.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "27f39aa74c8b",
+    "url": "https://www.footballinsider247.com/liverpool/liverpool-have-huge-problem-under-andoni-iraola-expert",
+    "title": "Liverpool have 'huge problem' under Andoni Iraola - Expert",
+    "ko": "리버풀, 이라올라 체제에서 '큰 문제' 직면 전문가 진단",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-15T19:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "31ab83d875f0",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-masterstroke-pays-liverpool-35066632",
+    "title": "Andoni Iraola masterstroke pays off as Liverpool take tantalising step toward where he wants to be",
+    "ko": "이라올라의 승부수 적중, 리버풀 원하는 곳으로 한 걸음 전진",
+    "source": "lecho",
+    "publishedAt": "2026-12-16T22:54:02.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "36c5357cfbb2",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-explains-wildcard-liverpool-35066651",
+    "title": "Andoni Iraola explains wildcard Liverpool move and rejects accusation",
+    "ko": "이라올라, 리버풀 와일드카드 이적 설명하며 비판 반박",
+    "source": "lecho",
+    "publishedAt": "2026-12-16T23:25:43.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "64dc80a06779",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-admits-trey-nyoni-35066959",
+    "title": "Andoni Iraola admits Trey Nyoni is making it 'difficult' as Liverpool boss reveals best position",
+    "ko": "이라올라, 트레이 뇨니 기용 고민 인정…최적 포지션 공개",
+    "source": "lecho",
+    "publishedAt": "2026-12-17T01:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "트레이 뇨니"
+    ],
+    "playerTags": [],
+    "author": "Morgan King",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 7,
+  "score": 1.17,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "alexander-isak",
+   "dominik-szoboszlai"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "ESPN",
+   "source": "espn",
+   "at": "2026-12-03T08:56:07.000Z",
+   "viaQuote": false
+  },
+  "headline": "Why Liverpool and Iraola must restore Anfield fear factor"
+ },
+ {
   "slug": "sporting-atletico-2026-12-16",
   "mode": "llm",
   "titleKo": "스포르팅 대 아틀레티코 7-1 경기",
   "createdAt": "2026-12-16T22:41:00.000Z",
-  "updatedAt": "2026-12-16T22:41:00.000Z",
+  "updatedAt": "2026-12-17T00:22:58.000Z",
   "category": "match",
   "stage": null,
-  "clubs": [],
+  "clubs": [
+   "atletico"
+  ],
   "players": [],
-  "sig": [],
+  "sig": [
+   "sporting",
+   "quando",
+   "tapadinha"
+  ],
   "articles": [
    {
     "id": "098fd6e400bf",
@@ -26,11 +703,99 @@
     "playerTags": [],
     "author": null,
     "transfer": null
+   },
+   {
+    "id": "52e55018d195",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/interrogatorio-do-sporting-atletico-ataque-de-aco-e-defesa-de-papel",
+    "title": "O interrogatório do Sporting-Atlético: As Outras Aventuras dos Sete",
+    "ko": "스포르팅-아틀레티코 7-1 경기 되짚기",
+    "source": "record",
+    "publishedAt": "2026-12-16T22:52:00.000Z",
+    "credited": null,
+    "clubs": [
+     "atletico"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "8991aa5ab0c5",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/ouca-o-relato-do-sporting-atletico-na-cm-radio",
+    "title": "Assim foi o relato e a análise do Sporting-Atlético na CM Rádio",
+    "ko": "스포르팅-아틀레티코 경기 중계 분석",
+    "source": "record",
+    "publishedAt": "2026-12-16T23:01:00.000Z",
+    "credited": null,
+    "clubs": [
+     "atletico"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "6aab6755d74a",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/paulo-fonseca-elogia-coragem-do-atletico-mas-vinca-ate-poderiamos-ter-feito-mais-golos",
+    "title": "Paulo Fonseca elogia coragem do Atlético mas vinca: «Até poderíamos ter feito mais golos...»",
+    "ko": "폰세카, 아틀레티코 용기 칭찬하며 \"더 많은 골을 넣을 수도 있었다\"",
+    "source": "record",
+    "publishedAt": "2026-12-16T23:12:16.000Z",
+    "credited": null,
+    "clubs": [
+     "atletico"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "08012718843c",
+    "url": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/detalhe/os-casos-do-sporting-atletico",
+    "title": "Os casos do Sporting-Atlético",
+    "ko": "스포르팅-아틀레티코 경기의 쟁점들",
+    "source": "record",
+    "publishedAt": "2026-12-16T23:18:00.000Z",
+    "credited": null,
+    "clubs": [
+     "atletico"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "3fa371500585",
+    "url": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/detalhe/a-cronica-do-sporting-atletico-7-1-quando-a-goleada-esta-tapadinha",
+    "title": "A crónica do Sporting-Atlético, 7-1: Quando a goleada está Tapadinha",
+    "ko": "스포르팅-아틀레티코 7-1 대승 경기 크로니카",
+    "source": "record",
+    "publishedAt": "2026-12-17T00:22:58.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
    }
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.93,
+  "score": 1.12,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -42,7 +807,506 @@
    "at": "2026-12-16T22:41:00.000Z",
    "viaQuote": false
   },
-  "headline": "Sporting-Atlético, 7-1"
+  "headline": "A crónica do Sporting-Atlético, 7-1: Quando a goleada está Tapadinha"
+ },
+ {
+  "slug": "benfica-affairs-palhinha-celebration-fine",
+  "mode": "llm",
+  "titleKo": "벤피카, 팔리냐 세리머니 징계 반발",
+  "createdAt": "2026-12-16T23:51:00.000Z",
+  "updatedAt": "2026-12-16T23:51:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [
+   "팔리냐"
+  ],
+  "sig": [
+   "liga",
+   "fpf",
+   "palhinha",
+   "bom"
+  ],
+  "articles": [
+   {
+    "id": "ec207702cb11",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/benfica-ataca-liga-e-fpf-apos-castigo-pelo-festejo-de-palhinha-bom-conteudo-ou-motivo-para-multa",
+    "title": "Benfica ataca Liga e FPF após castigo pelo festejo de Palhinha: «Bom conteúdo ou motivo para multa?»",
+    "ko": "벤피카, 팔리냐 세리머니 징계에 리그·포르투갈축구협회 비판",
+    "source": "record",
+    "publishedAt": "2026-12-16T23:51:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "팔리냐"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.38,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-16T23:51:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Benfica ataca Liga e FPF após castigo pelo festejo de Palhinha: «Bom conteúdo ou motivo para multa?»"
+ },
+ {
+  "slug": "watford-affairs-pozzo-sale",
+  "mode": "llm",
+  "titleKo": "왓퍼드 구단주 포치, 구단 매각 협상 중",
+  "createdAt": "2026-12-16T17:59:05.000Z",
+  "updatedAt": "2026-12-16T23:45:53.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "pozzo",
+   "championship"
+  ],
+  "articles": [
+   {
+    "id": "38fe73606268",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+    "title": "Watford owner Pozzo in talks to sell Championship club",
+    "ko": "왓퍼드 구단주 포치, 챔피언십 구단 매각 협상 중",
+    "source": "bbc",
+    "publishedAt": "2026-12-16T17:59:05.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "56c243d1a424",
+    "url": "https://www.thesun.co.uk/sport/41417664/watford-gino-pozzo-championship-japan-efl/",
+    "title": "Watford owner in talks to SELL struggling Championship club after 14 years and staggering 25 managers",
+    "ko": "왓퍼드 구단주, 14년 보유 후 구단 매각 협상 중",
+    "source": "sun",
+    "publishedAt": "2026-12-16T23:45:53.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Kostas Lianos",
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 1.15,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-12-16T17:59:05.000Z",
+   "viaQuote": false
+  },
+  "headline": "Watford owner Pozzo in talks to sell Championship club"
+ },
+ {
+  "slug": "rayo-majadahonda-osasuna-2026-12-16",
+  "mode": "llm",
+  "titleKo": "라요 마하다온다 대 오사수나 코파 델 레이",
+  "createdAt": "2026-12-16T22:16:07.000Z",
+  "updatedAt": "2026-12-16T23:33:20.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "atletico"
+  ],
+  "players": [],
+  "sig": [
+   "rayo",
+   "majadahonda",
+   "osasuna",
+   "copa",
+   "rey"
+  ],
+  "articles": [
+   {
+    "id": "a3045425a9ce",
+    "url": "https://as.com/futbol/videos/resumen-y-goles-del-rayo-majadahonda-vs-osasuna-dieciseisavos-de-final-copa-del-rey-26-27-f202612-v/",
+    "title": "Resumen y goles del Rayo Majadahonda vs Osasuna, dieciseisavos de final Copa del Rey 26-27",
+    "ko": "라요 마하다온다 대 오사수나, 코파 델 레이 32강 결과",
+    "source": "as",
+    "publishedAt": "2026-12-16T22:16:07.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "RFEF",
+    "transfer": null
+   },
+   {
+    "id": "d281cdc49a58",
+    "url": "https://www.lequipe.fr/Football/Actualites/Coupe-du-roi-l-atletico-de-madrid-deroule-la-real-sociedad-et-valence-se-font-peur-osasuna-elimine-par-une-d3/1751444#at_medium=RSS_feeds",
+    "title": "Coupe du Roi : l'Atlético de Madrid déroule, la Real Sociedad et Valence se font peur, Osasuna éliminé par une D3",
+    "ko": "아틀레티코, 코파 델 레이 대승 전진…오사수나는 3부 팀에 탈락",
+    "source": "lequipe",
+    "publishedAt": "2026-12-16T23:33:20.000Z",
+    "credited": null,
+    "clubs": [
+     "atletico"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Vincent Miffon",
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 2.35,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "AS",
+   "source": "as",
+   "at": "2026-12-16T22:16:07.000Z",
+   "viaQuote": false
+  },
+  "headline": "Coupe du Roi : l'Atlético de Madrid déroule, la Real Sociedad et Valence se font peur, Osasuna éliminé par une D3"
+ },
+ {
+  "slug": "palermo-bologna-2026-12-16",
+  "mode": "llm",
+  "titleKo": "볼로냐 대 팔레르모 이탈리아컵 승부차기",
+  "createdAt": "2026-12-16T10:54:03.000Z",
+  "updatedAt": "2026-12-16T23:23:27.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [],
+  "players": [
+   "맥토미니",
+   "비에리",
+   "스코루프스키"
+  ],
+  "sig": [
+   "fiorentina",
+   "taça",
+   "viery",
+   "mctominay"
+  ],
+  "articles": [
+   {
+    "id": "50da12978114",
+    "url": "https://www.lequipe.fr/Football/Actualites/Avec-quatre-tirs-au-but-arretes-face-a-palerme-lukasz-skorupski-a-qualifie-bologne-pour-les-quarts-de-finale-de-la-coupe-d-italie/1751267#at_medium=RSS_feeds",
+    "title": "Avec quatre tirs au but arrêtés face à Palerme, Lukasz Skorupski a qualifié Bologne pour les quarts de finale de la Coupe d'Italie",
+    "ko": "스코루프스키 승부차기 4회 선방…볼로냐 이탈리아컵 8강행",
+    "source": "lequipe",
+    "publishedAt": "2026-12-16T10:54:03.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "스코루프스키"
+    ],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "1ec411196979",
+    "url": "https://www.record.pt/internacional/paises/italia/detalhe/pote-certeiro-apos-pugilato-entre-viery-e-mctominay",
+    "title": "Pote ajuda Fiorentina a seguir na Taça em jogo marcado por pugilato entre Viery e McTominay",
+    "ko": "포테, 피오렌티나 컵 진출 도움…맥토미니·비에리 몸싸움 속 승리",
+    "source": "record",
+    "publishedAt": "2026-12-16T23:04:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "맥토미니",
+     "비에리"
+    ],
+    "playerTags": [
+     "scott-mctominay"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4b6ba6177601",
+    "url": "https://www.kicker.de/pruegelei-in-der-nachspielzeit-mctominay-und-viery-kassieren-rot-bei-pokalfight-1281844/video#omrss",
+    "title": "Prügelei in der Nachspielzeit: McTominay und Viery kassieren Rot bei Pokalfight",
+    "ko": "맥토미니·비에리, 연장전 몸싸움으로 퇴장",
+    "source": "kicker",
+    "publishedAt": "2026-12-16T23:23:27.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "맥토미니"
+    ],
+    "playerTags": [
+     "scott-mctominay"
+    ],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "aliases": [
+   "bologna-palermo-2026-12-16"
+  ],
+  "recentSources": 2,
+  "sourceCount": 3,
+  "score": 2.47,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "scott-mctominay"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-16T10:54:03.000Z",
+   "viaQuote": false
+  },
+  "headline": "Prügelei in der Nachspielzeit: McTominay und Viery kassieren Rot bei Pokalfight"
+ },
+ {
+  "slug": "dallmann-bayern-contract",
+  "mode": "llm",
+  "titleKo": "달만 바이에른 재계약 2029년까지",
+  "createdAt": "2026-12-15T09:37:08.000Z",
+  "updatedAt": "2026-12-16T23:22:38.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "bayern"
+  ],
+  "players": [
+   "달만"
+  ],
+  "sig": [
+   "hunger",
+   "dallmann"
+  ],
+  "articles": [
+   {
+    "id": "e6932e25cc35",
+    "url": "https://www.kicker.de/unser-hunger-ist-gross-dallmann-verlaengert-bis-2029-beim-fc-bayern-1281291/artikel#omrss",
+    "title": "\"Unser Hunger ist groß\": Dallmann verlängert bis 2029 beim FC Bayern",
+    "ko": "달만, 바이에른과 2029년까지 재계약 '배고픔 크다'",
+    "source": "kicker",
+    "publishedAt": "2026-12-15T09:37:08.000Z",
+    "credited": null,
+    "clubs": [
+     "bayern"
+    ],
+    "category": "transfer",
+    "stage": "done",
+    "players": [
+     "달만"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "달만",
+     "from": null,
+     "to": "바이에른"
+    }
+   },
+   {
+    "id": "8be76880abd8",
+    "url": "https://www.kicker.de/dallmann-mahnt-stolz-sein-aber-nicht-viel-darauf-einbilden-1281838/artikel#omrss",
+    "title": "Dallmann mahnt: \"Stolz sein, aber nicht viel darauf einbilden\"",
+    "ko": "달만 \"자부심은 좋지만 너무 우쭐하면 안 된다\"",
+    "source": "kicker",
+    "publishedAt": "2026-12-16T23:22:38.000Z",
+    "credited": null,
+    "clubs": [
+     "bayern"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "달만"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.27,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "e6932e25cc35",
+    "at": "2026-12-15T09:37:08.000Z",
+    "source": "kicker",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "달만",
+   "from": null,
+   "to": "바이에른"
+  },
+  "firstReport": {
+   "name": "키커",
+   "source": "kicker",
+   "at": "2026-12-15T09:37:08.000Z",
+   "viaQuote": false
+  },
+  "headline": "Dallmann mahnt: \"Stolz sein, aber nicht viel darauf einbilden\""
+ },
+ {
+  "slug": "cunha-discipline-20261216",
+  "mode": "llm",
+  "titleKo": "쿠냐 과속 적발, 운전면허 정지 위기",
+  "createdAt": "2026-12-16T23:10:48.000Z",
+  "updatedAt": "2026-12-16T23:10:48.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [
+   "쿠냐"
+  ],
+  "sig": [
+   "matheus",
+   "cunha"
+  ],
+  "articles": [
+   {
+    "id": "0fb82400aff0",
+    "url": "https://www.thesun.co.uk/sport/41417520/matheus-cunha-faces-driving-ban-speeding/",
+    "title": "Man Utd star Matheus Cunha facing driving ban after ‘being caught speeding on same day he made club debut’",
+    "ko": "쿠냐, 맨유 데뷔 당일 과속 적발로 운전 면허 정지 위기",
+    "source": "sun",
+    "publishedAt": "2026-12-16T23:10:48.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "쿠냐"
+    ],
+    "playerTags": [
+     "matheus-cunha"
+    ],
+    "author": "Richard Moriarty",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.37,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "matheus-cunha"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "The Sun",
+   "source": "sun",
+   "at": "2026-12-16T23:10:48.000Z",
+   "viaQuote": false
+  },
+  "headline": "Man Utd star Matheus Cunha facing driving ban after ‘being caught speeding on same day he made club debut’"
+ },
+ {
+  "slug": "carmona-injury",
+  "mode": "llm",
+  "titleKo": "카르모나 발목 부상",
+  "createdAt": "2026-12-16T23:09:23.000Z",
+  "updatedAt": "2026-12-16T23:09:23.000Z",
+  "category": "injury",
+  "stage": null,
+  "clubs": [
+   "psg"
+  ],
+  "players": [
+   "카르모나"
+  ],
+  "sig": [
+   "olga",
+   "carmona"
+  ],
+  "articles": [
+   {
+    "id": "0247c89b9acd",
+    "url": "https://www.lequipe.fr/Football/Actualites/Psg-f-olga-carmona-serieusement-touchee-a-une-cheville/1751442#at_medium=RSS_feeds",
+    "title": "PSG (F) : Olga Carmona sérieusement touchée à une cheville",
+    "ko": "PSG 여자팀 카르모나, 발목 심각한 부상",
+    "source": "lequipe",
+    "publishedAt": "2026-12-16T23:09:23.000Z",
+    "credited": null,
+    "clubs": [
+     "psg"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "카르모나"
+    ],
+    "playerTags": [],
+    "author": "Syanie Dalmat",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.22,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-16T23:09:23.000Z",
+   "viaQuote": false
+  },
+  "headline": "PSG (F) : Olga Carmona sérieusement touchée à une cheville"
  },
  {
   "slug": "liverpool-bournemouth-2026-12-16",
@@ -479,7 +1743,7 @@
   ],
   "recentSources": 10,
   "sourceCount": 10,
-  "score": 10.24,
+  "score": 6.87,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -612,7 +1876,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 1.82,
+  "score": 1.06,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -635,11 +1899,31 @@
   "category": "match",
   "stage": null,
   "clubs": [],
-  "players": [],
+  "players": [
+   "음송고"
+  ],
   "sig": [
    "deportivo"
   ],
   "articles": [
+   {
+    "id": "a57849be722c",
+    "url": "https://as.com/futbol/copa_del_rey/nsongo-acaba-con-el-sueno-copero-del-mirandes-en-el-anadido-f202612-n/",
+    "title": "Nsongo acaba con el sueño copero del Mirandés en el añadido",
+    "ko": "음송고, 추가시간 골로 미란데스의 코파 꿈 종료",
+    "source": "as",
+    "publishedAt": "2026-12-16T22:17:35.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "음송고"
+    ],
+    "playerTags": [],
+    "author": "Gustavo Conde",
+    "transfer": null
+   },
    {
     "id": "799b275bd6fd",
     "url": "https://as.com/futbol/copa_del_rey/mirandes-deportivo-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
@@ -659,7 +1943,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.82,
+  "score": 1.05,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -668,61 +1952,67 @@
   "firstReport": {
    "name": "AS",
    "source": "as",
-   "at": "2026-12-16T22:20:17.000Z",
+   "at": "2026-12-16T22:17:35.000Z",
    "viaQuote": false
   },
   "headline": "Mirandés 1 - 2 Deportivo: resumen, resultado y goles"
  },
  {
-  "slug": "rayo-majadahonda-osasuna-2026-12-16",
+  "slug": "mctominay-discipline",
   "mode": "llm",
-  "titleKo": "라요 마하다온다 대 오사수나 코파 델 레이",
-  "createdAt": "2026-12-16T22:16:07.000Z",
-  "updatedAt": "2026-12-16T22:16:07.000Z",
-  "category": "match",
+  "titleKo": "맥토미니 몸싸움 퇴장",
+  "createdAt": "2026-12-16T22:14:05.000Z",
+  "updatedAt": "2026-12-16T22:14:05.000Z",
+  "category": "other",
   "stage": null,
   "clubs": [],
-  "players": [],
+  "players": [
+   "맥토미니"
+  ],
   "sig": [
-   "rayo",
-   "majadahonda",
-   "osasuna",
-   "copa",
-   "rey"
+   "mctominay",
+   "sent",
+   "scotland"
   ],
   "articles": [
    {
-    "id": "a3045425a9ce",
-    "url": "https://as.com/futbol/videos/resumen-y-goles-del-rayo-majadahonda-vs-osasuna-dieciseisavos-de-final-copa-del-rey-26-27-f202612-v/",
-    "title": "Resumen y goles del Rayo Majadahonda vs Osasuna, dieciseisavos de final Copa del Rey 26-27",
-    "ko": "라요 마하다온다 대 오사수나, 코파 델 레이 32강 결과",
-    "source": "as",
-    "publishedAt": "2026-12-16T22:16:07.000Z",
+    "id": "887b5a68ca72",
+    "url": "https://www.thesun.co.uk/sport/41417529/scott-mctominay-sent-off-scotland-star-bloodied-napoli-fiorentina/",
+    "title": "Scott McTominay SENT OFF for first time in career as Scotland star left bloodied after shocking brawl with opponent",
+    "ko": "맥토미니, 참혹한 몸싸움 끝에 커리어 첫 퇴장",
+    "source": "sun",
+    "publishedAt": "2026-12-16T22:14:05.000Z",
     "credited": null,
     "clubs": [],
-    "category": "match",
+    "category": "other",
     "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "RFEF",
+    "players": [
+     "맥토미니"
+    ],
+    "playerTags": [
+     "scott-mctominay"
+    ],
+    "author": "Jonathon Moar",
     "transfer": null
    }
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.79,
-  "topTier": 2,
+  "score": 0.31,
+  "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
-  "playerTags": [],
+  "playerTags": [
+   "scott-mctominay"
+  ],
   "transfer": null,
   "firstReport": {
-   "name": "AS",
-   "source": "as",
-   "at": "2026-12-16T22:16:07.000Z",
+   "name": "The Sun",
+   "source": "sun",
+   "at": "2026-12-16T22:14:05.000Z",
    "viaQuote": false
   },
-  "headline": "Resumen y goles del Rayo Majadahonda vs Osasuna, dieciseisavos de final Copa del Rey 26-27"
+  "headline": "Scott McTominay SENT OFF for first time in career as Scotland star left bloodied after shocking brawl with opponent"
  },
  {
   "slug": "psg-mamelodi-sundowns-2026-12-14",
@@ -1180,7 +2470,7 @@
   ],
   "recentSources": 4,
   "sourceCount": 6,
-  "score": 1.5,
+  "score": 1.01,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -1237,7 +2527,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.05,
+  "score": 0.62,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -1288,7 +2578,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.75,
+  "score": 1.02,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -14106,7 +15396,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 18,
-  "score": 0.36,
+  "score": 0.21,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -14189,7 +15479,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.43,
+  "score": 0.99,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -14240,7 +15530,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.68,
+  "score": 0.98,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -14311,7 +15601,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.54,
+  "score": 0.32,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -14383,7 +15673,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.52,
+  "score": 0.89,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -14470,7 +15760,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.43,
+  "score": 0.25,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -14528,7 +15818,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.21,
+  "score": 0.71,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -14575,7 +15865,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.19,
+  "score": 0.69,
   "topTier": 2,
   "stageHistory": [
    {
@@ -14712,7 +16002,7 @@
   ],
   "recentSources": 4,
   "sourceCount": 4,
-  "score": 2.14,
+  "score": 1.25,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -14765,7 +16055,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.96,
+  "score": 0.56,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -14813,7 +16103,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.28,
+  "score": 0.16,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -14860,7 +16150,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.9,
+  "score": 0.52,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -14873,54 +16163,6 @@
    "viaQuote": false
   },
   "headline": "Les 6 pays hôtes qualifiés d'office : la répartition des places par confédération pour la Coupe du monde 2030 connue"
- },
- {
-  "slug": "watford-affairs-pozzo-sale",
-  "mode": "llm",
-  "titleKo": "왓퍼드 구단주 포치, 구단 매각 협상 중",
-  "createdAt": "2026-12-16T17:59:05.000Z",
-  "updatedAt": "2026-12-16T17:59:05.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "pozzo",
-   "championship"
-  ],
-  "articles": [
-   {
-    "id": "38fe73606268",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
-    "title": "Watford owner Pozzo in talks to sell Championship club",
-    "ko": "왓퍼드 구단주 포치, 챔피언십 구단 매각 협상 중",
-    "source": "bbc",
-    "publishedAt": "2026-12-16T17:59:05.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.28,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-12-16T17:59:05.000Z",
-   "viaQuote": false
-  },
-  "headline": "Watford owner Pozzo in talks to sell Championship club"
  },
  {
   "slug": "afcon-final-walk-off-incident",
@@ -14961,7 +16203,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.28,
+  "score": 0.74,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -15017,7 +16259,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.82,
+  "score": 0.48,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -15070,7 +16312,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.78,
+  "score": 0.45,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -15193,7 +16435,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.23,
+  "score": 0.13,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -15316,7 +16558,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 4,
-  "score": 0.72,
+  "score": 0.42,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -15386,7 +16628,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 1.16,
+  "score": 0.67,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -15606,7 +16848,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.16,
+  "score": 0.19,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -15682,9 +16924,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.06,
+  "score": 0.37,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -15735,7 +16977,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.92,
+  "score": 0.54,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -15892,9 +17134,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 6,
+  "recentSources": 3,
   "sourceCount": 6,
-  "score": 2.05,
+  "score": 0.65,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -19037,7 +20279,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 16,
-  "score": 0.6,
+  "score": 0.35,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -19120,7 +20362,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.89,
+  "score": 0.52,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -19220,7 +20462,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 0.96,
+  "score": 0.56,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -19273,7 +20515,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.53,
+  "score": 0.31,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -19338,9 +20580,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.85,
+  "score": 0.18,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -19399,7 +20641,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.15,
+  "score": 0.09,
   "topTier": 4,
   "stageHistory": [
    {
@@ -19560,7 +20802,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.51,
+  "score": 0.3,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -19609,7 +20851,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.15,
+  "score": 0.09,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -19690,7 +20932,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.48,
+  "score": 0.28,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -19739,7 +20981,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.47,
+  "score": 0.27,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -19793,7 +21035,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.46,
+  "score": 0.27,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -19884,7 +21126,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.14,
+  "score": 0.08,
   "topTier": 4,
   "stageHistory": [
    {
@@ -20838,7 +22080,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 13,
-  "score": 0.14,
+  "score": 0.08,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -20902,7 +22144,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.43,
+  "score": 0.25,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -20953,9 +22195,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.43,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -21006,9 +22248,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.42,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21058,9 +22300,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.11,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -21170,9 +22412,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 4,
-  "score": 0.37,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21228,9 +22470,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.37,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -21296,9 +22538,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.11,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [
    {
@@ -21370,9 +22612,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.36,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -21464,9 +22706,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.36,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21523,9 +22765,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.35,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21590,9 +22832,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.1,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21672,9 +22914,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.29,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21721,9 +22963,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.28,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21772,9 +23014,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.27,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21821,9 +23063,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.27,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21982,9 +23224,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 3,
-  "score": 0.26,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -22303,9 +23545,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 0,
   "sourceCount": 5,
-  "score": 0.33,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -22680,9 +23922,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 9,
-  "score": 0.08,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -22771,9 +24013,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.08,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -22839,9 +24081,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.25,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -22862,62 +24104,6 @@
    "viaQuote": false
   },
   "headline": "« Prolongation longue durée » avec Arsenal pour Jurriën Timber, cadre défensif des Gunners"
- },
- {
-  "slug": "bologna-palermo-2026-12-16",
-  "mode": "llm",
-  "titleKo": "볼로냐 대 팔레르모 이탈리아컵 승부차기",
-  "createdAt": "2026-12-16T10:54:03.000Z",
-  "updatedAt": "2026-12-16T10:54:03.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "스코루프스키"
-  ],
-  "sig": [
-   "palerme",
-   "lukasz",
-   "skorupski",
-   "bologne",
-   "coupe",
-   "italie"
-  ],
-  "articles": [
-   {
-    "id": "50da12978114",
-    "url": "https://www.lequipe.fr/Football/Actualites/Avec-quatre-tirs-au-but-arretes-face-a-palerme-lukasz-skorupski-a-qualifie-bologne-pour-les-quarts-de-finale-de-la-coupe-d-italie/1751267#at_medium=RSS_feeds",
-    "title": "Avec quatre tirs au but arrêtés face à Palerme, Lukasz Skorupski a qualifié Bologne pour les quarts de finale de la Coupe d'Italie",
-    "ko": "스코루프스키 승부차기 4회 선방…볼로냐 이탈리아컵 8강행",
-    "source": "lequipe",
-    "publishedAt": "2026-12-16T10:54:03.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "스코루프스키"
-    ],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 0.25,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-16T10:54:03.000Z",
-   "viaQuote": false
-  },
-  "headline": "Avec quatre tirs au but arrêtés face à Palerme, Lukasz Skorupski a qualifié Bologne pour les quarts de finale de la Coupe d'Italie"
  },
  {
   "slug": "ilestedt-frankfurt-contract",
@@ -27294,620 +28480,6 @@
   "headline": "Sources: Liverpool respond to Chelsea’s Ryan Gravenberch call"
  },
  {
-  "slug": "liverpool-manager-future",
-  "mode": "llm",
-  "titleKo": "리버풀 이라올라 감독 선택 논란",
-  "createdAt": "2026-12-03T08:56:07.000Z",
-  "updatedAt": "2026-12-15T19:00:00.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "liverpool",
-   "chelsea",
-   "bournemouth"
-  ],
-  "players": [
-   "이삭",
-   "도미니크 소보슬러이",
-   "가크포",
-   "그라벤베르흐",
-   "프림퐁",
-   "알렉스 스콧"
-  ],
-  "sig": [
-   "iraola",
-   "alonso"
-  ],
-  "articles": [
-   {
-    "id": "4d451c45a881",
-    "url": "https://www.espn.com/soccer/story/_/id/50664323/liverpool-manager-chelsea-andoni-iraola-xabi-alonso",
-    "title": "Were Liverpool right to pick Iraola over Alonso? A win over Chelsea would confirm it",
-    "ko": "리버풀, 알론소 대신 이라올라 선택 정당성 첼시전이 가른다",
-    "source": "espn",
-    "publishedAt": "2026-12-03T08:56:07.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool",
-     "chelsea"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Beth Lindop",
-    "transfer": null
-   },
-   {
-    "id": "c4f57c025ee2",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-decision-andoni-iraola-35006538",
-    "title": "Alexander Isak decision that Andoni Iraola can't avoid is staring Liverpool in the face",
-    "ko": "이삭 결정 임박…이라올라 리버풀 선택 피할 수 없어",
-    "source": "lecho",
-    "publishedAt": "2026-12-04T05:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "이삭"
-    ],
-    "playerTags": [
-     "alexander-isak"
-    ],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "25a4099db7a5",
-    "url": "https://www.mirror.co.uk/sport/football/news/iroala-liverpool-goal-sunderland-wirtz-37944345",
-    "title": "Andoni Iraola responds after Pro Ref admit 'mistake' in controversial Liverpool goal",
-    "ko": "이라올라, 리버풀 논란 골 판정 실수 인정에 반응",
-    "source": "mirror",
-    "publishedAt": "2026-12-04T11:17:57.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Nathan Ridley",
-    "transfer": null
-   },
-   {
-    "id": "2c35b6e95339",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alonso-iraola-chelsea-liverpool-manager-35010338",
-    "title": "Xabi Alonso was my first choice for Liverpool boss - here's what I think of Andoni Iraola",
-    "ko": "호르헤 발락 대신 이라올라 평가…알론소가 1순위였다는 증언",
-    "source": "lecho",
-    "publishedAt": "2026-12-04T12:46:01.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Aaron Morris",
-    "transfer": null
-   },
-   {
-    "id": "e7e77e383e69",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-take-blame-chelsea-35014565",
-    "title": "Andoni Iraola has to take blame at Chelsea as standout Liverpool attacker says it all",
-    "ko": "이라올라 첼시전 책임론, 리버풀 공격수 발언 주목",
-    "source": "lecho",
-    "publishedAt": "2026-12-06T05:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool",
-     "chelsea"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Ian Doyle",
-    "transfer": null
-   },
-   {
-    "id": "c4db384bba50",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-faces-major-dominik-35018509",
-    "title": "Andoni Iraola faces major Dominik Szoboszlai decision as Liverpool issue exposed",
-    "ko": "이라올라, 소보슬라이 결정 직면…리버풀 문제 드러나",
-    "source": "lecho",
-    "publishedAt": "2026-12-07T05:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "도미니크 소보슬라이"
-    ],
-    "playerTags": [
-     "dominik-szoboszlai"
-    ],
-    "author": "Ian Doyle",
-    "transfer": null
-   },
-   {
-    "id": "eeefa611df8e",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-biggest-problem-against-chelsea-35018084",
-    "title": "Liverpool's biggest problem against Chelsea wasn't fatigue - it was Andoni Iraola's setup",
-    "ko": "리버풀, 첼시전 패배 원인은 피로 아닌 이라올라의 전술 세팅",
-    "source": "lecho",
-    "publishedAt": "2026-12-07T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool",
-     "chelsea"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Morgan King",
-    "transfer": null
-   },
-   {
-    "id": "13c426ef4438",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-now-take-champions-35021316",
-    "title": "Andoni Iraola now has to take Champions League gamble to help lethargic Liverpool",
-    "ko": "이라올라, 무기력한 리버풀 위해 챔피언스리그 도박 필요",
-    "source": "lecho",
-    "publishedAt": "2026-12-07T15:14:06.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "937a1f90850c",
-    "url": "https://www.mirror.co.uk/sport/football/news/liverpool-steven-gerrard-andoni-iraola-37954736",
-    "title": "Steven Gerrard points finger at Andoni Iraola and sends demand to Liverpool boss",
-    "ko": "제라드, 리버풀 이라올라 감독 향해 요구 전달",
-    "source": "mirror",
-    "publishedAt": "2026-12-08T06:44:06.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Samuel Meade",
-    "transfer": null
-   },
-   {
-    "id": "84fd160caa89",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/iraola-liverpool-press-conference-live-35026083",
-    "title": "Andoni Iraola Liverpool press conference LIVE - Gakpo, Gravenberch, Frimpong updates",
-    "ko": "이라올라 리버풀 기자회견 실시간, 박팍·그라벤베르흐·프림퐁 상태 점검",
-    "source": "lecho",
-    "publishedAt": "2026-12-08T13:01:02.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "가크포",
-     "그라벤베르흐",
-     "프림퐁"
-    ],
-    "playerTags": [],
-    "author": "Mark Jones",
-    "transfer": null
-   },
-   {
-    "id": "de4c18c2971b",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-sends-liverpool-injury-35030329",
-    "title": "Andoni Iraola sends Liverpool injury reminder to rivals as team news hint emerges",
-    "ko": "이라올라, 리버풀 부상 소식에 상대 견제 발언",
-    "source": "lecho",
-    "publishedAt": "2026-12-09T09:56:22.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "injury",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Wheelock",
-    "transfer": null
-   },
-   {
-    "id": "77d6ed0f7154",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-sends-demanding-message-35033546",
-    "title": "Andoni Iraola sends 'demanding' message to beaten Liverpool stars ahead of Leeds clash",
-    "ko": "이라올라, 리즈전 앞두고 패배한 리버풀 선수단에 강한 메시지",
-    "source": "lecho",
-    "publishedAt": "2026-12-10T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "5a50dc9de510",
-    "url": "https://www.skysports.com/football/news/12040/13622308/why-have-liverpool-not-kicked-on-under-andoni-iraola-after-manchester-united-thrashing-in-november",
-    "title": "Why has Liverpool's uptick stalled under Iraola?",
-    "ko": "리버풀, 이라올라 체제서 상승세 멈춘 이유는?",
-    "source": "sky",
-    "publishedAt": "2026-12-10T15:50:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "9ade6bcbb6af",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-faces-major-liverpool-35040312",
-    "title": "Andoni Iraola faces major Liverpool left-back decision as changes to be made in attack",
-    "ko": "이라올라, 리버풀 왼쪽 풀백 결정 앞두고 공격진 변화 예고",
-    "source": "lecho",
-    "publishedAt": "2026-12-11T01:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Wheelock",
-    "transfer": null
-   },
-   {
-    "id": "32eef9850fc6",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/andoni-iraola-could-take-liverpool-35028467",
-    "title": "Andoni Iraola could take Liverpool to next level with January transfer swoop",
-    "ko": "이라올라, 1월 영입으로 리버풀 한 단계 도약 가능",
-    "source": "lecho",
-    "publishedAt": "2026-12-11T06:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Morgan King",
-    "transfer": null
-   },
-   {
-    "id": "9db6bec291b6",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-dismisses-liverpool-pressure-35042489",
-    "title": "Andoni Iraola dismisses Liverpool pressure but admits 'you want a quick reaction'",
-    "ko": "이라올라, 리버풀 압박 일축 \"빠른 반응 원하지만…\"",
-    "source": "lecho",
-    "publishedAt": "2026-12-11T12:38:01.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Morgan King",
-    "transfer": null
-   },
-   {
-    "id": "b6e440b41d47",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-can-satisfied-liverpool-35043615",
-    "title": "Andoni Iraola can be satisfied with where Liverpool are going - but help has to come soon",
-    "ko": "이라올라, 리버풀이 나아가는 방향에는 만족…도움은 조속히 필요",
-    "source": "lecho",
-    "publishedAt": "2026-12-11T16:02:48.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "615773d482e1",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-pinpoints-red-flag-35045562",
-    "title": "Andoni Iraola pinpoints 'red flag' worry as he seeks Liverpool improvement",
-    "ko": "이라올라, 리버풀 개선 위한 '적신호' 지적",
-    "source": "lecho",
-    "publishedAt": "2026-12-12T01:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "afe657b851b4",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-look-back-started-2026-35046193",
-    "title": "Liverpool look back where they started 2026 as second half Andoni Iraola decision telling",
-    "ko": "리버풀, 2026년 전반기 돌아보며 이라올라 후반기 결정 주목",
-    "source": "lecho",
-    "publishedAt": "2026-12-12T17:56:21.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Ian Doyle",
-    "transfer": null
-   },
-   {
-    "id": "99d107c72dc1",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
-    "title": "Liverpool's goal-scoring problems prove costly for Iraola",
-    "ko": "리버풀 득점 부진이 이라올라 감독에게 치명적으로 드러나",
-    "source": "bbc",
-    "publishedAt": "2026-12-12T19:03:24.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "c24b93091db7",
-    "url": "https://www.lequipe.fr/Football/Video/Premier-league-liverpool-andoni-iraola-frustre-par-le-manque-d-efficacite-de-son-equipe/20247582#at_medium=RSS_feeds",
-    "title": "Iraola frustré par le manque d'efficacité de Liverpool",
-    "ko": "이라올라, 리버풀의 결정력 부족에 불만",
-    "source": "lequipe",
-    "publishedAt": "2026-12-13T08:43:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "5b35ffd19250",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-live-scott-35048969",
-    "title": "Liverpool transfer news LIVE: Andoni Iraola gets £47m green light as Alex Scott responds",
-    "ko": "리버풀, 이라올라 영입 청신호…알렉스 스콧 반응 전해",
-    "source": "lecho",
-    "publishedAt": "2026-12-13T11:16:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "transfer",
-    "stage": "agreement",
-    "players": [
-     "알렉스 스콧"
-    ],
-    "playerTags": [],
-    "author": "Jordan Seward",
-    "transfer": {
-     "player": "안드오니 이라올라",
-     "from": null,
-     "to": "리버풀"
-    }
-   },
-   {
-    "id": "7dccd5416306",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/cody-gakpo-makes-telling-liverpool-35049343",
-    "title": "Cody Gakpo makes telling Liverpool admission about Andoni Iraola approach - 'It is something new'",
-    "ko": "가크포, 안도니 이라올라 지도 방식에 대해 '새로운 것' 언급",
-    "source": "lecho",
-    "publishedAt": "2026-12-13T12:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "가크포"
-    ],
-    "playerTags": [],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "0f6d6752d1d8",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cant-say-publicly-35050168",
-    "title": "Andoni Iraola can't say it publicly but Liverpool boos sent clear message",
-    "ko": "이라올라 공개 발언 못해도 리버풀 야유가 분명한 메시지",
-    "source": "lecho",
-    "publishedAt": "2026-12-13T17:01:01.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool",
-     "bournemouth"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "a963e550dca3",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-considers-surprise-alexander-35049528",
-    "title": "Andoni Iraola considers surprise Alexander Isak alternative as Liverpool boss gets double boost",
-    "ko": "이라올라, 이삭 대안 고려 중…리버풀 감독 이중 호재",
-    "source": "lecho",
-    "publishedAt": "2026-12-14T05:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "이삭"
-    ],
-    "playerTags": [
-     "alexander-isak"
-    ],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "85b222d213e4",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-been-unlucky-andoni-iraola-35054414",
-    "title": "Liverpool have been unlucky but Andoni Iraola has to embrace League Cup opportunity",
-    "ko": "이라올라, 리그컵 기회 받아들여야…리버풀 운이 없었다",
-    "source": "lecho",
-    "publishedAt": "2026-12-15T05:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Morgan King",
-    "transfer": null
-   },
-   {
-    "id": "5bc1c0efee46",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-jurgen-klopp-liverpool-35057071",
-    "title": "Andoni Iraola is having same early Anfield trouble Jurgen Klopp did - but League Cup can help",
-    "ko": "이라올라, 클롭이 겪은 안필드 초반 난관 재현…리그컵이 도움될 수도",
-    "source": "lecho",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mark Jones",
-    "transfer": null
-   },
-   {
-    "id": "46dec16712a5",
-    "url": "https://www.mirror.co.uk/sport/football/andoni-iraola-klopp-liverpool-problem-37980004",
-    "title": "Andoni Iraola has the same problem as Jurgen Klopp - now a chance to win over Anfield awaits",
-    "ko": "이라올라, 클롭과 같은 고민…안필드 설득 기회 앞에 놓여",
-    "source": "mirror",
-    "publishedAt": "2026-12-15T13:01:48.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mark Jones",
-    "transfer": null
-   },
-   {
-    "id": "3d09ee726525",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
-    "title": "Why Liverpool and Iraola must restore Anfield fear factor",
-    "ko": "리버풀·이라올라, 안필드의 공포감 되찾아야",
-    "source": "bbc",
-    "publishedAt": "2026-12-15T16:58:53.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "27f39aa74c8b",
-    "url": "https://www.footballinsider247.com/liverpool/liverpool-have-huge-problem-under-andoni-iraola-expert",
-    "title": "Liverpool have 'huge problem' under Andoni Iraola - Expert",
-    "ko": "리버풀, 이라올라 체제에서 '큰 문제' 직면 전문가 진단",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-15T19:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 7,
-  "score": 0,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "alexander-isak",
-   "dominik-szoboszlai"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "ESPN",
-   "source": "espn",
-   "at": "2026-12-03T08:56:07.000Z",
-   "viaQuote": false
-  },
-  "headline": "Why Liverpool and Iraola must restore Anfield fear factor"
- },
- {
   "slug": "man-utd-affairs-takeover-signals",
   "mode": "llm",
   "titleKo": "맨유 인수 임박 신호와 사우디 거래",
@@ -30380,78 +30952,6 @@
    "viaQuote": false
   },
   "headline": "Ronald Araujo 'suddenly puts Liverpool move on ice' as FSG set for discount on £47m deal"
- },
- {
-  "slug": "dallmann-bayern-contract",
-  "mode": "llm",
-  "titleKo": "달만 바이에른 재계약 2029년까지",
-  "createdAt": "2026-12-15T09:37:08.000Z",
-  "updatedAt": "2026-12-15T09:37:08.000Z",
-  "category": "transfer",
-  "stage": "interest",
-  "clubs": [
-   "bayern"
-  ],
-  "players": [
-   "달만"
-  ],
-  "sig": [
-   "hunger",
-   "dallmann"
-  ],
-  "articles": [
-   {
-    "id": "e6932e25cc35",
-    "url": "https://www.kicker.de/unser-hunger-ist-gross-dallmann-verlaengert-bis-2029-beim-fc-bayern-1281291/artikel#omrss",
-    "title": "\"Unser Hunger ist groß\": Dallmann verlängert bis 2029 beim FC Bayern",
-    "ko": "달만, 바이에른과 2029년까지 재계약 '배고픔 크다'",
-    "source": "kicker",
-    "publishedAt": "2026-12-15T09:37:08.000Z",
-    "credited": null,
-    "clubs": [
-     "bayern"
-    ],
-    "category": "transfer",
-    "stage": "done",
-    "players": [
-     "달만"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": {
-     "player": "달만",
-     "from": null,
-     "to": "바이에른"
-    }
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [
-   {
-    "id": "e6932e25cc35",
-    "at": "2026-12-15T09:37:08.000Z",
-    "source": "kicker",
-    "from": null,
-    "to": "interest"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": {
-   "player": "달만",
-   "from": null,
-   "to": "바이에른"
-  },
-  "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-12-15T09:37:08.000Z",
-   "viaQuote": false
-  },
-  "headline": "\"Unser Hunger ist groß\": Dallmann verlängert bis 2029 beim FC Bayern"
  },
  {
   "slug": "heaven-maguire-relationship",
@@ -102028,60 +102528,6 @@
    "viaQuote": false
   },
   "headline": "Frankfurt im Rausch: SGE zeigt viel \"Adi-Hütter-Fußball\""
- },
- {
-  "slug": "u-leiria-sporting-b-2026-12-03",
-  "mode": "llm",
-  "titleKo": "우니앙 레이리아-스포르팅 B 1-1 무승부",
-  "createdAt": "2026-12-02T23:37:45.000Z",
-  "updatedAt": "2026-12-02T23:37:45.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "미겔 노브레가"
-  ],
-  "sig": [
-   "leiria",
-   "sporting",
-   "miguel",
-   "nóbrega"
-  ],
-  "articles": [
-   {
-    "id": "3a9914c50ac5",
-    "url": "https://www.record.pt/futebol/futebol-nacional/2--liga/detalhe/u-leiria-sporting-b-1-1-miguel-nobrega-foi-do-ceu-ao-inferno",
-    "title": "U. Leiria-Sporting B, 1-1: Miguel Nóbrega foi do céu ao inferno",
-    "ko": "우니앙 레이리아-스포르팅 B, 1-1…미겔 노브레가 천국과 지옥 오가",
-    "source": "record",
-    "publishedAt": "2026-12-02T23:37:45.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "미겔 노브레가"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-02T23:37:45.000Z",
-   "viaQuote": false
-  },
-  "headline": "U. Leiria-Sporting B, 1-1: Miguel Nóbrega foi do céu ao inferno"
  },
  {
   "slug": "aston-villa-everton-2026-12-01",

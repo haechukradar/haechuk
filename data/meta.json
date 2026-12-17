@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-16T22:53:40.195Z",
+ "updatedAt": "2026-12-17T02:00:21.696Z",
  "hot": [
   "liverpool-bournemouth-2026-12-16",
+  "palermo-bologna-2026-12-16",
+  "rayo-majadahonda-osasuna-2026-12-16",
   "infantino-fifa-affairs-world-cup-final-venue",
-  "newcastle-affairs-new-stadium",
-  "psg-mamelodi-sundowns-2026-12-14",
-  "newcastle-affairs-new-stadium-investment"
+  "watford-affairs-pozzo-sale"
  ],
  "days": [
   "2026-10-18",
@@ -70,8 +70,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 68,
-   "added": 9,
+   "items": 70,
+   "added": 2,
    "authorRate": 0
   },
   "guardian": {
@@ -81,7 +81,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 15,
+   "added": 3,
    "authorRate": 0
   },
   "espn": {
@@ -105,7 +105,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 28,
+   "added": 7,
    "authorRate": 100
   },
   "gazzetta": {
@@ -117,37 +117,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 11,
+   "added": 4,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 25,
-   "authorRate": 90
+   "added": 6,
+   "authorRate": 88
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 8,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "waz": {
@@ -159,13 +159,13 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
@@ -177,49 +177,49 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 7,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 19,
+   "items": 15,
    "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 28,
-   "added": 16,
+   "added": 3,
    "authorRate": 96
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 7,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 14,
-   "added": 14,
+   "items": 4,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -321,16 +321,16 @@
    "count": 24
   },
   {
+   "name": "뮐러",
+   "count": 24
+  },
+  {
    "name": "트루빈",
    "count": 24
   },
   {
    "name": "웨슬리 포파나",
    "count": 24
-  },
-  {
-   "name": "뮐러",
-   "count": 23
   },
   {
    "name": "도미니크 소보슬라이",
@@ -347,7 +347,7 @@
  ],
  "issueHealth": {
   "recentIssues": 208,
-  "singleArticleRate": 58,
+  "singleArticleRate": 57,
   "broad": [
    {
     "slug": "man-city-affairs-charges",
@@ -355,7 +355,7 @@
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 26
+    "count": 24
    },
    {
     "slug": "psg-mamelodi-sundowns-2026-12-14",
@@ -387,6 +387,20 @@
     {
      "ko": "레오나르도 자르딤",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Palhinha",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "팔리냐",
+     "count": 6
+    },
+    {
+     "ko": "팔린하",
+     "count": 3
     }
    ]
   },
@@ -450,20 +464,6 @@
     },
     {
      "ko": "베니토 라만",
-     "count": 3
-    }
-   ]
-  },
-  {
-   "en": "Palhinha",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "팔리냐",
-     "count": 5
-    },
-    {
-     "ko": "팔린하",
      "count": 3
     }
    ]
@@ -613,19 +613,15 @@
    ]
   },
   {
-   "en": "Villas-Boas",
+   "en": "Maxi Araújo",
    "dictionary": null,
    "variants": [
     {
-     "ko": "빌라스보아스",
-     "count": 2
+     "ko": "마시 아라우주",
+     "count": 3
     },
     {
-     "ko": "빌라스 보아스",
-     "count": 1
-    },
-    {
-     "ko": "빌라스-보아스",
+     "ko": "마이 아라우호",
      "count": 1
     }
    ]
@@ -731,24 +727,6 @@
    ]
   },
   {
-   "en": "Bruno Genesio",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "제네시오",
-     "count": 1
-    },
-    {
-     "ko": "브루노 즈네시오",
-     "count": 1
-    },
-    {
-     "ko": "브루노 제네시오",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Reinaldo Teixeira",
    "dictionary": null,
    "variants": [
@@ -800,6 +778,20 @@
     },
     {
      "ko": "호르헤 멘데스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Villas-Boas",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "빌라스보아스",
+     "count": 2
+    },
+    {
+     "ko": "빌라스-보아스",
      "count": 1
     }
    ]
@@ -982,6 +974,20 @@
     },
     {
      "ko": "개리 네빌",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Siebe Van der Heyden",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "시베 반 데르 헤이던",
+     "count": 1
+    },
+    {
+     "ko": "시베 반 더 헤이덴",
      "count": 1
     }
    ]
@@ -1279,8 +1285,8 @@
    "llm": 591
   },
   "2026-12-17": {
-   "collected": 212,
-   "llm": 212
+   "collected": 265,
+   "llm": 265
   }
  },
  "llmErrors": []
