@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-17T09:47:57.700Z",
+ "updatedAt": "2026-12-17T11:24:56.456Z",
  "hot": [
   "mctominay-discipline",
+  "liverpool-bournemouth-2026-12-16",
   "newcastle-affairs-new-stadium",
   "vinicius-mourinho-relationship",
-  "liverpool-bournemouth-2026-12-16",
   "newcastle-affairs-stadium-contract-saudi"
  ],
  "days": [
@@ -71,7 +71,7 @@
   "bbc": {
    "ok": true,
    "items": 69,
-   "added": 2,
+   "added": 7,
    "authorRate": 0
   },
   "guardian": {
@@ -81,19 +81,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 20,
-   "added": 2,
-   "authorRate": 85
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -105,7 +105,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 6,
+   "added": 7,
    "authorRate": 100
   },
   "gazzetta": {
@@ -117,14 +117,14 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 6,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 1,
-   "authorRate": 86
+   "added": 4,
+   "authorRate": 88
   },
   "fblondon": {
    "ok": true,
@@ -135,13 +135,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
@@ -165,12 +165,14 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "items": 20,
+   "added": 19,
+   "authorRate": 0
   },
   "fotomac": {
    "ok": true,
@@ -181,13 +183,13 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 2,
+   "added": 4,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 15,
-   "added": 0,
+   "items": 17,
+   "added": 2,
    "authorRate": 100
   },
   "chronicle": {
@@ -199,8 +201,8 @@
   "sun": {
    "ok": true,
    "items": 28,
-   "added": 1,
-   "authorRate": 93
+   "added": 6,
+   "authorRate": 96
   },
   "star": {
    "ok": true,
@@ -211,13 +213,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
    "items": 14,
-   "added": 5,
+   "added": 6,
    "authorRate": 0
   }
  },
@@ -344,11 +346,11 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 211,
-  "singleArticleRate": 57,
+  "recentIssues": 219,
+  "singleArticleRate": 58,
   "broad": [
    {
-    "slug": "man-city-affairs-charges",
+    "slug": "liverpool-bournemouth-2026-12-16",
     "count": 23
    },
    {
@@ -357,11 +359,11 @@
    },
    {
     "slug": "pochettino-man-utd-manager-future",
-    "count": 21
+    "count": 22
    },
    {
-    "slug": "liverpool-bournemouth-2026-12-16",
-    "count": 21
+    "slug": "man-city-affairs-charges",
+    "count": 18
    },
    {
     "slug": "man-city-bradford-2026-12-15",
@@ -435,6 +437,24 @@
    ]
   },
   {
+   "en": "Jorginho",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "호르지뉴",
+     "count": 6
+    },
+    {
+     "ko": "조르지뉴",
+     "count": 1
+    },
+    {
+     "ko": "조르징요",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "David Moyes",
    "dictionary": null,
    "variants": [
@@ -467,19 +487,23 @@
    ]
   },
   {
-   "en": "Jorginho",
+   "en": "Frank McCourt",
    "dictionary": null,
    "variants": [
     {
-     "ko": "호르지뉴",
-     "count": 5
+     "ko": "프랭크 매코트",
+     "count": 3
     },
     {
-     "ko": "조르지뉴",
+     "ko": "프랭크 맥코트",
      "count": 1
     },
     {
-     "ko": "조르징요",
+     "ko": "프랭크 맥커트",
+     "count": 1
+    },
+    {
+     "ko": "맥커트",
      "count": 1
     }
    ]
@@ -521,28 +545,6 @@
    ]
   },
   {
-   "en": "Ayden Heaven",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "헤이븐",
-     "count": 2
-    },
-    {
-     "ko": "에이든 헤이븐",
-     "count": 1
-    },
-    {
-     "ko": "에이던 헤븐",
-     "count": 1
-    },
-    {
-     "ko": "에이던 헤이븐",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "McBurnie",
    "dictionary": null,
    "variants": [
@@ -575,37 +577,23 @@
    ]
   },
   {
-   "en": "Frank McCourt",
+   "en": "Ayden Heaven",
    "dictionary": null,
    "variants": [
     {
-     "ko": "프랭크 매코트",
-     "count": 3
-    },
-    {
-     "ko": "프랭크 맥코트",
+     "ko": "헤이븐",
      "count": 1
     },
     {
-     "ko": "프랭크 맥커트",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Walid Regragui",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "레그라기",
-     "count": 2
-    },
-    {
-     "ko": "왈리드 레그라기",
+     "ko": "에이든 헤이븐",
      "count": 1
     },
     {
-     "ko": "레그라귀",
+     "ko": "에이던 헤븐",
+     "count": 1
+    },
+    {
+     "ko": "에이던 헤이븐",
      "count": 1
     }
    ]
@@ -624,6 +612,20 @@
     },
     {
      "ko": "팀버",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Gouweleeuw",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "가웰레이우",
+     "count": 3
+    },
+    {
+     "ko": "고베레이우",
      "count": 1
     }
    ]
@@ -689,6 +691,24 @@
    ]
   },
   {
+   "en": "Earps",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "얼프스",
+     "count": 1
+    },
+    {
+     "ko": "얼파스",
+     "count": 1
+    },
+    {
+     "ko": "언스트",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Reinaldo Teixeira",
    "dictionary": null,
    "variants": [
@@ -698,6 +718,24 @@
     },
     {
      "ko": "레이날두 테이셰이라",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Walid Regragui",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "레그라기",
+     "count": 1
+    },
+    {
+     "ko": "왈리드 레그라기",
+     "count": 1
+    },
+    {
+     "ko": "레그라귀",
      "count": 1
     }
    ]
@@ -805,20 +843,6 @@
    ]
   },
   {
-   "en": "Gouweleeuw",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "가웰레이우",
-     "count": 2
-    },
-    {
-     "ko": "고베레이우",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Jardim",
    "dictionary": null,
    "variants": [
@@ -847,15 +871,15 @@
    ]
   },
   {
-   "en": "Earps",
+   "en": "Frank Lampard",
    "dictionary": null,
    "variants": [
     {
-     "ko": "얼프스",
+     "ko": "램파드",
      "count": 1
     },
     {
-     "ko": "얼파스",
+     "ko": "람파드",
      "count": 1
     }
    ]
@@ -973,6 +997,20 @@
    ]
   },
   {
+   "en": "Yasir Al-Rumayyan",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "야시르 알 루마얀",
+     "count": 1
+    },
+    {
+     "ko": "알루마이얀",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Gabriel Jesus",
    "dictionary": null,
    "variants": [
@@ -1075,11 +1113,11 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "쉴로터베크",
+     "ko": "슐로터벡",
      "count": 1
     },
     {
-     "ko": "슐로터벡",
+     "ko": "쉴로터베크",
      "count": 1
     }
    ]
@@ -1279,8 +1317,8 @@
    "llm": 591
   },
   "2026-12-17": {
-   "collected": 421,
-   "llm": 421
+   "collected": 495,
+   "llm": 495
   }
  },
  "llmErrors": []
