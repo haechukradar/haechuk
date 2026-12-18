@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-18T14:54:41.483Z",
+ "updatedAt": "2026-12-18T16:26:45.814Z",
  "hot": [
-  "epl-affairs-ball-deflation",
   "man-utd-affairs-january-transfer-statement",
-  "arsenal-man-utd-2026-12-16",
+  "om-affairs-uefa-supporter-ban",
   "om-affairs-europa-behind-closed-doors",
-  "man-utd-affairs-glazer-sale-outlook"
+  "hull-city-affairs-football-governance-investigation",
+  "gladbach-schalke-2026-12-17"
  ],
  "days": [
   "2026-10-18",
@@ -66,13 +66,14 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 73,
-   "added": 2,
+   "items": 75,
+   "added": 4,
    "authorRate": 0
   },
   "guardian": {
@@ -82,19 +83,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 5,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 22,
+   "added": 9,
+   "authorRate": 91
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 3,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -106,7 +107,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 18,
+   "added": 2,
    "authorRate": 100
   },
   "gazzetta": {
@@ -118,38 +119,38 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 13,
+   "added": 6,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 15,
+   "added": 4,
    "authorRate": 94
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 8,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
    "added": 2,
-   "authorRate": 88
+   "authorRate": 83
   },
   "waz": {
    "ok": true,
@@ -160,31 +161,29 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 17,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 3,
    "authorRate": 100
   },
   "stoke": {
@@ -196,31 +195,31 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 27,
-   "added": 7,
+   "items": 30,
+   "added": 8,
    "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 4,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 9,
+   "added": 2,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 7,
-   "added": 7,
+   "items": 9,
+   "added": 3,
    "authorRate": 0
   }
  },
@@ -282,11 +281,11 @@
    "count": 35
   },
   {
-   "name": "니코 파스",
-   "count": 34
+   "name": "누사",
+   "count": 35
   },
   {
-   "name": "누사",
+   "name": "니코 파스",
    "count": 34
   },
   {
@@ -323,7 +322,7 @@
   },
   {
    "name": "토마스 뮐러",
-   "count": 25
+   "count": 26
   },
   {
    "name": "트루빈",
@@ -342,13 +341,13 @@
    "count": 23
   },
   {
-   "name": "마테타",
-   "count": 22
+   "name": "리샤를리송",
+   "count": 23
   }
  ],
  "issueHealth": {
-  "recentIssues": 242,
-  "singleArticleRate": 59,
+  "recentIssues": 237,
+  "singleArticleRate": 58,
   "broad": [
    {
     "slug": "liverpool-bournemouth-2026-12-16",
@@ -356,11 +355,15 @@
    },
    {
     "slug": "psg-mamelodi-sundowns-2026-12-14",
-    "count": 20
+    "count": 19
    },
    {
     "slug": "arsenal-man-utd-2026-12-16",
-    "count": 17
+    "count": 18
+   },
+   {
+    "slug": "liverpool-manager-future",
+    "count": 16
    },
    {
     "slug": "man-city-bradford-2026-12-15",
@@ -412,6 +415,10 @@
      "count": 1
     },
     {
+     "ko": "마티아스 자이슬레",
+     "count": 1
+    },
+    {
      "ko": "자이슬",
      "count": 1
     },
@@ -420,7 +427,29 @@
      "count": 1
     },
     {
-     "ko": "마티아스 자이슬레",
+     "ko": "하이슬",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "David Moyes",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "모예스",
+     "count": 4
+    },
+    {
+     "ko": "데이비드 모예스",
+     "count": 3
+    },
+    {
+     "ko": "데이비드 모이즈",
+     "count": 1
+    },
+    {
+     "ko": "데이비드 모이스",
      "count": 1
     }
    ]
@@ -444,42 +473,6 @@
    ]
   },
   {
-   "en": "David Moyes",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "모예스",
-     "count": 4
-    },
-    {
-     "ko": "데이비드 모예스",
-     "count": 3
-    },
-    {
-     "ko": "데이비드 모이즈",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Benito Raman",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "베노 라만",
-     "count": 4
-    },
-    {
-     "ko": "베니토 라만",
-     "count": 2
-    },
-    {
-     "ko": "벤노 라만",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Prince William",
    "dictionary": null,
    "variants": [
@@ -490,6 +483,24 @@
     {
      "ko": "윌리엄 왕세자",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Benito Raman",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "베노 라만",
+     "count": 3
+    },
+    {
+     "ko": "베니토 라만",
+     "count": 2
+    },
+    {
+     "ko": "벤노 라만",
+     "count": 1
     }
    ]
   },
@@ -567,6 +578,24 @@
     },
     {
      "ko": "키스 위니스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Philippe Diallo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "필리프 디알로",
+     "count": 2
+    },
+    {
+     "ko": "디알로",
+     "count": 1
+    },
+    {
+     "ko": "필리프 디아요",
      "count": 1
     }
    ]
@@ -658,6 +687,20 @@
    ]
   },
   {
+   "en": "Cody Gakpo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "코디 가크포",
+     "count": 2
+    },
+    {
+     "ko": "코디 각포",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Durán",
    "dictionary": null,
    "variants": [
@@ -737,20 +780,6 @@
     },
     {
      "ko": "시베 반 더 헤이덴",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Jeffrey Gouweleeuw",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "제프리 가웰레이우",
-     "count": 1
-    },
-    {
-     "ko": "제프리 구웰레이우",
      "count": 1
     }
    ]
@@ -840,20 +869,6 @@
    ]
   },
   {
-   "en": "Cody Gakpo",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "코디 가크포",
-     "count": 1
-    },
-    {
-     "ko": "코디 각포",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Warren Zaire-Emery",
    "dictionary": null,
    "variants": [
@@ -905,6 +920,20 @@
     },
     {
      "ko": "옐레 코엔",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Williams-Barnett",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "윌리엄스-바넷",
+     "count": 1
+    },
+    {
+     "ko": "윌리엄스바넷",
      "count": 1
     }
    ]
@@ -1008,6 +1037,20 @@
    ]
   },
   {
+   "en": "Marañón",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마라뇬",
+     "count": 1
+    },
+    {
+     "ko": "마라뇽",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Davy Roef",
    "dictionary": null,
    "variants": [
@@ -1031,20 +1074,6 @@
     },
     {
      "ko": "앨런 셰리어",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marañón",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마라뇽",
-     "count": 1
-    },
-    {
-     "ko": "마라뇬",
      "count": 1
     }
    ]
@@ -1250,6 +1279,10 @@
   "2026-12-18": {
    "collected": 671,
    "llm": 671
+  },
+  "2026-12-19": {
+   "collected": 57,
+   "llm": 57
   }
  },
  "llmErrors": []
