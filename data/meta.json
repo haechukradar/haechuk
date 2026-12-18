@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T08:36:32.367Z",
+ "updatedAt": "2026-12-18T10:24:22.746Z",
  "hot": [
   "arsenal-man-utd-2026-12-16",
   "bayern-bremen-2026-12-20",
@@ -72,7 +72,7 @@
   "bbc": {
    "ok": true,
    "items": 70,
-   "added": 6,
+   "added": 3,
    "authorRate": 0
   },
   "guardian": {
@@ -82,7 +82,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 4,
    "authorRate": 0
   },
   "espn": {
@@ -106,7 +106,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 5,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -118,31 +118,31 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 9,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 10,
+   "added": 2,
    "authorRate": 92
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
@@ -166,13 +166,13 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 16,
+   "added": 10,
    "authorRate": 0
   },
   "fotomac": {
@@ -184,25 +184,25 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
    "items": 17,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 27,
-   "added": 4,
+   "added": 3,
    "authorRate": 96
   },
   "star": {
@@ -214,13 +214,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 11,
-   "added": 11,
+   "items": 15,
+   "added": 4,
    "authorRate": 0
   }
  },
@@ -347,8 +347,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 228,
-  "singleArticleRate": 58,
+  "recentIssues": 236,
+  "singleArticleRate": 60,
   "broad": [
    {
     "slug": "liverpool-bournemouth-2026-12-16",
@@ -388,6 +388,28 @@
    ]
   },
   {
+   "en": "Antonio Nusa",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "안토니오 누사",
+     "count": 6
+    },
+    {
+     "ko": "안토니 누사",
+     "count": 4
+    },
+    {
+     "ko": "누사",
+     "count": 3
+    },
+    {
+     "ko": "안토니우 누사",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Benito Raman",
    "dictionary": null,
    "variants": [
@@ -397,7 +419,11 @@
     },
     {
      "ko": "베니토 라만",
-     "count": 3
+     "count": 2
+    },
+    {
+     "ko": "벤노 라만",
+     "count": 1
     }
    ]
   },
@@ -420,6 +446,36 @@
    ]
   },
   {
+   "en": "Matthias Jaissle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마티아스 야이슬",
+     "count": 2
+    },
+    {
+     "ko": "마티아스 야일레",
+     "count": 2
+    },
+    {
+     "ko": "야이슬레",
+     "count": 1
+    },
+    {
+     "ko": "하이슬레",
+     "count": 1
+    },
+    {
+     "ko": "자이슬",
+     "count": 1
+    },
+    {
+     "ko": "마티아스 야이슬레",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Glazers",
    "dictionary": null,
    "variants": [
@@ -434,49 +490,15 @@
    ]
   },
   {
-   "en": "Matthias Jaissle",
+   "en": "Marco Silva",
    "dictionary": null,
    "variants": [
     {
-     "ko": "마티아스 야일레",
-     "count": 2
+     "ko": "마르코 실바",
+     "count": 5
     },
     {
-     "ko": "야이슬레",
-     "count": 1
-    },
-    {
-     "ko": "마티아스 야이슬",
-     "count": 1
-    },
-    {
-     "ko": "하이슬레",
-     "count": 1
-    },
-    {
-     "ko": "마티아스 야이슬레",
-     "count": 1
-    },
-    {
-     "ko": "자이슬",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "David Moyes",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "데이비드 모예스",
-     "count": 3
-    },
-    {
-     "ko": "모예스",
-     "count": 2
-    },
-    {
-     "ko": "데이비드 모이스",
+     "ko": "마르쿠 실바",
      "count": 1
     }
    ]
@@ -491,20 +513,6 @@
     },
     {
      "ko": "윌리엄 왕세자",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 실바",
-     "count": 4
-    },
-    {
-     "ko": "마르쿠 실바",
      "count": 1
     }
    ]
@@ -610,38 +618,6 @@
    ]
   },
   {
-   "en": "Kai Rooney",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "케이 루니",
-     "count": 2
-    },
-    {
-     "ko": "카이 루니",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Alan Shearer",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "앨런 시어러",
-     "count": 1
-    },
-    {
-     "ko": "셔러",
-     "count": 1
-    },
-    {
-     "ko": "앨런 셰리어",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Jardim",
    "dictionary": null,
    "variants": [
@@ -725,34 +701,6 @@
     },
     {
      "ko": "판 브롱크호르스트",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Tyler Dibling",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "타일러 디블링",
-     "count": 1
-    },
-    {
-     "ko": "타일러 딜링",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Sané",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "자네",
-     "count": 1
-    },
-    {
-     "ko": "사네",
      "count": 1
     }
    ]
@@ -1022,6 +970,20 @@
      "count": 1
     }
    ]
+  },
+  {
+   "en": "Alan Shearer",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "셔러",
+     "count": 1
+    },
+    {
+     "ko": "앨런 셰리어",
+     "count": 1
+    }
+   ]
   }
  ],
  "daily": {
@@ -1222,8 +1184,8 @@
    "llm": 613
   },
   "2026-12-18": {
-   "collected": 437,
-   "llm": 437
+   "collected": 484,
+   "llm": 484
   }
  },
  "llmErrors": []
