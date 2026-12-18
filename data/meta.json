@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-18T20:43:26.241Z",
+ "updatedAt": "2026-12-18T23:55:45.498Z",
  "hot": [
-  "man-utd-affairs-pochettino-purge",
-  "lecce-inter-2026-12-18",
   "bayern-bremen-2026-12-20",
+  "lecce-inter-2026-12-18",
+  "man-utd-affairs-pochettino-purge",
   "hull-city-affairs-football-governance-investigation",
   "frosinone-lazio-2026-12-18"
  ],
@@ -72,8 +72,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 73,
-   "added": 6,
+   "items": 76,
+   "added": 3,
    "authorRate": 0
   },
   "guardian": {
@@ -83,19 +83,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 10,
+   "added": 8,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 21,
+   "added": 8,
+   "authorRate": 90
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 4,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -106,8 +106,8 @@
   },
   "as": {
    "ok": true,
-   "items": 50,
-   "added": 18,
+   "items": 51,
+   "added": 5,
    "authorRate": 100
   },
   "gazzetta": {
@@ -119,13 +119,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 15,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 18,
+   "added": 13,
    "authorRate": 84
   },
   "fblondon": {
@@ -137,20 +137,20 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 6,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 3,
-   "authorRate": 78
+   "added": 4,
+   "authorRate": 73
   },
   "waz": {
    "ok": true,
@@ -167,14 +167,12 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 20,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
@@ -185,7 +183,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 6,
+   "added": 3,
    "authorRate": 100
   },
   "stoke": {
@@ -197,31 +195,31 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 28,
-   "added": 8,
+   "added": 4,
    "authorRate": 96
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 11,
-   "added": 11,
+   "items": 3,
+   "added": 2,
    "authorRate": 0
   }
  },
@@ -232,18 +230,18 @@
   },
   {
    "name": "루카쿠",
-   "count": 60
+   "count": 61
   },
   {
    "name": "웨인 루니",
    "count": 55
   },
   {
-   "name": "노이어",
-   "count": 48
+   "name": "JJ 가브리엘",
+   "count": 50
   },
   {
-   "name": "JJ 가브리엘",
+   "name": "노이어",
    "count": 48
   },
   {
@@ -287,12 +285,12 @@
    "count": 35
   },
   {
-   "name": "니코 파스",
+   "name": "잭 그릴리시",
    "count": 34
   },
   {
-   "name": "잭 그릴리시",
-   "count": 33
+   "name": "니코 파스",
+   "count": 34
   },
   {
    "name": "호나우지뉴",
@@ -348,8 +346,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 252,
-  "singleArticleRate": 59,
+  "recentIssues": 246,
+  "singleArticleRate": 58,
   "broad": [
    {
     "slug": "liverpool-bournemouth-2026-12-16",
@@ -361,15 +359,7 @@
    },
    {
     "slug": "psg-mamelodi-sundowns-2026-12-14",
-    "count": 17
-   },
-   {
-    "slug": "man-city-bradford-2026-12-15",
     "count": 16
-   },
-   {
-    "slug": "pochettino-man-utd-manager-future",
-    "count": 15
    }
   ]
  },
@@ -435,12 +425,12 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "모예스",
+     "ko": "데이비드 모예스",
      "count": 4
     },
     {
-     "ko": "데이비드 모예스",
-     "count": 3
+     "ko": "모예스",
+     "count": 4
     },
     {
      "ko": "데이비드 모이즈",
@@ -705,20 +695,6 @@
    ]
   },
   {
-   "en": "Prince William",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "윌리엄 왕세자",
-     "count": 2
-    },
-    {
-     "ko": "윌리엄 왕자",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Jean-Philippe Mateta",
    "dictionary": null,
    "variants": [
@@ -889,34 +865,6 @@
    ]
   },
   {
-   "en": "Fran González",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "프랑 곤살레스",
-     "count": 1
-    },
-    {
-     "ko": "프란 곤잘레스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Warren Zaire-Emery",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "웨런 자이르에므리",
-     "count": 1
-    },
-    {
-     "ko": "웨런 자이르에메리",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Jelle Coen",
    "dictionary": null,
    "variants": [
@@ -1080,6 +1028,48 @@
     },
     {
      "ko": "데이비 로에프",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Esposito",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에스포지토",
+     "count": 1
+    },
+    {
+     "ko": "에스포시토",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Cigerci",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "치게르치",
+     "count": 1
+    },
+    {
+     "ko": "치게르지",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Robbie Keane",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "로비 키온",
+     "count": 1
+    },
+    {
+     "ko": "로비 킨",
      "count": 1
     }
    ]
@@ -1287,8 +1277,8 @@
    "llm": 671
   },
   "2026-12-19": {
-   "collected": 199,
-   "llm": 199
+   "collected": 267,
+   "llm": 267
   }
  },
  "llmErrors": []
