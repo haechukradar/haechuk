@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T23:54:35.335Z",
+ "updatedAt": "2026-12-18T02:16:32.200Z",
  "hot": [
   "bayern-training-ground-incident",
   "hearts-pafos-2026-12-17",
@@ -72,7 +72,7 @@
   "bbc": {
    "ok": true,
    "items": 70,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -82,14 +82,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 23,
-   "added": 7,
-   "authorRate": 83
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
@@ -106,7 +106,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 4,
+   "added": 2,
    "authorRate": 100
   },
   "gazzetta": {
@@ -124,7 +124,7 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 10,
+   "added": 0,
    "authorRate": 92
   },
   "fblondon": {
@@ -170,8 +170,10 @@
    "authorRate": 100
   },
   "record": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "items": 20,
+   "added": 18,
+   "authorRate": 0
   },
   "fotomac": {
    "ok": true,
@@ -187,7 +189,7 @@
   },
   "stoke": {
    "ok": true,
-   "items": 18,
+   "items": 16,
    "added": 0,
    "authorRate": 100
   },
@@ -200,7 +202,7 @@
   "sun": {
    "ok": true,
    "items": 27,
-   "added": 0,
+   "added": 1,
    "authorRate": 96
   },
   "star": {
@@ -225,7 +227,7 @@
  "playerCandidates": [
   {
    "name": "프레스티아니",
-   "count": 63
+   "count": 64
   },
   {
    "name": "루카쿠",
@@ -345,8 +347,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 226,
-  "singleArticleRate": 57,
+  "recentIssues": 228,
+  "singleArticleRate": 58,
   "broad": [
    {
     "slug": "liverpool-bournemouth-2026-12-16",
@@ -432,6 +434,20 @@
    ]
   },
   {
+   "en": "Marco Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르코 실바",
+     "count": 5
+    },
+    {
+     "ko": "마르쿠 실바",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "David Moyes",
    "dictionary": null,
    "variants": [
@@ -490,20 +506,6 @@
    ]
   },
   {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 실바",
-     "count": 4
-    },
-    {
-     "ko": "마르쿠 실바",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Maxi Araújo",
    "dictionary": null,
    "variants": [
@@ -531,20 +533,6 @@
     },
     {
      "ko": "고베레이우",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Villas-Boas",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "빌라스보아스",
-     "count": 3
-    },
-    {
-     "ko": "빌라스-보아스",
      "count": 1
     }
    ]
@@ -724,20 +712,6 @@
    ]
   },
   {
-   "en": "Zalazar",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "잘라라르",
-     "count": 1
-    },
-    {
-     "ko": "잘라잘",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Walid Regragui",
    "dictionary": null,
    "variants": [
@@ -878,6 +852,20 @@
    ]
   },
   {
+   "en": "Francesco Farioli",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "프란체스코 파리올리",
+     "count": 1
+    },
+    {
+     "ko": "파리오리",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Siebe Van der Heyden",
    "dictionary": null,
    "variants": [
@@ -901,6 +889,20 @@
     },
     {
      "ko": "제프리 구웰레이우",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Franclim Carvalho",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "프랭클림 카르발류",
+     "count": 1
+    },
+    {
+     "ko": "프랑클림 카르발류",
      "count": 1
     }
    ]
@@ -1032,6 +1034,20 @@
    ]
   },
   {
+   "en": "Frederico Varandas",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "프레데리코 바란다스",
+     "count": 1
+    },
+    {
+     "ko": "프레데리쿠 바란두",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Schlotterbeck",
    "dictionary": null,
    "variants": [
@@ -1069,6 +1085,20 @@
     },
     {
      "ko": "바쇠르",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Davy Roef",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "데이비 뢰프",
+     "count": 1
+    },
+    {
+     "ko": "데이비 로에프",
      "count": 1
     }
    ]
@@ -1272,8 +1302,8 @@
    "llm": 613
   },
   "2026-12-18": {
-   "collected": 305,
-   "llm": 305
+   "collected": 328,
+   "llm": 328
   }
  },
  "llmErrors": []
