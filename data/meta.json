@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-18T03:57:21.764Z",
+ "updatedAt": "2026-12-18T05:26:50.442Z",
  "hot": [
-  "bayern-training-ground-incident",
+  "arsenal-man-utd-2026-12-16",
   "hearts-pafos-2026-12-17",
+  "bayern-training-ground-incident",
   "real-avila-real-madrid-2026-12-17",
-  "paul-ince-discipline",
-  "om-affairs-dncg-review-20261216"
+  "paul-ince-discipline"
  ],
  "days": [
   "2026-10-18",
@@ -82,19 +82,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 23,
+   "added": 1,
+   "authorRate": 83
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 6,
    "authorRate": 0
   },
   "marca": {
@@ -124,25 +124,25 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 4,
    "authorRate": 92
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
@@ -170,15 +170,13 @@
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 0,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 7,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
@@ -310,11 +308,11 @@
    "count": 29
   },
   {
-   "name": "루이스 홀",
-   "count": 27
+   "name": "뮐러",
+   "count": 28
   },
   {
-   "name": "뮐러",
+   "name": "루이스 홀",
    "count": 27
   },
   {
@@ -347,7 +345,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 228,
+  "recentIssues": 229,
   "singleArticleRate": 58,
   "broad": [
    {
@@ -356,15 +354,15 @@
    },
    {
     "slug": "psg-mamelodi-sundowns-2026-12-14",
-    "count": 23
-   },
-   {
-    "slug": "pochettino-man-utd-manager-future",
-    "count": 17
+    "count": 22
    },
    {
     "slug": "man-city-bradford-2026-12-15",
     "count": 16
+   },
+   {
+    "slug": "pochettino-man-utd-manager-future",
+    "count": 15
    }
   ]
  },
@@ -434,20 +432,6 @@
    ]
   },
   {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 실바",
-     "count": 5
-    },
-    {
-     "ko": "마르쿠 실바",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "David Moyes",
    "dictionary": null,
    "variants": [
@@ -456,11 +440,11 @@
      "count": 4
     },
     {
-     "ko": "데이비드 모이스",
-     "count": 1
+     "ko": "모예스",
+     "count": 2
     },
     {
-     "ko": "모예스",
+     "ko": "데이비드 모이스",
      "count": 1
     }
    ]
@@ -501,6 +485,20 @@
     },
     {
      "ko": "윌리엄 왕세자",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Marco Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르코 실바",
+     "count": 4
+    },
+    {
+     "ko": "마르쿠 실바",
      "count": 1
     }
    ]
@@ -638,20 +636,6 @@
    ]
   },
   {
-   "en": "Uli Hoeneß",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "울리 회네스",
-     "count": 2
-    },
-    {
-     "ko": "호이네스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Jardim",
    "dictionary": null,
    "variants": [
@@ -777,6 +761,20 @@
     },
     {
      "ko": "사네",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Uli Hoeneß",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "울리 회네스",
+     "count": 1
+    },
+    {
+     "ko": "호이네스",
      "count": 1
     }
    ]
@@ -1302,8 +1300,8 @@
    "llm": 613
   },
   "2026-12-18": {
-   "collected": 336,
-   "llm": 336
+   "collected": 352,
+   "llm": 352
   }
  },
  "llmErrors": []
