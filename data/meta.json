@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-19T19:13:56.162Z",
+ "updatedAt": "2026-12-19T22:13:41.728Z",
  "hot": [
-  "hull-city-2026-12-19",
-  "fulham-leeds-2026-12-19",
-  "leeds-fulham-2026-12-19",
-  "whitecaps-revolution-2026-12-19",
-  "antony-discipline"
+  "liverpool-tottenham-2026-12-19",
+  "tottenham-liverpool-2026-12-19",
+  "roma-juventus-2026-12-19",
+  "barcelona-real-sociedad-2026-12-19",
+  "hull-city-2026-12-19"
  ],
  "days": [
   "2026-10-18",
@@ -73,8 +73,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 55,
-   "added": 7,
+   "items": 62,
+   "added": 12,
    "authorRate": 0
   },
   "guardian": {
@@ -84,14 +84,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 17,
+   "added": 5,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 21,
-   "added": 10,
-   "authorRate": 71
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
@@ -108,7 +108,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 16,
+   "added": 12,
    "authorRate": 100
   },
   "gazzetta": {
@@ -126,19 +126,19 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 15,
-   "authorRate": 94
+   "added": 20,
+   "authorRate": 92
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 5,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
@@ -150,7 +150,7 @@
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 2,
+   "added": 1,
    "authorRate": 70
   },
   "waz": {
@@ -162,18 +162,20 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "items": 20,
+   "added": 20,
+   "authorRate": 0
   },
   "fotomac": {
    "ok": true,
@@ -189,20 +191,20 @@
   },
   "stoke": {
    "ok": true,
-   "items": 15,
+   "items": 16,
    "added": 1,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 12,
-   "added": 12,
+   "items": 16,
+   "added": 4,
    "authorRate": 100
   },
   "star": {
@@ -214,13 +216,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 6,
+   "added": 5,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 11,
-   "added": 10,
+   "items": 9,
+   "added": 6,
    "authorRate": 0
   }
  },
@@ -275,11 +277,11 @@
   },
   {
    "name": "뮐러",
-   "count": 34
+   "count": 35
   },
   {
    "name": "니코 파스",
-   "count": 33
+   "count": 34
   },
   {
    "name": "베르나르두 실바",
@@ -310,11 +312,11 @@
    "count": 28
   },
   {
-   "name": "호나우지뉴",
-   "count": 26
+   "name": "반 다이크",
+   "count": 27
   },
   {
-   "name": "반 다이크",
+   "name": "호나우지뉴",
    "count": 26
   },
   {
@@ -338,21 +340,21 @@
    "count": 23
   },
   {
-   "name": "티에르노 배리",
-   "count": 21
+   "name": "도미니크 소보슬라이",
+   "count": 22
   },
   {
-   "name": "도미니크 소보슬라이",
+   "name": "티에르노 배리",
    "count": 21
   }
  ],
  "issueHealth": {
-  "recentIssues": 226,
-  "singleArticleRate": 56,
+  "recentIssues": 224,
+  "singleArticleRate": 54,
   "broad": [
    {
     "slug": "hull-city-2026-12-19",
-    "count": 23
+    "count": 24
    },
    {
     "slug": "arsenal-man-utd-2026-12-16",
@@ -360,15 +362,11 @@
    },
    {
     "slug": "liverpool-manager-future",
-    "count": 18
+    "count": 19
    },
    {
     "slug": "tottenham-liverpool-2026-12-15",
     "count": 17
-   },
-   {
-    "slug": "liverpool-bournemouth-2026-12-16",
-    "count": 16
    }
   ]
  },
@@ -434,12 +432,26 @@
    ]
   },
   {
+   "en": "Gakpo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "각포",
+     "count": 10
+    },
+    {
+     "ko": "가크포",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Jorginho",
    "dictionary": null,
    "variants": [
     {
      "ko": "호르지뉴",
-     "count": 6
+     "count": 5
     },
     {
      "ko": "조르지뉴",
@@ -447,6 +459,24 @@
     },
     {
      "ko": "조르징요",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Cody Gakpo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "코디 각포",
+     "count": 4
+    },
+    {
+     "ko": "각포",
+     "count": 3
+    },
+    {
+     "ko": "코디 가크포",
      "count": 1
     }
    ]
@@ -574,6 +604,20 @@
    ]
   },
   {
+   "en": "Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "도나룸마",
+     "count": 3
+    },
+    {
+     "ko": "돈나룸마",
+     "count": 2
+    }
+   ]
+  },
+  {
    "en": "Frank Lampard",
    "dictionary": null,
    "variants": [
@@ -628,34 +672,24 @@
    ]
   },
   {
-   "en": "Cody Gakpo",
+   "en": "Barnes",
    "dictionary": null,
    "variants": [
     {
-     "ko": "코디 각포",
-     "count": 2
-    },
-    {
-     "ko": "코디 가크포",
+     "ko": "바르네스",
      "count": 1
     },
     {
-     "ko": "각포",
+     "ko": "바니스",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Donnarumma",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "돈나룸마",
-     "count": 2
     },
     {
-     "ko": "도나룸마",
-     "count": 2
+     "ko": "반스",
+     "count": 1
+    },
+    {
+     "ko": "바너스",
+     "count": 1
     }
    ]
   },
@@ -677,6 +711,24 @@
     },
     {
      "ko": "도나룸마",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Calvert-Lewin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "칼버트-루윈",
+     "count": 2
+    },
+    {
+     "ko": "캘버트 르윈",
+     "count": 1
+    },
+    {
+     "ko": "칼버트르윈",
      "count": 1
     }
    ]
@@ -709,6 +761,20 @@
     },
     {
      "ko": "마테타",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Francisco Conceição",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "프란시스코 콘세이상",
+     "count": 2
+    },
+    {
+     "ko": "프란시스쿠 콘세이상",
      "count": 1
     }
    ]
@@ -774,19 +840,15 @@
    ]
   },
   {
-   "en": "Barnes",
+   "en": "Rodrigo Bentancur",
    "dictionary": null,
    "variants": [
     {
-     "ko": "바르네스",
-     "count": 1
+     "ko": "벤탄쿠르",
+     "count": 2
     },
     {
-     "ko": "바니스",
-     "count": 1
-    },
-    {
-     "ko": "반스",
+     "ko": "로드리고 벤탕쿠르",
      "count": 1
     }
    ]
@@ -820,15 +882,15 @@
    ]
   },
   {
-   "en": "Calvert-Lewin",
+   "en": "Gerard Martín",
    "dictionary": null,
    "variants": [
     {
-     "ko": "칼버트-루윈",
+     "ko": "제라르 마르틴",
      "count": 2
     },
     {
-     "ko": "캘버트 르윈",
+     "ko": "제라드 마르틴",
      "count": 1
     }
    ]
@@ -871,20 +933,6 @@
     },
     {
      "ko": "얼프스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Schlotterbeck",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "슐로터벡",
-     "count": 1
-    },
-    {
-     "ko": "쉴로터베크",
      "count": 1
     }
    ]
@@ -946,20 +994,6 @@
    ]
   },
   {
-   "en": "Hjulmand",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "훌욘",
-     "count": 1
-    },
-    {
-     "ko": "욤란드",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Marañón",
    "dictionary": null,
    "variants": [
@@ -1016,15 +1050,15 @@
    ]
   },
   {
-   "en": "Rodrigo Bentancur",
+   "en": "Joan García",
    "dictionary": null,
    "variants": [
     {
-     "ko": "벤탄쿠르",
+     "ko": "주안 가르시아",
      "count": 1
     },
     {
-     "ko": "로드리고 벤탕쿠르",
+     "ko": "조안 가르시아",
      "count": 1
     }
    ]
@@ -1072,6 +1106,20 @@
    ]
   },
   {
+   "en": "Kovac",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "코바치",
+     "count": 1
+    },
+    {
+     "ko": "코박",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Walid Regragui",
    "dictionary": null,
    "variants": [
@@ -1086,15 +1134,29 @@
    ]
   },
   {
-   "en": "Gakpo",
+   "en": "Mario Gila",
    "dictionary": null,
    "variants": [
     {
-     "ko": "각포",
+     "ko": "마리오 질라",
      "count": 1
     },
     {
-     "ko": "가크포",
+     "ko": "마리오 힐라",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Mikautadze",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "미카우타드제",
+     "count": 1
+    },
+    {
+     "ko": "미카우타제",
      "count": 1
     }
    ]
@@ -1306,8 +1368,8 @@
    "llm": 546
   },
   "2026-12-20": {
-   "collected": 198,
-   "llm": 198
+   "collected": 319,
+   "llm": 319
   }
  },
  "llmErrors": []
