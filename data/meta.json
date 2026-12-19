@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T03:40:35.332Z",
+ "updatedAt": "2026-12-19T03:56:11.825Z",
  "hot": [
   "bayern-bremen-2026-12-20",
   "lecce-inter-2026-12-18",
@@ -88,9 +88,9 @@
   },
   "espn": {
    "ok": true,
-   "items": 20,
-   "added": 3,
-   "authorRate": 85
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
@@ -171,8 +171,10 @@
    "authorRate": 100
   },
   "record": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "items": 20,
+   "added": 20,
+   "authorRate": 0
   },
   "fotomac": {
    "ok": true,
@@ -346,7 +348,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 244,
+  "recentIssues": 248,
   "singleArticleRate": 59,
   "broad": [
    {
@@ -378,7 +380,7 @@
     },
     {
      "ko": "자르디임",
-     "count": 2
+     "count": 1
     }
    ]
   },
@@ -1277,8 +1279,8 @@
    "llm": 671
   },
   "2026-12-19": {
-   "collected": 270,
-   "llm": 270
+   "collected": 290,
+   "llm": 290
   }
  },
  "llmErrors": []
