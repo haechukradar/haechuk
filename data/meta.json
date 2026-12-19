@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-19T15:21:41.400Z",
+ "updatedAt": "2026-12-19T19:13:56.162Z",
  "hot": [
   "hull-city-2026-12-19",
-  "brentford-newcastle-2026-12-19",
+  "fulham-leeds-2026-12-19",
+  "leeds-fulham-2026-12-19",
   "whitecaps-revolution-2026-12-19",
-  "endrick-benito-relationship",
   "antony-discipline"
  ],
  "days": [
@@ -73,8 +73,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 58,
-   "added": 0,
+   "items": 55,
+   "added": 7,
    "authorRate": 0
   },
   "guardian": {
@@ -84,19 +84,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 9,
+   "added": 17,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 21,
+   "added": 10,
+   "authorRate": 71
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 2,
    "authorRate": 0
   },
   "marca": {
@@ -108,7 +108,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 8,
+   "added": 16,
    "authorRate": 100
   },
   "gazzetta": {
@@ -120,37 +120,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 19,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 3,
-   "authorRate": 98
+   "added": 15,
+   "authorRate": 94
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 4,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 4,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 2,
    "authorRate": 70
   },
   "waz": {
@@ -162,20 +162,18 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 8,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
@@ -186,13 +184,13 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 3,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 14,
-   "added": 0,
+   "items": 15,
+   "added": 1,
    "authorRate": 100
   },
   "chronicle": {
@@ -203,26 +201,26 @@
   },
   "sun": {
    "ok": true,
-   "items": 3,
-   "added": 3,
+   "items": 12,
+   "added": 12,
    "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 6,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 12,
-   "added": 7,
+   "items": 11,
+   "added": 10,
    "authorRate": 0
   }
  },
@@ -276,12 +274,12 @@
    "count": 36
   },
   {
-   "name": "니코 파스",
-   "count": 33
+   "name": "뮐러",
+   "count": 34
   },
   {
-   "name": "뮐러",
-   "count": 32
+   "name": "니코 파스",
+   "count": 33
   },
   {
    "name": "베르나르두 실바",
@@ -292,12 +290,12 @@
    "count": 30
   },
   {
-   "name": "토마스 뮐러",
+   "name": "노이어",
    "count": 30
   },
   {
-   "name": "노이어",
-   "count": 29
+   "name": "토마스 뮐러",
+   "count": 30
   },
   {
    "name": "잭 그릴리시",
@@ -349,20 +347,28 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 219,
-  "singleArticleRate": 57,
+  "recentIssues": 226,
+  "singleArticleRate": 56,
   "broad": [
    {
+    "slug": "hull-city-2026-12-19",
+    "count": 23
+   },
+   {
     "slug": "arsenal-man-utd-2026-12-16",
-    "count": 21
+    "count": 20
    },
    {
     "slug": "liverpool-manager-future",
     "count": 18
    },
    {
+    "slug": "tottenham-liverpool-2026-12-15",
+    "count": 17
+   },
+   {
     "slug": "liverpool-bournemouth-2026-12-16",
-    "count": 18
+    "count": 16
    }
   ]
  },
@@ -373,11 +379,11 @@
    "variants": [
     {
      "ko": "데이비드 모예스",
-     "count": 6
+     "count": 7
     },
     {
      "ko": "모예스",
-     "count": 4
+     "count": 5
     },
     {
      "ko": "데이비드 모이즈",
@@ -398,15 +404,15 @@
      "count": 2
     },
     {
+     "ko": "야이슬레",
+     "count": 2
+    },
+    {
      "ko": "마티아스 야일레",
      "count": 2
     },
     {
      "ko": "하이슬레",
-     "count": 1
-    },
-    {
-     "ko": "야이슬레",
      "count": 1
     },
     {
@@ -446,6 +452,24 @@
    ]
   },
   {
+   "en": "Yoane Wissa",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "위사",
+     "count": 3
+    },
+    {
+     "ko": "요안 위사",
+     "count": 3
+    },
+    {
+     "ko": "와이사",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Stefan Borson",
    "dictionary": null,
    "variants": [
@@ -464,19 +488,19 @@
    ]
   },
   {
-   "en": "Yoane Wissa",
+   "en": "Gouweleeuw",
    "dictionary": null,
    "variants": [
     {
-     "ko": "위사",
+     "ko": "가웰레이우",
      "count": 3
     },
     {
-     "ko": "요안 위사",
+     "ko": "구베레이스",
      "count": 2
     },
     {
-     "ko": "와이사",
+     "ko": "구베이우",
      "count": 1
     }
    ]
@@ -550,20 +574,6 @@
    ]
   },
   {
-   "en": "Gouweleeuw",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "가웰레이우",
-     "count": 3
-    },
-    {
-     "ko": "구베이우",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Frank Lampard",
    "dictionary": null,
    "variants": [
@@ -618,6 +628,60 @@
    ]
   },
   {
+   "en": "Cody Gakpo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "코디 각포",
+     "count": 2
+    },
+    {
+     "ko": "코디 가크포",
+     "count": 1
+    },
+    {
+     "ko": "각포",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "돈나룸마",
+     "count": 2
+    },
+    {
+     "ko": "도나룸마",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Gianluigi Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "잔루이지 돈나룸마",
+     "count": 1
+    },
+    {
+     "ko": "돈나룸마",
+     "count": 1
+    },
+    {
+     "ko": "잔루이지 도나룸마",
+     "count": 1
+    },
+    {
+     "ko": "도나룸마",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Frederico Varandas",
    "dictionary": null,
    "variants": [
@@ -645,24 +709,6 @@
     },
     {
      "ko": "마테타",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Frank McCourt",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "맥커트",
-     "count": 1
-    },
-    {
-     "ko": "프랭크 매코트",
-     "count": 1
-    },
-    {
-     "ko": "프랭크 맥커트",
      "count": 1
     }
    ]
@@ -728,15 +774,19 @@
    ]
   },
   {
-   "en": "Gilberto Madaíl",
+   "en": "Barnes",
    "dictionary": null,
    "variants": [
     {
-     "ko": "질베르투 마다일",
-     "count": 2
+     "ko": "바르네스",
+     "count": 1
     },
     {
-     "ko": "지우베르투 마다일",
+     "ko": "바니스",
+     "count": 1
+    },
+    {
+     "ko": "반스",
      "count": 1
     }
    ]
@@ -756,19 +806,29 @@
    ]
   },
   {
-   "en": "Barnes",
+   "en": "Gilberto Madaíl",
    "dictionary": null,
    "variants": [
     {
-     "ko": "반스",
-     "count": 1
+     "ko": "질베르투 마다일",
+     "count": 2
     },
     {
-     "ko": "바르네스",
+     "ko": "지우베르투 마다일",
      "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Calvert-Lewin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "칼버트-루윈",
+     "count": 2
     },
     {
-     "ko": "바니스",
+     "ko": "캘버트 르윈",
      "count": 1
     }
    ]
@@ -802,6 +862,20 @@
    ]
   },
   {
+   "en": "Earps",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "언스트",
+     "count": 1
+    },
+    {
+     "ko": "얼프스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Schlotterbeck",
    "dictionary": null,
    "variants": [
@@ -825,6 +899,20 @@
     },
     {
      "ko": "티무르 투테로프",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Thomas Bramall",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "토머스 브램홀",
+     "count": 1
+    },
+    {
+     "ko": "토머스 브라멀",
      "count": 1
     }
    ]
@@ -867,48 +955,6 @@
     },
     {
      "ko": "욤란드",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Uli Hoeneß",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "호이네스",
-     "count": 1
-    },
-    {
-     "ko": "회너스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Vasseur",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "바서르",
-     "count": 1
-    },
-    {
-     "ko": "바쇠르",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Lennart Karl",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "렌나르트 카를",
-     "count": 1
-    },
-    {
-     "ko": "렌나르트 칼",
      "count": 1
     }
    ]
@@ -1021,6 +1067,34 @@
     },
     {
      "ko": "치게르치",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Walid Regragui",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "레그라위",
+     "count": 1
+    },
+    {
+     "ko": "레그라귀",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Gakpo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "각포",
+     "count": 1
+    },
+    {
+     "ko": "가크포",
      "count": 1
     }
    ]
@@ -1232,8 +1306,8 @@
    "llm": 546
   },
   "2026-12-20": {
-   "collected": 60,
-   "llm": 60
+   "collected": 198,
+   "llm": 198
   }
  },
  "llmErrors": []
