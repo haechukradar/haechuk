@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-18T23:55:45.498Z",
+ "updatedAt": "2026-12-19T03:40:35.332Z",
  "hot": [
   "bayern-bremen-2026-12-20",
   "lecce-inter-2026-12-18",
+  "frosinone-lazio-2026-12-18",
   "man-utd-affairs-pochettino-purge",
-  "hull-city-affairs-football-governance-investigation",
-  "frosinone-lazio-2026-12-18"
+  "hull-city-affairs-football-governance-investigation"
  ],
  "days": [
   "2026-10-18",
@@ -73,7 +73,7 @@
   "bbc": {
    "ok": true,
    "items": 76,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -83,14 +83,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 21,
-   "added": 8,
-   "authorRate": 90
+   "items": 20,
+   "added": 3,
+   "authorRate": 85
   },
   "athletic": {
    "ok": true,
@@ -106,8 +106,8 @@
   },
   "as": {
    "ok": true,
-   "items": 51,
-   "added": 5,
+   "items": 48,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -119,19 +119,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 15,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 13,
+   "added": 0,
    "authorRate": 84
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
@@ -143,13 +143,13 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 4,
+   "added": 0,
    "authorRate": 73
   },
   "waz": {
@@ -183,12 +183,12 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 17,
+   "items": 14,
    "added": 0,
    "authorRate": 100
   },
@@ -201,7 +201,7 @@
   "sun": {
    "ok": true,
    "items": 28,
-   "added": 4,
+   "added": 0,
    "authorRate": 96
   },
   "star": {
@@ -213,13 +213,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 3,
-   "added": 2,
+   "items": 0,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -346,8 +346,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 246,
-  "singleArticleRate": 58,
+  "recentIssues": 244,
+  "singleArticleRate": 59,
   "broad": [
    {
     "slug": "liverpool-bournemouth-2026-12-16",
@@ -359,7 +359,7 @@
    },
    {
     "slug": "psg-mamelodi-sundowns-2026-12-14",
-    "count": 16
+    "count": 15
    }
   ]
  },
@@ -373,11 +373,11 @@
      "count": 10
     },
     {
-     "ko": "자르디임",
-     "count": 3
+     "ko": "레오나르도 자르딤",
+     "count": 2
     },
     {
-     "ko": "레오나르도 자르딤",
+     "ko": "자르디임",
      "count": 2
     }
    ]
@@ -511,20 +511,6 @@
    ]
   },
   {
-   "en": "Glazers",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "글레이저 가문",
-     "count": 4
-    },
-    {
-     "ko": "글레이저",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Nyoni",
    "dictionary": null,
    "variants": [
@@ -552,6 +538,20 @@
     },
     {
      "ko": "스테판 보슨",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Glazers",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "글레이저 가문",
+     "count": 3
+    },
+    {
+     "ko": "글레이저",
      "count": 1
     }
    ]
@@ -1033,15 +1033,29 @@
    ]
   },
   {
+   "en": "Robbie Keane",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "로비 킨",
+     "count": 1
+    },
+    {
+     "ko": "로비 키온",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Esposito",
    "dictionary": null,
    "variants": [
     {
-     "ko": "에스포지토",
+     "ko": "에스포시토",
      "count": 1
     },
     {
-     "ko": "에스포시토",
+     "ko": "에스포지토",
      "count": 1
     }
    ]
@@ -1051,25 +1065,11 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "치게르치",
-     "count": 1
-    },
-    {
      "ko": "치게르지",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Robbie Keane",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "로비 키온",
-     "count": 1
     },
     {
-     "ko": "로비 킨",
+     "ko": "치게르치",
      "count": 1
     }
    ]
@@ -1277,8 +1277,8 @@
    "llm": 671
   },
   "2026-12-19": {
-   "collected": 267,
-   "llm": 267
+   "collected": 270,
+   "llm": 270
   }
  },
  "llmErrors": []
