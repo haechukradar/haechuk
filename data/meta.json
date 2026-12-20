@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-20T23:01:56.481Z",
+ "updatedAt": "2026-12-20T23:56:42.607Z",
  "hot": [
   "arsenal-man-utd-2026-12-16",
+  "man-utd-affairs-relegation-odds",
   "ipswich-manager-future",
   "deportivo-real-madrid-2026-12-20",
-  "man-utd-affairs-relegation-odds",
   "atalanta-napoli-2026-12-20"
  ],
  "days": [
@@ -75,7 +75,7 @@
   "bbc": {
    "ok": true,
    "items": 64,
-   "added": 7,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -85,14 +85,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 6,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 18,
+   "added": 10,
+   "authorRate": 78
   },
   "athletic": {
    "ok": true,
@@ -109,7 +109,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 12,
+   "added": 6,
    "authorRate": 100
   },
   "gazzetta": {
@@ -121,14 +121,14 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 15,
+   "added": 4,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 16,
-   "authorRate": 86
+   "added": 7,
+   "authorRate": 84
   },
   "fblondon": {
    "ok": true,
@@ -139,7 +139,7 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
@@ -169,14 +169,12 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 18,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
@@ -187,7 +185,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -205,7 +203,7 @@
   "sun": {
    "ok": true,
    "items": 26,
-   "added": 5,
+   "added": 0,
    "authorRate": 96
   },
   "star": {
@@ -217,13 +215,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 6,
-   "added": 1,
+   "items": 2,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -355,7 +353,7 @@
   "broad": [
    {
     "slug": "arsenal-man-utd-2026-12-16",
-    "count": 70
+    "count": 71
    },
    {
     "slug": "hull-city-2026-12-19",
@@ -368,6 +366,10 @@
    {
     "slug": "tottenham-liverpool-2026-12-19",
     "count": 17
+   },
+   {
+    "slug": "man-utd-affairs-relegation-odds",
+    "count": 15
    },
    {
     "slug": "psg-milizac-2026-12-18",
@@ -483,20 +485,6 @@
    ]
   },
   {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르코 실바",
-     "count": 6
-    },
-    {
-     "ko": "마르코 시우바",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Gouweleeuw",
    "dictionary": null,
    "variants": [
@@ -525,6 +513,20 @@
     {
      "ko": "돈나룸마",
      "count": 3
+    }
+   ]
+  },
+  {
+   "en": "Marco Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르코 실바",
+     "count": 5
+    },
+    {
+     "ko": "마르코 시우바",
+     "count": 1
     }
    ]
   },
@@ -660,6 +662,24 @@
     },
     {
      "ko": "코박",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Richarlison",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "리샤를리송",
+     "count": 2
+    },
+    {
+     "ko": "리샬리송",
+     "count": 1
+    },
+    {
+     "ko": "리차를리송",
      "count": 1
     }
    ]
@@ -875,20 +895,6 @@
    ]
   },
   {
-   "en": "Richarlison",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "리샤를리송",
-     "count": 2
-    },
-    {
-     "ko": "리샬리송",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Arbeloa",
    "dictionary": null,
    "variants": [
@@ -917,6 +923,20 @@
    ]
   },
   {
+   "en": "Schleusener",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "슐로이제너",
+     "count": 2
+    },
+    {
+     "ko": "슈렐레너",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Tolu",
    "dictionary": null,
    "variants": [
@@ -940,48 +960,6 @@
     },
     {
      "ko": "요한 란게",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Frederico Varandas",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "프레데리쿠 바란두",
-     "count": 1
-    },
-    {
-     "ko": "프레데리코 바란다스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Francesco Farioli",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "파리오리",
-     "count": 1
-    },
-    {
-     "ko": "파리올리",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Davy Roef",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "데이비 뢰프",
-     "count": 1
-    },
-    {
-     "ko": "데이비 로에프",
      "count": 1
     }
    ]
@@ -1164,6 +1142,34 @@
     },
     {
      "ko": "유스코프스키",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Chris Kavanagh",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "크리스 캐버나",
+     "count": 1
+    },
+    {
+     "ko": "크리스 카바나",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Hoeneß",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "회이네스",
+     "count": 1
+    },
+    {
+     "ko": "회너스",
      "count": 1
     }
    ]
@@ -1379,8 +1385,8 @@
    "llm": 602
   },
   "2026-12-21": {
-   "collected": 409,
-   "llm": 409
+   "collected": 443,
+   "llm": 443
   }
  },
  "llmErrors": []
