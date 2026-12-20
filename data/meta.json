@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-19T22:13:41.728Z",
+ "updatedAt": "2026-12-20T00:55:32.216Z",
  "hot": [
-  "liverpool-tottenham-2026-12-19",
   "tottenham-liverpool-2026-12-19",
-  "roma-juventus-2026-12-19",
+  "liverpool-tottenham-2026-12-19",
   "barcelona-real-sociedad-2026-12-19",
+  "roma-juventus-2026-12-19",
   "hull-city-2026-12-19"
  ],
  "days": [
@@ -73,8 +73,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 62,
-   "added": 12,
+   "items": 64,
+   "added": 6,
    "authorRate": 0
   },
   "guardian": {
@@ -96,7 +96,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -108,7 +108,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 12,
+   "added": 3,
    "authorRate": 100
   },
   "gazzetta": {
@@ -120,19 +120,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 19,
+   "added": 8,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 20,
-   "authorRate": 92
+   "added": 11,
+   "authorRate": 88
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
@@ -144,13 +144,13 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 70
   },
   "waz": {
@@ -186,13 +186,13 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 16,
-   "added": 1,
+   "items": 12,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
@@ -203,26 +203,26 @@
   },
   "sun": {
    "ok": true,
-   "items": 16,
-   "added": 4,
+   "items": 18,
+   "added": 2,
    "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 9,
-   "added": 6,
+   "items": 0,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -256,11 +256,11 @@
    "count": 43
   },
   {
-   "name": "이스테방",
-   "count": 40
+   "name": "바르콜라",
+   "count": 41
   },
   {
-   "name": "바르콜라",
+   "name": "이스테방",
    "count": 40
   },
   {
@@ -300,11 +300,11 @@
    "count": 30
   },
   {
-   "name": "잭 그릴리시",
-   "count": 29
+   "name": "포파나",
+   "count": 30
   },
   {
-   "name": "포파나",
+   "name": "잭 그릴리시",
    "count": 29
   },
   {
@@ -349,8 +349,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 224,
-  "singleArticleRate": 54,
+  "recentIssues": 219,
+  "singleArticleRate": 56,
   "broad": [
    {
     "slug": "hull-city-2026-12-19",
@@ -362,11 +362,15 @@
    },
    {
     "slug": "liverpool-manager-future",
-    "count": 19
+    "count": 17
    },
    {
     "slug": "tottenham-liverpool-2026-12-15",
     "count": 17
+   },
+   {
+    "slug": "tottenham-liverpool-2026-12-19",
+    "count": 15
    }
   ]
  },
@@ -536,20 +540,6 @@
    ]
   },
   {
-   "en": "Trey Nyoni",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "트레이 뇨니",
-     "count": 5
-    },
-    {
-     "ko": "트레이 은요니",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Thierno Barry",
    "dictionary": null,
    "variants": [
@@ -568,52 +558,52 @@
    ]
   },
   {
-   "en": "Maxi Araújo",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마시 아라우주",
-     "count": 2
-    },
-    {
-     "ko": "막시 아라우호",
-     "count": 1
-    },
-    {
-     "ko": "마이 아라우호",
-     "count": 1
-    },
-    {
-     "ko": "마시 아라우호",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Nyoni",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "뇨니",
-     "count": 4
-    },
-    {
-     "ko": "은요니",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Donnarumma",
    "dictionary": null,
    "variants": [
     {
      "ko": "도나룸마",
-     "count": 3
+     "count": 4
     },
     {
      "ko": "돈나룸마",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Trey Nyoni",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "트레이 뇨니",
+     "count": 4
+    },
+    {
+     "ko": "트레이 은요니",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Barnes",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "반스",
+     "count": 2
+    },
+    {
+     "ko": "바르네스",
+     "count": 1
+    },
+    {
+     "ko": "바니스",
+     "count": 1
+    },
+    {
+     "ko": "바너스",
+     "count": 1
     }
    ]
   },
@@ -636,59 +626,33 @@
    ]
   },
   {
-   "en": "Aguirre",
+   "en": "Francisco Conceição",
    "dictionary": null,
    "variants": [
     {
-     "ko": "아기레",
+     "ko": "프란시스쿠 콘세이상",
      "count": 2
     },
     {
-     "ko": "아과이레",
-     "count": 1
-    },
-    {
-     "ko": "아게이레",
-     "count": 1
+     "ko": "프란시스코 콘세이상",
+     "count": 2
     }
    ]
   },
   {
-   "en": "Philippe Diallo",
+   "en": "Calvert-Lewin",
    "dictionary": null,
    "variants": [
     {
-     "ko": "필리프 디알로",
+     "ko": "칼버트-루윈",
      "count": 2
     },
     {
-     "ko": "디알로",
+     "ko": "칼버트르윈",
      "count": 1
     },
     {
-     "ko": "필리프 디아요",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Barnes",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "바르네스",
-     "count": 1
-    },
-    {
-     "ko": "바니스",
-     "count": 1
-    },
-    {
-     "ko": "반스",
-     "count": 1
-    },
-    {
-     "ko": "바너스",
+     "ko": "캘버트 르윈",
      "count": 1
     }
    ]
@@ -711,24 +675,6 @@
     },
     {
      "ko": "도나룸마",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Calvert-Lewin",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "칼버트-루윈",
-     "count": 2
-    },
-    {
-     "ko": "캘버트 르윈",
-     "count": 1
-    },
-    {
-     "ko": "칼버트르윈",
      "count": 1
     }
    ]
@@ -766,15 +712,33 @@
    ]
   },
   {
-   "en": "Francisco Conceição",
+   "en": "Aguirre",
    "dictionary": null,
    "variants": [
     {
-     "ko": "프란시스코 콘세이상",
+     "ko": "아기레",
+     "count": 1
+    },
+    {
+     "ko": "아과이레",
+     "count": 1
+    },
+    {
+     "ko": "아게이레",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Nyoni",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "뇨니",
      "count": 2
     },
     {
-     "ko": "프란시스쿠 콘세이상",
+     "ko": "은요니",
      "count": 1
     }
    ]
@@ -803,6 +767,20 @@
     },
     {
      "ko": "툴루",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Philippe Diallo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "필리프 디알로",
+     "count": 2
+    },
+    {
+     "ko": "필리프 디아요",
      "count": 1
     }
    ]
@@ -882,6 +860,20 @@
    ]
   },
   {
+   "en": "Kovac",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "코바치",
+     "count": 2
+    },
+    {
+     "ko": "코박",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Gerard Martín",
    "dictionary": null,
    "variants": [
@@ -952,6 +944,20 @@
    ]
   },
   {
+   "en": "Maxi Araújo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "막시 아라우호",
+     "count": 1
+    },
+    {
+     "ko": "마시 아라우호",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Thomas Bramall",
    "dictionary": null,
    "variants": [
@@ -975,20 +981,6 @@
     },
     {
      "ko": "미셸",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Ivan Baptista",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "이반 바티스타",
-     "count": 1
-    },
-    {
-     "ko": "이반 바프티스타",
      "count": 1
     }
    ]
@@ -1106,20 +1098,6 @@
    ]
   },
   {
-   "en": "Kovac",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "코바치",
-     "count": 1
-    },
-    {
-     "ko": "코박",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Walid Regragui",
    "dictionary": null,
    "variants": [
@@ -1138,11 +1116,25 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "마리오 질라",
+     "ko": "마리오 힐라",
      "count": 1
     },
     {
-     "ko": "마리오 힐라",
+     "ko": "마리오 질라",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Woltemade",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "볼테마데",
+     "count": 1
+    },
+    {
+     "ko": "보르테마데",
      "count": 1
     }
    ]
@@ -1152,11 +1144,11 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "미카우타드제",
+     "ko": "미카우타제",
      "count": 1
     },
     {
-     "ko": "미카우타제",
+     "ko": "미카우타드제",
      "count": 1
     }
    ]
@@ -1368,8 +1360,8 @@
    "llm": 546
   },
   "2026-12-20": {
-   "collected": 319,
-   "llm": 319
+   "collected": 378,
+   "llm": 378
   }
  },
  "llmErrors": []
