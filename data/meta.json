@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-20T01:03:24.570Z",
+ "updatedAt": "2026-12-20T06:18:40.312Z",
  "hot": [
+  "arsenal-man-utd-2026-12-16",
   "tottenham-liverpool-2026-12-19",
-  "liverpool-tottenham-2026-12-19",
   "barcelona-real-sociedad-2026-12-19",
-  "roma-juventus-2026-12-19",
-  "hull-city-2026-12-19"
+  "liverpool-tottenham-2026-12-19",
+  "roma-juventus-2026-12-19"
  ],
  "days": [
   "2026-10-18",
@@ -84,19 +84,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
    "items": 18,
-   "added": 6,
+   "added": 0,
    "authorRate": 78
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 4,
    "authorRate": 0
   },
   "marca": {
@@ -108,7 +108,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 0,
+   "added": 14,
    "authorRate": 100
   },
   "gazzetta": {
@@ -120,37 +120,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 4,
    "authorRate": 88
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 6,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 4,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 1,
    "authorRate": 70
   },
   "waz": {
@@ -162,7 +162,7 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "rp": {
@@ -178,7 +178,7 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 4,
    "authorRate": 0
   },
   "hln": {
@@ -196,7 +196,7 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
@@ -286,15 +286,15 @@
    "count": 31
   },
   {
+   "name": "토마스 뮐러",
+   "count": 31
+  },
+  {
    "name": "주앙 펠릭스",
    "count": 30
   },
   {
    "name": "노이어",
-   "count": 30
-  },
-  {
-   "name": "토마스 뮐러",
    "count": 30
   },
   {
@@ -347,16 +347,16 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 219,
+  "recentIssues": 222,
   "singleArticleRate": 55,
   "broad": [
    {
-    "slug": "hull-city-2026-12-19",
+    "slug": "arsenal-man-utd-2026-12-16",
     "count": 24
    },
    {
-    "slug": "arsenal-man-utd-2026-12-16",
-    "count": 20
+    "slug": "hull-city-2026-12-19",
+    "count": 24
    },
    {
     "slug": "tottenham-liverpool-2026-12-15",
@@ -379,7 +379,7 @@
    "variants": [
     {
      "ko": "데이비드 모예스",
-     "count": 7
+     "count": 6
     },
     {
      "ko": "모예스",
@@ -391,6 +391,10 @@
     },
     {
      "ko": "데이비드 모이스",
+     "count": 1
+    },
+    {
+     "ko": "모이스",
      "count": 1
     }
    ]
@@ -434,6 +438,24 @@
    ]
   },
   {
+   "en": "Cody Gakpo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "각포",
+     "count": 5
+    },
+    {
+     "ko": "코디 각포",
+     "count": 5
+    },
+    {
+     "ko": "코디 가크포",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Gakpo",
    "dictionary": null,
    "variants": [
@@ -443,24 +465,6 @@
     },
     {
      "ko": "가크포",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Cody Gakpo",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "각포",
-     "count": 4
-    },
-    {
-     "ko": "코디 각포",
-     "count": 4
-    },
-    {
-     "ko": "코디 가크포",
      "count": 1
     }
    ]
@@ -592,6 +596,28 @@
    ]
   },
   {
+   "en": "Gianluigi Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "잔루이지 돈나룸마",
+     "count": 2
+    },
+    {
+     "ko": "돈나룸마",
+     "count": 1
+    },
+    {
+     "ko": "잔루이지 도나룸마",
+     "count": 1
+    },
+    {
+     "ko": "도나룸마",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Frank Lampard",
    "dictionary": null,
    "variants": [
@@ -624,15 +650,23 @@
    ]
   },
   {
-   "en": "Trey Nyoni",
+   "en": "Alan Shearer",
    "dictionary": null,
    "variants": [
     {
-     "ko": "트레이 뇨니",
-     "count": 3
+     "ko": "셔러",
+     "count": 1
     },
     {
-     "ko": "트레이 은요니",
+     "ko": "앨런 셰리어",
+     "count": 1
+    },
+    {
+     "ko": "알란 시어러",
+     "count": 1
+    },
+    {
+     "ko": "앨런 셰어러",
      "count": 1
     }
    ]
@@ -651,28 +685,6 @@
     },
     {
      "ko": "캘버트 르윈",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Gianluigi Donnarumma",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "잔루이지 돈나룸마",
-     "count": 1
-    },
-    {
-     "ko": "돈나룸마",
-     "count": 1
-    },
-    {
-     "ko": "잔루이지 도나룸마",
-     "count": 1
-    },
-    {
-     "ko": "도나룸마",
      "count": 1
     }
    ]
@@ -728,20 +740,6 @@
    ]
   },
   {
-   "en": "Nyoni",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "뇨니",
-     "count": 2
-    },
-    {
-     "ko": "은요니",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Durán",
    "dictionary": null,
    "variants": [
@@ -779,24 +777,6 @@
     },
     {
      "ko": "필리프 디아요",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Alan Shearer",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "셔러",
-     "count": 1
-    },
-    {
-     "ko": "앨런 셰리어",
-     "count": 1
-    },
-    {
-     "ko": "알란 시어러",
      "count": 1
     }
    ]
@@ -853,6 +833,20 @@
     },
     {
      "ko": "지우베르투 마다일",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Trey Nyoni",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "트레이 뇨니",
+     "count": 2
+    },
+    {
+     "ko": "트레이 은요니",
      "count": 1
     }
    ]
@@ -965,20 +959,6 @@
     },
     {
      "ko": "토머스 브라멀",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Míchel",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "미첼",
-     "count": 1
-    },
-    {
-     "ko": "미셸",
      "count": 1
     }
    ]
@@ -1105,6 +1085,20 @@
     },
     {
      "ko": "레그라귀",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Nyoni",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "은요니",
+     "count": 1
+    },
+    {
+     "ko": "뇨니",
      "count": 1
     }
    ]
@@ -1358,8 +1352,8 @@
    "llm": 546
   },
   "2026-12-20": {
-   "collected": 384,
-   "llm": 384
+   "collected": 427,
+   "llm": 427
   }
  },
  "llmErrors": []
