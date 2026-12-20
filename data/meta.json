@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T00:55:32.216Z",
+ "updatedAt": "2026-12-20T01:03:24.570Z",
  "hot": [
   "tottenham-liverpool-2026-12-19",
   "liverpool-tottenham-2026-12-19",
@@ -74,7 +74,7 @@
   "bbc": {
    "ok": true,
    "items": 64,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -84,14 +84,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 18,
+   "added": 6,
+   "authorRate": 78
   },
   "athletic": {
    "ok": true,
@@ -108,7 +108,7 @@
   "as": {
    "ok": true,
    "items": 49,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -120,19 +120,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 11,
+   "added": 0,
    "authorRate": 88
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
@@ -144,7 +144,7 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
@@ -172,10 +172,8 @@
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 20,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
@@ -186,7 +184,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -204,13 +202,13 @@
   "sun": {
    "ok": true,
    "items": 18,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
@@ -272,12 +270,12 @@
    "count": 36
   },
   {
-   "name": "누사",
+   "name": "뮐러",
    "count": 36
   },
   {
-   "name": "뮐러",
-   "count": 35
+   "name": "누사",
+   "count": 36
   },
   {
    "name": "니코 파스",
@@ -350,7 +348,7 @@
  ],
  "issueHealth": {
   "recentIssues": 219,
-  "singleArticleRate": 56,
+  "singleArticleRate": 55,
   "broad": [
    {
     "slug": "hull-city-2026-12-19",
@@ -361,16 +359,16 @@
     "count": 20
    },
    {
-    "slug": "liverpool-manager-future",
-    "count": 17
-   },
-   {
     "slug": "tottenham-liverpool-2026-12-15",
     "count": 17
    },
    {
     "slug": "tottenham-liverpool-2026-12-19",
-    "count": 15
+    "count": 16
+   },
+   {
+    "slug": "liverpool-manager-future",
+    "count": 16
    }
   ]
  },
@@ -450,6 +448,24 @@
    ]
   },
   {
+   "en": "Cody Gakpo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "각포",
+     "count": 4
+    },
+    {
+     "ko": "코디 각포",
+     "count": 4
+    },
+    {
+     "ko": "코디 가크포",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Jorginho",
    "dictionary": null,
    "variants": [
@@ -463,24 +479,6 @@
     },
     {
      "ko": "조르징요",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Cody Gakpo",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "코디 각포",
-     "count": 4
-    },
-    {
-     "ko": "각포",
-     "count": 3
-    },
-    {
-     "ko": "코디 가크포",
      "count": 1
     }
    ]
@@ -522,6 +520,20 @@
    ]
   },
   {
+   "en": "Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "도나룸마",
+     "count": 4
+    },
+    {
+     "ko": "돈나룸마",
+     "count": 3
+    }
+   ]
+  },
+  {
    "en": "Gouweleeuw",
    "dictionary": null,
    "variants": [
@@ -553,34 +565,6 @@
     },
     {
      "ko": "바리",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Donnarumma",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "도나룸마",
-     "count": 4
-    },
-    {
-     "ko": "돈나룸마",
-     "count": 2
-    }
-   ]
-  },
-  {
-   "en": "Trey Nyoni",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "트레이 뇨니",
-     "count": 4
-    },
-    {
-     "ko": "트레이 은요니",
      "count": 1
     }
    ]
@@ -636,6 +620,20 @@
     {
      "ko": "프란시스코 콘세이상",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Trey Nyoni",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "트레이 뇨니",
+     "count": 3
+    },
+    {
+     "ko": "트레이 은요니",
+     "count": 1
     }
    ]
   },
@@ -1112,6 +1110,20 @@
    ]
   },
   {
+   "en": "Woltemade",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "보르테마데",
+     "count": 1
+    },
+    {
+     "ko": "볼테마데",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Mario Gila",
    "dictionary": null,
    "variants": [
@@ -1121,20 +1133,6 @@
     },
     {
      "ko": "마리오 질라",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Woltemade",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "볼테마데",
-     "count": 1
-    },
-    {
-     "ko": "보르테마데",
      "count": 1
     }
    ]
@@ -1360,8 +1358,8 @@
    "llm": 546
   },
   "2026-12-20": {
-   "collected": 378,
-   "llm": 378
+   "collected": 384,
+   "llm": 384
   }
  },
  "llmErrors": []
