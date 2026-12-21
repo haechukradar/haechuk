@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-21T11:32:01.187Z",
+ "updatedAt": "2026-12-21T12:13:20.222Z",
  "hot": [
   "richarlison-trabzonspor-transfer",
   "pochettino-man-utd-manager-future",
-  "vinicius-mourinho-relationship",
-  "chelsea-aston-villa-2026-12-20",
-  "arsenal-man-utd-2026-12-16"
+  "newcastle-affairs-new-stadium",
+  "arsenal-man-utd-2026-12-16",
+  "vinicius-mourinho-relationship"
  ],
  "days": [
   "2026-10-18",
@@ -74,8 +74,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 66,
-   "added": 5,
+   "items": 67,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -90,14 +90,14 @@
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 21,
+   "added": 8,
+   "authorRate": 81
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 2,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -109,7 +109,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 8,
+   "added": 5,
    "authorRate": 100
   },
   "gazzetta": {
@@ -121,37 +121,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 11,
+   "added": 2,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 5,
+   "added": 0,
    "authorRate": 88
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 2,
+   "added": 0,
    "authorRate": 73
   },
   "waz": {
@@ -169,19 +169,17 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 20,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
@@ -193,37 +191,37 @@
   "stoke": {
    "ok": true,
    "items": 12,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 8,
+   "added": 2,
    "authorRate": 97
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 12,
-   "added": 11,
+   "items": 13,
+   "added": 2,
    "authorRate": 0
   }
  },
@@ -249,15 +247,15 @@
    "count": 43
   },
   {
+   "name": "바르콜라",
+   "count": 40
+  },
+  {
    "name": "웨인 루니",
    "count": 39
   },
   {
    "name": "이스테방",
-   "count": 39
-  },
-  {
-   "name": "바르콜라",
    "count": 39
   },
   {
@@ -350,8 +348,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 192,
-  "singleArticleRate": 46,
+  "recentIssues": 196,
+  "singleArticleRate": 47,
   "broad": [
    {
     "slug": "arsenal-man-utd-2026-12-16",
@@ -390,7 +388,7 @@
     },
     {
      "ko": "모예스",
-     "count": 5
+     "count": 4
     },
     {
      "ko": "모이스",
@@ -435,24 +433,6 @@
    ]
   },
   {
-   "en": "Stefan Borson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "스테판 보르손",
-     "count": 4
-    },
-    {
-     "ko": "스테판 보슨",
-     "count": 3
-    },
-    {
-     "ko": "보르손",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Matthias Jaissle",
    "dictionary": null,
    "variants": [
@@ -461,11 +441,11 @@
      "count": 6
     },
     {
-     "ko": "마티아스 자이슬레",
+     "ko": "하이슬",
      "count": 1
     },
     {
-     "ko": "하이슬",
+     "ko": "마티아스 야이슬레",
      "count": 1
     }
    ]
@@ -503,6 +483,20 @@
     {
      "ko": "리차를리송",
      "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보르손",
+     "count": 4
+    },
+    {
+     "ko": "스테판 보슨",
+     "count": 3
     }
    ]
   },
@@ -883,11 +877,11 @@
      "count": 1
     },
     {
-     "ko": "회너스",
+     "ko": "회네스",
      "count": 1
     },
     {
-     "ko": "회네스",
+     "ko": "회너스",
      "count": 1
     }
    ]
@@ -986,6 +980,20 @@
     },
     {
      "ko": "필리프 디아요",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Ronald Araujo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "로날드 아라우호",
+     "count": 1
+    },
+    {
+     "ko": "로난 아라우호",
      "count": 1
     }
    ]
@@ -1154,20 +1162,6 @@
     },
     {
      "ko": "크리스 카바나",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Woltemade",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "보르테마데",
-     "count": 1
-    },
-    {
-     "ko": "볼테마데",
      "count": 1
     }
    ]
@@ -1383,8 +1377,8 @@
    "llm": 602
   },
   "2026-12-21": {
-   "collected": 648,
-   "llm": 648
+   "collected": 678,
+   "llm": 678
   }
  },
  "llmErrors": []
