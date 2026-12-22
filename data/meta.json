@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-22T02:40:28.346Z",
+ "updatedAt": "2026-12-22T05:28:59.130Z",
  "hot": [
   "chelsea-aston-villa-2026-12-20",
   "man-city-affairs-charges",
+  "arsenal-man-utd-2026-12-16",
   "rio-ave-benfica-2026-12-21",
-  "watkins-man-utd-transfer",
-  "kimmich-stalker-incident"
+  "watkins-man-utd-transfer"
  ],
  "days": [
   "2026-10-18",
@@ -86,7 +86,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -98,7 +98,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 3,
    "authorRate": 0
   },
   "marca": {
@@ -128,32 +128,32 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
-   "authorRate": 90
+   "added": 5,
+   "authorRate": 92
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
-   "authorRate": 75
+   "added": 1,
+   "authorRate": 78
   },
   "waz": {
    "ok": true,
@@ -170,19 +170,19 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 9,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 7,
    "authorRate": 0
   },
   "hln": {
@@ -299,7 +299,7 @@
   },
   {
    "name": "파블리디스",
-   "count": 27
+   "count": 28
   },
   {
    "name": "주앙 펠릭스",
@@ -331,7 +331,7 @@
   },
   {
    "name": "도미니크 소보슬라이",
-   "count": 21
+   "count": 22
   },
   {
    "name": "루이스 수아레스",
@@ -351,12 +351,12 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 194,
+  "recentIssues": 195,
   "singleArticleRate": 48,
   "broad": [
    {
     "slug": "arsenal-man-utd-2026-12-16",
-    "count": 71
+    "count": 72
    },
    {
     "slug": "chelsea-aston-villa-2026-12-20",
@@ -576,23 +576,23 @@
    ]
   },
   {
-   "en": "Thierno Barry",
+   "en": "Harvey Barnes",
    "dictionary": null,
    "variants": [
     {
-     "ko": "티에르노 배리",
+     "ko": "바니스",
      "count": 1
     },
     {
-     "ko": "티에르노 바리",
+     "ko": "바너스",
      "count": 1
     },
     {
-     "ko": "바리",
+     "ko": "해리 반스",
      "count": 1
     },
     {
-     "ko": "테르노 바리",
+     "ko": "하비 반스",
      "count": 1
     }
    ]
@@ -732,24 +732,6 @@
    ]
   },
   {
-   "en": "Harvey Barnes",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "바니스",
-     "count": 1
-    },
-    {
-     "ko": "바너스",
-     "count": 1
-    },
-    {
-     "ko": "해리 반스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Frank Lampard",
    "dictionary": null,
    "variants": [
@@ -791,6 +773,24 @@
     },
     {
      "ko": "지우베르투 마다일",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Thierno Barry",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "티에르노 배리",
+     "count": 1
+    },
+    {
+     "ko": "티에르노 바리",
+     "count": 1
+    },
+    {
+     "ko": "테르노 바리",
      "count": 1
     }
    ]
@@ -1372,8 +1372,8 @@
    "llm": 678
   },
   "2026-12-22": {
-   "collected": 354,
-   "llm": 354
+   "collected": 386,
+   "llm": 386
   }
  },
  "llmErrors": []
