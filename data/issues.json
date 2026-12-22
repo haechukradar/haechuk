@@ -1,64 +1,285 @@
 [
  {
-  "slug": "benat-prados-injury",
+  "slug": "famalicao-porto-2026-12-21",
   "mode": "llm",
-  "titleKo": "베냐트 프라도스 부상 장면",
-  "createdAt": "2026-12-21T23:04:29.000Z",
-  "updatedAt": "2026-12-21T23:04:29.000Z",
-  "category": "injury",
+  "titleKo": "파말리캉 대 FC 포르투 경기",
+  "createdAt": "2026-12-21T20:42:12.000Z",
+  "updatedAt": "2026-12-22T01:03:16.000Z",
+  "category": "match",
   "stage": null,
-  "clubs": [],
+  "clubs": [
+   "porto"
+  ],
   "players": [
-   "베냐트 프라도스"
+   "아란다",
+   "디오고 코스타",
+   "파블로 로사리오",
+   "사무",
+   "오스카 아란다"
   ],
   "sig": [
-   "san",
-   "mamés",
-   "beñat",
-   "prados"
+   "famalicão",
+   "rádio"
   ],
   "articles": [
    {
-    "id": "3d644b63bfbf",
-    "url": "https://as.com/futbol/videos/dejo-en-silencio-a-todo-san-mames-la-impactante-secuencia-de-la-lesion-de-benat-prados-f202612-v/",
-    "title": "Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados",
-    "ko": "베냐트 프라도스, 산 마메스에서 부상 장면 공개",
-    "source": "as",
-    "publishedAt": "2026-12-21T23:04:29.000Z",
+    "id": "2391df636ebb",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/ouca-o-relato-do-famalicao-fc-porto-na-cm-radio",
+    "title": "Ouça o relato do Famalicão-FC Porto na CM Rádio",
+    "ko": "CM 라디오 파말리캉-FC 포르투 중계 청취 안내",
+    "source": "record",
+    "publishedAt": "2026-12-21T20:42:12.000Z",
     "credited": null,
     "clubs": [],
-    "category": "injury",
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "0ab38da6effa",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/20261221-120620-famalicao-fc-porto-em-direto",
+    "title": "Famalicão-FC Porto, 0-0 (1.ª parte)",
+    "ko": "파말리캉-FC 포르투, 전반 0-0",
+    "source": "record",
+    "publishedAt": "2026-12-21T20:48:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ac017c7469bf",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/froholdt-ate-levou-as-maos-a-cabeca-o-golaco-de-bicicleta-de-samu-em-famalicao",
+    "title": "Froholdt até levou as mãos à cabeça: o golaço de bicicleta de Samu em Famalicão",
+    "ko": "파말리캉 대 포르투 경기, 사무의 자전거 골 장면",
+    "source": "record",
+    "publishedAt": "2026-12-21T22:01:27.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
     "stage": null,
     "players": [
-     "베냐트 프라도스"
+     "사무"
     ],
     "playerTags": [],
-    "author": "LALIGA",
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "fc2acb483e97",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/aranda-marcou-de-livre-direto-e-diogo-costa-nao-ficou-bem-na-fotografia",
+    "title": "Aranda marcou de livre direto e Diogo Costa não ficou bem na fotografia",
+    "ko": "아란다 직접 프리킥 득점, 디오고 코스타 실책 부각",
+    "source": "record",
+    "publishedAt": "2026-12-21T22:46:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "아란다",
+     "디오고 코스타"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "66fe0e586e9c",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/aranda-chegou-assim-ao-hat-trick-frente-ao-fc-porto-e-empatou-para-o-famalicao",
+    "title": "Aranda chegou assim ao hat-trick frente ao FC Porto e empatou para o Famalicão",
+    "ko": "아란다, FC 포르투전 해트트릭으로 파말리캉 무승부 이끌어",
+    "source": "record",
+    "publishedAt": "2026-12-21T22:47:48.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "아란다"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "8eb2ef6d6139",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/o-missil-de-pablo-rosario-que-deu-a-vitoria-ao-fc-porto-em-famalicao",
+    "title": "O 'míssil' de Pablo Rosario que deu a vitória ao FC Porto em Famalicão",
+    "ko": "파블로 로사리오의 중거리포, FC 포르투 파말리캉 원정 승리 이끌어",
+    "source": "record",
+    "publishedAt": "2026-12-21T22:49:18.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "파블로 로사리오"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "7116347e7aaf",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/20261221-230422-os-casos-do-famalicao-fc-porto",
+    "title": "Os casos do Famalicão-FC Porto",
+    "ko": "파말리캉-FC 포르투 경기 논란 정리",
+    "source": "record",
+    "publishedAt": "2026-12-21T23:04:21.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "12ea0ddcad8d",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/farioli-apos-a-vitoria-suada-em-famalicao-foi-bastante-parecido-com-o-squid-game",
+    "title": "Farioli após a vitória suada em Famalicão: «Foi bastante parecido com o Squid Game»",
+    "ko": "파리올리, 파말리캉 힘겨운 승리 뒤 \"오징어 게임 같았다\"",
+    "source": "record",
+    "publishedAt": "2026-12-21T23:10:00.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ef895f14e834",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/famalicao/detalhe/ricardo-silva-e-a-derrota-frente-ao-fc-porto-os-jogadores-deram-um-sinal-enorme-de-competencia-e-querer",
+    "title": "Ricardo Silva e a derrota frente ao FC Porto: «Os jogadores deram um sinal enorme de competência e querer»",
+    "ko": "리카르도 실바, FC 포르투 패배 뒤 선수들의 역량과 의지 강조",
+    "source": "record",
+    "publishedAt": "2026-12-21T23:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "cb6209288292",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/famalicao/detalhe/oscar-aranda-e-o-hat-trick-frente-ao-fc-porto-e-um-sentimento-agridoce-estou-feliz-mas-fica-a-derrota",
+    "title": "Óscar Aranda e o hat trick frente ao FC Porto: «É um sentimento agridoce. Estou feliz, mas fica a derrota»",
+    "ko": "오스카 아란다, FC 포르투 상대 해트트릭…패배에도 기쁨과 아쉬움 공존",
+    "source": "record",
+    "publishedAt": "2026-12-21T23:47:00.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "오스카 아란다"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "1e0b36ffc5cb",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/as-notas-dos-jogadores-do-fc-porto-contra-o-famalicao-de-bicicleta-tambem-se-entregam-prendas",
+    "title": "As notas dos jogadores do FC Porto contra o Famalicão: de bicicleta também se entregam prendas",
+    "ko": "FC 포르투 선수 평점: 자전거 발리 등 파말리캉전 활약",
+    "source": "record",
+    "publishedAt": "2026-12-22T00:12:26.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "94022b6cc867",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/a-cronica-do-famalicao-fc-porto-3-4-de-espanha-mau-vento-e-quem-a-mete-la-dentro",
+    "title": "A crónica do Famalicão-FC Porto, 3-4: de Espanha, mau vento e quem a mete lá dentro",
+    "ko": "파말리캉-FC 포르투 3-4, 스페인발 악재 속 명승부",
+    "source": "record",
+    "publishedAt": "2026-12-22T00:25:36.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "30dc87141239",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/o-interrogatorio-do-famalicao-fc-porto-coisas-estranhas-abalam-a-defesa",
+    "title": "O interrogatório do Famalicão-FC Porto: coisas estranhas abalam a defesa",
+    "ko": "파말리캉-FC 포르투 경기, 이상한 일들이 수비를 흔들다",
+    "source": "record",
+    "publishedAt": "2026-12-22T01:03:16.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
     "transfer": null
    }
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.97,
+  "score": 0.76,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [],
   "transfer": null,
   "firstReport": {
-   "name": "AS",
-   "source": "as",
-   "at": "2026-12-21T23:04:29.000Z",
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-21T20:42:12.000Z",
    "viaQuote": false
   },
-  "headline": "Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados"
+  "headline": "O interrogatório do Famalicão-FC Porto: coisas estranhas abalam a defesa"
  },
  {
   "slug": "chelsea-aston-villa-2026-12-20",
   "mode": "llm",
   "titleKo": "첼시 대 애스턴 빌라 경기",
   "createdAt": "2026-12-19T14:47:14.000Z",
-  "updatedAt": "2026-12-21T22:52:40.000Z",
+  "updatedAt": "2026-12-22T00:07:19.000Z",
   "category": "match",
   "stage": null,
   "clubs": [
@@ -673,6 +894,24 @@
     "transfer": null
    },
    {
+    "id": "485790db4eb6",
+    "url": "https://www.skysports.com/football/news/12040/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
+    "title": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
+    "ko": "첼시, 아스톤 빌라전 패배로 들쭉날쭉한 문제점 드러나",
+    "source": "sky",
+    "publishedAt": "2026-12-21T22:31:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
     "id": "48552f3aab02",
     "url": "https://www.mirror.co.uk/sport/football/match-reports/chelsea-aston-villa-win-alysson-38001659",
     "title": "Chelsea's weakness ruthlessly exposed as Aston Villa survive red card drama thanks to Alysson",
@@ -713,11 +952,122 @@
     "playerTags": [],
     "author": null,
     "transfer": null
+   },
+   {
+    "id": "eb54b5350b2e",
+    "url": "https://www.football.london/chelsea-fc/news/every-word-xabi-alonso-said-35087762",
+    "title": "Every word Xabi Alonso said on scathing Gary Neville comments and Chelsea loss to Aston Villa",
+    "ko": "알론소, 게리 네빌 비판과 아스톤 빌라전 패배에 대해 입 열어",
+    "source": "fblondon",
+    "publishedAt": "2026-12-21T23:02:39.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Bobby Vincent",
+    "transfer": null
+   },
+   {
+    "id": "d5c3ef484b13",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
+    "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+    "ko": "알론소 \"아스톤 빌라전 패배, 더 잘할 수 있었다\"",
+    "source": "bbc",
+    "publishedAt": "2026-12-21T23:11:28.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d908859e65bd",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+    "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+    "ko": "에메리, 첼시전 승리 후 빌라의 '강인함'과 '침착함' 칭찬",
+    "source": "bbc",
+    "publishedAt": "2026-12-21T23:30:04.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "bf40b251cb0e",
+    "url": "https://www.thesun.co.uk/sport/41476217/xabi-alonso-chelsea-stats-aston-villa-defeat/",
+    "title": "Xabi Alonso’s horror Chelsea manager stats revealed as he falls behind Frank Lampard after disastrous Aston Villa defeat",
+    "ko": "사비 알론소, 애스턴 빌라전 참패로 첼시 감독 성적 램파드에 뒤처져",
+    "source": "sun",
+    "publishedAt": "2026-12-21T23:32:48.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Henry Tomlinson",
+    "transfer": null
+   },
+   {
+    "id": "ca047a79e4b8",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+    "title": "One rushed and one overturned - Aston Villa's red card chaos",
+    "ko": "애스턴 빌라 퇴장 혼선, 서둘러 준 카드가 번복되다",
+    "source": "bbc",
+    "publishedAt": "2026-12-22T00:06:14.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "dfc7759ea6ad",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
+    "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+    "ko": "알리송 빛, 이스테방 부진…빌라의 1000만 파운드 브라질 발굴주 재확인",
+    "source": "bbc",
+    "publishedAt": "2026-12-22T00:07:19.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "알리송",
+     "이스테방"
+    ],
+    "playerTags": [
+     "estevao"
+    ],
+    "author": null,
+    "transfer": null
    }
   ],
   "recentSources": 12,
   "sourceCount": 12,
-  "score": 12.05,
+  "score": 6.96,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -734,14 +1084,310 @@
    "at": "2026-12-19T14:47:14.000Z",
    "viaQuote": false
   },
-  "headline": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run"
+  "headline": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again"
+ },
+ {
+  "slug": "rio-ave-benfica-2026-12-21",
+  "mode": "llm",
+  "titleKo": "리우 아베 대 벤피카 경기",
+  "createdAt": "2026-12-21T20:46:00.000Z",
+  "updatedAt": "2026-12-22T00:03:38.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "lafc",
+   "tottenham"
+  ],
+  "players": [
+   "파블리디스",
+   "트루빈"
+  ],
+  "sig": [
+   "var",
+   "benfica",
+   "pavlidis",
+   "vila",
+   "conde"
+  ],
+  "articles": [
+   {
+    "id": "f31284ab258c",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/arbitro-foi-ao-var-e-marcou-penalti-para-o-benfica-pavlidis-nao-desperdicou-e-bisou-em-vila-do-conde",
+    "title": "Árbitro foi ao VAR e marcou penálti para o Benfica: Pavlidis não desperdiçou e bisou em Vila do Conde",
+    "ko": "VAR 판정 후 벤피카 페널티, 파블리디스 멀티골로 빌라 두 콘데 승리",
+    "source": "record",
+    "publishedAt": "2026-12-21T20:46:00.000Z",
+    "credited": null,
+    "clubs": [
+     "lafc"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "파블리디스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "2bc95d2efc8e",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/o-interrogatorio-do-rio-ave-benfica-as-bolas-mortas-de-uma-aguia-viva",
+    "title": "O interrogatório do Rio Ave-Benfica: as bolas mortas de uma águia viva",
+    "ko": "리우 아베-벤피카 경기 분석, 세트피스 실점 짚어",
+    "source": "record",
+    "publishedAt": "2026-12-21T20:49:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "dfa0a2a5183a",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/o-enorme-frango-de-trubin-que-ainda-alimentou-a-esperanca-do-rio-ave-diante-do-benfica",
+    "title": "O enorme frango de Trubin que ainda alimentou a esperança do Rio Ave diante do Benfica",
+    "ko": "트루빈의 대형 실수, 리우 아베에 희망 남겨",
+    "source": "record",
+    "publishedAt": "2026-12-21T20:54:29.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "트루빈"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "209a275a01be",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/20261221-205635-os-casos-do-rio-ave-benfica",
+    "title": "Os casos do Rio Ave-Benfica",
+    "ko": "리우 아베-벤피카 경기 사례 정리",
+    "source": "record",
+    "publishedAt": "2026-12-21T20:56:00.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "0451c2786c48",
+    "url": "https://www.kicker.de/trubin-fehlgriff-ohne-folgen-benfica-besteht-gegen-rio-ave-1283479/video#omrss",
+    "title": "Trubin-Fehlgriff ohne Folgen: Benfica besteht gegen Rio Ave",
+    "ko": "트루빈 실수에도 벤피카, 리우 아베 상대로 무실점 승리 확보",
+    "source": "kicker",
+    "publishedAt": "2026-12-21T21:52:12.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "트루빈"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ce8ede2ac400",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/a-cronica-do-rio-ave-benfica-2-5-o-rio-encheu-cedo-e-ruiu-lhe-a-margem",
+    "title": "A crónica do Rio Ave-Benfica, 2-5: o rio encheu cedo e ruiu-lhe a margem",
+    "ko": "리우 아베 2-5 벤피카, 벤피카 대승으로 경기 마무리",
+    "source": "record",
+    "publishedAt": "2026-12-21T21:55:18.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9502c04ec9db",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/as-notas-dos-jogadores-do-benfica-diante-do-rio-ave-na-frente-acerta-se-o-que-se-falha-atras",
+    "title": "As notas dos jogadores do Benfica diante do Rio Ave: na frente acerta-se o que se falha atrás",
+    "ko": "벤피카 선수 평점: 리우 아베전, 앞에서 맞춘 것이 뒤에서 놓친 것을 가리다",
+    "source": "record",
+    "publishedAt": "2026-12-22T00:03:38.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 1.69,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-21T20:46:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "As notas dos jogadores do Benfica diante do Rio Ave: na frente acerta-se o que se falha atrás"
+ },
+ {
+  "slug": "farioli-discipline",
+  "mode": "llm",
+  "titleKo": "파리올리 심판위 제소 절차",
+  "createdAt": "2026-12-20T19:30:00.000Z",
+  "updatedAt": "2026-12-21T23:29:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [
+   "로드리구 레이스"
+  ],
+  "sig": [
+   "arbitragem",
+   "francesco",
+   "farioli"
+  ],
+  "articles": [
+   {
+    "id": "771ad14d3ea4",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/conselho-de-arbitragem-avanca-com-queixa-contra-francesco-farioli",
+    "title": "Conselho de Arbitragem avança com queixa contra Francesco Farioli",
+    "ko": "심판위원회, 파리올리 상대 제소 절차 진행",
+    "source": "record",
+    "publishedAt": "2026-12-20T19:30:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "01e0caa23688",
+    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/criticas-a-arbitragem-nao-percebo-que-haja-queixa-contra-farioli-e-nao-contra-marco-silva",
+    "title": "Críticas à arbitragem: «Não percebo que haja queixa contra Farioli e não contra Marco Silva»",
+    "ko": "심판 비판 논란…파리올리는 문제없고 마르코 실바는 왜 제외냐는 지적",
+    "source": "record",
+    "publishedAt": "2026-12-20T21:00:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "a172f792b2db",
+    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/criterios-diferentes-para-farioli-e-marco-silva-queixa-do-conselho-de-arbitragem-em-discussao-no-record-na-hora",
+    "title": "Critérios diferentes para Farioli e Marco Silva? Queixa do Conselho de Arbitragem em discussão no 'Record na Hora'",
+    "ko": "파리올리·마르코 실바 판정 기준 차이 논란…심판위 불만 제기",
+    "source": "record",
+    "publishedAt": "2026-12-20T21:30:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "41dea73be76a",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-reage-queixa-do-ca-contra-farioli-seria-intoleravel-que-nao-pudesse-manifestar-surpresa",
+    "title": "FC Porto reage queixa do CA contra Farioli: «Seria intolerável que não pudesse manifestar surpresa...»",
+    "ko": "포르투, 파리올리 관련 CA 제소에 반발",
+    "source": "record",
+    "publishedAt": "2026-12-20T22:14:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "10c97f590a0b",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/rodolfo-reis-farioli-disse-a-verdade-os-arbitros-portugueses-sao-muito-muito-fracos",
+    "title": "Rodolfo Reis: «Farioli disse a verdade. Os árbitros portugueses são muito, muito fracos»",
+    "ko": "로드리구 레이스, 파리올리 발언 옹호…포르투갈 심판 비판",
+    "source": "record",
+    "publishedAt": "2026-12-21T09:11:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "로드리구 레이스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4c2350ec5b2b",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/em-direto-siga-a-conferencia-de-farioli-apos-a-vitoria-em-famalicao",
+    "title": "Farioli e a queixa do Conselho de Arbitragem: «Verifiquei o meu e-mail e não recebi nenhuma notificação...»",
+    "ko": "파리올리, 심판위원회 통보 미수신 주장하며 불만 표출",
+    "source": "record",
+    "publishedAt": "2026-12-21T23:29:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.22,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-20T19:30:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Farioli e a queixa do Conselho de Arbitragem: «Verifiquei o meu e-mail e não recebi nenhuma notificação...»"
  },
  {
   "slug": "man-city-affairs-charges",
   "mode": "llm",
   "titleKo": "맨시티 기소 항소 심리 종료, 결정은 1월 예상",
   "createdAt": "2026-11-24T08:12:16.000Z",
-  "updatedAt": "2026-12-21T22:52:35.000Z",
+  "updatedAt": "2026-12-21T23:15:43.000Z",
   "category": "other",
   "stage": null,
   "clubs": [
@@ -4131,11 +4777,29 @@
     "playerTags": [],
     "author": null,
     "transfer": null
+   },
+   {
+    "id": "8f620b3d2ee9",
+    "url": "https://www.lequipe.fr/Football/Actualites/L-audience-en-appel-de-manchester-city-est-terminee-le-verdict-attendu-en-janvier/1752616#at_medium=RSS_feeds",
+    "title": "L'audience en appel de Manchester City est terminée, le verdict attendu en janvier",
+    "ko": "맨시티 항소 심리 종료…판결은 1월 전망",
+    "source": "lequipe",
+    "publishedAt": "2026-12-21T23:15:43.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Némir Chelhot",
+    "transfer": null
    }
   ],
-  "recentSources": 7,
+  "recentSources": 8,
   "sourceCount": 16,
-  "score": 7.77,
+  "score": 5.67,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -4152,6 +4816,60 @@
    "viaQuote": true
   },
   "headline": "Man City appeal hearing concludes with outcome expected in January"
+ },
+ {
+  "slug": "benat-prados-injury",
+  "mode": "llm",
+  "titleKo": "베냐트 프라도스 부상 장면",
+  "createdAt": "2026-12-21T23:04:29.000Z",
+  "updatedAt": "2026-12-21T23:04:29.000Z",
+  "category": "injury",
+  "stage": null,
+  "clubs": [],
+  "players": [
+   "베냐트 프라도스"
+  ],
+  "sig": [
+   "san",
+   "mamés",
+   "beñat",
+   "prados"
+  ],
+  "articles": [
+   {
+    "id": "3d644b63bfbf",
+    "url": "https://as.com/futbol/videos/dejo-en-silencio-a-todo-san-mames-la-impactante-secuencia-de-la-lesion-de-benat-prados-f202612-v/",
+    "title": "Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados",
+    "ko": "베냐트 프라도스, 산 마메스에서 부상 장면 공개",
+    "source": "as",
+    "publishedAt": "2026-12-21T23:04:29.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "베냐트 프라도스"
+    ],
+    "playerTags": [],
+    "author": "LALIGA",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.14,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "AS",
+   "source": "as",
+   "at": "2026-12-21T23:04:29.000Z",
+   "viaQuote": false
+  },
+  "headline": "Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados"
  },
  {
   "slug": "santa-clara-vitoria-guimaraes-2026-12-19",
@@ -4204,7 +4922,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.9,
+  "score": 1.09,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4217,152 +4935,6 @@
    "viaQuote": false
   },
   "headline": "Santa Clara vai ser recebido pelo Conselho de Arbitragem após golo polémico do V. Guimarães"
- },
- {
-  "slug": "famalicao-porto-2026-12-21",
-  "mode": "llm",
-  "titleKo": "파말리캉 대 FC 포르투 경기",
-  "createdAt": "2026-12-21T20:42:12.000Z",
-  "updatedAt": "2026-12-21T22:49:18.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "porto"
-  ],
-  "players": [
-   "아란다",
-   "디오고 코스타",
-   "파블로 로사리오",
-   "사무"
-  ],
-  "sig": [
-   "famalicão",
-   "rádio"
-  ],
-  "articles": [
-   {
-    "id": "2391df636ebb",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/ouca-o-relato-do-famalicao-fc-porto-na-cm-radio",
-    "title": "Ouça o relato do Famalicão-FC Porto na CM Rádio",
-    "ko": "CM 라디오 파말리캉-FC 포르투 중계 청취 안내",
-    "source": "record",
-    "publishedAt": "2026-12-21T20:42:12.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "0ab38da6effa",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/20261221-120620-famalicao-fc-porto-em-direto",
-    "title": "Famalicão-FC Porto, 0-0 (1.ª parte)",
-    "ko": "파말리캉-FC 포르투, 전반 0-0",
-    "source": "record",
-    "publishedAt": "2026-12-21T20:48:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "ac017c7469bf",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/froholdt-ate-levou-as-maos-a-cabeca-o-golaco-de-bicicleta-de-samu-em-famalicao",
-    "title": "Froholdt até levou as mãos à cabeça: o golaço de bicicleta de Samu em Famalicão",
-    "ko": "파말리캉 대 포르투 경기, 사무의 자전거 골 장면",
-    "source": "record",
-    "publishedAt": "2026-12-21T22:01:27.000Z",
-    "credited": null,
-    "clubs": [
-     "porto"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "사무"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "fc2acb483e97",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/aranda-marcou-de-livre-direto-e-diogo-costa-nao-ficou-bem-na-fotografia",
-    "title": "Aranda marcou de livre direto e Diogo Costa não ficou bem na fotografia",
-    "ko": "아란다 직접 프리킥 득점, 디오고 코스타 실책 부각",
-    "source": "record",
-    "publishedAt": "2026-12-21T22:46:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "아란다",
-     "디오고 코스타"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "66fe0e586e9c",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/aranda-chegou-assim-ao-hat-trick-frente-ao-fc-porto-e-empatou-para-o-famalicao",
-    "title": "Aranda chegou assim ao hat-trick frente ao FC Porto e empatou para o Famalicão",
-    "ko": "아란다, FC 포르투전 해트트릭으로 파말리캉 무승부 이끌어",
-    "source": "record",
-    "publishedAt": "2026-12-21T22:47:48.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "아란다"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "8eb2ef6d6139",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/o-missil-de-pablo-rosario-que-deu-a-vitoria-ao-fc-porto-em-famalicao",
-    "title": "O 'míssil' de Pablo Rosario que deu a vitória ao FC Porto em Famalicão",
-    "ko": "파블로 로사리오의 중거리포, FC 포르투 파말리캉 원정 승리 이끌어",
-    "source": "record",
-    "publishedAt": "2026-12-21T22:49:18.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "파블로 로사리오"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.31,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-21T20:42:12.000Z",
-   "viaQuote": false
-  },
-  "headline": "O 'míssil' de Pablo Rosario que deu a vitória ao FC Porto em Famalicão"
  },
  {
   "slug": "pochettino-man-utd-manager-future",
@@ -17515,7 +18087,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 18,
-  "score": 0.56,
+  "score": 0.32,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -17716,7 +18288,7 @@
   ],
   "recentSources": 4,
   "sourceCount": 4,
-  "score": 2.81,
+  "score": 1.62,
   "topTier": 2,
   "stageHistory": [
    {
@@ -17785,7 +18357,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.68,
+  "score": 0.97,
   "topTier": 2,
   "stageHistory": [
    {
@@ -17806,153 +18378,6 @@
    "viaQuote": false
   },
   "headline": "Étau de la DNCG desserré mais pas de folie pour l'OM : sa priorité lors du prochain mercato, prolonger Jeffrey De Lange et ses minots"
- },
- {
-  "slug": "rio-ave-benfica-2026-12-21",
-  "mode": "llm",
-  "titleKo": "리우 아베 대 벤피카 경기",
-  "createdAt": "2026-12-21T20:46:00.000Z",
-  "updatedAt": "2026-12-21T21:55:18.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "lafc",
-   "tottenham"
-  ],
-  "players": [
-   "파블리디스",
-   "트루빈"
-  ],
-  "sig": [
-   "var",
-   "benfica",
-   "pavlidis",
-   "vila",
-   "conde"
-  ],
-  "articles": [
-   {
-    "id": "f31284ab258c",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/arbitro-foi-ao-var-e-marcou-penalti-para-o-benfica-pavlidis-nao-desperdicou-e-bisou-em-vila-do-conde",
-    "title": "Árbitro foi ao VAR e marcou penálti para o Benfica: Pavlidis não desperdiçou e bisou em Vila do Conde",
-    "ko": "VAR 판정 후 벤피카 페널티, 파블리디스 멀티골로 빌라 두 콘데 승리",
-    "source": "record",
-    "publishedAt": "2026-12-21T20:46:00.000Z",
-    "credited": null,
-    "clubs": [
-     "lafc"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "파블리디스"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "2bc95d2efc8e",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/o-interrogatorio-do-rio-ave-benfica-as-bolas-mortas-de-uma-aguia-viva",
-    "title": "O interrogatório do Rio Ave-Benfica: as bolas mortas de uma águia viva",
-    "ko": "리우 아베-벤피카 경기 분석, 세트피스 실점 짚어",
-    "source": "record",
-    "publishedAt": "2026-12-21T20:49:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "dfa0a2a5183a",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/o-enorme-frango-de-trubin-que-ainda-alimentou-a-esperanca-do-rio-ave-diante-do-benfica",
-    "title": "O enorme frango de Trubin que ainda alimentou a esperança do Rio Ave diante do Benfica",
-    "ko": "트루빈의 대형 실수, 리우 아베에 희망 남겨",
-    "source": "record",
-    "publishedAt": "2026-12-21T20:54:29.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "트루빈"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "209a275a01be",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/20261221-205635-os-casos-do-rio-ave-benfica",
-    "title": "Os casos do Rio Ave-Benfica",
-    "ko": "리우 아베-벤피카 경기 사례 정리",
-    "source": "record",
-    "publishedAt": "2026-12-21T20:56:00.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "0451c2786c48",
-    "url": "https://www.kicker.de/trubin-fehlgriff-ohne-folgen-benfica-besteht-gegen-rio-ave-1283479/video#omrss",
-    "title": "Trubin-Fehlgriff ohne Folgen: Benfica besteht gegen Rio Ave",
-    "ko": "트루빈 실수에도 벤피카, 리우 아베 상대로 무실점 승리 확보",
-    "source": "kicker",
-    "publishedAt": "2026-12-21T21:52:12.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "트루빈"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "ce8ede2ac400",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/a-cronica-do-rio-ave-benfica-2-5-o-rio-encheu-cedo-e-ruiu-lhe-a-margem",
-    "title": "A crónica do Rio Ave-Benfica, 2-5: o rio encheu cedo e ruiu-lhe a margem",
-    "ko": "리우 아베 2-5 벤피카, 벤피카 대승으로 경기 마무리",
-    "source": "record",
-    "publishedAt": "2026-12-21T21:55:18.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 2,
-  "sourceCount": 2,
-  "score": 2.93,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-21T20:46:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "A crónica do Rio Ave-Benfica, 2-5: o rio encheu cedo e ruiu-lhe a margem"
  },
  {
   "slug": "barcelona-affairs-tax-charge",
@@ -18011,7 +18436,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 2.13,
+  "score": 1.23,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -18062,7 +18487,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.41,
+  "score": 0.24,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -18110,7 +18535,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.34,
+  "score": 0.77,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -18206,7 +18631,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.33,
+  "score": 0.77,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -18266,7 +18691,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.4,
+  "score": 0.23,
   "topTier": 4,
   "stageHistory": [
    {
@@ -18342,7 +18767,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.4,
+  "score": 0.23,
   "topTier": 4,
   "stageHistory": [
    {
@@ -18421,7 +18846,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.32,
+  "score": 0.76,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -18471,7 +18896,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.29,
+  "score": 0.75,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -18571,7 +18996,7 @@
   ],
   "recentSources": 3,
   "sourceCount": 3,
-  "score": 2.47,
+  "score": 1.43,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -18630,7 +19055,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.11,
+  "score": 0.64,
   "topTier": 2,
   "stageHistory": [
    {
@@ -18694,7 +19119,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.07,
+  "score": 0.62,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -18748,7 +19173,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.06,
+  "score": 0.61,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -18808,7 +19233,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.32,
+  "score": 0.18,
   "topTier": 4,
   "stageHistory": [
    {
@@ -18882,7 +19307,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.06,
+  "score": 0.61,
   "topTier": 2,
   "stageHistory": [
    {
@@ -20764,9 +21189,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 4,
+  "recentSources": 2,
   "sourceCount": 13,
-  "score": 0.97,
+  "score": 0.59,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -20841,7 +21266,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 1.72,
+  "score": 0.99,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -20894,7 +21319,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.95,
+  "score": 0.55,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -20947,7 +21372,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.9,
+  "score": 0.52,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21023,7 +21448,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 0.83,
+  "score": 0.48,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21081,7 +21506,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.26,
+  "score": 0.15,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -21160,9 +21585,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 3,
-  "score": 1.36,
+  "score": 0.48,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -21222,7 +21647,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.24,
+  "score": 0.72,
   "topTier": 1,
   "stageHistory": [
    {
@@ -21290,7 +21715,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.8,
+  "score": 0.46,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21348,7 +21773,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.76,
+  "score": 0.44,
   "topTier": 2,
   "stageHistory": [
    {
@@ -21421,7 +21846,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.22,
+  "score": 0.12,
   "topTier": 4,
   "stageHistory": [
    {
@@ -21510,7 +21935,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.29,
+  "score": 0.41,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21559,7 +21984,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.7,
+  "score": 0.41,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -21611,7 +22036,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.21,
+  "score": 0.12,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -21901,9 +22326,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 3,
+  "recentSources": 1,
   "sourceCount": 8,
-  "score": 0.78,
+  "score": 0.12,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -21974,7 +22399,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.31,
+  "score": 0.36,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -22034,7 +22459,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.62,
+  "score": 0.36,
   "topTier": 2,
   "stageHistory": [
    {
@@ -23076,7 +23501,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 7,
-  "score": 0.6,
+  "score": 0.35,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -23282,7 +23707,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.32,
+  "score": 0.33,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -23378,7 +23803,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.35,
+  "score": 0.2,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -23434,7 +23859,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.17,
+  "score": 0.1,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -23483,7 +23908,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.53,
+  "score": 0.31,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -23543,7 +23968,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.16,
+  "score": 0.09,
   "topTier": 4,
   "stageHistory": [
    {
@@ -23770,7 +24195,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.31,
+  "score": 0.18,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -23835,7 +24260,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.31,
+  "score": 0.18,
   "topTier": 3,
   "stageHistory": [
    {
@@ -23951,7 +24376,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.52,
+  "score": 0.3,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -24023,7 +24448,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.29,
+  "score": 0.17,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -24212,7 +24637,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.48,
+  "score": 0.28,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -24310,9 +24735,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 4,
+  "recentSources": 3,
   "sourceCount": 4,
-  "score": 2.07,
+  "score": 0.95,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -24680,7 +25105,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.45,
+  "score": 0.26,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -25147,7 +25572,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 10,
-  "score": 0.13,
+  "score": 0.08,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -25212,9 +25637,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.05,
+  "score": 0.25,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -25264,9 +25689,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.43,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -25395,9 +25820,9 @@
     }
    }
   ],
-  "recentSources": 2,
+  "recentSources": 0,
   "sourceCount": 4,
-  "score": 0.75,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [
    {
@@ -25456,9 +25881,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.41,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -25513,9 +25938,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.12,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -25582,9 +26007,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.39,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -25644,9 +26069,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.34,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -25708,9 +26133,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.1,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -25758,9 +26183,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.34,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -25812,9 +26237,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.34,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -26137,9 +26562,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 7,
-  "score": 0.1,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -26189,9 +26614,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.1,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -26238,9 +26663,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.32,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -26595,9 +27020,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.32,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -26649,9 +27074,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.18,
+  "score": 0,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -26710,9 +27135,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.09,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [
    {
@@ -26800,9 +27225,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.28,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -27181,9 +27606,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 8,
-  "score": 0.27,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -27251,9 +27676,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.27,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -27307,9 +27732,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.25,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -28124,123 +28549,6 @@
    "viaQuote": false
   },
   "headline": "Mourinho über Vinicius Junior: \"Es bricht mir das Herz, wenn ich das tue\""
- },
- {
-  "slug": "farioli-discipline",
-  "mode": "llm",
-  "titleKo": "파리올리 심판위 제소 절차",
-  "createdAt": "2026-12-20T19:30:00.000Z",
-  "updatedAt": "2026-12-21T09:11:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "로드리구 레이스"
-  ],
-  "sig": [
-   "arbitragem",
-   "francesco",
-   "farioli"
-  ],
-  "articles": [
-   {
-    "id": "771ad14d3ea4",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/conselho-de-arbitragem-avanca-com-queixa-contra-francesco-farioli",
-    "title": "Conselho de Arbitragem avança com queixa contra Francesco Farioli",
-    "ko": "심판위원회, 파리올리 상대 제소 절차 진행",
-    "source": "record",
-    "publishedAt": "2026-12-20T19:30:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "01e0caa23688",
-    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/criticas-a-arbitragem-nao-percebo-que-haja-queixa-contra-farioli-e-nao-contra-marco-silva",
-    "title": "Críticas à arbitragem: «Não percebo que haja queixa contra Farioli e não contra Marco Silva»",
-    "ko": "심판 비판 논란…파리올리는 문제없고 마르코 실바는 왜 제외냐는 지적",
-    "source": "record",
-    "publishedAt": "2026-12-20T21:00:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "a172f792b2db",
-    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/criterios-diferentes-para-farioli-e-marco-silva-queixa-do-conselho-de-arbitragem-em-discussao-no-record-na-hora",
-    "title": "Critérios diferentes para Farioli e Marco Silva? Queixa do Conselho de Arbitragem em discussão no 'Record na Hora'",
-    "ko": "파리올리·마르코 실바 판정 기준 차이 논란…심판위 불만 제기",
-    "source": "record",
-    "publishedAt": "2026-12-20T21:30:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "41dea73be76a",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-reage-queixa-do-ca-contra-farioli-seria-intoleravel-que-nao-pudesse-manifestar-surpresa",
-    "title": "FC Porto reage queixa do CA contra Farioli: «Seria intolerável que não pudesse manifestar surpresa...»",
-    "ko": "포르투, 파리올리 관련 CA 제소에 반발",
-    "source": "record",
-    "publishedAt": "2026-12-20T22:14:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "10c97f590a0b",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/rodolfo-reis-farioli-disse-a-verdade-os-arbitros-portugueses-sao-muito-muito-fracos",
-    "title": "Rodolfo Reis: «Farioli disse a verdade. Os árbitros portugueses são muito, muito fracos»",
-    "ko": "로드리구 레이스, 파리올리 발언 옹호…포르투갈 심판 비판",
-    "source": "record",
-    "publishedAt": "2026-12-21T09:11:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "로드리구 레이스"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-20T19:30:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Rodolfo Reis: «Farioli disse a verdade. Os árbitros portugueses são muito, muito fracos»"
  },
  {
   "slug": "hoffenheim-affairs-legal-defeat",

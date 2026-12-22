@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T23:08:57.361Z",
+ "updatedAt": "2026-12-22T02:18:58.999Z",
  "hot": [
   "chelsea-aston-villa-2026-12-20",
   "man-city-affairs-charges",
@@ -75,8 +75,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 78,
-   "added": 3,
+   "items": 79,
+   "added": 5,
    "authorRate": 0
   },
   "guardian": {
@@ -86,7 +86,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 7,
    "authorRate": 0
   },
   "espn": {
@@ -98,7 +98,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -110,7 +110,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 8,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -122,31 +122,31 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 6,
+   "added": 2,
    "authorRate": 90
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 6,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
@@ -176,7 +176,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 17,
+   "added": 19,
    "authorRate": 0
   },
   "fotomac": {
@@ -188,43 +188,43 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 12,
+   "items": 10,
    "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 6,
+   "added": 1,
    "authorRate": 97
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 11,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 8,
-   "added": 2,
+   "items": 2,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -251,7 +251,7 @@
   },
   {
    "name": "이스테방",
-   "count": 41
+   "count": 42
   },
   {
    "name": "바르콜라",
@@ -298,15 +298,15 @@
    "count": 30
   },
   {
+   "name": "파블리디스",
+   "count": 27
+  },
+  {
    "name": "주앙 펠릭스",
    "count": 27
   },
   {
    "name": "잭 그릴리시",
-   "count": 26
-  },
-  {
-   "name": "파블리디스",
    "count": 26
   },
   {
@@ -351,7 +351,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 197,
+  "recentIssues": 194,
   "singleArticleRate": 48,
   "broad": [
    {
@@ -360,7 +360,7 @@
    },
    {
     "slug": "chelsea-aston-villa-2026-12-20",
-    "count": 30
+    "count": 37
    },
    {
     "slug": "hull-city-2026-12-19",
@@ -419,7 +419,7 @@
    "variants": [
     {
      "ko": "알리송",
-     "count": 9
+     "count": 10
     },
     {
      "ko": "알리손",
@@ -740,11 +740,29 @@
      "count": 1
     },
     {
-     "ko": "해리 반스",
+     "ko": "바너스",
      "count": 1
     },
     {
-     "ko": "바너스",
+     "ko": "해리 반스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Frank Lampard",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "램파드",
+     "count": 1
+    },
+    {
+     "ko": "램퍼드",
+     "count": 1
+    },
+    {
+     "ko": "프랭크 램파드",
      "count": 1
     }
    ]
@@ -916,15 +934,15 @@
    ]
   },
   {
-   "en": "Frank Lampard",
+   "en": "Emery",
    "dictionary": null,
    "variants": [
     {
-     "ko": "램파드",
-     "count": 1
+     "ko": "에메리",
+     "count": 2
     },
     {
-     "ko": "램퍼드",
+     "ko": "엠리",
      "count": 1
     }
    ]
@@ -1107,20 +1125,6 @@
     },
     {
      "ko": "기그스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Emery",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "에메리",
-     "count": 1
-    },
-    {
-     "ko": "엠리",
      "count": 1
     }
    ]
@@ -1368,8 +1372,8 @@
    "llm": 678
   },
   "2026-12-22": {
-   "collected": 317,
-   "llm": 317
+   "collected": 353,
+   "llm": 353
   }
  },
  "llmErrors": []
