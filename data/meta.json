@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-22T05:28:59.130Z",
+ "updatedAt": "2026-12-22T08:38:59.585Z",
  "hot": [
-  "chelsea-aston-villa-2026-12-20",
   "man-city-affairs-charges",
-  "arsenal-man-utd-2026-12-16",
-  "rio-ave-benfica-2026-12-21",
-  "watkins-man-utd-transfer"
+  "chelsea-aston-villa-2026-12-20",
+  "bruno-fernandes-evra-relationship",
+  "man-utd-affairs-pochettino-january",
+  "rio-ave-benfica-2026-12-21"
  ],
  "days": [
   "2026-10-18",
@@ -75,8 +75,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 79,
-   "added": 0,
+   "items": 81,
+   "added": 6,
    "authorRate": 0
   },
   "guardian": {
@@ -86,7 +86,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 4,
    "authorRate": 0
   },
   "espn": {
@@ -98,7 +98,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -110,7 +110,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 0,
+   "added": 9,
    "authorRate": 100
   },
   "gazzetta": {
@@ -122,19 +122,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 7,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 5,
+   "added": 18,
    "authorRate": 92
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 4,
    "authorRate": 100
   },
   "men": {
@@ -146,14 +146,14 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
-   "authorRate": 78
+   "added": 2,
+   "authorRate": 83
   },
   "waz": {
    "ok": true,
@@ -170,25 +170,25 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 9,
+   "added": 15,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 7,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "stoke": {
@@ -200,31 +200,31 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 0,
-   "authorRate": 97
+   "added": 3,
+   "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 0,
-   "added": 0,
+   "items": 10,
+   "added": 10,
    "authorRate": 0
   }
  },
@@ -259,7 +259,7 @@
   },
   {
    "name": "웨인 루니",
-   "count": 39
+   "count": 40
   },
   {
    "name": "뮐러",
@@ -334,37 +334,37 @@
    "count": 22
   },
   {
+   "name": "알리송",
+   "count": 21
+  },
+  {
    "name": "루이스 수아레스",
+   "count": 20
+  },
+  {
+   "name": "구스타보 바렐라",
    "count": 20
   },
   {
    "name": "무드리크",
    "count": 20
-  },
-  {
-   "name": "티에르노 배리",
-   "count": 20
-  },
-  {
-   "name": "베르나르두 실바",
-   "count": 19
   }
  ],
  "issueHealth": {
-  "recentIssues": 195,
+  "recentIssues": 196,
   "singleArticleRate": 48,
   "broad": [
    {
     "slug": "arsenal-man-utd-2026-12-16",
-    "count": 72
+    "count": 70
    },
    {
     "slug": "chelsea-aston-villa-2026-12-20",
-    "count": 37
+    "count": 39
    },
    {
     "slug": "hull-city-2026-12-19",
-    "count": 24
+    "count": 22
    },
    {
     "slug": "nottingham-forest-everton-2026-12-17",
@@ -387,7 +387,7 @@
    "variants": [
     {
      "ko": "데이비드 모예스",
-     "count": 14
+     "count": 13
     },
     {
      "ko": "모예스",
@@ -396,6 +396,20 @@
     {
      "ko": "모이스",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Alysson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "알리송",
+     "count": 12
+    },
+    {
+     "ko": "알리손",
+     "count": 1
     }
    ]
   },
@@ -409,20 +423,6 @@
     },
     {
      "ko": "가크포",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Alysson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "알리송",
-     "count": 10
-    },
-    {
-     "ko": "알리손",
      "count": 1
     }
    ]
@@ -487,10 +487,6 @@
     },
     {
      "ko": "구베이우",
-     "count": 1
-    },
-    {
-     "ko": "가웰레이우",
      "count": 1
     },
     {
@@ -584,30 +580,16 @@
      "count": 1
     },
     {
+     "ko": "하비 반스",
+     "count": 1
+    },
+    {
      "ko": "바너스",
      "count": 1
     },
     {
      "ko": "해리 반스",
      "count": 1
-    },
-    {
-     "ko": "하비 반스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Stefan Borson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "스테판 보르손",
-     "count": 2
-    },
-    {
-     "ko": "스테판 보슨",
-     "count": 2
     }
    ]
   },
@@ -718,6 +700,20 @@
    ]
   },
   {
+   "en": "Samu",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "사무",
+     "count": 3
+    },
+    {
+     "ko": "사뮈",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Kelleher",
    "dictionary": null,
    "variants": [
@@ -727,24 +723,6 @@
     },
     {
      "ko": "켈허",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Frank Lampard",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "램파드",
-     "count": 1
-    },
-    {
-     "ko": "램퍼드",
-     "count": 1
-    },
-    {
-     "ko": "프랭크 램파드",
      "count": 1
     }
    ]
@@ -764,38 +742,6 @@
    ]
   },
   {
-   "en": "Gilberto Madaíl",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "질베르투 마다일",
-     "count": 2
-    },
-    {
-     "ko": "지우베르투 마다일",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Thierno Barry",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "티에르노 배리",
-     "count": 1
-    },
-    {
-     "ko": "티에르노 바리",
-     "count": 1
-    },
-    {
-     "ko": "테르노 바리",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Joan García",
    "dictionary": null,
    "variants": [
@@ -809,38 +755,6 @@
     },
     {
      "ko": "조안 가르시아",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Rodrigo Bentancur",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "로드리고 벤탕쿠르",
-     "count": 1
-    },
-    {
-     "ko": "로드리고 벤탄쿠르",
-     "count": 1
-    },
-    {
-     "ko": "벤탄쿠르",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Trey Nyoni",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "트레이 뇨니",
-     "count": 2
-    },
-    {
-     "ko": "트레이 은요니",
      "count": 1
     }
    ]
@@ -906,6 +820,20 @@
    ]
   },
   {
+   "en": "Jamie Carragher",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "제이미 캐러거",
+     "count": 2
+    },
+    {
+     "ko": "제이미 카라거",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Francisco Conceição",
    "dictionary": null,
    "variants": [
@@ -948,20 +876,6 @@
    ]
   },
   {
-   "en": "Connor Barron",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "코너 바론",
-     "count": 1
-    },
-    {
-     "ko": "코너 배런",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Matias Fernandez-Pardo",
    "dictionary": null,
    "variants": [
@@ -985,6 +899,34 @@
     },
     {
      "ko": "구베레이스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Thierno Barry",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "티에르노 배리",
+     "count": 1
+    },
+    {
+     "ko": "테르노 바리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보르손",
+     "count": 1
+    },
+    {
+     "ko": "스테판 보슨",
      "count": 1
     }
    ]
@@ -1060,6 +1002,20 @@
    ]
   },
   {
+   "en": "Walid Regragui",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "레그라귀",
+     "count": 1
+    },
+    {
+     "ko": "레그라기",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Bühl",
    "dictionary": null,
    "variants": [
@@ -1125,6 +1081,34 @@
     },
     {
      "ko": "기그스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Arthur",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아서",
+     "count": 1
+    },
+    {
+     "ko": "아르투르",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Yann Sommer",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "얀 소머",
+     "count": 1
+    },
+    {
+     "ko": "얀 조머",
      "count": 1
     }
    ]
@@ -1372,8 +1356,8 @@
    "llm": 678
   },
   "2026-12-22": {
-   "collected": 386,
-   "llm": 386
+   "collected": 477,
+   "llm": 477
   }
  },
  "llmErrors": []
