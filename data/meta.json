@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-22T09:34:42.813Z",
+ "updatedAt": "2026-12-22T11:50:35.872Z",
  "hot": [
+  "neymar-santos-contract",
+  "bruno-fernandes-evra-relationship",
+  "watkins-man-utd-transfer",
   "man-city-affairs-charges",
-  "chelsea-aston-villa-2026-12-20",
-  "man-utd-affairs-sporting-director",
-  "man-utd-affairs-pochettino-january",
-  "rio-ave-benfica-2026-12-21"
+  "chelsea-aston-villa-2026-12-20"
  ],
  "days": [
   "2026-10-18",
@@ -75,8 +75,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 81,
-   "added": 2,
+   "items": 82,
+   "added": 4,
    "authorRate": 0
   },
   "guardian": {
@@ -86,19 +86,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 6,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 23,
+   "added": 16,
+   "authorRate": 91
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "marca": {
@@ -110,7 +110,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 2,
+   "added": 13,
    "authorRate": 100
   },
   "gazzetta": {
@@ -122,37 +122,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 2,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 1,
-   "authorRate": 94
+   "added": 7,
+   "authorRate": 90
   },
   "fblondon": {
-   "ok": true,
-   "items": 25,
-   "added": 0,
-   "authorRate": 100
-  },
-  "men": {
    "ok": true,
    "items": 25,
    "added": 2,
    "authorRate": 100
   },
+  "men": {
+   "ok": true,
+   "items": 25,
+   "added": 1,
+   "authorRate": 100
+  },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 2,
    "authorRate": 83
   },
   "waz": {
@@ -174,27 +174,25 @@
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 5,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 4,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 10,
-   "added": 0,
+   "items": 11,
+   "added": 1,
    "authorRate": 100
   },
   "chronicle": {
@@ -218,13 +216,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 3,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 14,
-   "added": 4,
+   "items": 13,
+   "added": 6,
    "authorRate": 0
   }
  },
@@ -250,12 +248,12 @@
    "count": 43
   },
   {
-   "name": "이스테방",
+   "name": "웨인 루니",
    "count": 42
   },
   {
-   "name": "웨인 루니",
-   "count": 41
+   "name": "이스테방",
+   "count": 42
   },
   {
    "name": "바르콜라",
@@ -351,16 +349,16 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 198,
-  "singleArticleRate": 49,
+  "recentIssues": 204,
+  "singleArticleRate": 50,
   "broad": [
    {
     "slug": "arsenal-man-utd-2026-12-16",
-    "count": 70
+    "count": 69
    },
    {
     "slug": "chelsea-aston-villa-2026-12-20",
-    "count": 40
+    "count": 41
    },
    {
     "slug": "hull-city-2026-12-19",
@@ -377,6 +375,10 @@
    {
     "slug": "man-utd-affairs-relegation-odds",
     "count": 16
+   },
+   {
+    "slug": "ipswich-manager-future",
+    "count": 15
    }
   ]
  },
@@ -387,7 +389,7 @@
    "variants": [
     {
      "ko": "데이비드 모예스",
-     "count": 13
+     "count": 12
     },
     {
      "ko": "모예스",
@@ -473,6 +475,20 @@
     },
     {
      "ko": "나누 산투스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Gary Neville",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "게리 네빌",
+     "count": 8
+    },
+    {
+     "ko": "개리 네빌",
      "count": 1
     }
    ]
@@ -594,24 +610,6 @@
    ]
   },
   {
-   "en": "Bilal El Khannouss",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "빌랄 엘 카누스",
-     "count": 2
-    },
-    {
-     "ko": "엘 카누스",
-     "count": 1
-    },
-    {
-     "ko": "빌랄 엘 칸누스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Mario Gila",
    "dictionary": null,
    "variants": [
@@ -704,6 +702,24 @@
    ]
   },
   {
+   "en": "Ryan Giggs",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "기그스",
+     "count": 2
+    },
+    {
+     "ko": "라이언 긱스",
+     "count": 1
+    },
+    {
+     "ko": "라이언 기그스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Schleusener",
    "dictionary": null,
    "variants": [
@@ -713,6 +729,20 @@
     },
     {
      "ko": "슈렐레너",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Emery",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에메리",
+     "count": 3
+    },
+    {
+     "ko": "엠리",
      "count": 1
     }
    ]
@@ -769,24 +799,6 @@
     },
     {
      "ko": "두란",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Thierno Barry",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "티에르노 배리",
-     "count": 1
-    },
-    {
-     "ko": "테르노 바리",
-     "count": 1
-    },
-    {
-     "ko": "티에르노 바리",
      "count": 1
     }
    ]
@@ -880,33 +892,19 @@
    ]
   },
   {
-   "en": "Ryan Giggs",
+   "en": "Bilal El Khannouss",
    "dictionary": null,
    "variants": [
     {
-     "ko": "라이언 긱스",
+     "ko": "빌랄 엘 칸누스",
      "count": 1
     },
     {
-     "ko": "기그스",
+     "ko": "엘 카누스",
      "count": 1
     },
     {
-     "ko": "라이언 기그스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Emery",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "에메리",
-     "count": 2
-    },
-    {
-     "ko": "엠리",
+     "ko": "빌랄 엘 카누스",
      "count": 1
     }
    ]
@@ -1108,6 +1106,20 @@
    ]
   },
   {
+   "en": "Thierno Barry",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "테르노 바리",
+     "count": 1
+    },
+    {
+     "ko": "티에르노 바리",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Arthur",
    "dictionary": null,
    "variants": [
@@ -1131,20 +1143,6 @@
     },
     {
      "ko": "얀 조머",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Keane",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "키언",
-     "count": 1
-    },
-    {
-     "ko": "키인",
      "count": 1
     }
    ]
@@ -1364,8 +1362,8 @@
    "llm": 678
   },
   "2026-12-22": {
-   "collected": 508,
-   "llm": 508
+   "collected": 587,
+   "llm": 587
   }
  },
  "llmErrors": []
