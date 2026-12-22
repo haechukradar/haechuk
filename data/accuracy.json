@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-22T17:15:28.235Z",
+ "generatedAt": "2026-12-22T22:17:04.080Z",
  "minSampleForDisplay": 10,
- "resolvedIssues": 3,
+ "resolvedIssues": 4,
  "sources": {
   "sky": {
    "name": "Sky Sports",
    "tier": 2,
    "all": {
-    "scored": 1,
-    "hits": 1,
+    "scored": 2,
+    "hits": 2,
     "rate": 100,
     "avgLeadHours": 1.1,
     "excludedInterest": 0
    },
    "seasons": {
     "off-season": {
-     "scored": 1,
-     "hits": 1,
+     "scored": 2,
+     "hits": 2,
      "rate": 100,
      "avgLeadHours": 1.1,
      "excludedInterest": 0
@@ -91,18 +91,18 @@
    "name": "BBC Sport",
    "tier": 1,
    "all": {
-    "scored": 2,
-    "hits": 2,
+    "scored": 3,
+    "hits": 3,
     "rate": 100,
-    "avgLeadHours": 0,
+    "avgLeadHours": 0.4,
     "excludedInterest": 0
    },
    "seasons": {
     "off-season": {
-     "scored": 2,
-     "hits": 2,
+     "scored": 3,
+     "hits": 3,
      "rate": 100,
-     "avgLeadHours": 0,
+     "avgLeadHours": 0.4,
      "excludedInterest": 0
     }
    },
@@ -154,18 +154,18 @@
    "name": "레퀴프",
    "tier": 2,
    "all": {
-    "scored": 1,
-    "hits": 1,
+    "scored": 2,
+    "hits": 2,
     "rate": 100,
-    "avgLeadHours": 66,
+    "avgLeadHours": 33,
     "excludedInterest": 0
    },
    "seasons": {
     "off-season": {
-     "scored": 1,
-     "hits": 1,
+     "scored": 2,
+     "hits": 2,
      "rate": 100,
-     "avgLeadHours": 66,
+     "avgLeadHours": 33,
      "excludedInterest": 0
     }
    },
@@ -209,6 +209,27 @@
      "rate": 100,
      "avgLeadHours": 20.2,
      "excludedInterest": 0
+    }
+   },
+   "displayable": false
+  },
+  "espn": {
+   "name": "ESPN",
+   "tier": 2,
+   "all": {
+    "scored": 0,
+    "hits": 0,
+    "rate": null,
+    "avgLeadHours": null,
+    "excludedInterest": 1
+   },
+   "seasons": {
+    "off-season": {
+     "scored": 0,
+     "hits": 0,
+     "rate": null,
+     "avgLeadHours": null,
+     "excludedInterest": 1
     }
    },
    "displayable": false
