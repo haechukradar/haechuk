@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-23T02:43:22.713Z",
+ "updatedAt": "2026-12-23T05:16:25.856Z",
  "hot": [
   "lazio-inter-2026-12-22",
-  "maradona-incident",
+  "man-city-affairs-charges",
   "palmer-chelsea-incident",
   "lazio-inter-supercoppa-2026-12-22",
-  "rubiales-hermoso-incident"
+  "ipswich-manager-future"
  ],
  "days": [
   "2026-10-18",
@@ -87,7 +87,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
@@ -99,7 +99,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "marca": {
@@ -141,19 +141,19 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 2,
    "authorRate": 83
   },
   "waz": {
@@ -177,19 +177,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 7,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 8,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -232,7 +232,7 @@
  "playerCandidates": [
   {
    "name": "프레스티아니",
-   "count": 50
+   "count": 51
   },
   {
    "name": "JJ 가브리엘",
@@ -300,7 +300,7 @@
   },
   {
    "name": "파블리디스",
-   "count": 28
+   "count": 29
   },
   {
    "name": "주앙 펠릭스",
@@ -343,21 +343,21 @@
    "count": 22
   },
   {
-   "name": "구스타보 바렐라",
+   "name": "루이스 수아레스",
    "count": 21
   },
   {
-   "name": "루이스 수아레스",
-   "count": 20
+   "name": "구스타보 바렐라",
+   "count": 21
   }
  ],
  "issueHealth": {
-  "recentIssues": 214,
-  "singleArticleRate": 54,
+  "recentIssues": 217,
+  "singleArticleRate": 53,
   "broad": [
    {
     "slug": "arsenal-man-utd-2026-12-16",
-    "count": 69
+    "count": 67
    },
    {
     "slug": "chelsea-aston-villa-2026-12-20",
@@ -733,6 +733,20 @@
    ]
   },
   {
+   "en": "Italiano",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "이탈리아노",
+     "count": 2
+    },
+    {
+     "ko": "이타리아노",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Bilal El Khannouss",
    "dictionary": null,
    "variants": [
@@ -1007,6 +1021,20 @@
    ]
   },
   {
+   "en": "Vincenzo Italiano",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "빈첸조 이탈리아노",
+     "count": 1
+    },
+    {
+     "ko": "이타리아노",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Vítor Pinto",
    "dictionary": null,
    "variants": [
@@ -1063,6 +1091,20 @@
    ]
   },
   {
+   "en": "Luis Guilherme",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "루이스 기예르메",
+     "count": 1
+    },
+    {
+     "ko": "루이스 길레르메",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Paul Scholes",
    "dictionary": null,
    "variants": [
@@ -1072,34 +1114,6 @@
     },
     {
      "ko": "파울 스콜스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Gustav Isaksen",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "구스타프 이삭센",
-     "count": 1
-    },
-    {
-     "ko": "구스타프 이선센",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Isaksen",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "이선센",
-     "count": 1
-    },
-    {
-     "ko": "이사크센",
      "count": 1
     }
    ]
@@ -1323,8 +1337,8 @@
    "llm": 587
   },
   "2026-12-23": {
-   "collected": 319,
-   "llm": 319
+   "collected": 343,
+   "llm": 343
   }
  },
  "llmErrors": []
