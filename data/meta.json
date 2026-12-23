@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-23T21:36:03.086Z",
+ "updatedAt": "2026-12-23T23:01:25.991Z",
  "hot": [
+  "ronaldo-al-nassr-award",
   "prestianni-benfica-contract",
+  "ngumoha-liverpool-contract",
   "figueiredo-injury",
-  "palmer-chelsea-incident",
-  "brobbey-injury",
-  "saka-injury-20261223"
+  "palmer-chelsea-incident"
  ],
  "days": [
   "2026-10-18",
@@ -78,7 +78,7 @@
   "bbc": {
    "ok": true,
    "items": 82,
-   "added": 3,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -88,7 +88,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 3,
    "authorRate": 0
   },
   "espn": {
@@ -100,7 +100,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -112,7 +112,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 8,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -124,14 +124,14 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 13,
+   "added": 1,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 17,
-   "authorRate": 82
+   "added": 3,
+   "authorRate": 78
   },
   "fblondon": {
    "ok": true,
@@ -142,7 +142,7 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
@@ -154,7 +154,7 @@
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 80
   },
   "waz": {
@@ -172,25 +172,25 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 14,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -202,38 +202,38 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 29,
-   "added": 7,
-   "authorRate": 97
+   "items": 30,
+   "added": 4,
+   "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 2,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 12,
-   "added": 12,
+   "items": 11,
+   "added": 0,
    "authorRate": 0
   }
  },
  "playerCandidates": [
   {
    "name": "프레스티아니",
-   "count": 49
+   "count": 50
   },
   {
    "name": "다비드 라야",
@@ -280,15 +280,15 @@
    "count": 33
   },
   {
+   "name": "노이어",
+   "count": 32
+  },
+  {
    "name": "JJ 가브리엘",
    "count": 31
   },
   {
    "name": "니코 파스",
-   "count": 31
-  },
-  {
-   "name": "노이어",
    "count": 31
   },
   {
@@ -332,15 +332,15 @@
    "count": 23
   },
   {
+   "name": "루이스 수아레스",
+   "count": 23
+  },
+  {
    "name": "반 다이크",
    "count": 23
   },
   {
    "name": "베르나르두 실바",
-   "count": 22
-  },
-  {
-   "name": "루이스 수아레스",
    "count": 22
   },
   {
@@ -353,7 +353,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 219,
+  "recentIssues": 218,
   "singleArticleRate": 56,
   "broad": [
    {
@@ -405,24 +405,10 @@
    "variants": [
     {
      "ko": "누노 산투스",
-     "count": 11
+     "count": 12
     },
     {
      "ko": "나누 산투스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Richarlison",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "리샬리송",
-     "count": 9
-    },
-    {
-     "ko": "리차를리송",
      "count": 1
     }
    ]
@@ -437,20 +423,6 @@
     },
     {
      "ko": "개리 네빌",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Blessin",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "블레신",
-     "count": 5
-    },
-    {
-     "ko": "블레싱",
      "count": 1
     }
    ]
@@ -534,6 +506,20 @@
    ]
   },
   {
+   "en": "Blessin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "블레신",
+     "count": 3
+    },
+    {
+     "ko": "블레싱",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Emery",
    "dictionary": null,
    "variants": [
@@ -576,6 +562,20 @@
     {
      "ko": "바너스",
      "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Ivan Toney",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아이번 토니",
+     "count": 2
+    },
+    {
+     "ko": "이반 토니",
+     "count": 2
     }
    ]
   },
@@ -640,15 +640,19 @@
    ]
   },
   {
-   "en": "Ivan Toney",
+   "en": "Senne Lammens",
    "dictionary": null,
    "variants": [
     {
-     "ko": "아이번 토니",
-     "count": 2
+     "ko": "세네 라멘스",
+     "count": 1
     },
     {
-     "ko": "이반 토니",
+     "ko": "셴 람멘스",
+     "count": 1
+    },
+    {
+     "ko": "람멘스",
      "count": 1
     }
    ]
@@ -822,20 +826,6 @@
    ]
   },
   {
-   "en": "Arthur",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아서",
-     "count": 1
-    },
-    {
-     "ko": "아르투르",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Vítor Pinto",
    "dictionary": null,
    "variants": [
@@ -985,20 +975,6 @@
     },
     {
      "ko": "브라구이",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Senne Lammens",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "세네 라멘스",
-     "count": 1
-    },
-    {
-     "ko": "셴 람멘스",
      "count": 1
     }
    ]
@@ -1240,8 +1216,8 @@
    "llm": 582
   },
   "2026-12-24": {
-   "collected": 177,
-   "llm": 177
+   "collected": 206,
+   "llm": 206
   }
  },
  "llmErrors": []
