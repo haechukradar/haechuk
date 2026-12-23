@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-22T22:17:04.080Z",
+ "updatedAt": "2026-12-23T02:06:25.866Z",
  "hot": [
-  "maradona-incident",
   "lazio-inter-2026-12-22",
+  "maradona-incident",
+  "palmer-chelsea-incident",
   "rubiales-hermoso-incident",
-  "ipswich-manager-future",
-  "sam-kerr-chelsea-transfer"
+  "lazio-inter-supercoppa-2026-12-22"
  ],
  "days": [
   "2026-10-18",
@@ -77,7 +77,7 @@
   "bbc": {
    "ok": true,
    "items": 81,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -87,7 +87,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 4,
    "authorRate": 0
   },
   "espn": {
@@ -99,7 +99,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -111,7 +111,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 14,
+   "added": 2,
    "authorRate": 100
   },
   "gazzetta": {
@@ -123,25 +123,25 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 3,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 18,
+   "added": 5,
    "authorRate": 84
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
@@ -153,7 +153,7 @@
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 83
   },
   "waz": {
@@ -177,38 +177,38 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 19,
+   "added": 20,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 11,
+   "items": 9,
    "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 5,
-   "authorRate": 97
+   "added": 3,
+   "authorRate": 93
   },
   "star": {
    "ok": true,
@@ -219,13 +219,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 9,
-   "added": 9,
+   "items": 0,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -352,8 +352,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 221,
-  "singleArticleRate": 56,
+  "recentIssues": 214,
+  "singleArticleRate": 54,
   "broad": [
    {
     "slug": "arsenal-man-utd-2026-12-16",
@@ -373,7 +373,7 @@
    },
    {
     "slug": "man-utd-affairs-relegation-odds",
-    "count": 15
+    "count": 16
    }
   ]
  },
@@ -631,6 +631,20 @@
    ]
   },
   {
+   "en": "Gattuso",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "가투소",
+     "count": 3
+    },
+    {
+     "ko": "가타소",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Samu",
    "dictionary": null,
    "variants": [
@@ -700,6 +714,20 @@
     },
     {
      "ko": "킬린디엔스트",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Arthur Sales",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아서 세일스",
+     "count": 2
+    },
+    {
+     "ko": "아르튀르 살레스",
      "count": 1
     }
    ]
@@ -783,20 +811,6 @@
    ]
   },
   {
-   "en": "Juskowiak",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "유스코비아크",
-     "count": 1
-    },
-    {
-     "ko": "유스코프스키",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Gila",
    "dictionary": null,
    "variants": [
@@ -806,20 +820,6 @@
     },
     {
      "ko": "질라",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Donnarumma",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "도나룸마",
-     "count": 1
-    },
-    {
-     "ko": "돈나룸마",
      "count": 1
     }
    ]
@@ -1035,15 +1035,15 @@
    ]
   },
   {
-   "en": "Gattuso",
+   "en": "Jorge Jesus",
    "dictionary": null,
    "variants": [
     {
-     "ko": "가타소",
+     "ko": "조르즈 제수스",
      "count": 1
     },
     {
-     "ko": "가투소",
+     "ko": "조르제 제수스",
      "count": 1
     }
    ]
@@ -1072,6 +1072,34 @@
     },
     {
      "ko": "이사크센",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Gustav Isaksen",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "구스타프 이선센",
+     "count": 1
+    },
+    {
+     "ko": "구스타프 이삭센",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Paul Scholes",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "파울 스콜스",
+     "count": 1
+    },
+    {
+     "ko": "폴 스콜스",
      "count": 1
     }
    ]
@@ -1295,8 +1323,8 @@
    "llm": 587
   },
   "2026-12-23": {
-   "collected": 277,
-   "llm": 277
+   "collected": 318,
+   "llm": 318
   }
  },
  "llmErrors": []
