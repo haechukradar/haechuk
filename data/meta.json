@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-23T02:06:25.866Z",
+ "updatedAt": "2026-12-23T02:43:22.713Z",
  "hot": [
   "lazio-inter-2026-12-22",
   "maradona-incident",
   "palmer-chelsea-incident",
-  "rubiales-hermoso-incident",
-  "lazio-inter-supercoppa-2026-12-22"
+  "lazio-inter-supercoppa-2026-12-22",
+  "rubiales-hermoso-incident"
  ],
  "days": [
   "2026-10-18",
@@ -87,7 +87,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -111,7 +111,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -123,31 +123,31 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 5,
+   "added": 0,
    "authorRate": 84
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
@@ -177,7 +177,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 0,
    "authorRate": 0
   },
   "fotomac": {
@@ -207,7 +207,7 @@
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 3,
+   "added": 0,
    "authorRate": 93
   },
   "star": {
@@ -219,7 +219,7 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
@@ -1063,15 +1063,15 @@
    ]
   },
   {
-   "en": "Isaksen",
+   "en": "Paul Scholes",
    "dictionary": null,
    "variants": [
     {
-     "ko": "이선센",
+     "ko": "폴 스콜스",
      "count": 1
     },
     {
-     "ko": "이사크센",
+     "ko": "파울 스콜스",
      "count": 1
     }
    ]
@@ -1081,25 +1081,25 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "구스타프 이선센",
+     "ko": "구스타프 이삭센",
      "count": 1
     },
     {
-     "ko": "구스타프 이삭센",
+     "ko": "구스타프 이선센",
      "count": 1
     }
    ]
   },
   {
-   "en": "Paul Scholes",
+   "en": "Isaksen",
    "dictionary": null,
    "variants": [
     {
-     "ko": "파울 스콜스",
+     "ko": "이선센",
      "count": 1
     },
     {
-     "ko": "폴 스콜스",
+     "ko": "이사크센",
      "count": 1
     }
    ]
@@ -1323,8 +1323,8 @@
    "llm": 587
   },
   "2026-12-23": {
-   "collected": 318,
-   "llm": 318
+   "collected": 319,
+   "llm": 319
   }
  },
  "llmErrors": []
