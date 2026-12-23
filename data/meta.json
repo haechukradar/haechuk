@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-23T11:36:29.093Z",
+ "updatedAt": "2026-12-23T14:46:29.383Z",
  "hot": [
+  "palmer-chelsea-incident",
+  "martinez-usa-appointment",
   "newcastle-man-city-2026-12-22",
   "lazio-inter-supercoppa-2026-12-22",
-  "lazio-inter-2026-12-22",
-  "ipswich-manager-future",
-  "man-utd-affairs-pochettino-january"
+  "ipswich-manager-future"
  ],
  "days": [
   "2026-10-18",
@@ -76,8 +76,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 80,
-   "added": 4,
+   "items": 81,
+   "added": 6,
    "authorRate": 0
   },
   "guardian": {
@@ -87,7 +87,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 6,
    "authorRate": 0
   },
   "espn": {
@@ -99,7 +99,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 2,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -111,7 +111,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 7,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -123,31 +123,31 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 12,
+   "added": 5,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 5,
-   "authorRate": 84
+   "added": 9,
+   "authorRate": 86
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 7,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 3,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 6,
    "authorRate": 100
   },
   "tz": {
@@ -165,7 +165,7 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "rp": {
@@ -177,7 +177,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 11,
+   "added": 19,
    "authorRate": 0
   },
   "fotomac": {
@@ -189,7 +189,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
@@ -201,31 +201,31 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 5,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 1,
+   "added": 5,
    "authorRate": 93
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
    "items": 11,
-   "added": 10,
+   "added": 8,
    "authorRate": 0
   }
  },
@@ -247,16 +247,16 @@
    "count": 43
   },
   {
+   "name": "이스테방",
+   "count": 43
+  },
+  {
    "name": "레니 요로",
    "count": 43
   },
   {
    "name": "요로",
    "count": 43
-  },
-  {
-   "name": "이스테방",
-   "count": 42
   },
   {
    "name": "바르콜라",
@@ -352,16 +352,16 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 215,
-  "singleArticleRate": 54,
+  "recentIssues": 219,
+  "singleArticleRate": 55,
   "broad": [
    {
     "slug": "arsenal-man-utd-2026-12-16",
-    "count": 60
+    "count": 55
    },
    {
     "slug": "chelsea-aston-villa-2026-12-20",
-    "count": 41
+    "count": 40
    },
    {
     "slug": "ipswich-manager-future",
@@ -373,7 +373,7 @@
    },
    {
     "slug": "nottingham-forest-everton-2026-12-17",
-    "count": 17
+    "count": 16
    }
   ]
  },
@@ -384,7 +384,7 @@
    "variants": [
     {
      "ko": "데이비드 모예스",
-     "count": 11
+     "count": 12
     },
     {
      "ko": "모예스",
@@ -425,24 +425,6 @@
    ]
   },
   {
-   "en": "Richarlison",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "리샬리송",
-     "count": 9
-    },
-    {
-     "ko": "리샤를리송",
-     "count": 1
-    },
-    {
-     "ko": "리차를리송",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Gary Neville",
    "dictionary": null,
    "variants": [
@@ -452,6 +434,20 @@
     },
     {
      "ko": "개리 네빌",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Richarlison",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "리샬리송",
+     "count": 9
+    },
+    {
+     "ko": "리차를리송",
      "count": 1
     }
    ]
@@ -484,6 +480,20 @@
     },
     {
      "ko": "블레싱",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Keith Wyness",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "키스 와이니스",
+     "count": 4
+    },
+    {
+     "ko": "키스 와이네스",
      "count": 1
     }
    ]
@@ -585,42 +595,6 @@
    ]
   },
   {
-   "en": "Sven Botman",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "스벤 보트만",
-     "count": 2
-    },
-    {
-     "ko": "스ven 보트만",
-     "count": 1
-    },
-    {
-     "ko": "보트만",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Alan Shearer",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "앨런 셔러",
-     "count": 2
-    },
-    {
-     "ko": "앨런 셰어러",
-     "count": 1
-    },
-    {
-     "ko": "앨런 시어러",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Schleusener",
    "dictionary": null,
    "variants": [
@@ -663,20 +637,6 @@
    ]
   },
   {
-   "en": "Keith Wyness",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "키스 와이니스",
-     "count": 2
-    },
-    {
-     "ko": "키스 와이네스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Kleindienst",
    "dictionary": null,
    "variants": [
@@ -686,6 +646,20 @@
     },
     {
      "ko": "킬린디엔스트",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Alan Shearer",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "앨런 셔러",
+     "count": 2
+    },
+    {
+     "ko": "앨런 시어러",
      "count": 1
     }
    ]
@@ -769,6 +743,20 @@
    ]
   },
   {
+   "en": "Frank Lampard",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "프랭크 램파드",
+     "count": 2
+    },
+    {
+     "ko": "프랭크 램퍼드",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Ivan Toney",
    "dictionary": null,
    "variants": [
@@ -778,20 +766,6 @@
     },
     {
      "ko": "이반 토니",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Mario Gila",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마리오 힐라",
-     "count": 1
-    },
-    {
-     "ko": "마리오 길라",
      "count": 1
     }
    ]
@@ -820,6 +794,34 @@
     },
     {
      "ko": "데이비드 오른스타인",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Myles-Lewis Skelly",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마일스 루이스 스켈리",
+     "count": 1
+    },
+    {
+     "ko": "마일스 루이스-스켈리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Dougie Freedman",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "더그 프리드먼",
+     "count": 1
+    },
+    {
+     "ko": "더기 프리드먼",
      "count": 1
     }
    ]
@@ -1063,6 +1065,20 @@
    ]
   },
   {
+   "en": "Edgar Antunes",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "에드가르 안투네스",
+     "count": 1
+    },
+    {
+     "ko": "에드가 안투네스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Thelo Aasgaard",
    "dictionary": null,
    "variants": [
@@ -1086,34 +1102,6 @@
     },
     {
      "ko": "이언 유어",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Luis Guilherme",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "루이스 길레르메",
-     "count": 1
-    },
-    {
-     "ko": "루이스 기예르메",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Paul Scholes",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "폴 스콜스",
-     "count": 1
-    },
-    {
-     "ko": "파울 스콜스",
      "count": 1
     }
    ]
@@ -1337,8 +1325,8 @@
    "llm": 587
   },
   "2026-12-23": {
-   "collected": 489,
-   "llm": 489
+   "collected": 582,
+   "llm": 582
   }
  },
  "llmErrors": []
