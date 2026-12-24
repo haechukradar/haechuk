@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-24T11:31:25.435Z",
+ "updatedAt": "2026-12-24T14:41:26.796Z",
  "hot": [
-  "norwich-manager-appointment",
-  "man-city-affairs-charges",
-  "vinicius-arsenal-transfer-20261224",
-  "newcastle-man-city-2026-12-22",
-  "hull-city-liverpool-2026-12-23"
+  "ipswich-manager-future",
+  "richarlison-trabzonspor-transfer",
+  "fajardo-liverpool-transfer",
+  "man-utd-affairs-relegation-odds",
+  "norwich-manager-appointment"
  ],
  "days": [
   "2026-10-18",
@@ -77,8 +77,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 80,
-   "added": 5,
+   "items": 81,
+   "added": 7,
    "authorRate": 0
   },
   "guardian": {
@@ -88,7 +88,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 8,
    "authorRate": 0
   },
   "espn": {
@@ -112,7 +112,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 24,
+   "added": 8,
    "authorRate": 100
   },
   "gazzetta": {
@@ -124,14 +124,14 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 4,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 11,
-   "authorRate": 80
+   "added": 7,
+   "authorRate": 82
   },
   "fblondon": {
    "ok": true,
@@ -142,19 +142,19 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 5,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 3,
+   "added": 0,
    "authorRate": 78
   },
   "waz": {
@@ -178,55 +178,55 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 13,
+   "added": 11,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 6,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
    "items": 10,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 8,
-   "authorRate": 100
+   "added": 7,
+   "authorRate": 97
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 4,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 5,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
    "items": 18,
-   "added": 12,
+   "added": 13,
    "authorRate": 0
   }
  },
@@ -320,6 +320,10 @@
    "count": 24
   },
   {
+   "name": "루이스 수아레스",
+   "count": 24
+  },
+  {
    "name": "리샤를리송",
    "count": 24
   },
@@ -329,10 +333,6 @@
   },
   {
    "name": "잭 그릴리시",
-   "count": 23
-  },
-  {
-   "name": "루이스 수아레스",
    "count": 23
   },
   {
@@ -353,12 +353,12 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 217,
-  "singleArticleRate": 59,
+  "recentIssues": 215,
+  "singleArticleRate": 57,
   "broad": [
    {
     "slug": "chelsea-aston-villa-2026-12-20",
-    "count": 37
+    "count": 36
    },
    {
     "slug": "man-city-affairs-charges",
@@ -391,25 +391,11 @@
    "variants": [
     {
      "ko": "게리 네빌",
-     "count": 9
+     "count": 8
     },
     {
      "ko": "개리 네빌",
-     "count": 3
-    }
-   ]
-  },
-  {
-   "en": "Nuno Santos",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "누노 산투스",
-     "count": 10
-    },
-    {
-     "ko": "나누 산투스",
-     "count": 1
+     "count": 4
     }
    ]
   },
@@ -423,7 +409,7 @@
     },
     {
      "ko": "마티아스 야이슬레",
-     "count": 2
+     "count": 1
     },
     {
      "ko": "마티아스 야일레",
@@ -436,12 +422,26 @@
    ]
   },
   {
+   "en": "Thomas Tuchel",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "토마스 투헬",
+     "count": 6
+    },
+    {
+     "ko": "토헬",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Keith Wyness",
    "dictionary": null,
    "variants": [
     {
      "ko": "키스 와이니스",
-     "count": 4
+     "count": 3
     },
     {
      "ko": "키스 와이네스",
@@ -500,20 +500,6 @@
    ]
   },
   {
-   "en": "Thomas Tuchel",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "토마스 투헬",
-     "count": 4
-    },
-    {
-     "ko": "토헬",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Ivan Toney",
    "dictionary": null,
    "variants": [
@@ -528,23 +514,23 @@
    ]
   },
   {
-   "en": "Ryan Giggs",
+   "en": "José Chieira",
    "dictionary": null,
    "variants": [
     {
-     "ko": "라이언 긱스",
+     "ko": "주제 시에이라",
+     "count": 2
+    },
+    {
+     "ko": "호세 시에이라",
      "count": 1
     },
     {
-     "ko": "기그스",
+     "ko": "호세 치에이라",
      "count": 1
     },
     {
-     "ko": "라이언 기그스",
-     "count": 1
-    },
-    {
-     "ko": "긱스",
+     "ko": "호제이라",
      "count": 1
     }
    ]
@@ -605,6 +591,24 @@
     },
     {
      "ko": "조르제 제수스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Ryan Giggs",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "기그스",
+     "count": 1
+    },
+    {
+     "ko": "라이언 기그스",
+     "count": 1
+    },
+    {
+     "ko": "긱스",
      "count": 1
     }
    ]
@@ -720,15 +724,33 @@
    ]
   },
   {
-   "en": "José Chieira",
+   "en": "Barry",
    "dictionary": null,
    "variants": [
     {
-     "ko": "주제 시에이라",
+     "ko": "배리",
      "count": 2
     },
     {
-     "ko": "호세 시에이라",
+     "ko": "베리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보르손",
+     "count": 1
+    },
+    {
+     "ko": "스테판 보슨",
+     "count": 1
+    },
+    {
+     "ko": "스티븐 보슨",
      "count": 1
     }
    ]
@@ -743,90 +765,6 @@
     },
     {
      "ko": "프랭클림 카르발류",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "David Ornstein",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "데이비드 오언스타인",
-     "count": 1
-    },
-    {
-     "ko": "데이비드 오른스타인",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Blessin",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "블레신",
-     "count": 1
-    },
-    {
-     "ko": "블레싱",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Myles-Lewis Skelly",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마일스 루이스 스켈리",
-     "count": 1
-    },
-    {
-     "ko": "마일스 루이스-스켈리",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Dougie Freedman",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "더그 프리드먼",
-     "count": 1
-    },
-    {
-     "ko": "더기 프리드먼",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Bühl",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "불",
-     "count": 1
-    },
-    {
-     "ko": "뷜",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Sergio Akieme",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "세르히오 아키에메",
-     "count": 1
-    },
-    {
-     "ko": "세르지오 아키메",
      "count": 1
     }
    ]
@@ -1042,15 +980,15 @@
    ]
   },
   {
-   "en": "Kevin Schade",
+   "en": "Marcus Thuram",
    "dictionary": null,
    "variants": [
     {
-     "ko": "케빈 셰이드",
+     "ko": "마커스 튀람",
      "count": 1
     },
     {
-     "ko": "케빈 샤데",
+     "ko": "마커스 튀랑",
      "count": 1
     }
    ]
@@ -1060,11 +998,25 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "카세그레이라",
+     "ko": "네그레이라",
      "count": 1
     },
     {
-     "ko": "네그레이라",
+     "ko": "카세그레이라",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Kevin Schade",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "케빈 셰이드",
+     "count": 1
+    },
+    {
+     "ko": "케빈 샤데",
      "count": 1
     }
    ]
@@ -1292,8 +1244,8 @@
    "llm": 582
   },
   "2026-12-24": {
-   "collected": 416,
-   "llm": 416
+   "collected": 515,
+   "llm": 515
   }
  },
  "llmErrors": []

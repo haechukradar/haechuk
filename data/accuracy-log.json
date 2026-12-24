@@ -412,5 +412,84 @@
     "leadHours": 1.1
    }
   }
+ },
+ {
+  "slug": "richarlison-trabzonspor-transfer",
+  "title": "리샬리송 트라브존스포르 이적 합의",
+  "players": [
+   "mohamed-salah"
+  ],
+  "transfer": {
+   "player": "리샬리송",
+   "from": "토트넘",
+   "to": "트라브존스포르"
+  },
+  "result": "done",
+  "inferred": false,
+  "manual": false,
+  "note": null,
+  "resolvedAt": "2026-12-24T12:42:38.000Z",
+  "firstReportAt": "2026-12-21T10:08:23.000Z",
+  "durationDays": 3.1,
+  "scoredAt": "2026-12-24T14:41:26.796Z",
+  "revision": 0,
+  "scores": [
+   {
+    "source": "fblondon",
+    "tier": 3,
+    "lastStage": "done",
+    "author": "Matt Maltby",
+    "prediction": "success",
+    "hit": true,
+    "firstSignalAt": "2026-12-21T10:08:23.000Z",
+    "leadHours": 74.6
+   },
+   {
+    "source": "bbc",
+    "tier": 1,
+    "lastStage": "agreement",
+    "author": null,
+    "prediction": "success",
+    "hit": true,
+    "firstSignalAt": "2026-12-21T10:44:59.000Z",
+    "leadHours": 74
+   },
+   {
+    "source": "as",
+    "tier": 2,
+    "lastStage": "interest",
+    "author": "Eduardo Burgos Rodríguez",
+    "excluded": "interest-only"
+   },
+   {
+    "source": "lequipe",
+    "tier": 2,
+    "lastStage": "done",
+    "author": "Elliot Radix",
+    "prediction": "success",
+    "hit": true,
+    "firstSignalAt": "2026-12-21T14:02:00.000Z",
+    "leadHours": 70.7
+   },
+   {
+    "source": "record",
+    "tier": 2,
+    "lastStage": "agreement",
+    "author": null,
+    "prediction": "success",
+    "hit": true,
+    "firstSignalAt": "2026-12-22T13:52:16.000Z",
+    "leadHours": 46.8
+   }
+  ],
+  "summary": {
+   "scored": 4,
+   "hits": 4,
+   "excluded": 1,
+   "firstCorrect": {
+    "source": "fblondon",
+    "leadHours": 74.6
+   }
+  }
  }
 ]
