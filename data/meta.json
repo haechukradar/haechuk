@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T23:01:25.991Z",
+ "updatedAt": "2026-12-24T01:55:49.032Z",
  "hot": [
   "ronaldo-al-nassr-award",
   "prestianni-benfica-contract",
@@ -88,7 +88,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 4,
    "authorRate": 0
   },
   "espn": {
@@ -124,13 +124,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 2,
    "authorRate": 78
   },
   "fblondon": {
@@ -148,7 +148,7 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
@@ -178,7 +178,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 10,
    "authorRate": 0
   },
   "fotomac": {
@@ -195,7 +195,7 @@
   },
   "stoke": {
    "ok": true,
-   "items": 9,
+   "items": 8,
    "added": 0,
    "authorRate": 100
   },
@@ -208,7 +208,7 @@
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "star": {
@@ -220,12 +220,12 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 11,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -233,7 +233,7 @@
  "playerCandidates": [
   {
    "name": "프레스티아니",
-   "count": 50
+   "count": 51
   },
   {
    "name": "다비드 라야",
@@ -305,11 +305,11 @@
   },
   {
    "name": "주앙 펠릭스",
-   "count": 27
+   "count": 28
   },
   {
    "name": "마테타",
-   "count": 25
+   "count": 26
   },
   {
    "name": "브래들리 바르콜라",
@@ -353,8 +353,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 218,
-  "singleArticleRate": 56,
+  "recentIssues": 217,
+  "singleArticleRate": 57,
   "broad": [
    {
     "slug": "chelsea-aston-villa-2026-12-20",
@@ -506,20 +506,6 @@
    ]
   },
   {
-   "en": "Blessin",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "블레신",
-     "count": 3
-    },
-    {
-     "ko": "블레싱",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Emery",
    "dictionary": null,
    "variants": [
@@ -576,6 +562,20 @@
     {
      "ko": "이반 토니",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Blessin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "블레신",
+     "count": 2
+    },
+    {
+     "ko": "블레싱",
+     "count": 1
     }
    ]
   },
@@ -648,11 +648,11 @@
      "count": 1
     },
     {
-     "ko": "셴 람멘스",
+     "ko": "람멘스",
      "count": 1
     },
     {
-     "ko": "람멘스",
+     "ko": "셴 람멘스",
      "count": 1
     }
    ]
@@ -1216,8 +1216,8 @@
    "llm": 582
   },
   "2026-12-24": {
-   "collected": 206,
-   "llm": 206
+   "collected": 223,
+   "llm": 223
   }
  },
  "llmErrors": []
