@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-24T05:11:30.650Z",
+ "updatedAt": "2026-12-24T08:20:43.164Z",
  "hot": [
   "man-utd-affairs-relegation-odds",
   "ronaldo-al-nassr-award",
-  "prestianni-benfica-contract",
+  "oreilly-man-city-contract",
   "ngumoha-liverpool-contract"
  ],
  "days": [
@@ -77,7 +77,7 @@
   "bbc": {
    "ok": true,
    "items": 82,
-   "added": 0,
+   "added": 4,
    "authorRate": 0
   },
   "guardian": {
@@ -87,7 +87,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 8,
    "authorRate": 0
   },
   "espn": {
@@ -99,7 +99,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 2,
+   "added": 3,
    "authorRate": 0
   },
   "marca": {
@@ -123,37 +123,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 3,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 1,
-   "authorRate": 78
+   "added": 3,
+   "authorRate": 74
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 3,
+   "added": 0,
    "authorRate": 80
   },
   "waz": {
@@ -177,37 +177,37 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 11,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 4,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 8,
-   "added": 0,
+   "items": 9,
+   "added": 1,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "star": {
@@ -224,15 +224,15 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 0,
-   "added": 0,
+   "items": 11,
+   "added": 11,
    "authorRate": 0
   }
  },
  "playerCandidates": [
   {
    "name": "프레스티아니",
-   "count": 52
+   "count": 53
   },
   {
    "name": "다비드 라야",
@@ -352,34 +352,16 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 217,
-  "singleArticleRate": 56,
+  "recentIssues": 212,
+  "singleArticleRate": 58,
   "broad": [
    {
     "slug": "chelsea-aston-villa-2026-12-20",
-    "count": 41
+    "count": 39
    }
   ]
  },
  "nameReport": [
-  {
-   "en": "David Moyes",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "모예스",
-     "count": 9
-    },
-    {
-     "ko": "데이비드 모예스",
-     "count": 7
-    },
-    {
-     "ko": "모이스",
-     "count": 1
-    }
-   ]
-  },
   {
    "en": "Alysson",
    "dictionary": null,
@@ -394,6 +376,24 @@
     },
     {
      "ko": "앨리슨",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "David Moyes",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "모예스",
+     "count": 8
+    },
+    {
+     "ko": "데이비드 모예스",
+     "count": 7
+    },
+    {
+     "ko": "모이스",
      "count": 1
     }
    ]
@@ -427,6 +427,28 @@
    ]
   },
   {
+   "en": "Matthias Jaissle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "야이슬레",
+     "count": 3
+    },
+    {
+     "ko": "마티아스 야이슬레",
+     "count": 2
+    },
+    {
+     "ko": "마티아스 야일레",
+     "count": 1
+    },
+    {
+     "ko": "매티아스 야일레",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Keith Wyness",
    "dictionary": null,
    "variants": [
@@ -436,29 +458,21 @@
     },
     {
      "ko": "키스 와이네스",
-     "count": 1
+     "count": 2
     }
    ]
   },
   {
-   "en": "Ryan Giggs",
+   "en": "Alan Shearer",
    "dictionary": null,
    "variants": [
     {
-     "ko": "기그스",
+     "ko": "앨런 시어러",
+     "count": 3
+    },
+    {
+     "ko": "앨런 셔러",
      "count": 2
-    },
-    {
-     "ko": "라이언 긱스",
-     "count": 1
-    },
-    {
-     "ko": "라이언 기그스",
-     "count": 1
-    },
-    {
-     "ko": "긱스",
-     "count": 1
     }
    ]
   },
@@ -505,6 +519,42 @@
    ]
   },
   {
+   "en": "Ivan Toney",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "이반 토니",
+     "count": 3
+    },
+    {
+     "ko": "아이번 토니",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Ryan Giggs",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "라이언 긱스",
+     "count": 1
+    },
+    {
+     "ko": "기그스",
+     "count": 1
+    },
+    {
+     "ko": "라이언 기그스",
+     "count": 1
+    },
+    {
+     "ko": "긱스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Emery",
    "dictionary": null,
    "variants": [
@@ -546,48 +596,6 @@
     },
     {
      "ko": "바너스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Ivan Toney",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아이번 토니",
-     "count": 2
-    },
-    {
-     "ko": "이반 토니",
-     "count": 2
-    }
-   ]
-  },
-  {
-   "en": "Blessin",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "블레신",
-     "count": 2
-    },
-    {
-     "ko": "블레싱",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Alan Shearer",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "앨런 셔러",
-     "count": 2
-    },
-    {
-     "ko": "앨런 시어러",
      "count": 1
     }
    ]
@@ -685,6 +693,20 @@
    ]
   },
   {
+   "en": "Blessin",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "블레신",
+     "count": 1
+    },
+    {
+     "ko": "블레싱",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Myles-Lewis Skelly",
    "dictionary": null,
    "variants": [
@@ -741,20 +763,6 @@
    ]
   },
   {
-   "en": "Merson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "메르송",
-     "count": 1
-    },
-    {
-     "ko": "머슨",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Milos Kerkez",
    "dictionary": null,
    "variants": [
@@ -792,20 +800,6 @@
     },
     {
      "ko": "회이네스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Arthur Sales",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아서 세일스",
-     "count": 1
-    },
-    {
-     "ko": "아르튀르 살레스",
      "count": 1
     }
    ]
@@ -1002,6 +996,20 @@
     },
     {
      "ko": "이탈리아노",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Kevin Schade",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "케빈 샤데",
+     "count": 1
+    },
+    {
+     "ko": "케빈 셰이드",
      "count": 1
     }
    ]
@@ -1229,8 +1237,8 @@
    "llm": 582
   },
   "2026-12-24": {
-   "collected": 243,
-   "llm": 243
+   "collected": 305,
+   "llm": 305
   }
  },
  "llmErrors": []
