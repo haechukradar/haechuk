@@ -1,11 +1,8 @@
 {
- "updatedAt": "2026-12-25T01:20:03.731Z",
+ "updatedAt": "2026-12-25T05:16:47.648Z",
  "hot": [
-  "richarlison-trabzonspor-transfer",
   "man-utd-affairs-pochettino-january",
-  "ronaldo-al-nassr-award",
-  "maradona-incident",
-  "luis-enrique-psg-relationship"
+  "richarlison-trabzonspor-transfer"
  ],
  "days": [
   "2026-10-18",
@@ -79,7 +76,7 @@
   "bbc": {
    "ok": true,
    "items": 81,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -94,14 +91,14 @@
   },
   "espn": {
    "ok": true,
-   "items": 25,
-   "added": 18,
-   "authorRate": 80
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 3,
    "authorRate": 0
   },
   "marca": {
@@ -143,7 +140,7 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 5,
    "authorRate": 100
   },
   "lecho": {
@@ -177,13 +174,15 @@
    "authorRate": 100
   },
   "record": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "items": 20,
+   "added": 2,
+   "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 5,
    "authorRate": 0
   },
   "hln": {
@@ -207,7 +206,7 @@
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 0,
    "authorRate": 97
   },
   "star": {
@@ -626,20 +625,6 @@
    ]
   },
   {
-   "en": "Harvey Barnes",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "하비 반스",
-     "count": 2
-    },
-    {
-     "ko": "해리 반스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Afonso Figueiredo",
    "dictionary": null,
    "variants": [
@@ -1010,6 +995,20 @@
      "count": 1
     }
    ]
+  },
+  {
+   "en": "Harvey Barnes",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "해리 반스",
+     "count": 1
+    },
+    {
+     "ko": "하비 반스",
+     "count": 1
+    }
+   ]
   }
  ],
  "daily": {
@@ -1238,8 +1237,8 @@
    "llm": 515
   },
   "2026-12-25": {
-   "collected": 114,
-   "llm": 114
+   "collected": 129,
+   "llm": 129
   }
  },
  "llmErrors": []
