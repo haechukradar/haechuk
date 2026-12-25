@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-24T23:06:49.782Z",
+ "updatedAt": "2026-12-25T01:20:03.731Z",
  "hot": [
   "richarlison-trabzonspor-transfer",
-  "ipswich-manager-future",
+  "man-utd-affairs-pochettino-january",
+  "ronaldo-al-nassr-award",
   "maradona-incident",
-  "luis-enrique-psg-relationship",
-  "man-utd-affairs-relegation-odds"
+  "luis-enrique-psg-relationship"
  ],
  "days": [
   "2026-10-18",
@@ -79,7 +79,7 @@
   "bbc": {
    "ok": true,
    "items": 81,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -94,9 +94,9 @@
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 25,
+   "added": 18,
+   "authorRate": 80
   },
   "athletic": {
    "ok": true,
@@ -194,7 +194,7 @@
   },
   "stoke": {
    "ok": true,
-   "items": 10,
+   "items": 7,
    "added": 0,
    "authorRate": 100
   },
@@ -224,7 +224,7 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 6,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -308,7 +308,7 @@
   },
   {
    "name": "마테타",
-   "count": 26
+   "count": 27
   },
   {
    "name": "브래들리 바르콜라",
@@ -352,25 +352,11 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 193,
-  "singleArticleRate": 57,
+  "recentIssues": 190,
+  "singleArticleRate": 56,
   "broad": []
  },
  "nameReport": [
-  {
-   "en": "Alysson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "알리송",
-     "count": 6
-    },
-    {
-     "ko": "앨리슨",
-     "count": 1
-    }
-   ]
-  },
   {
    "en": "Keith Wyness",
    "dictionary": null,
@@ -447,6 +433,20 @@
     },
     {
      "ko": "조제 치에이라",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Alysson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "알리송",
+     "count": 5
+    },
+    {
+     "ko": "앨리슨",
      "count": 1
     }
    ]
@@ -640,20 +640,6 @@
    ]
   },
   {
-   "en": "Frank Lampard",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "프랭크 램파드",
-     "count": 2
-    },
-    {
-     "ko": "프랭크 램퍼드",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Afonso Figueiredo",
    "dictionary": null,
    "variants": [
@@ -830,6 +816,20 @@
    ]
   },
   {
+   "en": "Frank Lampard",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "프랭크 램퍼드",
+     "count": 1
+    },
+    {
+     "ko": "프랭크 램파드",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Wendie Renard",
    "dictionary": null,
    "variants": [
@@ -867,6 +867,20 @@
     },
     {
      "ko": "콜 갤러거",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Darwin Nunez",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "다윈 누녜스",
+     "count": 1
+    },
+    {
+     "ko": "다르윈 누녜스",
      "count": 1
     }
    ]
@@ -1224,8 +1238,8 @@
    "llm": 515
   },
   "2026-12-25": {
-   "collected": 94,
-   "llm": 94
+   "collected": 114,
+   "llm": 114
   }
  },
  "llmErrors": []
