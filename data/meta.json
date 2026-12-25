@@ -1,6 +1,9 @@
 {
- "updatedAt": "2026-12-25T15:28:23.447Z",
+ "updatedAt": "2026-12-25T20:47:46.805Z",
  "hot": [
+  "newcastle-man-city-2026-12-22",
+  "balogun-man-utd-transfer",
+  "ramsey-championship-manager-appointment",
   "man-utd-affairs-relegation-odds"
  ],
  "days": [
@@ -76,7 +79,7 @@
   "bbc": {
    "ok": true,
    "items": 85,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -86,14 +89,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 23,
+   "added": 4,
+   "authorRate": 83
   },
   "athletic": {
    "ok": true,
@@ -110,7 +113,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 15,
+   "added": 6,
    "authorRate": 100
   },
   "gazzetta": {
@@ -128,13 +131,13 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 2,
-   "authorRate": 76
+   "added": 8,
+   "authorRate": 82
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "men": {
@@ -146,7 +149,7 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
@@ -170,25 +173,23 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 6,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
@@ -206,25 +207,25 @@
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 10,
    "authorRate": 97
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 8,
-   "added": 8,
+   "items": 6,
+   "added": 6,
    "authorRate": 0
   }
  },
@@ -266,11 +267,11 @@
    "count": 32
   },
   {
-   "name": "다비드 라야",
-   "count": 30
+   "name": "마테타",
+   "count": 31
   },
   {
-   "name": "마테타",
+   "name": "다비드 라야",
    "count": 30
   },
   {
@@ -318,15 +319,15 @@
    "count": 23
   },
   {
+   "name": "루이스 수아레스",
+   "count": 22
+  },
+  {
    "name": "리샤를리송",
    "count": 22
   },
   {
    "name": "반 다이크",
-   "count": 21
-  },
-  {
-   "name": "루이스 수아레스",
    "count": 21
   },
   {
@@ -339,20 +340,20 @@
   },
   {
    "name": "티에르노 배리",
-   "count": 19
+   "count": 20
+  },
+  {
+   "name": "발로군",
+   "count": 20
   },
   {
    "name": "우파메카노",
    "count": 19
-  },
-  {
-   "name": "각포",
-   "count": 19
   }
  ],
  "issueHealth": {
-  "recentIssues": 163,
-  "singleArticleRate": 51,
+  "recentIssues": 141,
+  "singleArticleRate": 47,
   "broad": []
  },
  "nameReport": [
@@ -379,20 +380,6 @@
     {
      "ko": "자이슬레",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Keith Wyness",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "키스 와이니스",
-     "count": 4
-    },
-    {
-     "ko": "키스 와이네스",
-     "count": 3
     }
    ]
   },
@@ -449,6 +436,24 @@
     {
      "ko": "스테판 보손",
      "count": 1
+    },
+    {
+     "ko": "스테판 보송",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Keith Wyness",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "키스 와이니스",
+     "count": 4
+    },
+    {
+     "ko": "키스 와이네스",
+     "count": 2
     }
    ]
   },
@@ -573,15 +578,29 @@
    ]
   },
   {
-   "en": "Barry",
+   "en": "Thierno Barry",
    "dictionary": null,
    "variants": [
     {
-     "ko": "배리",
+     "ko": "티에르노 배리",
      "count": 2
     },
     {
-     "ko": "베리",
+     "ko": "티에르노 바리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Mourinho",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "무리뉴",
+     "count": 2
+    },
+    {
+     "ko": "모리뉴",
      "count": 1
     }
    ]
@@ -657,6 +676,20 @@
    ]
   },
   {
+   "en": "Lammens",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "렘멘스",
+     "count": 1
+    },
+    {
+     "ko": "램멘스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Conor Gallagher",
    "dictionary": null,
    "variants": [
@@ -680,20 +713,6 @@
     },
     {
      "ko": "다르윈 누녜스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르쿠 실바",
-     "count": 1
-    },
-    {
-     "ko": "마르코 실바",
      "count": 1
     }
    ]
@@ -755,85 +774,15 @@
    ]
   },
   {
-   "en": "Isaksen",
+   "en": "Barry",
    "dictionary": null,
    "variants": [
     {
-     "ko": "이선센",
+     "ko": "배리",
      "count": 1
     },
     {
-     "ko": "이사크센",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Italiano",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "이타리아노",
-     "count": 1
-    },
-    {
-     "ko": "이탈리아노",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Luca Williams-Barnett",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "루카 윌리엄스-반넷",
-     "count": 1
-    },
-    {
-     "ko": "루카 윌리엄스바넷",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marcus Thuram",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마커스 튀람",
-     "count": 1
-    },
-    {
-     "ko": "마커스 튀랑",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Alysson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "알리송",
-     "count": 1
-    },
-    {
-     "ko": "앨리슨",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Thierno Barry",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "티에르노 배리",
-     "count": 1
-    },
-    {
-     "ko": "티에르노 바리",
+     "ko": "베리",
      "count": 1
     }
    ]
@@ -890,6 +839,34 @@
     },
     {
      "ko": "하비 반스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Aaron Ramsey",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아론 램지",
+     "count": 1
+    },
+    {
+     "ko": "아런 램지",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Kai Rooney",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "케이 루니",
+     "count": 1
+    },
+    {
+     "ko": "카이 루니",
      "count": 1
     }
    ]
@@ -1125,8 +1102,8 @@
    "llm": 210
   },
   "2026-12-26": {
-   "collected": 59,
-   "llm": 59
+   "collected": 117,
+   "llm": 117
   }
  },
  "llmErrors": []

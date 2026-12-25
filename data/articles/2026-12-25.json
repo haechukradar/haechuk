@@ -539,6 +539,32 @@
   "issue": null
  },
  {
+  "id": "09ef5fb17618",
+  "url": "https://as.com/futbol/primera/garces-aniversario-en-el-ojo-del-huracan-f202612-n/",
+  "title": "Garcés, aniversario en el ojo del huracán",
+  "source": "as",
+  "publishedAt": "2026-12-25T13:33:04.000Z",
+  "author": "Abraham Martínez",
+  "collectedAt": "2026-12-25T20:47:46.805Z",
+  "ko": "가르세스, 데뷔 기념일 논란의 중심에",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "otherClubs": [],
+  "players": [
+   "가르세스"
+  ],
+  "managers": [],
+  "league": "other",
+  "credited": null,
+  "enrichedBy": "llm",
+  "transfer": null,
+  "playerTags": [],
+  "playerVia": {},
+  "promptVersion": 9,
+  "issue": null
+ },
+ {
   "id": "db0bb1ec7b8a",
   "url": "https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n/",
   "title": "La afición está con Mou",
@@ -691,6 +717,73 @@
   "playerVia": {},
   "promptVersion": 9,
   "issue": null
+ },
+ {
+  "id": "4817220f0855",
+  "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+  "title": "Lammens insists Man United vs. Forest is 'most important of our lives'",
+  "source": "espn",
+  "publishedAt": "2026-12-25T12:47:31.000Z",
+  "author": "PA",
+  "collectedAt": "2026-12-25T20:47:46.805Z",
+  "ko": "램멘스, 맨유 대 포레스트전 \"우리 인생에서 가장 중요한 경기\"",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "man-utd",
+   "nottingham-forest"
+  ],
+  "otherClubs": [],
+  "players": [
+   "램멘스"
+  ],
+  "managers": [],
+  "league": "epl",
+  "credited": null,
+  "enrichedBy": "llm",
+  "transfer": null,
+  "playerTags": [],
+  "playerVia": {},
+  "promptVersion": 9,
+  "names": [
+   [
+    "Lammens",
+    "램멘스"
+   ]
+  ],
+  "issue": "man-utd-nottingham-forest-2026-12-23"
+ },
+ {
+  "id": "51dc884f547e",
+  "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+  "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+  "source": "espn",
+  "publishedAt": "2026-12-25T12:47:28.000Z",
+  "author": "Ryan O'Hanlon",
+  "collectedAt": "2026-12-25T20:47:46.805Z",
+  "ko": "마르티네스 미국 대표팀 감독 선임은 세 가지 이유로 큰 위험",
+  "category": "manager",
+  "stage": null,
+  "clubs": [],
+  "otherClubs": [],
+  "players": [],
+  "managers": [
+   "로베르토 마르티네스"
+  ],
+  "league": "other",
+  "credited": null,
+  "enrichedBy": "llm",
+  "transfer": null,
+  "playerTags": [],
+  "playerVia": {},
+  "promptVersion": 9,
+  "names": [
+   [
+    "Martínez",
+    "마르티네스"
+   ]
+  ],
+  "issue": "martinez-usa-appointment"
  },
  {
   "id": "baa392b1758b",
@@ -2743,6 +2836,50 @@
   "issue": null
  },
  {
+  "id": "f1b80f508c4e",
+  "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+  "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+  "source": "espn",
+  "publishedAt": "2026-12-25T08:38:12.000Z",
+  "author": null,
+  "collectedAt": "2026-12-25T20:47:46.805Z",
+  "ko": "아스널, 비니시우스 임대 영입 관심 보도",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "arsenal"
+  ],
+  "otherClubs": [
+   "레알 마드리드"
+  ],
+  "players": [
+   "비니시우스 주니오르"
+  ],
+  "managers": [],
+  "league": "laliga",
+  "credited": null,
+  "enrichedBy": "llm",
+  "transfer": {
+   "player": "비니시우스 주니오르",
+   "from": "레알 마드리드",
+   "to": "아스널"
+  },
+  "playerTags": [
+   "vinicius-junior"
+  ],
+  "playerVia": {
+   "vinicius-junior": "fullname"
+  },
+  "promptVersion": 9,
+  "names": [
+   [
+    "Vinícius Júnior",
+    "비니시우스 주니오르"
+   ]
+  ],
+  "issue": null
+ },
+ {
   "id": "629993915b38",
   "url": "https://rp-online.de/sport/fussball/borussia/aretz-bereitet-gladbach-fans-auf-debatten-vor-sind-in-einer-neuen-zeit_aid-160538129",
   "title": "Borussias Geschäftsführer: Aretz bereitet Gladbach-Fans auf Debatten vor – „Sind in einer neuen Zeit“",
@@ -2872,6 +3009,30 @@
     "장필리프 마테타"
    ]
   ],
+  "issue": null
+ },
+ {
+  "id": "a0c344e01d6d",
+  "url": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
+  "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
+  "source": "espn",
+  "publishedAt": "2026-12-25T08:29:37.000Z",
+  "author": "Ryan Rosenblatt",
+  "collectedAt": "2026-12-25T20:47:46.805Z",
+  "ko": "ESPN, 프리미어리그 구단 홈·원정·서드 유니폼 베스트 선정",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "otherClubs": [],
+  "players": [],
+  "managers": [],
+  "league": "epl",
+  "credited": null,
+  "enrichedBy": "llm",
+  "transfer": null,
+  "playerTags": [],
+  "playerVia": {},
+  "promptVersion": 9,
   "issue": null
  },
  {
