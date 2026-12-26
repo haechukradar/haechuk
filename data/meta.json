@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-26T03:21:43.761Z",
+ "updatedAt": "2026-12-26T06:31:46.215Z",
  "hot": [
   "epl-affairs-unlicensed-bookies-sponsorship",
-  "newcastle-man-city-2026-12-22"
+  "chelsea-coventry-2026-12-26"
  ],
  "days": [
   "2026-10-18",
@@ -76,8 +76,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 85,
-   "added": 0,
+   "items": 87,
+   "added": 3,
    "authorRate": 0
   },
   "guardian": {
@@ -99,7 +99,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 4,
    "authorRate": 0
   },
   "marca": {
@@ -129,31 +129,31 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 1,
    "authorRate": 82
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 5,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 3,
    "authorRate": 83
   },
   "waz": {
@@ -177,13 +177,13 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 6,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 6,
    "authorRate": 0
   },
   "hln": {
@@ -194,20 +194,20 @@
   },
   "stoke": {
    "ok": true,
-   "items": 7,
-   "added": 0,
+   "items": 8,
+   "added": 1,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 2,
    "authorRate": 97
   },
   "star": {
@@ -352,8 +352,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 141,
-  "singleArticleRate": 50,
+  "recentIssues": 139,
+  "singleArticleRate": 48,
   "broad": []
  },
  "nameReport": [
@@ -676,20 +676,6 @@
    ]
   },
   {
-   "en": "Zalazar",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "잘라자르",
-     "count": 1
-    },
-    {
-     "ko": "잘라잘",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Barry",
    "dictionary": null,
    "variants": [
@@ -783,6 +769,20 @@
     },
     {
      "ko": "아런 램지",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Zhegrova",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "츠베그로바",
+     "count": 1
+    },
+    {
+     "ko": "제그로바",
      "count": 1
     }
    ]
@@ -1032,8 +1032,8 @@
    "llm": 210
   },
   "2026-12-26": {
-   "collected": 163,
-   "llm": 163
+   "collected": 200,
+   "llm": 200
   }
  },
  "llmErrors": []
