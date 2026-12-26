@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-26T09:41:40.458Z",
+ "updatedAt": "2026-12-26T12:51:59.299Z",
  "hot": [
+  "sunderland-everton-injury",
   "newcastle-man-city-2026-12-22",
   "epl-affairs-unlicensed-bookies-sponsorship",
   "hull-city-liverpool-2026-12-23",
-  "man-city-affairs-charges"
+  "aston-villa-leeds-2026-12-26"
  ],
  "days": [
   "2026-10-18",
@@ -78,8 +79,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 84,
-   "added": 3,
+   "items": 78,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -89,19 +90,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 9,
+   "added": 4,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 18,
+   "added": 5,
+   "authorRate": 94
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -113,7 +114,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 1,
+   "added": 18,
    "authorRate": 100
   },
   "gazzetta": {
@@ -125,19 +126,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 5,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 8,
+   "added": 4,
    "authorRate": 78
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 4,
    "authorRate": 100
   },
   "men": {
@@ -149,13 +150,13 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 2,
+   "added": 0,
    "authorRate": 85
   },
   "waz": {
@@ -173,14 +174,12 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 20,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
@@ -191,7 +190,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 3,
    "authorRate": 100
   },
   "stoke": {
@@ -203,14 +202,14 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 3,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 30,
-   "added": 7,
-   "authorRate": 97
+   "items": 27,
+   "added": 5,
+   "authorRate": 96
   },
   "star": {
    "ok": true,
@@ -221,13 +220,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 4,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 7,
-   "added": 7,
+   "items": 3,
+   "added": 3,
    "authorRate": 0
   }
  },
@@ -270,6 +269,10 @@
   },
   {
    "name": "마테타",
+   "count": 32
+  },
+  {
+   "name": "파블리디스",
    "count": 31
   },
   {
@@ -278,10 +281,6 @@
   },
   {
    "name": "노이어",
-   "count": 30
-  },
-  {
-   "name": "파블리디스",
    "count": 30
   },
   {
@@ -354,8 +353,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 141,
-  "singleArticleRate": 50,
+  "recentIssues": 140,
+  "singleArticleRate": 49,
   "broad": []
  },
  "nameReport": [
@@ -379,7 +378,7 @@
    "variants": [
     {
      "ko": "야이슬레",
-     "count": 4
+     "count": 5
     },
     {
      "ko": "마티아스 야이슬레",
@@ -472,12 +471,12 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "키스 와이니스",
-     "count": 4
-    },
-    {
      "ko": "키스 와이네스",
      "count": 3
+    },
+    {
+     "ko": "키스 와이니스",
+     "count": 2
     }
    ]
   },
@@ -496,20 +495,6 @@
    ]
   },
   {
-   "en": "Ivan Toney",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아이번 토니",
-     "count": 2
-    },
-    {
-     "ko": "이반 토니",
-     "count": 2
-    }
-   ]
-  },
-  {
    "en": "Thierno Barry",
    "dictionary": null,
    "variants": [
@@ -520,6 +505,20 @@
     {
      "ko": "티에르노 바리",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Antonio Nusa",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "안토니 누사",
+     "count": 3
+    },
+    {
+     "ko": "안토니오 누사",
+     "count": 1
     }
    ]
   },
@@ -561,24 +560,6 @@
     },
     {
      "ko": "마일스 루이스스켈리",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Frank Lampard",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "프랭크 램퍼드",
-     "count": 1
-    },
-    {
-     "ko": "프랭크 램파드",
-     "count": 1
-    },
-    {
-     "ko": "램퍼드",
      "count": 1
     }
    ]
@@ -649,34 +630,6 @@
     },
     {
      "ko": "웬디 르나르",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Lammens",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "렘멘스",
-     "count": 1
-    },
-    {
-     "ko": "램멘스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Conor Gallagher",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "콘도르 갤러거",
-     "count": 1
-    },
-    {
-     "ko": "콜 갤러거",
      "count": 1
     }
    ]
@@ -1052,8 +1005,8 @@
    "llm": 210
   },
   "2026-12-26": {
-   "collected": 279,
-   "llm": 279
+   "collected": 341,
+   "llm": 341
   }
  },
  "llmErrors": []

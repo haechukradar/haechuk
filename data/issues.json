@@ -1,17 +1,77 @@
 [
  {
+  "slug": "manzambi-injury",
+  "mode": "llm",
+  "titleKo": "만잠비 외측 인대 부상, 애스턴 빌라 박싱데이 경기",
+  "createdAt": "2026-12-26T12:51:59.299Z",
+  "updatedAt": "2026-12-26T12:51:59.299Z",
+  "category": "injury",
+  "stage": null,
+  "clubs": [
+   "aston-villa"
+  ],
+  "players": [
+   "만잠비"
+  ],
+  "sig": [
+   "manzambi",
+   "außenrist",
+   "jackson",
+   "boxing"
+  ],
+  "articles": [
+   {
+    "id": "696bd41dc145",
+    "url": "https://www.kicker.de/villa-gegen-leeds-2026-premier-league-5213430/spielbericht#omrss",
+    "title": "LIVE! Manzambi per Außenrist auf Jackson: Villa eröffnet den Boxing Day",
+    "ko": "만잠비 외측 인대 부상…빌라 박싱데이 경기 진행 중",
+    "source": "kicker",
+    "publishedAt": "2026-12-26T12:51:59.299Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "만잠비"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.6,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "키커",
+   "source": "kicker",
+   "at": "2026-12-26T12:51:59.299Z",
+   "viaQuote": false
+  },
+  "headline": "LIVE! Manzambi per Außenrist auf Jackson: Villa eröffnet den Boxing Day"
+ },
+ {
   "slug": "club-brugge-charleroi-2026-12-26",
   "mode": "llm",
   "titleKo": "클럽 브뤼허 대 샤를루아 경기 라인업",
   "createdAt": "2026-12-26T09:09:00.000Z",
-  "updatedAt": "2026-12-26T09:09:00.000Z",
+  "updatedAt": "2026-12-26T12:49:00.000Z",
   "category": "match",
   "stage": null,
   "clubs": [
    "club-brugge"
   ],
   "players": [
-   "얀 비르길리"
+   "얀 비르길리",
+   "좀머",
+   "샤이들러"
   ],
   "sig": [
    "wordt",
@@ -40,11 +100,32 @@
     "playerTags": [],
     "author": "Redactie",
     "transfer": null
+   },
+   {
+    "id": "d3bd56aca8d0",
+    "url": "https://www.hln.be/jupiler-pro-league/live-eerste-echte-kans-is-voor-charleroi-sommer-moet-plat-op-poging-scheidler~aec226ce/",
+    "title": "LIVE. Eerste échte kans is voor Charleroi! Sommer moet plat op poging Scheidler",
+    "ko": "샤를루아 첫 실질 찬스…좀머 긴장 속 샤이들러 슈팅 대응",
+    "source": "hln",
+    "publishedAt": "2026-12-26T12:49:00.000Z",
+    "credited": null,
+    "clubs": [
+     "club-brugge"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "좀머",
+     "샤이들러"
+    ],
+    "playerTags": [],
+    "author": "Redactie",
+    "transfer": null
    }
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.55,
+  "score": 0.32,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -56,107 +137,14 @@
    "at": "2026-12-26T09:09:00.000Z",
    "viaQuote": false
   },
-  "headline": "LIVE (13u30). Wordt Jan Virgili na z’n assist tegen Union beloond met basisplaats? Dit zijn de vermoedelijke opstellingen voor Club-Charleroi"
- },
- {
-  "slug": "epl-affairs-unlicensed-bookies-sponsorship",
-  "mode": "llm",
-  "titleKo": "EPL 구단들 무등록 도박업체 스폰서십 정리 요구",
-  "createdAt": "2026-12-26T00:01:00.000Z",
-  "updatedAt": "2026-12-26T09:00:03.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [],
-  "articles": [
-   {
-    "id": "fa955ec2c22b",
-    "url": "https://www.thesun.co.uk/sport/41505702/premier-league-clubs-axe-unlicensed-bookie-deals/",
-    "title": "Premier League clubs forced to axe sponsorship deals with unlicensed bookies",
-    "ko": "프리미어리그 11개 구단, 무등록 도박업체 스폰서 계약 파기 명령",
-    "source": "sun",
-    "publishedAt": "2026-12-26T00:01:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Martina Bet",
-    "transfer": null
-   },
-   {
-    "id": "01fa2396eeb5",
-    "url": "https://www.dailystar.co.uk/sport/football/11-premier-league-clubs-ordered-38012298",
-    "title": "11 Premier League clubs ordered to axe their sponsorship deals within months",
-    "ko": "프리미어리그 11개 구단, 수개월 내 스폰서 계약 파기 지시",
-    "source": "star",
-    "publishedAt": "2026-12-26T00:01:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Will Meakin-Durrant",
-    "transfer": null
-   },
-   {
-    "id": "a85ce7a6406d",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-    "title": "Unlicensed betting sponsors to be banned from Premier League",
-    "ko": "EPL, 무등록 도박업체 스폰서 전면 금지 추진",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T06:07:10.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "a1d25d89fb70",
-    "url": "https://www.lequipe.fr/Football/Actualites/Les-societes-de-jeux-non-autorisees-ne-pourront-plus-sponsoriser-des-clubs-de-premier-league-a-partir-d-aout-2027/1753246#at_medium=RSS_feeds",
-    "title": "Les sociétés de jeux non autorisées ne pourront plus sponsoriser des clubs de Premier League à partir d'août 2027",
-    "ko": "무허가 도박업체, 2027년 8월부터 프리미어리그 구단 스폰서 불가",
-    "source": "lequipe",
-    "publishedAt": "2026-12-26T09:00:03.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Vincent Villa",
-    "transfer": null
-   }
-  ],
-  "recentSources": 4,
-  "sourceCount": 4,
-  "score": 3.61,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "The Sun",
-   "source": "sun",
-   "at": "2026-12-26T00:01:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Unlicensed betting sponsors to be banned from Premier League"
+  "headline": "LIVE. Eerste échte kans is voor Charleroi! Sommer moet plat op poging Scheidler"
  },
  {
   "slug": "sunderland-everton-injury",
   "mode": "llm",
   "titleKo": "선덜랜드 에버턴전 부상 악재",
   "createdAt": "2026-12-22T14:28:00.000Z",
-  "updatedAt": "2026-12-26T08:56:52.000Z",
+  "updatedAt": "2026-12-26T12:44:09.000Z",
   "category": "injury",
   "stage": null,
   "clubs": [
@@ -242,11 +230,29 @@
     "playerTags": [],
     "author": "Ross Gregory",
     "transfer": null
+   },
+   {
+    "id": "8f57a1809db6",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-sunderland-channel-live-stream-35106353",
+    "title": "Is Everton vs Sunderland on TV? Channel and live stream details for 3pm kick-off",
+    "ko": "에버턴 대 선덜랜드 경기 중계 방법 안내",
+    "source": "lecho",
+    "publishedAt": "2026-12-26T12:44:09.000Z",
+    "credited": null,
+    "clubs": [
+     "everton"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Dan Burnham",
+    "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 2,
   "sourceCount": 3,
-  "score": 1.05,
+  "score": 2.56,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -258,14 +264,336 @@
    "at": "2026-12-22T14:28:00.000Z",
    "viaQuote": false
   },
-  "headline": "12 players could miss Everton vs Sunderland as 'significant' new injury confirmed"
+  "headline": "Is Everton vs Sunderland on TV? Channel and live stream details for 3pm kick-off"
+ },
+ {
+  "slug": "tottenham-bournemouth-2026-12-26",
+  "mode": "llm",
+  "titleKo": "토트넘 대 본머스 경기 예상 선발",
+  "createdAt": "2026-12-26T07:00:00.000Z",
+  "updatedAt": "2026-12-26T12:17:16.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "tottenham",
+   "bournemouth"
+  ],
+  "players": [],
+  "sig": [
+   "zerbi"
+  ],
+  "articles": [
+   {
+    "id": "d82ba0f47565",
+    "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-predicted-team-vs-bournemouth-35105278",
+    "title": "Tottenham predicted team vs Bournemouth - De Zerbi mixes line-up for double festive clash",
+    "ko": "토트넘 본머스전 예상 선발, 데 제르비 연말 연전 로테이션",
+    "source": "fblondon",
+    "publishedAt": "2026-12-26T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham",
+     "bournemouth"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Alasdair Gold",
+    "transfer": null
+   },
+   {
+    "id": "a77c0542660d",
+    "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-vs-bournemouth-live-goal-35084040",
+    "title": "Tottenham vs Bournemouth LIVE - Goal and score updates, confirmed team news, live stream details",
+    "ko": "토트넘 대 본머스 경기 실시간 중계와 확정 선발 정보",
+    "source": "fblondon",
+    "publishedAt": "2026-12-26T12:17:16.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Alasdair Gold",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.72,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football.London",
+   "source": "fblondon",
+   "at": "2026-12-26T07:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Tottenham predicted team vs Bournemouth - De Zerbi mixes line-up for double festive clash"
+ },
+ {
+  "slug": "alexander-arnold-bayern-transfer",
+  "mode": "llm",
+  "titleKo": "알렉산더아놀드 바이에른 이적설",
+  "createdAt": "2026-12-26T12:17:02.000Z",
+  "updatedAt": "2026-12-26T12:17:02.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [],
+  "players": [
+   "알렉산더아놀드"
+  ],
+  "sig": [
+   "arnold",
+   "saturday"
+  ],
+  "articles": [
+   {
+    "id": "294e1efc36c5",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+    "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+    "ko": "알렉산더아놀드, 바이에른 이적 연결설",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T12:17:02.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "알렉산더아놀드"
+    ],
+    "playerTags": [
+     "trent-alexander-arnold"
+    ],
+    "author": null,
+    "transfer": {
+     "player": "알렉산더아놀드",
+     "from": "레알 마드리드",
+     "to": "바이에른 뮌헨"
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.54,
+  "topTier": 4,
+  "stageHistory": [
+   {
+    "id": "294e1efc36c5",
+    "at": "2026-12-26T12:17:02.000Z",
+    "source": "bbc",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [
+   "trent-alexander-arnold"
+  ],
+  "transfer": {
+   "player": "알렉산더아놀드",
+   "from": "레알 마드리드",
+   "to": "바이에른 뮌헨"
+  },
+  "firstReport": {
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-12-26T12:17:02.000Z",
+   "viaQuote": false
+  },
+  "headline": "Alexander-Arnold linked with Bayern move - Saturday's gossip"
+ },
+ {
+  "slug": "arsenal-109m-transfer",
+  "mode": "llm",
+  "titleKo": "아스널 1억 900만 파운드 영입 승인",
+  "createdAt": "2026-12-26T11:41:40.000Z",
+  "updatedAt": "2026-12-26T11:41:40.000Z",
+  "category": "transfer",
+  "stage": "negotiation",
+  "clubs": [
+   "arsenal"
+  ],
+  "players": [],
+  "sig": [
+   "andrea",
+   "berta"
+  ],
+  "articles": [
+   {
+    "id": "4e4bd470b9cb",
+    "url": "https://www.football.london/arsenal-fc/transfer-news/even-stronger-andrea-berta-given-35106137",
+    "title": "'Even stronger' - Andrea Berta given green light to secure stunning £109m Arsenal transfer",
+    "ko": "아르테타 아스널 1억 900만 파운드 영입 추진 승인",
+    "source": "fblondon",
+    "publishedAt": "2026-12-26T11:41:40.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "transfer",
+    "stage": "negotiation",
+    "players": [],
+    "playerTags": [],
+    "author": "Sam Truelove",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.63,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "4e4bd470b9cb",
+    "at": "2026-12-26T11:41:40.000Z",
+    "source": "fblondon",
+    "from": null,
+    "to": "negotiation"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football.London",
+   "source": "fblondon",
+   "at": "2026-12-26T11:41:40.000Z",
+   "viaQuote": false
+  },
+  "headline": "'Even stronger' - Andrea Berta given green light to secure stunning £109m Arsenal transfer"
+ },
+ {
+  "slug": "pellegrini-chile-appointment",
+  "mode": "llm",
+  "titleKo": "칠레 대표팀 펠레그리니 감독 선임 관심",
+  "createdAt": "2026-12-26T11:16:56.000Z",
+  "updatedAt": "2026-12-26T11:16:56.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "pellegrini",
+   "betis"
+  ],
+  "articles": [
+   {
+    "id": "bd0acc04da8b",
+    "url": "https://as.com/futbol/chile-quiere-pescar-a-pellegrini-en-el-rio-revuelto-del-betis-f202612-n/",
+    "title": "Chile quiere pescar a Pellegrini en el río revuelto del Betis",
+    "ko": "칠레, 베티스 혼돈 틈타 펠레그리니 영입 노려",
+    "source": "as",
+    "publishedAt": "2026-12-26T11:16:56.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "José María López",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.52,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "AS",
+   "source": "as",
+   "at": "2026-12-26T11:16:56.000Z",
+   "viaQuote": false
+  },
+  "headline": "Chile quiere pescar a Pellegrini en el río revuelto del Betis"
+ },
+ {
+  "slug": "nagida-man-utd-transfer",
+  "mode": "llm",
+  "titleKo": "맨유 나기다 영입 관심",
+  "createdAt": "2026-12-26T11:13:55.000Z",
+  "updatedAt": "2026-12-26T11:13:55.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [
+   "나기다"
+  ],
+  "sig": [
+   "nagida"
+  ],
+  "articles": [
+   {
+    "id": "f06f8311b994",
+    "url": "https://www.footballinsider247.com/manchester-united/mahamadou-nagida-would-transform-man-uniteds-defence-his-stats-are-seriously-good",
+    "title": "Mahamadou Nagida would transform Man United's defence, his stats are seriously good",
+    "ko": "맨유 수비 보강 위해 나기다 주목",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T11:13:55.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "나기다"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "나기다",
+     "from": null,
+     "to": "맨체스터 유나이티드"
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.45,
+  "topTier": 4,
+  "stageHistory": [
+   {
+    "id": "f06f8311b994",
+    "at": "2026-12-26T11:13:55.000Z",
+    "source": "fbinsider",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "나기다",
+   "from": null,
+   "to": "맨체스터 유나이티드"
+  },
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-26T11:13:55.000Z",
+   "viaQuote": false
+  },
+  "headline": "Mahamadou Nagida would transform Man United's defence, his stats are seriously good"
  },
  {
   "slug": "man-city-affairs-charges",
   "mode": "llm",
   "titleKo": "맨시티 114건 혐의 관련 항소 절차",
   "createdAt": "2026-11-24T08:12:16.000Z",
-  "updatedAt": "2026-12-26T08:30:00.000Z",
+  "updatedAt": "2026-12-26T11:00:00.000Z",
   "category": "other",
   "stage": null,
   "clubs": [
@@ -3838,11 +4166,29 @@
     "playerTags": [],
     "author": null,
     "transfer": null
+   },
+   {
+    "id": "0aec2c05947f",
+    "url": "https://www.chroniclelive.co.uk/sport/football/football-news/man-city-january-verdict-premier-35098732",
+    "title": "Man City learn appeal verdict date with Premier League financial misconduct penalties",
+    "ko": "맨시티, 재무 위반 항소 판결 날짜 통보받아",
+    "source": "chronicle",
+    "publishedAt": "2026-12-26T11:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Press Association Sport Staff, Stuart Jamieson",
+    "transfer": null
    }
   ],
   "recentSources": 2,
   "sourceCount": 17,
-  "score": 1.74,
+  "score": 1.01,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -3859,6 +4205,1381 @@
    "viaQuote": true
   },
   "headline": "Man City appeal hearing concludes with outcome expected in January"
+ },
+ {
+  "slug": "aston-villa-leeds-2026-12-26",
+  "mode": "llm",
+  "titleKo": "애스턴 빌라 대 리즈 경기 중계 안내",
+  "createdAt": "2026-12-26T07:00:00.000Z",
+  "updatedAt": "2026-12-26T11:00:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "aston-villa"
+  ],
+  "players": [],
+  "sig": [
+   "leeds"
+  ],
+  "articles": [
+   {
+    "id": "afd3c7b752ee",
+    "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-aston-villa-leeds-en-premier-league/1752713#at_medium=RSS_feeds",
+    "title": "À quelle heure et sur quelle chaîne voir Aston Villa-Leeds en Premier League ?",
+    "ko": "애스턴 빌라 대 리즈 경기 중계 시간·채널 안내",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Lucas Pérès",
+    "transfer": null
+   },
+   {
+    "id": "aee7f52ca609",
+    "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+    "title": "Villa lead Leeds through Jackson LIVE!",
+    "ko": "애스턴 빌라, 잭슨 득점으로 리즈 앞서",
+    "source": "sky",
+    "publishedAt": "2026-12-26T11:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 1.16,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-26T07:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "À quelle heure et sur quelle chaîne voir Aston Villa-Leeds en Premier League ?"
+ },
+ {
+  "slug": "fernandez-man-utd-transfer",
+  "mode": "llm",
+  "titleKo": "맨유 에스파뇰 페르난데스 영입 관심",
+  "createdAt": "2026-12-21T20:47:06.000Z",
+  "updatedAt": "2026-12-26T10:37:17.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "man-utd",
+   "arsenal"
+  ],
+  "players": [
+   "페르난데스",
+   "로베르토 페르난데스"
+  ],
+  "sig": [
+   "espanyol",
+   "fernandez",
+   "tuesday"
+  ],
+  "articles": [
+   {
+    "id": "fc44a3778bc9",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+    "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+    "ko": "맨유, 에스파뇰 페르난데스 영입 관심",
+    "source": "bbc",
+    "publishedAt": "2026-12-21T20:47:06.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "페르난데스"
+    ],
+    "playerTags": [
+     "enzo-fernandez",
+     "bruno-fernandes"
+    ],
+    "author": null,
+    "transfer": {
+     "player": "페르난데스",
+     "from": "첼시",
+     "to": "맨유"
+    }
+   },
+   {
+    "id": "13b7105d7ba6",
+    "url": "https://www.skysports.com/football/news/12040/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+    "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+    "ko": "맨유, 1월 이적시장 에스파뇰 페르난데스 주요 표적",
+    "source": "sky",
+    "publishedAt": "2026-12-22T22:51:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "페르난데스"
+    ],
+    "playerTags": [
+     "enzo-fernandez",
+     "bruno-fernandes"
+    ],
+    "author": null,
+    "transfer": {
+     "player": "페르난데스",
+     "from": "첼시",
+     "to": "맨유"
+    }
+   },
+   {
+    "id": "3804b60e00ce",
+    "url": "https://www.footballinsider247.com/manchester-united/roberto-fernandez-deal-is-off-man-united-should-explore-signing-his-league-leading-teammate",
+    "title": "Roberto Fernandez deal is off, Man United should explore signing his league-leading teammate",
+    "ko": "로베르토 페르난데스 영입 무산, 맨유 리그 선두 팀 동료 영입 검토 필요",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-23T11:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "collapsed",
+    "players": [
+     "로베르토 페르난데스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "로베르토 페르난데스",
+     "from": null,
+     "to": "맨유"
+    }
+   },
+   {
+    "id": "b26c9905036a",
+    "url": "https://www.mirror.co.uk/sport/football/transfer-news/roberto-fernandez-man-utd-transfer-38013025",
+    "title": "Man Utd target Roberto Fernandez aware of interest and open to Red Devils transfer",
+    "ko": "맨유 표적 로베르토 페르난데스, 관심 인지하고 이적 열려 있어",
+    "source": "mirror",
+    "publishedAt": "2026-12-25T15:59:48.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "로베르토 페르난데스"
+    ],
+    "playerTags": [],
+    "author": "James Whaling",
+    "transfer": {
+     "player": "로베르토 페르난데스",
+     "from": null,
+     "to": "맨유"
+    }
+   },
+   {
+    "id": "21e3b1dd1fbc",
+    "url": "https://www.thesun.co.uk/sport/41506724/man-utd-arsenal-roberto-fernandez-transfer/",
+    "title": "Man Utd suffer major blow in Roberto Fernandez transfer chase as Arsenal ‘monitor’ Espanyol forward",
+    "ko": "맨유, 로베르토 페르난데스 이적 경쟁서 타격…아스널 에스파뇰 공격수 주시",
+    "source": "sun",
+    "publishedAt": "2026-12-26T10:37:17.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "arsenal"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "로베르토 페르난데스"
+    ],
+    "playerTags": [],
+    "author": "James Graham",
+    "transfer": {
+     "player": "로베르토 페르난데스",
+     "from": "에스파뇰",
+     "to": "맨유"
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 5,
+  "score": 0.41,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "fc44a3778bc9",
+    "at": "2026-12-21T20:47:06.000Z",
+    "source": "bbc",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [
+   "enzo-fernandez",
+   "bruno-fernandes"
+  ],
+  "transfer": {
+   "player": "로베르토 페르난데스",
+   "from": "첼시",
+   "to": "맨유"
+  },
+  "firstReport": {
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-12-21T20:47:06.000Z",
+   "viaQuote": false
+  },
+  "headline": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+  "aliases": [
+   "roberto-fernandez-man-utd-transfer"
+  ]
+ },
+ {
+  "slug": "man-utd-affairs-relegation-odds",
+  "mode": "llm",
+  "titleKo": "맨유 강등 가능성 경고",
+  "createdAt": "2026-12-14T18:37:21.000Z",
+  "updatedAt": "2026-12-26T10:05:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-utd",
+   "arsenal",
+   "man-city"
+  ],
+  "players": [
+   "포체티노",
+   "브루노 페르난데스",
+   "페르난데스",
+   "세네 라멘스",
+   "람멘스",
+   "틸레망스"
+  ],
+  "sig": [
+   "championship"
+  ],
+  "articles": [
+   {
+    "id": "2585e614f271",
+    "url": "https://www.lequipe.fr/Football/Actualites/Manchester-united-va-t-il-descendre-en-championship-ce-que-disent-les-statistiques-des-chances-de-maintien-en-premier-league-des-red-devils/1750961#at_medium=RSS_feeds",
+    "title": "Manchester United va-t-il descendre en Championship ? Ce que disent les statistiques des chances de maintien en Premier League des Red Devils",
+    "ko": "맨유, 챔피언십 강등까지 갈 수 있을까…통계로 본 잔류 가능성",
+    "source": "lequipe",
+    "publishedAt": "2026-12-14T18:37:21.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Elio Bono",
+    "transfer": null
+   },
+   {
+    "id": "10ffd64082c7",
+    "url": "https://www.dailystar.co.uk/sport/football/man-utd-face-bleak-relegation-37979627",
+    "title": "Man Utd face bleak relegation reality THIRTY sides have failed to overcome",
+    "ko": "맨유, 강등 가능성 암울…30개 팀이 넘지 못한 현실",
+    "source": "star",
+    "publishedAt": "2026-12-15T11:48:01.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Meade",
+    "transfer": null
+   },
+   {
+    "id": "aea288bf97c5",
+    "url": "https://www.thesun.co.uk/sport/41399475/man-united-relegation-vote/",
+    "title": "Are Man United going to get relegated this season? VOTE NOW",
+    "ko": "맨유 올 시즌 강등될까? 독자 투표 진행",
+    "source": "sun",
+    "publishedAt": "2026-12-15T15:22:51.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Emma Conaghan",
+    "transfer": null
+   },
+   {
+    "id": "e8b81d971228",
+    "url": "https://www.thesun.co.uk/sport/41400103/patrice-evra-wants-man-utd-relegation-glazers-sale/",
+    "title": "Man Utd legend Patrice Evra admits he WANTS club to be relegated – and reveals how it could do them good",
+    "ko": "에브라, 맨유 강등을 바란다고 인정하며 이유 설명",
+    "source": "sun",
+    "publishedAt": "2026-12-15T15:58:41.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tony Robertson",
+    "transfer": null
+   },
+   {
+    "id": "8650e1bdae99",
+    "url": "https://www.thesun.co.uk/sport/41409146/baba-vanga-predicts-manchester-united-relegation/",
+    "title": "Britain’s Baba Vanga predicts Manchester United WILL get relegated – but there’s a silver lining for the Red Devils",
+    "ko": "바바 반가, 맨유 강등 예언…구단에도 위안 요소 있다는 보도",
+    "source": "sun",
+    "publishedAt": "2026-12-16T17:16:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Sam Creed",
+    "transfer": null
+   },
+   {
+    "id": "6ac689feaef1",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+    "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+    "ko": "맨유 일부 팬들이 강등을 바라는 이유 분석",
+    "source": "bbc",
+    "publishedAt": "2026-12-18T08:13:49.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "76bfba62752f",
+    "url": "https://www.thesun.co.uk/sport/41442903/man-utd-relegation-mauricio-pochettino-troy-deeney-arsenal/",
+    "title": "Man Utd’s players don’t have the mentality to stay up and Poch doesn’t seem to understand quite how bad the situation is",
+    "ko": "맨유 선수들, 강등권 탈출 정신력 부족…포체티노 상황 인식 의문",
+    "source": "sun",
+    "publishedAt": "2026-12-19T10:42:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "포체티노"
+    ],
+    "playerTags": [],
+    "author": "Troy Deeney",
+    "transfer": null
+   },
+   {
+    "id": "eff7eac57571",
+    "url": "https://www.mirror.co.uk/sport/football/news/three-reasons-man-utd-can-37995000",
+    "title": "Three reasons Man Utd can avoid the drop and three more that could end in relegation",
+    "ko": "맨유 강등 회피 가능성과 강등 시나리오 세 가지씩 분석",
+    "source": "mirror",
+    "publishedAt": "2026-12-19T16:07:54.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Meade",
+    "transfer": null
+   },
+   {
+    "id": "d35e8ca0662d",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/neville-afasta-descida-do-man-united-la-para-marco-ou-abril-vai-comecar-a-sair-disto-o-que-e-ridiculo",
+    "title": "Neville descarta descida do Man. United: «Lá para março ou abril vai começar a sair disto, o que é ridículo»",
+    "ko": "네빌 \"맨유 강등 가능성 없다…3~4월쯤 상황 나아질 것\"",
+    "source": "record",
+    "publishedAt": "2026-12-20T15:12:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "e19fc775bc6a",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-next-five-fixtures-35082353",
+    "title": "Man United's next five fixtures compared to relegation rivals after Arsenal loss",
+    "ko": "맨유, 아스널전 패배 후 강등권 경쟁팀과 남은 일정 비교",
+    "source": "men",
+    "publishedAt": "2026-12-20T18:24:39.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mikael McKenzie",
+    "transfer": null
+   },
+   {
+    "id": "d14db6183b08",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+    "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+    "ko": "맨유, 크리스마스 시점 최하위…역사가 말하는 것",
+    "source": "bbc",
+    "publishedAt": "2026-12-20T18:53:52.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "1b80af68463a",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/it-wont-happen-bruno-fernandes-35081754",
+    "title": "'It won't happen' - Bruno Fernandes comes out fighting after Manchester United defeat to Arsenal",
+    "ko": "브루노 페르난데스, 맨유 아스널전 패배 후 \"강등은 없다\"",
+    "source": "men",
+    "publishedAt": "2026-12-20T19:02:16.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "arsenal"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "브루노 페르난데스"
+    ],
+    "playerTags": [
+     "bruno-fernandes"
+    ],
+    "author": "Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "8459a34d3115",
+    "url": "https://www.skysports.com/football/news/12040/13626270/bruno-fernandes-insists-relegation-wont-happen-to-man-utd-despite-club-being-bottom-of-table-at-christmas",
+    "title": "Fernandes says relegation 'won't happen' to Man Utd",
+    "ko": "페르난데스 \"맨유 강등은 일어나지 않을 것\"",
+    "source": "sky",
+    "publishedAt": "2026-12-20T19:03:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "페르난데스"
+    ],
+    "playerTags": [
+     "enzo-fernandez",
+     "bruno-fernandes"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "0b1ee2189f4c",
+    "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-manutd-premier-league-37997648",
+    "title": "Bruno Fernandes dismisses Man Utd relegation fears despite being bottom at Christmas",
+    "ko": "브루노, 크리스마스 최하위에도 강등 우려 일축",
+    "source": "mirror",
+    "publishedAt": "2026-12-20T19:06:20.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "브루노 페르난데스"
+    ],
+    "playerTags": [
+     "bruno-fernandes"
+    ],
+    "author": "Samuel Meade",
+    "transfer": null
+   },
+   {
+    "id": "754d46af0066",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/man-united-passa-o-natal-em-ultimo-96-anos-depois-e-precisa-de-repetir-milagre-do-wolves-de-lopetegui",
+    "title": "Man. United passa o Natal em último 90 anos depois e precisa de repetir milagre do Wolves de... Lopetegui",
+    "ko": "맨유, 지난 90년 만에 크리스마스 최하위…기적 필요",
+    "source": "record",
+    "publishedAt": "2026-12-20T19:10:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "59509c352e44",
+    "url": "https://www.dailystar.co.uk/sport/football/bruno-fernandes-makes-man-utd-37997754",
+    "title": "Bruno Fernandes makes Man Utd relegation admission with Red Devils bottom at Christmas",
+    "ko": "브루노 페르난데스, 크리스마스 앞두고 맨유 강등 가능성 인정",
+    "source": "star",
+    "publishedAt": "2026-12-20T20:20:46.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "브루노 페르난데스"
+    ],
+    "playerTags": [
+     "bruno-fernandes"
+    ],
+    "author": "Will Schofield, Tom Victor",
+    "transfer": null
+   },
+   {
+    "id": "055c0c0321c6",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-you-agree-bruno-fernandes-35082836",
+    "title": "POLL: Do you agree with Bruno Fernandes that Manchester United definitely won't get relegated?",
+    "ko": "브루노 페르난데스의 맨유 강등 불가 발언에 독자 의견 여론조사",
+    "source": "men",
+    "publishedAt": "2026-12-20T21:07:19.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "브루노 페르난데스"
+    ],
+    "playerTags": [
+     "bruno-fernandes"
+    ],
+    "author": "Ross Jackson",
+    "transfer": null
+   },
+   {
+    "id": "58301783392e",
+    "url": "https://www.thesun.co.uk/sport/41463723/fernandes-vows-man-utd-avoid-relegation/",
+    "title": "‘It won’t happen to us’ – Fernandes vows Man Utd will NOT get relegated despite horror stats suggesting they’re doomed",
+    "ko": "브루노 페르난데스, 맨유 강등 우려 일축…“그런 일은 없다”",
+    "source": "sun",
+    "publishedAt": "2026-12-20T21:18:17.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "브루노 페르난데스"
+    ],
+    "playerTags": [
+     "bruno-fernandes"
+    ],
+    "author": "Samuel Luckhurst, Daisy Redhead",
+    "transfer": null
+   },
+   {
+    "id": "51ab5cc5402d",
+    "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+    "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
+    "ko": "맨유, 크리스마스 시점 리그 최하위…강등 우려 고조",
+    "source": "espn",
+    "publishedAt": "2026-12-20T22:29:14.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mark Ogden",
+    "transfer": null
+   },
+   {
+    "id": "8037b613cbbc",
+    "url": "https://www.lequipe.fr/Football/Actualites/Dernier-de-premier-league-a-noel-manchester-united-est-il-en-danger/1752412#at_medium=RSS_feeds",
+    "title": "Dernier de Premier League à Noël, une garantie de relégation pour Manchester United ? Les contre-exemples sont rares, mais...",
+    "ko": "크리스마스에 프리미어리그 꼴찌 맨유, 강등 가능성은?",
+    "source": "lequipe",
+    "publishedAt": "2026-12-20T23:18:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "2ce9f029b152",
+    "url": "https://www.kicker.de/manuniteds-wunschzettel-wie-oft-rettete-sich-ein-weihnachts-schlusslicht-1283106/artikel#omrss",
+    "title": "ManUniteds Wunschzettel: Wie oft rettete sich ein Weihnachts-Schlusslicht?",
+    "ko": "맨유의 꿈의 목록…최하위 팀은 얼마나 자주 살아남았나",
+    "source": "kicker",
+    "publishedAt": "2026-12-21T06:47:01.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "87fc454e1799",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-united-transfers-relegation-christmas-37999287",
+    "title": "Bottom at Christmas with transfer issues - history says Man Utd need a miracle to stay up",
+    "ko": "이적 문제 속 맨유, 잔류 위해 기적 필요하다는 역사적 분석",
+    "source": "mirror",
+    "publishedAt": "2026-12-21T14:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "John Cross",
+    "transfer": null
+   },
+   {
+    "id": "5e5c7e1913de",
+    "url": "https://www.dailystar.co.uk/sport/football/manchester-united-relegation-clause-wage-38002741",
+    "title": "Man Utd face nightmare £302m bill if relegated from Premier League",
+    "ko": "맨유, 강등 시 3억 200만 파운드 청구서 위기",
+    "source": "star",
+    "publishedAt": "2026-12-22T11:27:35.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "James Whaling, Cameron Winstanley",
+    "transfer": null
+   },
+   {
+    "id": "ead95a11b220",
+    "url": "https://www.thesun.co.uk/sport/41486886/man-utd-alex-stepney-senne-lammens-lost-authority-relegation/",
+    "title": "Iconic Man Utd goalie claims Senne Lammens has ‘lost his authority’ and makes bold offer to avoid ‘disaster’ relegation",
+    "ko": "맨유 전설 골키퍼, 세네 라멘스 \"권위 잃었다\" 주장",
+    "source": "sun",
+    "publishedAt": "2026-12-22T22:38:03.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "세네 라멘스"
+    ],
+    "playerTags": [],
+    "author": "Ken Lawrence",
+    "transfer": null
+   },
+   {
+    "id": "44596f7c4d97",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+    "title": "'What happened to us can happen today' - Man Utd's relegation warning",
+    "ko": "\"우리에게 일어난 일이 오늘도 일어날 수 있다\" - 맨유 강등 경고",
+    "source": "bbc",
+    "publishedAt": "2026-12-23T06:57:24.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "76498b6bd780",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-premier-league-relegation-35097831",
+    "title": "Man United told relegation moment of no return - and it's sooner than feared",
+    "ko": "맨유, 강등 전환점 임박 경고…예상보다 빨라",
+    "source": "men",
+    "publishedAt": "2026-12-23T15:50:16.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jack Flintham",
+    "transfer": null
+   },
+   {
+    "id": "9c6dfb5d879c",
+    "url": "https://www.thesun.co.uk/sport/41496373/senne-lammens-man-utd-relegation-warning-admission/",
+    "title": "Senne Lammens fires Man Utd relgation warning and admits situation is ‘very drastic’ with Red Devils bottom at Christmas",
+    "ko": "람멘스 '맨유 강등 경고'…크리스마스 바닥권에 '상황 매우 심각'",
+    "source": "sun",
+    "publishedAt": "2026-12-23T22:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "람멘스"
+    ],
+    "playerTags": [],
+    "author": "Katherine Walsh",
+    "transfer": null
+   },
+   {
+    "id": "d3f9451e67f5",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/fire-sale-glazers-view-ticket-35094426",
+    "title": "Fire sale, Glazers' view and ticket prices - How much relegation will cost Manchester United",
+    "ko": "맨유 강등 시 비용 분석: 자산 매각, 글레이저 가문 입장, 티켓 가격",
+    "source": "men",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "536b4ee89bcc",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utds-doomsday-relegation-scenario-38010671",
+    "title": "Man Utd's doomsday relegation scenario including fire sale, more debt and Glazer reality",
+    "ko": "맨유 강등 시나리오…헐값 매각·부채 증가 우려",
+    "source": "mirror",
+    "publishedAt": "2026-12-24T12:57:55.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "e6f72fb36beb",
+    "url": "https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
+    "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
+    "ko": "맨유, 레스터처럼 최하위권 추락…리그 바닥에서 반전 과정",
+    "source": "sky",
+    "publishedAt": "2026-12-24T13:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "791d00ff0c0d",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-gives-latest-thoughts-35100052",
+    "title": "Mauricio Pochettino gives latest thoughts on Manchester United's survival chances",
+    "ko": "포체티노, 맨유 잔류 가능성에 대한 최근 생각 밝혀",
+    "source": "men",
+    "publishedAt": "2026-12-24T14:32:35.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "4c2aaeac79b3",
+    "url": "https://www.dailystar.co.uk/sport/football/what-would-happen-man-utd-38012341",
+    "title": "What would happen if Man Utd are relegated - collapse, fire sale and debt crisis",
+    "ko": "맨유 강등 시 붕괴·헐값 매각·부채 위기 시나리오",
+    "source": "star",
+    "publishedAt": "2026-12-25T09:52:57.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "ed96e12dc495",
+    "url": "https://www.hln.be/voetbal/het-is-waanzin-britse-analist-over-de-degradatiezorgen-van-manchester-united-en-het-loodzware-schema-van-youri-tielemans-en-senne-lammens~affc2dca/",
+    "title": "“Het is waanzin”: Britse analist over de degradatiezorgen van Manchester United en het loodzware schema van Youri Tielemans en Senne Lammens",
+    "ko": "영국 분석가, 맨유 강등 위기와 틸레망스·레머스의 살인적 일정 지적",
+    "source": "hln",
+    "publishedAt": "2026-12-25T10:07:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "틸레망스",
+     "람멘스"
+    ],
+    "playerTags": [],
+    "author": "Redactie",
+    "transfer": null
+   },
+   {
+    "id": "6f8292129bdd",
+    "url": "https://www.lequipe.fr/Football/Article/United-dernier-du-championnat-city-sous-la-menace-de-sanctions-a-manchester-le-boxing-day-de-l-angoisse/1753112#at_medium=RSS_feeds",
+    "title": "United dernier du Championnat, City sous la menace de sanctions : à Manchester, le Boxing Day de l'angoisse",
+    "ko": "맨유 리그 최하위, 맨시티는 제재 위협 속 박싱데이 맞이",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T10:05:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Damien Degorre",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 11,
+  "score": 1.23,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "bruno-fernandes",
+   "enzo-fernandez"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-14T18:37:21.000Z",
+   "viaQuote": false
+  },
+  "headline": "'What happened to us can happen today' - Man Utd's relegation warning"
+ },
+ {
+  "slug": "penders-chelsea-contract",
+  "mode": "llm",
+  "titleKo": "펜더스 첼시 재계약 확정",
+  "createdAt": "2026-12-24T11:03:00.000Z",
+  "updatedAt": "2026-12-26T10:03:36.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "chelsea",
+   "arsenal",
+   "club-brugge",
+   "real-madrid"
+  ],
+  "players": [
+   "마이크 펜더스",
+   "안토니 누사",
+   "비니시우스 주니오르",
+   "펜더스"
+  ],
+  "sig": [
+   "penders",
+   "antonio",
+   "nusa",
+   "vinicius"
+  ],
+  "articles": [
+   {
+    "id": "0a7e6e7e8ec9",
+    "url": "https://www.hln.be/voetbal/mike-penders-verlengt-contract-bij-chelsea-tot-2033-arsenal-richt-zn-pijlen-nog-steeds-op-antonio-nusa-ex-club-brugge-en-vinicius~a42e00ca/",
+    "title": "Mike Penders verlengt contract bij Chelsea tot 2033 - Arsenal richt z’n pijlen nog steeds op Antonio Nusa (ex-Club Brugge) en Vinicius",
+    "ko": "펜더스, 첼시와 2033년까지 재계약…아스널은 누사·주니오르 노려",
+    "source": "hln",
+    "publishedAt": "2026-12-24T11:03:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea",
+     "arsenal",
+     "club-brugge",
+     "real-madrid"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "마이크 펜더스",
+     "안토니 누사",
+     "비니시우스 주니오르"
+    ],
+    "playerTags": [
+     "vinicius-junior"
+    ],
+    "author": "Redactie",
+    "transfer": null
+   },
+   {
+    "id": "8aced40e80db",
+    "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "title": "Chelsea latest: Penders signs contract extension",
+    "ko": "첼시 소식: 펜더스 재계약 서명",
+    "source": "sky",
+    "publishedAt": "2026-12-24T11:38:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "마이크 펜더스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "6539950fbf33",
+    "url": "https://www.lequipe.fr/Football/Actualites/L-ancien-gardien-de-strasbourg-mike-penders-prolonge-a-chelsea-jusqu-en-2033/1753050#at_medium=RSS_feeds",
+    "title": "L'ancien gardien de Strasbourg Mike Penders prolonge à Chelsea jusqu'en 2033",
+    "ko": "펜더스, 첼시와 2033년까지 재계약",
+    "source": "lequipe",
+    "publishedAt": "2026-12-24T11:55:08.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "마이크 펜더스"
+    ],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "bc7202a74516",
+    "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
+    "title": "Chelsea re-sign goalkeeper Penders through to 2033",
+    "ko": "첼시, 골키퍼 펜더스와 2033년까지 재계약",
+    "source": "espn",
+    "publishedAt": "2026-12-26T10:03:36.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "transfer",
+    "stage": "done",
+    "players": [
+     "펜더스"
+    ],
+    "playerTags": [],
+    "author": "PA",
+    "transfer": {
+     "player": "펜더스",
+     "from": null,
+     "to": null
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 4,
+  "score": 1.23,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "vinicius-junior"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "HLN",
+   "source": "hln",
+   "at": "2026-12-24T11:03:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Chelsea re-sign goalkeeper Penders through to 2033"
+ },
+ {
+  "slug": "gerrard-slot-relationship-20261226",
+  "mode": "llm",
+  "titleKo": "제라드, 전 리버풀 감독 슬롯 비판",
+  "createdAt": "2026-12-26T10:03:36.000Z",
+  "updatedAt": "2026-12-26T10:03:36.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "liverpool"
+  ],
+  "players": [],
+  "sig": [
+   "slot",
+   "respectfully"
+  ],
+  "articles": [
+   {
+    "id": "d400b9dcdd2a",
+    "url": "https://www.espn.com/soccer/story/_/id/50787786/steven-gerrard-arne-slot-liverpool-premier-league",
+    "title": "Gerrard on ex-Liverpool boss Slot: 'Respectfully, don't speak'",
+    "ko": "제라드, 전 리버풀 감독 슬롯에 '존중한다면 말하지 마라' 발언",
+    "source": "espn",
+    "publishedAt": "2026-12-26T10:03:36.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Hannah Ryan",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.23,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "ESPN",
+   "source": "espn",
+   "at": "2026-12-26T10:03:36.000Z",
+   "viaQuote": false
+  },
+  "headline": "Gerrard on ex-Liverpool boss Slot: 'Respectfully, don't speak'"
+ },
+ {
+  "slug": "epl-affairs-unlicensed-bookies-sponsorship",
+  "mode": "llm",
+  "titleKo": "EPL 구단들 무등록 도박업체 스폰서십 정리 요구",
+  "createdAt": "2026-12-26T00:01:00.000Z",
+  "updatedAt": "2026-12-26T09:00:03.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [],
+  "articles": [
+   {
+    "id": "fa955ec2c22b",
+    "url": "https://www.thesun.co.uk/sport/41505702/premier-league-clubs-axe-unlicensed-bookie-deals/",
+    "title": "Premier League clubs forced to axe sponsorship deals with unlicensed bookies",
+    "ko": "프리미어리그 11개 구단, 무등록 도박업체 스폰서 계약 파기 명령",
+    "source": "sun",
+    "publishedAt": "2026-12-26T00:01:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Martina Bet",
+    "transfer": null
+   },
+   {
+    "id": "01fa2396eeb5",
+    "url": "https://www.dailystar.co.uk/sport/football/11-premier-league-clubs-ordered-38012298",
+    "title": "11 Premier League clubs ordered to axe their sponsorship deals within months",
+    "ko": "프리미어리그 11개 구단, 수개월 내 스폰서 계약 파기 지시",
+    "source": "star",
+    "publishedAt": "2026-12-26T00:01:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Will Meakin-Durrant",
+    "transfer": null
+   },
+   {
+    "id": "a85ce7a6406d",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+    "title": "Unlicensed betting sponsors to be banned from Premier League",
+    "ko": "EPL, 무등록 도박업체 스폰서 전면 금지 추진",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T06:07:10.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "a1d25d89fb70",
+    "url": "https://www.lequipe.fr/Football/Actualites/Les-societes-de-jeux-non-autorisees-ne-pourront-plus-sponsoriser-des-clubs-de-premier-league-a-partir-d-aout-2027/1753246#at_medium=RSS_feeds",
+    "title": "Les sociétés de jeux non autorisées ne pourront plus sponsoriser des clubs de Premier League à partir d'août 2027",
+    "ko": "무허가 도박업체, 2027년 8월부터 프리미어리그 구단 스폰서 불가",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T09:00:03.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Vincent Villa",
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 4,
+  "score": 1.96,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "The Sun",
+   "source": "sun",
+   "at": "2026-12-26T00:01:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Unlicensed betting sponsors to be banned from Premier League"
+ },
+ {
+  "slug": "epl-affairs-rule-change-next-season",
+  "mode": "llm",
+  "titleKo": "프리미어리그 구단 다음 시즌 대형 규정 변경",
+  "createdAt": "2026-12-26T08:42:18.000Z",
+  "updatedAt": "2026-12-26T08:42:18.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [],
+  "articles": [
+   {
+    "id": "3e6aadd49fb3",
+    "url": "https://www.mirror.co.uk/news/politics/premier-league-bookies-lisa-nandy-38013588",
+    "title": "Premier League clubs will be hit by major law change from next season",
+    "ko": "프리미어리그 구단들, 다음 시즌부터 대형 규정 변경 타격",
+    "source": "mirror",
+    "publishedAt": "2026-12-26T08:42:18.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Lizzy Buchan",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.29,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Mirror",
+   "source": "mirror",
+   "at": "2026-12-26T08:42:18.000Z",
+   "viaQuote": false
+  },
+  "headline": "Premier League clubs will be hit by major law change from next season"
+ },
+ {
+  "slug": "botman-newcastle-relationship",
+  "mode": "llm",
+  "titleKo": "야이슬레 보튼 관계 및 1월 이적 불허",
+  "createdAt": "2026-12-24T10:18:44.000Z",
+  "updatedAt": "2026-12-26T08:40:00.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "newcastle"
+  ],
+  "players": [
+   "보튼",
+   "스벤 보튼"
+  ],
+  "sig": [
+   "jaissle",
+   "sven",
+   "botman"
+  ],
+  "articles": [
+   {
+    "id": "50ce587594df",
+    "url": "https://www.thesun.co.uk/sport/41498134/matthias-jaissle-sven-botman-newcastle/",
+    "title": "Matthias Jaissle tells ‘unhappy’ Newcastle star Sven Botman to keep frustrations internal and rules out January transfer",
+    "ko": "야이슬레, 불만 보튼에 내부 해결 주문·1월 이적 불허",
+    "source": "sun",
+    "publishedAt": "2026-12-24T10:18:44.000Z",
+    "credited": "디 선",
+    "clubs": [
+     "newcastle"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "보튼"
+    ],
+    "playerTags": [],
+    "author": "Gary Stonehouse",
+    "transfer": null
+   },
+   {
+    "id": "e47c3436b534",
+    "url": "https://www.footballinsider247.com/newcastle-united/matthias-jaissle-could-push-sven-botman-out-of-newcastle-expert",
+    "title": "Matthias Jaissle could push Sven Botman out of Newcastle - Expert",
+    "ko": "자이슬레, 보튼 뉴캐슬서 밀어낼 수 있어 - 전문가",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-25T12:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "스벤 보튼"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "429facb73aba",
+    "url": "https://www.footballinsider247.com/newcastle-united/sven-botman-data-reveal-shows-why-newcastle-should-accept-january-offer",
+    "title": "Sven Botman data reveal shows why Newcastle should accept January offer",
+    "ko": "뉴캐슬, 보튼 데이터 분석 근거로 1월 제안 수용 권고",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T08:40:00.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle"
+    ],
+    "category": "transfer",
+    "stage": "negotiation",
+    "players": [
+     "보튼"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "보튼",
+     "from": "뉴캐슬",
+     "to": null
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 2,
+  "score": 0.29,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "디 선",
+   "at": "2026-12-24T10:18:44.000Z",
+   "viaQuote": true
+  },
+  "headline": "Sven Botman data reveal shows why Newcastle should accept January offer"
  },
  {
   "slug": "endrick-liverpool-transfer",
@@ -3905,7 +5626,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.63,
+  "score": 0.94,
   "topTier": 2,
   "stageHistory": [
    {
@@ -4060,7 +5781,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.48,
+  "score": 0.28,
   "topTier": 2,
   "stageHistory": [
    {
@@ -4262,7 +5983,7 @@
   ],
   "recentSources": 3,
   "sourceCount": 4,
-  "score": 2.87,
+  "score": 1.66,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4614,7 +6335,7 @@
   ],
   "recentSources": 4,
   "sourceCount": 5,
-  "score": 4.1,
+  "score": 2.37,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4676,7 +6397,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.45,
+  "score": 0.26,
   "topTier": 4,
   "stageHistory": [
    {
@@ -4735,7 +6456,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.87,
+  "score": 0.5,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -4786,7 +6507,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.45,
+  "score": 0.84,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4848,7 +6569,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 2.11,
+  "score": 1.22,
   "topTier": 1,
   "stageHistory": [
    {
@@ -4913,7 +6634,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.42,
+  "score": 0.24,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -5017,7 +6738,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.15,
+  "score": 0.66,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5033,57 +6754,6 @@
    "viaQuote": false
   },
   "headline": "Joao Pedro agreement reached and brutal Estevao decision - Chelsea line-ups for Coventry clash"
- },
- {
-  "slug": "aston-villa-leeds-2026-12-26",
-  "mode": "llm",
-  "titleKo": "애스턴 빌라 대 리즈 경기 중계 안내",
-  "createdAt": "2026-12-26T07:00:00.000Z",
-  "updatedAt": "2026-12-26T07:00:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "aston-villa"
-  ],
-  "players": [],
-  "sig": [
-   "leeds"
-  ],
-  "articles": [
-   {
-    "id": "afd3c7b752ee",
-    "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-aston-villa-leeds-en-premier-league/1752713#at_medium=RSS_feeds",
-    "title": "À quelle heure et sur quelle chaîne voir Aston Villa-Leeds en Premier League ?",
-    "ko": "애스턴 빌라 대 리즈 경기 중계 시간·채널 안내",
-    "source": "lequipe",
-    "publishedAt": "2026-12-26T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "aston-villa"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Lucas Pérès",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.25,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-26T07:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "À quelle heure et sur quelle chaîne voir Aston Villa-Leeds en Premier League ?"
  },
  {
   "slug": "crystal-palace-arsenal-2026-12-26",
@@ -5159,7 +6829,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.25,
+  "score": 0.72,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5175,59 +6845,6 @@
    "viaQuote": false
   },
   "headline": "Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made"
- },
- {
-  "slug": "tottenham-bournemouth-2026-12-26",
-  "mode": "llm",
-  "titleKo": "토트넘 대 본머스 경기 예상 선발",
-  "createdAt": "2026-12-26T07:00:00.000Z",
-  "updatedAt": "2026-12-26T07:00:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "tottenham",
-   "bournemouth"
-  ],
-  "players": [],
-  "sig": [
-   "zerbi"
-  ],
-  "articles": [
-   {
-    "id": "d82ba0f47565",
-    "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-predicted-team-vs-bournemouth-35105278",
-    "title": "Tottenham predicted team vs Bournemouth - De Zerbi mixes line-up for double festive clash",
-    "ko": "토트넘 본머스전 예상 선발, 데 제르비 연말 연전 로테이션",
-    "source": "fblondon",
-    "publishedAt": "2026-12-26T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham",
-     "bournemouth"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Alasdair Gold",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.25,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Football.London",
-   "source": "fblondon",
-   "at": "2026-12-26T07:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Tottenham predicted team vs Bournemouth - De Zerbi mixes line-up for double festive clash"
  },
  {
   "slug": "nuno-santos-fonseca-relationship",
@@ -5337,7 +6954,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.1,
+  "score": 0.64,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5483,7 +7100,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 4,
-  "score": 0.75,
+  "score": 0.43,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -5571,7 +7188,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.32,
+  "score": 0.18,
   "topTier": 2,
   "stageHistory": [
    {
@@ -5693,7 +7310,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.05,
+  "score": 0.61,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5817,7 +7434,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.97,
+  "score": 0.56,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5876,7 +7493,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.5,
+  "score": 0.29,
   "topTier": 2,
   "stageHistory": [
    {
@@ -5942,9 +7559,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.3,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5998,9 +7615,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.27,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -6652,164 +8269,6 @@
    "viaQuote": false
   },
   "headline": "Arsenal legend Aaron Ramsey holds talks over Championship job as Oxford slapped with more transfer restrictions"
- },
- {
-  "slug": "fernandez-man-utd-transfer",
-  "mode": "llm",
-  "titleKo": "맨유 에스파뇰 페르난데스 영입 관심",
-  "createdAt": "2026-12-21T20:47:06.000Z",
-  "updatedAt": "2026-12-25T15:59:48.000Z",
-  "category": "transfer",
-  "stage": "interest",
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [
-   "페르난데스",
-   "로베르토 페르난데스"
-  ],
-  "sig": [
-   "espanyol",
-   "fernandez",
-   "tuesday"
-  ],
-  "articles": [
-   {
-    "id": "fc44a3778bc9",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
-    "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
-    "ko": "맨유, 에스파뇰 페르난데스 영입 관심",
-    "source": "bbc",
-    "publishedAt": "2026-12-21T20:47:06.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "페르난데스"
-    ],
-    "playerTags": [
-     "enzo-fernandez",
-     "bruno-fernandes"
-    ],
-    "author": null,
-    "transfer": {
-     "player": "페르난데스",
-     "from": "첼시",
-     "to": "맨유"
-    }
-   },
-   {
-    "id": "13b7105d7ba6",
-    "url": "https://www.skysports.com/football/news/12040/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
-    "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-    "ko": "맨유, 1월 이적시장 에스파뇰 페르난데스 주요 표적",
-    "source": "sky",
-    "publishedAt": "2026-12-22T22:51:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "페르난데스"
-    ],
-    "playerTags": [
-     "enzo-fernandez",
-     "bruno-fernandes"
-    ],
-    "author": null,
-    "transfer": {
-     "player": "페르난데스",
-     "from": "첼시",
-     "to": "맨유"
-    }
-   },
-   {
-    "id": "3804b60e00ce",
-    "url": "https://www.footballinsider247.com/manchester-united/roberto-fernandez-deal-is-off-man-united-should-explore-signing-his-league-leading-teammate",
-    "title": "Roberto Fernandez deal is off, Man United should explore signing his league-leading teammate",
-    "ko": "로베르토 페르난데스 영입 무산, 맨유 리그 선두 팀 동료 영입 검토 필요",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-23T11:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "collapsed",
-    "players": [
-     "로베르토 페르난데스"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": {
-     "player": "로베르토 페르난데스",
-     "from": null,
-     "to": "맨유"
-    }
-   },
-   {
-    "id": "b26c9905036a",
-    "url": "https://www.mirror.co.uk/sport/football/transfer-news/roberto-fernandez-man-utd-transfer-38013025",
-    "title": "Man Utd target Roberto Fernandez aware of interest and open to Red Devils transfer",
-    "ko": "맨유 표적 로베르토 페르난데스, 관심 인지하고 이적 열려 있어",
-    "source": "mirror",
-    "publishedAt": "2026-12-25T15:59:48.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "로베르토 페르난데스"
-    ],
-    "playerTags": [],
-    "author": "James Whaling",
-    "transfer": {
-     "player": "로베르토 페르난데스",
-     "from": null,
-     "to": "맨유"
-    }
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 4,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [
-   {
-    "id": "fc44a3778bc9",
-    "at": "2026-12-21T20:47:06.000Z",
-    "source": "bbc",
-    "from": null,
-    "to": "interest"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [
-   "enzo-fernandez",
-   "bruno-fernandes"
-  ],
-  "transfer": {
-   "player": "페르난데스",
-   "from": "첼시",
-   "to": "맨유"
-  },
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-12-21T20:47:06.000Z",
-   "viaQuote": false
-  },
-  "headline": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-  "aliases": [
-   "roberto-fernandez-man-utd-transfer"
-  ]
  },
  {
   "slug": "fifa-affairs-world-cup-2030-slots",
@@ -7598,83 +9057,6 @@
   ]
  },
  {
-  "slug": "botman-newcastle-relationship",
-  "mode": "llm",
-  "titleKo": "야이슬레 보튼 관계 및 1월 이적 불허",
-  "createdAt": "2026-12-24T10:18:44.000Z",
-  "updatedAt": "2026-12-25T12:00:00.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "newcastle"
-  ],
-  "players": [
-   "보튼",
-   "스벤 보튼"
-  ],
-  "sig": [
-   "jaissle",
-   "sven",
-   "botman"
-  ],
-  "articles": [
-   {
-    "id": "50ce587594df",
-    "url": "https://www.thesun.co.uk/sport/41498134/matthias-jaissle-sven-botman-newcastle/",
-    "title": "Matthias Jaissle tells ‘unhappy’ Newcastle star Sven Botman to keep frustrations internal and rules out January transfer",
-    "ko": "야이슬레, 불만 보튼에 내부 해결 주문·1월 이적 불허",
-    "source": "sun",
-    "publishedAt": "2026-12-24T10:18:44.000Z",
-    "credited": "디 선",
-    "clubs": [
-     "newcastle"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "보튼"
-    ],
-    "playerTags": [],
-    "author": "Gary Stonehouse",
-    "transfer": null
-   },
-   {
-    "id": "e47c3436b534",
-    "url": "https://www.footballinsider247.com/newcastle-united/matthias-jaissle-could-push-sven-botman-out-of-newcastle-expert",
-    "title": "Matthias Jaissle could push Sven Botman out of Newcastle - Expert",
-    "ko": "자이슬레, 보튼 뉴캐슬서 밀어낼 수 있어 - 전문가",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-25T12:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "newcastle"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "스벤 보튼"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 2,
-  "score": 0,
-  "topTier": 4,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "디 선",
-   "at": "2026-12-24T10:18:44.000Z",
-   "viaQuote": true
-  },
-  "headline": "Matthias Jaissle could push Sven Botman out of Newcastle - Expert"
- },
- {
   "slug": "man-utd-affairs-pochettino-january",
   "mode": "llm",
   "titleKo": "맨유 포체티노 1월 이적시장 행보",
@@ -7957,680 +9339,6 @@
    "viaQuote": false
   },
   "headline": "Man United could have £145m added to January transfer warchest in boost for Mauricio Pochettino"
- },
- {
-  "slug": "man-utd-affairs-relegation-odds",
-  "mode": "llm",
-  "titleKo": "맨유 강등 가능성 경고",
-  "createdAt": "2026-12-14T18:37:21.000Z",
-  "updatedAt": "2026-12-25T10:07:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "man-utd",
-   "arsenal"
-  ],
-  "players": [
-   "포체티노",
-   "브루노 페르난데스",
-   "페르난데스",
-   "세네 라멘스",
-   "람멘스",
-   "틸레망스"
-  ],
-  "sig": [
-   "championship"
-  ],
-  "articles": [
-   {
-    "id": "2585e614f271",
-    "url": "https://www.lequipe.fr/Football/Actualites/Manchester-united-va-t-il-descendre-en-championship-ce-que-disent-les-statistiques-des-chances-de-maintien-en-premier-league-des-red-devils/1750961#at_medium=RSS_feeds",
-    "title": "Manchester United va-t-il descendre en Championship ? Ce que disent les statistiques des chances de maintien en Premier League des Red Devils",
-    "ko": "맨유, 챔피언십 강등까지 갈 수 있을까…통계로 본 잔류 가능성",
-    "source": "lequipe",
-    "publishedAt": "2026-12-14T18:37:21.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Elio Bono",
-    "transfer": null
-   },
-   {
-    "id": "10ffd64082c7",
-    "url": "https://www.dailystar.co.uk/sport/football/man-utd-face-bleak-relegation-37979627",
-    "title": "Man Utd face bleak relegation reality THIRTY sides have failed to overcome",
-    "ko": "맨유, 강등 가능성 암울…30개 팀이 넘지 못한 현실",
-    "source": "star",
-    "publishedAt": "2026-12-15T11:48:01.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Samuel Meade",
-    "transfer": null
-   },
-   {
-    "id": "aea288bf97c5",
-    "url": "https://www.thesun.co.uk/sport/41399475/man-united-relegation-vote/",
-    "title": "Are Man United going to get relegated this season? VOTE NOW",
-    "ko": "맨유 올 시즌 강등될까? 독자 투표 진행",
-    "source": "sun",
-    "publishedAt": "2026-12-15T15:22:51.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Emma Conaghan",
-    "transfer": null
-   },
-   {
-    "id": "e8b81d971228",
-    "url": "https://www.thesun.co.uk/sport/41400103/patrice-evra-wants-man-utd-relegation-glazers-sale/",
-    "title": "Man Utd legend Patrice Evra admits he WANTS club to be relegated – and reveals how it could do them good",
-    "ko": "에브라, 맨유 강등을 바란다고 인정하며 이유 설명",
-    "source": "sun",
-    "publishedAt": "2026-12-15T15:58:41.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tony Robertson",
-    "transfer": null
-   },
-   {
-    "id": "8650e1bdae99",
-    "url": "https://www.thesun.co.uk/sport/41409146/baba-vanga-predicts-manchester-united-relegation/",
-    "title": "Britain’s Baba Vanga predicts Manchester United WILL get relegated – but there’s a silver lining for the Red Devils",
-    "ko": "바바 반가, 맨유 강등 예언…구단에도 위안 요소 있다는 보도",
-    "source": "sun",
-    "publishedAt": "2026-12-16T17:16:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Sam Creed",
-    "transfer": null
-   },
-   {
-    "id": "6ac689feaef1",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-    "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-    "ko": "맨유 일부 팬들이 강등을 바라는 이유 분석",
-    "source": "bbc",
-    "publishedAt": "2026-12-18T08:13:49.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "76bfba62752f",
-    "url": "https://www.thesun.co.uk/sport/41442903/man-utd-relegation-mauricio-pochettino-troy-deeney-arsenal/",
-    "title": "Man Utd’s players don’t have the mentality to stay up and Poch doesn’t seem to understand quite how bad the situation is",
-    "ko": "맨유 선수들, 강등권 탈출 정신력 부족…포체티노 상황 인식 의문",
-    "source": "sun",
-    "publishedAt": "2026-12-19T10:42:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "포체티노"
-    ],
-    "playerTags": [],
-    "author": "Troy Deeney",
-    "transfer": null
-   },
-   {
-    "id": "eff7eac57571",
-    "url": "https://www.mirror.co.uk/sport/football/news/three-reasons-man-utd-can-37995000",
-    "title": "Three reasons Man Utd can avoid the drop and three more that could end in relegation",
-    "ko": "맨유 강등 회피 가능성과 강등 시나리오 세 가지씩 분석",
-    "source": "mirror",
-    "publishedAt": "2026-12-19T16:07:54.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Samuel Meade",
-    "transfer": null
-   },
-   {
-    "id": "d35e8ca0662d",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/neville-afasta-descida-do-man-united-la-para-marco-ou-abril-vai-comecar-a-sair-disto-o-que-e-ridiculo",
-    "title": "Neville descarta descida do Man. United: «Lá para março ou abril vai começar a sair disto, o que é ridículo»",
-    "ko": "네빌 \"맨유 강등 가능성 없다…3~4월쯤 상황 나아질 것\"",
-    "source": "record",
-    "publishedAt": "2026-12-20T15:12:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "e19fc775bc6a",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-next-five-fixtures-35082353",
-    "title": "Man United's next five fixtures compared to relegation rivals after Arsenal loss",
-    "ko": "맨유, 아스널전 패배 후 강등권 경쟁팀과 남은 일정 비교",
-    "source": "men",
-    "publishedAt": "2026-12-20T18:24:39.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mikael McKenzie",
-    "transfer": null
-   },
-   {
-    "id": "d14db6183b08",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-    "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
-    "ko": "맨유, 크리스마스 시점 최하위…역사가 말하는 것",
-    "source": "bbc",
-    "publishedAt": "2026-12-20T18:53:52.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "1b80af68463a",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/it-wont-happen-bruno-fernandes-35081754",
-    "title": "'It won't happen' - Bruno Fernandes comes out fighting after Manchester United defeat to Arsenal",
-    "ko": "브루노 페르난데스, 맨유 아스널전 패배 후 \"강등은 없다\"",
-    "source": "men",
-    "publishedAt": "2026-12-20T19:02:16.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "arsenal"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스"
-    ],
-    "playerTags": [
-     "bruno-fernandes"
-    ],
-    "author": "Steven Railston",
-    "transfer": null
-   },
-   {
-    "id": "8459a34d3115",
-    "url": "https://www.skysports.com/football/news/12040/13626270/bruno-fernandes-insists-relegation-wont-happen-to-man-utd-despite-club-being-bottom-of-table-at-christmas",
-    "title": "Fernandes says relegation 'won't happen' to Man Utd",
-    "ko": "페르난데스 \"맨유 강등은 일어나지 않을 것\"",
-    "source": "sky",
-    "publishedAt": "2026-12-20T19:03:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "페르난데스"
-    ],
-    "playerTags": [
-     "enzo-fernandez",
-     "bruno-fernandes"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "0b1ee2189f4c",
-    "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-manutd-premier-league-37997648",
-    "title": "Bruno Fernandes dismisses Man Utd relegation fears despite being bottom at Christmas",
-    "ko": "브루노, 크리스마스 최하위에도 강등 우려 일축",
-    "source": "mirror",
-    "publishedAt": "2026-12-20T19:06:20.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스"
-    ],
-    "playerTags": [
-     "bruno-fernandes"
-    ],
-    "author": "Samuel Meade",
-    "transfer": null
-   },
-   {
-    "id": "754d46af0066",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/man-united-passa-o-natal-em-ultimo-96-anos-depois-e-precisa-de-repetir-milagre-do-wolves-de-lopetegui",
-    "title": "Man. United passa o Natal em último 90 anos depois e precisa de repetir milagre do Wolves de... Lopetegui",
-    "ko": "맨유, 지난 90년 만에 크리스마스 최하위…기적 필요",
-    "source": "record",
-    "publishedAt": "2026-12-20T19:10:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "59509c352e44",
-    "url": "https://www.dailystar.co.uk/sport/football/bruno-fernandes-makes-man-utd-37997754",
-    "title": "Bruno Fernandes makes Man Utd relegation admission with Red Devils bottom at Christmas",
-    "ko": "브루노 페르난데스, 크리스마스 앞두고 맨유 강등 가능성 인정",
-    "source": "star",
-    "publishedAt": "2026-12-20T20:20:46.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스"
-    ],
-    "playerTags": [
-     "bruno-fernandes"
-    ],
-    "author": "Will Schofield, Tom Victor",
-    "transfer": null
-   },
-   {
-    "id": "055c0c0321c6",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-you-agree-bruno-fernandes-35082836",
-    "title": "POLL: Do you agree with Bruno Fernandes that Manchester United definitely won't get relegated?",
-    "ko": "브루노 페르난데스의 맨유 강등 불가 발언에 독자 의견 여론조사",
-    "source": "men",
-    "publishedAt": "2026-12-20T21:07:19.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스"
-    ],
-    "playerTags": [
-     "bruno-fernandes"
-    ],
-    "author": "Ross Jackson",
-    "transfer": null
-   },
-   {
-    "id": "58301783392e",
-    "url": "https://www.thesun.co.uk/sport/41463723/fernandes-vows-man-utd-avoid-relegation/",
-    "title": "‘It won’t happen to us’ – Fernandes vows Man Utd will NOT get relegated despite horror stats suggesting they’re doomed",
-    "ko": "브루노 페르난데스, 맨유 강등 우려 일축…“그런 일은 없다”",
-    "source": "sun",
-    "publishedAt": "2026-12-20T21:18:17.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스"
-    ],
-    "playerTags": [
-     "bruno-fernandes"
-    ],
-    "author": "Samuel Luckhurst, Daisy Redhead",
-    "transfer": null
-   },
-   {
-    "id": "51ab5cc5402d",
-    "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-    "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-    "ko": "맨유, 크리스마스 시점 리그 최하위…강등 우려 고조",
-    "source": "espn",
-    "publishedAt": "2026-12-20T22:29:14.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mark Ogden",
-    "transfer": null
-   },
-   {
-    "id": "8037b613cbbc",
-    "url": "https://www.lequipe.fr/Football/Actualites/Dernier-de-premier-league-a-noel-manchester-united-est-il-en-danger/1752412#at_medium=RSS_feeds",
-    "title": "Dernier de Premier League à Noël, une garantie de relégation pour Manchester United ? Les contre-exemples sont rares, mais...",
-    "ko": "크리스마스에 프리미어리그 꼴찌 맨유, 강등 가능성은?",
-    "source": "lequipe",
-    "publishedAt": "2026-12-20T23:18:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   },
-   {
-    "id": "2ce9f029b152",
-    "url": "https://www.kicker.de/manuniteds-wunschzettel-wie-oft-rettete-sich-ein-weihnachts-schlusslicht-1283106/artikel#omrss",
-    "title": "ManUniteds Wunschzettel: Wie oft rettete sich ein Weihnachts-Schlusslicht?",
-    "ko": "맨유의 꿈의 목록…최하위 팀은 얼마나 자주 살아남았나",
-    "source": "kicker",
-    "publishedAt": "2026-12-21T06:47:01.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "87fc454e1799",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-united-transfers-relegation-christmas-37999287",
-    "title": "Bottom at Christmas with transfer issues - history says Man Utd need a miracle to stay up",
-    "ko": "이적 문제 속 맨유, 잔류 위해 기적 필요하다는 역사적 분석",
-    "source": "mirror",
-    "publishedAt": "2026-12-21T14:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "John Cross",
-    "transfer": null
-   },
-   {
-    "id": "5e5c7e1913de",
-    "url": "https://www.dailystar.co.uk/sport/football/manchester-united-relegation-clause-wage-38002741",
-    "title": "Man Utd face nightmare £302m bill if relegated from Premier League",
-    "ko": "맨유, 강등 시 3억 200만 파운드 청구서 위기",
-    "source": "star",
-    "publishedAt": "2026-12-22T11:27:35.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "James Whaling, Cameron Winstanley",
-    "transfer": null
-   },
-   {
-    "id": "ead95a11b220",
-    "url": "https://www.thesun.co.uk/sport/41486886/man-utd-alex-stepney-senne-lammens-lost-authority-relegation/",
-    "title": "Iconic Man Utd goalie claims Senne Lammens has ‘lost his authority’ and makes bold offer to avoid ‘disaster’ relegation",
-    "ko": "맨유 전설 골키퍼, 세네 라멘스 \"권위 잃었다\" 주장",
-    "source": "sun",
-    "publishedAt": "2026-12-22T22:38:03.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "세네 라멘스"
-    ],
-    "playerTags": [],
-    "author": "Ken Lawrence",
-    "transfer": null
-   },
-   {
-    "id": "44596f7c4d97",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-    "title": "'What happened to us can happen today' - Man Utd's relegation warning",
-    "ko": "\"우리에게 일어난 일이 오늘도 일어날 수 있다\" - 맨유 강등 경고",
-    "source": "bbc",
-    "publishedAt": "2026-12-23T06:57:24.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "76498b6bd780",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-premier-league-relegation-35097831",
-    "title": "Man United told relegation moment of no return - and it's sooner than feared",
-    "ko": "맨유, 강등 전환점 임박 경고…예상보다 빨라",
-    "source": "men",
-    "publishedAt": "2026-12-23T15:50:16.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Jack Flintham",
-    "transfer": null
-   },
-   {
-    "id": "9c6dfb5d879c",
-    "url": "https://www.thesun.co.uk/sport/41496373/senne-lammens-man-utd-relegation-warning-admission/",
-    "title": "Senne Lammens fires Man Utd relgation warning and admits situation is ‘very drastic’ with Red Devils bottom at Christmas",
-    "ko": "람멘스 '맨유 강등 경고'…크리스마스 바닥권에 '상황 매우 심각'",
-    "source": "sun",
-    "publishedAt": "2026-12-23T22:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "람멘스"
-    ],
-    "playerTags": [],
-    "author": "Katherine Walsh",
-    "transfer": null
-   },
-   {
-    "id": "d3f9451e67f5",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/fire-sale-glazers-view-ticket-35094426",
-    "title": "Fire sale, Glazers' view and ticket prices - How much relegation will cost Manchester United",
-    "ko": "맨유 강등 시 비용 분석: 자산 매각, 글레이저 가문 입장, 티켓 가격",
-    "source": "men",
-    "publishedAt": "2026-12-24T05:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "536b4ee89bcc",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-utds-doomsday-relegation-scenario-38010671",
-    "title": "Man Utd's doomsday relegation scenario including fire sale, more debt and Glazer reality",
-    "ko": "맨유 강등 시나리오…헐값 매각·부채 증가 우려",
-    "source": "mirror",
-    "publishedAt": "2026-12-24T12:57:55.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "e6f72fb36beb",
-    "url": "https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
-    "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
-    "ko": "맨유, 레스터처럼 최하위권 추락…리그 바닥에서 반전 과정",
-    "source": "sky",
-    "publishedAt": "2026-12-24T13:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "791d00ff0c0d",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-gives-latest-thoughts-35100052",
-    "title": "Mauricio Pochettino gives latest thoughts on Manchester United's survival chances",
-    "ko": "포체티노, 맨유 잔류 가능성에 대한 최근 생각 밝혀",
-    "source": "men",
-    "publishedAt": "2026-12-24T14:32:35.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Steven Railston",
-    "transfer": null
-   },
-   {
-    "id": "4c2aaeac79b3",
-    "url": "https://www.dailystar.co.uk/sport/football/what-would-happen-man-utd-38012341",
-    "title": "What would happen if Man Utd are relegated - collapse, fire sale and debt crisis",
-    "ko": "맨유 강등 시 붕괴·헐값 매각·부채 위기 시나리오",
-    "source": "star",
-    "publishedAt": "2026-12-25T09:52:57.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "ed96e12dc495",
-    "url": "https://www.hln.be/voetbal/het-is-waanzin-britse-analist-over-de-degradatiezorgen-van-manchester-united-en-het-loodzware-schema-van-youri-tielemans-en-senne-lammens~affc2dca/",
-    "title": "“Het is waanzin”: Britse analist over de degradatiezorgen van Manchester United en het loodzware schema van Youri Tielemans en Senne Lammens",
-    "ko": "영국 분석가, 맨유 강등 위기와 틸레망스·레머스의 살인적 일정 지적",
-    "source": "hln",
-    "publishedAt": "2026-12-25T10:07:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "틸레망스",
-     "람멘스"
-    ],
-    "playerTags": [],
-    "author": "Redactie",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 11,
-  "score": 0,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "bruno-fernandes",
-   "enzo-fernandez"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-14T18:37:21.000Z",
-   "viaQuote": false
-  },
-  "headline": "'What happened to us can happen today' - Man Utd's relegation warning"
  },
  {
   "slug": "fink-ksc-appointment",
@@ -13155,118 +13863,6 @@
    "viaQuote": false
   },
   "headline": "Nuno Mendes homenageado: futebolista eternizado em mural no Bairro da Boavista e distinguido com Chave de Honra"
- },
- {
-  "slug": "penders-chelsea-contract",
-  "mode": "llm",
-  "titleKo": "펜더스 첼시 재계약 확정",
-  "createdAt": "2026-12-24T11:03:00.000Z",
-  "updatedAt": "2026-12-24T11:55:08.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "chelsea",
-   "arsenal",
-   "club-brugge",
-   "real-madrid"
-  ],
-  "players": [
-   "마이크 펜더스",
-   "안토니 누사",
-   "비니시우스 주니오르"
-  ],
-  "sig": [
-   "penders",
-   "antonio",
-   "nusa",
-   "vinicius"
-  ],
-  "articles": [
-   {
-    "id": "0a7e6e7e8ec9",
-    "url": "https://www.hln.be/voetbal/mike-penders-verlengt-contract-bij-chelsea-tot-2033-arsenal-richt-zn-pijlen-nog-steeds-op-antonio-nusa-ex-club-brugge-en-vinicius~a42e00ca/",
-    "title": "Mike Penders verlengt contract bij Chelsea tot 2033 - Arsenal richt z’n pijlen nog steeds op Antonio Nusa (ex-Club Brugge) en Vinicius",
-    "ko": "펜더스, 첼시와 2033년까지 재계약…아스널은 누사·주니오르 노려",
-    "source": "hln",
-    "publishedAt": "2026-12-24T11:03:00.000Z",
-    "credited": null,
-    "clubs": [
-     "chelsea",
-     "arsenal",
-     "club-brugge",
-     "real-madrid"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "마이크 펜더스",
-     "안토니 누사",
-     "비니시우스 주니오르"
-    ],
-    "playerTags": [
-     "vinicius-junior"
-    ],
-    "author": "Redactie",
-    "transfer": null
-   },
-   {
-    "id": "8aced40e80db",
-    "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "title": "Chelsea latest: Penders signs contract extension",
-    "ko": "첼시 소식: 펜더스 재계약 서명",
-    "source": "sky",
-    "publishedAt": "2026-12-24T11:38:00.000Z",
-    "credited": null,
-    "clubs": [
-     "chelsea"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "마이크 펜더스"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "6539950fbf33",
-    "url": "https://www.lequipe.fr/Football/Actualites/L-ancien-gardien-de-strasbourg-mike-penders-prolonge-a-chelsea-jusqu-en-2033/1753050#at_medium=RSS_feeds",
-    "title": "L'ancien gardien de Strasbourg Mike Penders prolonge à Chelsea jusqu'en 2033",
-    "ko": "펜더스, 첼시와 2033년까지 재계약",
-    "source": "lequipe",
-    "publishedAt": "2026-12-24T11:55:08.000Z",
-    "credited": null,
-    "clubs": [
-     "chelsea"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "마이크 펜더스"
-    ],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 3,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "vinicius-junior"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "HLN",
-   "source": "hln",
-   "at": "2026-12-24T11:03:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "L'ancien gardien de Strasbourg Mike Penders prolonge à Chelsea jusqu'en 2033"
  },
  {
   "slug": "vinicius-arsenal-transfer-20261224",
@@ -92928,53 +93524,6 @@
   "headline": "Après un stage instructif en Angleterre, Monaco se tourne vers Rennes et récupère Ansu Fati"
  },
  {
-  "slug": "om-affairs-dncg-review",
-  "mode": "llm",
-  "titleKo": "리옹 DNCG 재정 심사 일정",
-  "createdAt": "2026-12-12T12:18:26.000Z",
-  "updatedAt": "2026-12-12T12:18:26.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "dncg"
-  ],
-  "articles": [
-   {
-    "id": "6e481318ef01",
-    "url": "https://www.lequipe.fr/Football/Actualites/L-ol-passera-devant-la-dncg-jeudi-17-decembre/1750367#at_medium=RSS_feeds",
-    "title": "L'OL passera devant la DNCG jeudi 17 décembre",
-    "ko": "OL, 12월 17일 DNCG 재정 심사 통과 시도",
-    "source": "lequipe",
-    "publishedAt": "2026-12-12T12:18:26.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Arnaud Hermant",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-12T12:18:26.000Z",
-   "viaQuote": false
-  },
-  "headline": "L'OL passera devant la DNCG jeudi 17 décembre"
- },
- {
   "slug": "bisseck-injury",
   "mode": "llm",
   "titleKo": "비섹 교통사고 부상",
@@ -93069,68 +93618,6 @@
    "viaQuote": false
   },
   "headline": "Inter Milan : Yann Bisseck légèrement blessé dans un accident de voiture"
- },
- {
-  "slug": "fernandes-chelsea-relationship",
-  "mode": "llm",
-  "titleKo": "엔소 페르난데스 첼시 관계 논란",
-  "createdAt": "2026-12-12T11:09:08.000Z",
-  "updatedAt": "2026-12-12T11:09:08.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "chelsea",
-   "man-city"
-  ],
-  "players": [
-   "엔소 페르난데스"
-  ],
-  "sig": [
-   "fernandez",
-   "again"
-  ],
-  "articles": [
-   {
-    "id": "fe2d47f1b69e",
-    "url": "https://www.thesun.co.uk/sport/41359413/enzo-fernandez-chelsea-man-city-transfer/",
-    "title": "Enzo Fernandez sticks knife into Chelsea AGAIN and says ‘I didn’t hesitate for a second’ before £125m Man City move",
-    "ko": "엔소 페르난데스, 첼시 향한 날 선 발언 재차 논란",
-    "source": "sun",
-    "publishedAt": "2026-12-12T11:09:08.000Z",
-    "credited": null,
-    "clubs": [
-     "chelsea",
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "엔소 페르난데스"
-    ],
-    "playerTags": [
-     "enzo-fernandez"
-    ],
-    "author": "Henry Tomlinson",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 4,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "enzo-fernandez"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "The Sun",
-   "source": "sun",
-   "at": "2026-12-12T11:09:08.000Z",
-   "viaQuote": false
-  },
-  "headline": "Enzo Fernandez sticks knife into Chelsea AGAIN and says ‘I didn’t hesitate for a second’ before £125m Man City move"
  },
  {
   "slug": "olise-injury",
