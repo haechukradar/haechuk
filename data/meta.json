@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-26T18:51:28.496Z",
+ "updatedAt": "2026-12-26T22:37:45.677Z",
  "hot": [
-  "tottenham-bournemouth-2026-12-26",
+  "newcastle-man-city-2026-12-22",
+  "hull-city-liverpool-2026-12-26",
   "hull-city-liverpool-2026-12-23",
-  "fernandez-man-utd-transfer",
-  "man-utd-affairs-january-transfer-plan",
-  "aston-villa-leeds-2026-12-26"
+  "rashford-bayern-transfer",
+  "tottenham-bournemouth-2026-12-26"
  ],
  "days": [
   "2026-10-18",
@@ -80,8 +80,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 58,
-   "added": 5,
+   "items": 54,
+   "added": 10,
    "authorRate": 0
   },
   "guardian": {
@@ -91,7 +91,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 17,
+   "added": 8,
    "authorRate": 0
   },
   "espn": {
@@ -115,7 +115,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 18,
+   "added": 6,
    "authorRate": 100
   },
   "gazzetta": {
@@ -127,38 +127,38 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 4,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 8,
-   "authorRate": 80
+   "added": 9,
+   "authorRate": 82
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 7,
+   "added": 4,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 6,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
    "added": 3,
-   "authorRate": 85
+   "authorRate": 83
   },
   "waz": {
    "ok": true,
@@ -175,7 +175,7 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
@@ -187,37 +187,37 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 8,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
    "items": 9,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 4,
    "authorRate": 96
   },
   "sun": {
    "ok": true,
-   "items": 15,
-   "added": 15,
-   "authorRate": 100
+   "items": 24,
+   "added": 16,
+   "authorRate": 96
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
@@ -228,8 +228,8 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 19,
-   "added": 19,
+   "items": 14,
+   "added": 10,
    "authorRate": 0
   }
  },
@@ -259,6 +259,10 @@
    "count": 35
   },
   {
+   "name": "마테타",
+   "count": 33
+  },
+  {
    "name": "뮐러",
    "count": 33
   },
@@ -271,8 +275,8 @@
    "count": 32
   },
   {
-   "name": "마테타",
-   "count": 32
+   "name": "노이어",
+   "count": 31
   },
   {
    "name": "파블리디스",
@@ -280,10 +284,6 @@
   },
   {
    "name": "다비드 라야",
-   "count": 30
-  },
-  {
-   "name": "노이어",
    "count": 30
   },
   {
@@ -311,6 +311,10 @@
    "count": 25
   },
   {
+   "name": "알리송",
+   "count": 25
+  },
+  {
    "name": "니코 파스",
    "count": 24
   },
@@ -319,12 +323,12 @@
    "count": 24
   },
   {
-   "name": "알리송",
-   "count": 24
-  },
-  {
    "name": "루이스 수아레스",
    "count": 23
+  },
+  {
+   "name": "도미니크 소보슬라이",
+   "count": 22
   },
   {
    "name": "리샤를리송",
@@ -332,10 +336,6 @@
   },
   {
    "name": "잭 그릴리시",
-   "count": 21
-  },
-  {
-   "name": "도미니크 소보슬라이",
    "count": 21
   },
   {
@@ -356,9 +356,22 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 139,
-  "singleArticleRate": 44,
-  "broad": []
+  "recentIssues": 135,
+  "singleArticleRate": 39,
+  "broad": [
+   {
+    "slug": "newcastle-man-city-2026-12-22",
+    "count": 32
+   },
+   {
+    "slug": "hull-city-liverpool-2026-12-23",
+    "count": 22
+   },
+   {
+    "slug": "hull-city-liverpool-2026-12-26",
+    "count": 22
+   }
+  ]
  },
  "nameReport": [
   {
@@ -371,7 +384,21 @@
     },
     {
      "ko": "디오구 코스타",
-     "count": 10
+     "count": 11
+    }
+   ]
+  },
+  {
+   "en": "Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "도나룸마",
+     "count": 5
+    },
+    {
+     "ko": "돈나룸마",
+     "count": 4
     }
    ]
   },
@@ -466,6 +493,20 @@
    ]
   },
   {
+   "en": "Gianluigi Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "도나룸마",
+     "count": 5
+    },
+    {
+     "ko": "잔루이지 돈나룸마",
+     "count": 2
+    }
+   ]
+  },
+  {
    "en": "Thierno Barry",
    "dictionary": null,
    "variants": [
@@ -550,6 +591,34 @@
    ]
   },
   {
+   "en": "Renato Paiva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "레나투 파이바",
+     "count": 2
+    },
+    {
+     "ko": "레나토 파이바",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Isak",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "이삭",
+     "count": 2
+    },
+    {
+     "ko": "이사크",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Barry",
    "dictionary": null,
    "variants": [
@@ -559,6 +628,20 @@
     },
     {
      "ko": "베리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Sean Steur",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "션 스테르",
+     "count": 1
+    },
+    {
+     "ko": "션 스테우르",
      "count": 1
     }
    ]
@@ -587,34 +670,6 @@
     },
     {
      "ko": "카세그레이라",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Kevin Schade",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "케빈 셰이드",
-     "count": 1
-    },
-    {
-     "ko": "케빈 샤데",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Jarell Quansah",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "재럴 쿠안사",
-     "count": 1
-    },
-    {
-     "ko": "자렐 콴사",
      "count": 1
     }
    ]
@@ -662,6 +717,20 @@
    ]
   },
   {
+   "en": "Darwin Núñez",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "다르윈 누녜스",
+     "count": 1
+    },
+    {
+     "ko": "다윈 누녜스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Scheidler",
    "dictionary": null,
    "variants": [
@@ -704,6 +773,20 @@
    ]
   },
   {
+   "en": "Frank Lampard",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "램퍼드",
+     "count": 1
+    },
+    {
+     "ko": "프랭크 램파드",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Kai Rooney",
    "dictionary": null,
    "variants": [
@@ -713,6 +796,34 @@
     },
     {
      "ko": "케이 루니",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Mehmet Scholl",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "메흐메트 쇼를",
+     "count": 1
+    },
+    {
+     "ko": "메멧 숄",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Darren England",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "대런 잉글랜드",
+     "count": 1
+    },
+    {
+     "ko": "다렌 잉글랜드",
      "count": 1
     }
    ]
@@ -952,8 +1063,8 @@
    "llm": 385
   },
   "2026-12-27": {
-   "collected": 149,
-   "llm": 149
+   "collected": 260,
+   "llm": 260
   }
  },
  "llmErrors": []

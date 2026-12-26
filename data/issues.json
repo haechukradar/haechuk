@@ -4,12 +4,14 @@
   "mode": "llm",
   "titleKo": "뉴캐슬 대 맨시티 경기",
   "createdAt": "2026-12-22T17:00:00.000Z",
-  "updatedAt": "2026-12-26T18:50:00.000Z",
+  "updatedAt": "2026-12-26T22:37:45.677Z",
   "category": "match",
   "stage": null,
   "clubs": [
    "newcastle",
-   "man-city"
+   "man-city",
+   "arsenal",
+   "chelsea"
   ],
   "players": [
    "엘링 홀란",
@@ -21,7 +23,14 @@
    "제레미 도쿠",
    "마테우스 페르난데스파르도",
    "번",
-   "돈나룸마"
+   "돈나룸마",
+   "도쿠",
+   "도나룸마",
+   "아유브 부아디",
+   "엘리엇 앤더슨",
+   "엔소 페르난데스",
+   "잔루이지 돈나룸마",
+   "셰르키"
   ],
   "sig": [
    "bet",
@@ -418,17 +427,408 @@
     ],
     "author": "Redactie",
     "transfer": null
+   },
+   {
+    "id": "56af7408241f",
+    "url": "https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/newcastle-manchester-city-live/691463#at_medium=RSS_feeds",
+    "title": "Cherki sur le banc pour Newcastle-City",
+    "ko": "셰르키, 뉴캐슬전 벤치 대기",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T19:34:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "셰르키"
+    ],
+    "playerTags": [
+     "rayan-cherki"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "32c6aa3c2c18",
+    "url": "https://www.thesun.co.uk/sport/41523213/gianluigi-donnarumma-blunder-gifts-newcastle-goal/",
+    "title": "Gianluigi Donnarumma gifts Newcastle goal in astounding blunder as Gary Neville says ‘it’s like he’s throwing a balloon’",
+    "ko": "돈나룸마 황당 실수로 뉴캐슬에 선물 골…네빌 \"풍선 던지는 듯\"",
+    "source": "sun",
+    "publishedAt": "2026-12-26T20:54:59.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "잔루이지 돈나룸마"
+    ],
+    "playerTags": [],
+    "author": "Henry Tomlinson",
+    "transfer": null
+   },
+   {
+    "id": "2ef25f1f3882",
+    "url": "https://www.lequipe.fr/Football/Actualites/Face-a-newcastle-manchester-city-cede-sur-une-nouvelle-boulette-de-gianluigi-donnarumma/1753324#at_medium=RSS_feeds",
+    "title": "Face à Newcastle, Manchester City concède l'égalisation sur une nouvelle boulette de Gianluigi Donnarumma",
+    "ko": "맨시티, 뉴캐슬전 돈나룸마 실수로 동점 허용",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T21:03:01.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "잔루이지 돈나룸마"
+    ],
+    "playerTags": [],
+    "author": "Hervé Penot",
+    "transfer": null
+   },
+   {
+    "id": "5892d16bc397",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/newcastle-man-city-em-direto",
+    "title": "Man. City vence em Newcastle com golaço de Doku a salvar mais um erro de Donnarruma",
+    "ko": "맨시티, 뉴캐슬 원정서 도쿠 골로 도나룸마 실수 만회",
+    "source": "record",
+    "publishedAt": "2026-12-26T21:59:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "newcastle"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "도쿠",
+     "도나룸마"
+    ],
+    "playerTags": [
+     "jeremy-doku"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "506f5b42e363",
+    "url": "https://www.thesun.co.uk/sport/41523351/newcastle-1-man-city-2-doku-donnarumma-title-race/",
+    "title": "Newcastle 1 Man City 2: Doku worldie bails out hapless Donnarumma to keep title race alive",
+    "ko": "뉴캐슬 1-2 맨시티, 도쿠 원더골로 우승 경쟁 유지",
+    "source": "sun",
+    "publishedAt": "2026-12-26T21:59:05.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle",
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "제레미 도쿠",
+     "도나룸마"
+    ],
+    "playerTags": [
+     "jeremy-doku"
+    ],
+    "author": "Gary Stonehouse",
+    "transfer": null
+   },
+   {
+    "id": "dd0062132a6f",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+    "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+    "ko": "뉴캐슬 대 맨시티 선수 평점, 홀란 침착 도나룸마 실수",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T22:00:02.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle",
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "엘링 홀란",
+     "도나룸마"
+    ],
+    "playerTags": [
+     "erling-haaland"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9a0dbc5954ea",
+    "url": "https://www.kicker.de/newcastle-gegen-mancity-2026-premier-league-5213438/spielbericht#omrss",
+    "title": "Trotz Donnarumma-Geschenk: ManCity siegt in Newcastle",
+    "ko": "도나룸마 선물에도 맨시티, 뉴캐슬 원정 승리",
+    "source": "kicker",
+    "publishedAt": "2026-12-26T22:00:47.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "newcastle"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "140a7d157fb4",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-city-player-ratings-vs-35107710",
+    "title": "Man City player ratings vs Newcastle with three 8/10s but Gianluigi Donnarumma awful",
+    "ko": "맨시티 선수 평점, 도나룸마 부진",
+    "source": "men",
+    "publishedAt": "2026-12-26T22:02:17.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "newcastle"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Simon Bajkowski",
+    "transfer": null
+   },
+   {
+    "id": "1e5bed733f5c",
+    "url": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-player-ratings-man-city-35107373",
+    "title": "Newcastle United player ratings as 4/10 man has festive nightmare in Boxing Day defeat",
+    "ko": "뉴캐슬 선수 평점, 4점 선수 악몽 같은 하루",
+    "source": "chronicle",
+    "publishedAt": "2026-12-26T22:02:47.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle",
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Lee Ryder",
+    "transfer": null
+   },
+   {
+    "id": "bcb9c2ce4bc2",
+    "url": "https://www.footballinsider247.com/manchester-city/ayyoub-bouaddi-sensational-duo-get-810-110-a-liability-man-city-player-ratings-vs-newcastle",
+    "title": "Ayyoub Bouaddi sensational, duo get 8/10, 1/10 a liability: Man City player ratings vs Newcastle",
+    "ko": "맨시티 선수 평점, 부아디 맹활약",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T22:10:57.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "newcastle"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "아유브 부아디"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "319183876bff",
+    "url": "https://www.lequipe.fr/Football/Actualites/Manchester-city-s-impose-a-newcastle-et-revient-a-trois-points-d-arsenal/1753334#at_medium=RSS_feeds",
+    "title": "Manchester City s'impose à Newcastle et revient à trois points d'Arsenal",
+    "ko": "맨시티, 뉴캐슬 원정 승리로 아스널과 승점 3점 차",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T22:12:18.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "arsenal",
+     "newcastle"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Hervé Penot",
+    "transfer": null
+   },
+   {
+    "id": "76a9c4baaffe",
+    "url": "https://www.footballinsider247.com/newcastle-united/dan-burn-superb-duo-get-410-310-goes-missing-newcastle-united-player-ratings-vs-man-city",
+    "title": "Dan Burn superb, duo get 4/10, 3/10 goes missing: Newcastle United player ratings vs Man City",
+    "ko": "뉴캐슬 대 맨시티 선수 평점, 댄 번 호평",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T22:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle",
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "댄 번"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "55a933668ddc",
+    "url": "https://as.com/futbol/internacional/doku-redime-a-donnarumma-f202612-n/",
+    "title": "Cañón Haaland, tragedia Donnarumma",
+    "ko": "홀란 골에 도나룸마는 또 실수",
+    "source": "as",
+    "publishedAt": "2026-12-26T22:15:54.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "newcastle"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "엘링 홀란",
+     "도나룸마"
+    ],
+    "playerTags": [
+     "erling-haaland"
+    ],
+    "author": "Xavi Heras",
+    "transfer": null
+   },
+   {
+    "id": "d9243aa11ff6",
+    "url": "https://www.chroniclelive.co.uk/sport/football/match-reports/newcastle-united-suffer-billions-taunt-35107375",
+    "title": "Newcastle United suffer 'billions' taunt as Elliot Anderson full-time moment sticks in throat",
+    "ko": "뉴캐슬, 엘리엇 앤더슨 막판 실점 장면에 아쉬움",
+    "source": "chronicle",
+    "publishedAt": "2026-12-26T22:19:03.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle",
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "엘리엇 앤더슨"
+    ],
+    "playerTags": [],
+    "author": "Lee Ryder",
+    "transfer": null
+   },
+   {
+    "id": "dec14990b072",
+    "url": "https://www.footballinsider247.com/manchester-city/ref-watch-enzo-fernandez-at-centre-of-three-stuart-attwell-stinkers-in-newcastle-vs-man-city",
+    "title": "Ref Watch: Enzo Fernandez at centre of three Stuart Attwell stinkers in Newcastle vs Man City",
+    "ko": "뉴캐슬 대 맨시티 판정 논란, 엔소 페르난데스 관련 장면",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T22:20:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "newcastle",
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "엔소 페르난데스"
+    ],
+    "playerTags": [
+     "enzo-fernandez"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d1cdce5154ef",
+    "url": "https://www.hln.be/premier-league/ik-scoor-niet-vaak-maar-als-ik-scoor-probeer-ik-mooie-goals-te-maken-jeremy-doku-helpt-manchester-city-met-pareltje-voorbij-newcastle~a4cfa5b7/",
+    "title": "“Ik scoor niet vaak, maar áls ik scoor probeer ik mooie goals te maken”: Jeremy Doku helpt Manchester City met pareltje voorbij Newcastle",
+    "ko": "제레미 도쿠, 뉴캐슬전 원더골로 맨시티 승리 견인",
+    "source": "hln",
+    "publishedAt": "2026-12-26T22:27:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "newcastle"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "제레미 도쿠"
+    ],
+    "playerTags": [
+     "jeremy-doku"
+    ],
+    "author": "Redactie",
+    "transfer": null
+   },
+   {
+    "id": "9af17a30e7d7",
+    "url": "https://as.com/futbol/videos/resumen-y-goles-del-newcastle-vs-manchester-city-jornada-17-de-premier-league-f202612-v/",
+    "title": "Resumen y goles del Newcastle vs Manchester City, jornada 17 de Premier League",
+    "ko": "뉴캐슬 대 맨시티 경기 결과와 골 장면",
+    "source": "as",
+    "publishedAt": "2026-12-26T22:31:28.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "newcastle"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "DAZN",
+    "transfer": null
+   },
+   {
+    "id": "f53344f2c98b",
+    "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
+    "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
+    "ko": "맨시티, 뉴캐슬 원정서 도나룸마 실수에도 승리",
+    "source": "sky",
+    "publishedAt": "2026-12-26T22:37:45.677Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "newcastle"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
    }
   ],
-  "recentSources": 6,
-  "sourceCount": 7,
-  "score": 2.21,
-  "topTier": 2,
+  "recentSources": 11,
+  "sourceCount": 11,
+  "score": 13.32,
+  "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [
    "erling-haaland",
-   "jeremy-doku"
+   "jeremy-doku",
+   "rayan-cherki",
+   "enzo-fernandez"
   ],
   "transfer": null,
   "firstReport": {
@@ -437,7 +837,7 @@
    "at": "2026-12-22T17:00:00.000Z",
    "viaQuote": false
   },
-  "headline": "Newcastle United line-ups vs Man City with Lewis Miley role decision and Dan Burn bid - 'Foolish'",
+  "headline": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
   "aliases": [
    "newcastle-man-city-2026-12-26"
   ]
@@ -447,7 +847,7 @@
   "mode": "llm",
   "titleKo": "헐 시티 대 리버풀 경기 전망",
   "createdAt": "2026-12-23T11:48:22.000Z",
-  "updatedAt": "2026-12-26T18:46:32.000Z",
+  "updatedAt": "2026-12-26T22:37:45.677Z",
   "category": "match",
   "stage": null,
   "clubs": [
@@ -460,7 +860,9 @@
    "알렉산데르 이삭",
    "이사크",
    "알렉시스 맥알리스터",
-   "플로리안 비르츠"
+   "플로리안 비르츠",
+   "알리송",
+   "조 고메스"
   ],
   "sig": [
    "plan",
@@ -757,12 +1159,160 @@
     "playerTags": [],
     "author": "Pedro Gray",
     "transfer": null
+   },
+   {
+    "id": "79270f27303a",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-left-familiar-liverpool-35106922",
+    "title": "Andoni Iraola left with familiar Liverpool frustration to match anger with officials",
+    "ko": "이라올라, 리버풀 특유의 심판 상대 분노 되풀이",
+    "source": "lecho",
+    "publishedAt": "2026-12-26T20:07:19.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ian Doyle",
+    "transfer": null
+   },
+   {
+    "id": "39111eba0abb",
+    "url": "https://www.thesun.co.uk/sport/41522672/alisson-andoni-iraola-referee-clash-hull-liverpool-1-1/",
+    "title": "Fuming Andoni Iraola ushered away from referee by Alisson as Liverpool held to 1-1 draw at Hull",
+    "ko": "이라올라, 알리송의 저지 속 심판에게 항의…리버풀 헐전 1-1",
+    "source": "sun",
+    "publishedAt": "2026-12-26T20:09:22.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "알리송"
+    ],
+    "playerTags": [],
+    "author": "Daisy Redhead",
+    "transfer": null
+   },
+   {
+    "id": "c6c5437bae4e",
+    "url": "https://www.footballinsider247.com/liverpool/ref-watch-three-darren-england-stinkers-in-hull-city-vs-liverpool-and-the-truth-about-joe-gomez-controversy",
+    "title": "Ref Watch: Three Darren England stinkers in Hull City vs Liverpool and the truth about Joe Gomez controversy",
+    "ko": "헐 시티 대 리버풀 판정 논란 정리…다렌 잉글랜드 심판 세 차례 오심",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T20:09:24.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "조 고메스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "cde04ad78f9b",
+    "url": "https://www.footballinsider247.com/liverpool/liverpool-quartet-erupt-manager-disappears-four-things-you-may-have-missed-from-hull-city-clash",
+    "title": "Liverpool quartet erupt, manager disappears: Four things you may have missed from Hull City clash",
+    "ko": "리버풀 4명 폭발, 감독은 사라져…헐 시티전 놓친 네 가지",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T20:18:28.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "7abdd6d5cc60",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+    "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
+    "ko": "이라올라 \"심판이 패닉\"…헐 동점골 비판",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T20:22:07.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "c2c0f1e1bd26",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+    "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+    "ko": "리버풀, 헐 골 전 심판의 '연속 실수'에 분노",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T21:16:32.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "11c67662db24",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-boss-andoni-iraola-accuses-35106946",
+    "title": "Liverpool boss Andoni Iraola accuses referee Darren England of multiple mistakes before Hull goal",
+    "ko": "이라올라, 헐전 골 전 주심 실수 여러 번 지적",
+    "source": "lecho",
+    "publishedAt": "2026-12-26T21:23:40.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "87db52af287d",
+    "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
+    "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
+    "ko": "헐 시티, 논란의 동점골로 리버풀과 무승부",
+    "source": "sky",
+    "publishedAt": "2026-12-26T22:37:45.677Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
    }
   ],
-  "recentSources": 6,
-  "sourceCount": 7,
-  "score": 4.9,
-  "topTier": 2,
+  "recentSources": 8,
+  "sourceCount": 9,
+  "score": 7.64,
+  "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [
@@ -778,15 +1328,1650 @@
    "at": "2026-12-23T11:48:22.000Z",
    "viaQuote": false
   },
-  "headline": "Hull City - Liverpool, en directo: Premier League, en vivo hoy"
+  "headline": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal"
+ },
+ {
+  "slug": "gimenez-porto-transfer",
+  "mode": "llm",
+  "titleKo": "포르투 히메네스 1월 이적설",
+  "createdAt": "2026-12-26T21:50:00.000Z",
+  "updatedAt": "2026-12-26T21:50:00.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [],
+  "players": [
+   "히메네스"
+  ],
+  "sig": [
+   "gimenez"
+  ],
+  "articles": [
+   {
+    "id": "88a2d099d752",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-sem-sinais-sobre-eventual-saida-de-gimenez-em-janeiro",
+    "title": "FC Porto sem sinais sobre eventual saída de Gimenez em janeiro",
+    "ko": "포르투, 1월 히메네스 이적 가능성에 대한 신호 없어",
+    "source": "record",
+    "publishedAt": "2026-12-26T21:50:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "히메네스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "히메네스",
+     "from": "FC 포르투",
+     "to": null
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.74,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "88a2d099d752",
+    "at": "2026-12-26T21:50:00.000Z",
+    "source": "record",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "히메네스",
+   "from": "FC 포르투",
+   "to": null
+  },
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-26T21:50:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "FC Porto sem sinais sobre eventual saída de Gimenez em janeiro"
+ },
+ {
+  "slug": "tsimikas-discipline",
+  "mode": "llm",
+  "titleKo": "치미카스 운전 중 휴대폰 사용 적발",
+  "createdAt": "2026-12-26T21:49:01.000Z",
+  "updatedAt": "2026-12-26T21:49:01.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "liverpool"
+  ],
+  "players": [
+   "치미카스"
+  ],
+  "sig": [
+   "kostas",
+   "tsimikas"
+  ],
+  "articles": [
+   {
+    "id": "67033df11f64",
+    "url": "https://www.thesun.co.uk/sport/41523430/liverpool-star-kosta-tsimikas-faces-driving-ban-phone/",
+    "title": "Liverpool star Kostas Tsimikas facing possible driving ban after being caught using mobile phone behind the wheel",
+    "ko": "리버풀 치미카스, 휴대폰 운전 적발로 면허 정지 가능성",
+    "source": "sun",
+    "publishedAt": "2026-12-26T21:49:01.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "치미카스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.52,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "The Sun",
+   "source": "sun",
+   "at": "2026-12-26T21:49:01.000Z",
+   "viaQuote": false
+  },
+  "headline": "Liverpool star Kostas Tsimikas facing possible driving ban after being caught using mobile phone behind the wheel"
+ },
+ {
+  "slug": "hull-city-liverpool-2026-12-26",
+  "mode": "llm",
+  "titleKo": "헐 시티 대 리버풀 경기 결과",
+  "createdAt": "2026-12-26T17:02:16.000Z",
+  "updatedAt": "2026-12-26T21:08:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "liverpool"
+  ],
+  "players": [
+   "브래들리 바르콜라",
+   "코디 각포",
+   "버질 반 다이크",
+   "플로리안 비르츠",
+   "도미니크 소보슬러이",
+   "고메스",
+   "이삭",
+   "은구모하",
+   "벨루미",
+   "조 고메스"
+  ],
+  "sig": [
+   "barcola",
+   "gakpo",
+   "van",
+   "dijk",
+   "wirtz",
+   "reds"
+  ],
+  "articles": [
+   {
+    "id": "3a9fd8a67311",
+    "url": "https://www.lequipe.fr/Football/Actualites/Hull-city-liverpool-barcola-gakpo-et-van-dijk-absents-de-la-feuille-de-match-wirtz-sur-le-banc-des-reds/1753286#at_medium=RSS_feeds",
+    "title": "Hull City - Liverpool : Barcola, Gakpo et Van Dijk absents de la feuille de match, Wirtz sur le banc des Reds",
+    "ko": "헐 시티 대 리버풀, 바르콜라·가크포·반 다이크 명단 제외",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T17:02:16.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "브래들리 바르콜라",
+     "코디 각포",
+     "버질 반 다이크",
+     "플로리안 비르츠"
+    ],
+    "playerTags": [
+     "virgil-van-dijk",
+     "florian-wirtz"
+    ],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "80599e85fe03",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-joe-gomez-carragher-35107584",
+    "title": "Jamie Carragher blasts 'nonsense' rule as 10-man Liverpool fume over Joe Gomez decision",
+    "ko": "캐러거, 조 고메스 판정 두고 '말도 안 되는' 규정 비판",
+    "source": "lecho",
+    "publishedAt": "2026-12-26T18:57:40.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "조 고메스"
+    ],
+    "playerTags": [],
+    "author": "Dan Burnham",
+    "transfer": null
+   },
+   {
+    "id": "4245b9cbdf84",
+    "url": "https://www.mirror.co.uk/sport/football/news/jamie-carragher-liverpool-hull-angry-38014960",
+    "title": "Furious Jamie Carragher rages at 'ridiculous' rule after Liverpool caught out by Hull",
+    "ko": "캐러거, 헐전 패배 뒤 '황당한' 규정에 분노",
+    "source": "mirror",
+    "publishedAt": "2026-12-26T19:12:12.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Felix Keith",
+    "transfer": null
+   },
+   {
+    "id": "ac00c4791e7f",
+    "url": "https://www.thesun.co.uk/sport/41522176/hull-city-liverpool-report-alexis-mac-allister-john-egan/",
+    "title": "Hull 1 Liverpool 1: Reds left to rue Isak’s missed sitter as Egan equaliser sees Tigers spring another surprise",
+    "ko": "헐 1-1 리버풀, 이삭 놓친 찬스가 발목",
+    "source": "sun",
+    "publishedAt": "2026-12-26T19:24:05.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak"
+    ],
+    "author": "Henry Tomlinson",
+    "transfer": null
+   },
+   {
+    "id": "a7cd08227766",
+    "url": "https://www.mirror.co.uk/sport/football/match-reports/hull-liverpool-premier-league-highlights-38014894",
+    "title": "Liverpool left fuming at controversial Hull goal as Andoni Iraola makes feelings clear",
+    "ko": "리버풀, 헐 골 논란에 분노",
+    "source": "mirror",
+    "publishedAt": "2026-12-26T19:24:09.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Nathan Ridley",
+    "transfer": null
+   },
+   {
+    "id": "28d5a159f278",
+    "url": "https://www.dailystar.co.uk/sport/football/breaking-andoni-iraolas-huge-mistake-38015002",
+    "title": "Andoni Iraola's huge mistake as Liverpool drop points after controversial equaliser",
+    "ko": "이라올라 실수, 논란 동점골 뒤 리버풀 승점 놓쳐",
+    "source": "star",
+    "publishedAt": "2026-12-26T19:25:13.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Will Schofield",
+    "transfer": null
+   },
+   {
+    "id": "cab1d10003d8",
+    "url": "https://as.com/futbol/internacional/el-hull-y-el-arbitro-frustran-a-iraola-f202612-n/",
+    "title": "El Hull y el árbitro frustran a Iraola",
+    "ko": "헐 시티와 심판이 이라올라 좌절시켜",
+    "source": "as",
+    "publishedAt": "2026-12-26T19:31:56.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Xavi Heras",
+    "transfer": null
+   },
+   {
+    "id": "8c27ad3cc472",
+    "url": "https://www.lequipe.fr/Football/Actualites/Rattrape-par-hull-city-liverpool-reste-au-pied-du-podium-de-la-premier-league/1753311#at_medium=RSS_feeds",
+    "title": "Rattrapé par Hull City, Liverpool reste au pied du podium de la Premier League",
+    "ko": "헐 시티에 추격당한 리버풀, 프리미어리그 3위 자리 지켜",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T19:32:16.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mathieu Grégoire",
+    "transfer": null
+   },
+   {
+    "id": "853fab01f9dc",
+    "url": "https://www.footballinsider247.com/liverpool/rio-ngumoha-exceptional-310-dreadful-duo-get-510-liverpool-player-ratings-vs-hull-city",
+    "title": "Rio Ngumoha exceptional, 3/10 dreadful, duo get 5/10: Liverpool player ratings vs Hull City",
+    "ko": "리버풀 대 헐 평점, 은구모하 뛰어났지만 다른 선수 부진",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T19:32:34.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "은구모하"
+    ],
+    "playerTags": [
+     "rio-ngumoha"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "45496d0a838e",
+    "url": "https://www.thesun.co.uk/sport/41522442/alexander-isak-darwin-nunez-misses-open-goal-hull-city/",
+    "title": "Alexander Isak ‘turns into Darwin Nunez’ as striker misses open goal in Hull vs Liverpool clash",
+    "ko": "이삭, 헐전서 골 놓쳐 비판 쇄도",
+    "source": "sun",
+    "publishedAt": "2026-12-26T19:32:39.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak"
+    ],
+    "author": "Jo Aujla",
+    "transfer": null
+   },
+   {
+    "id": "ef0d3a083e9c",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+    "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+    "ko": "헐 대 리버풀 평점, 은구모하 빛났지만 이삭 부진",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T19:34:43.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "은구모하",
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak",
+     "rio-ngumoha"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "5f145e2156e7",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-alexander-isak-35106919",
+    "title": "Liverpool player ratings as Alexander Isak and fellow attacker 5/10 after frustration at Hull",
+    "ko": "헐 원정 리버풀 평점, 이삭 5점 부진",
+    "source": "lecho",
+    "publishedAt": "2026-12-26T19:36:26.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak"
+    ],
+    "author": "Ian Doyle",
+    "transfer": null
+   },
+   {
+    "id": "5eb13256022f",
+    "url": "https://www.footballinsider247.com/liverpool/mohamed-belloumi-sparkles-410-poor-duo-get-810-hull-city-player-ratings-vs-liverpool",
+    "title": "Mohamed Belloumi sparkles, 4/10 poor, duo get 8/10: Hull City player ratings vs Liverpool",
+    "ko": "헐 시티 대 리버풀 평점, 벨루미 맹활약",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T19:48:24.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "벨루미"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "e8604c19c62c",
+    "url": "https://www.thesun.co.uk/sport/41522757/dominik-szoboszlai-fumes-milos-kerkez-for-touching-his-hair/",
+    "title": "Watch moment Dominik Szoboszlai fumes at Liverpool team-mate for touching his HAIR during goal celebration",
+    "ko": "조슬라이, 골 세리머니 중 팀 동료 머리 만진 것에 격분",
+    "source": "sun",
+    "publishedAt": "2026-12-26T20:08:49.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "도미니크 소보슬라이"
+    ],
+    "playerTags": [
+     "dominik-szoboszlai"
+    ],
+    "author": "Jo Aujla",
+    "transfer": null
+   },
+   {
+    "id": "440d30183b4e",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+    "title": "Gomez unsure why he was asked to leave pitch",
+    "ko": "고메스, 왜 경기장을 떠나야 했는지 모르겠다고 밝혀",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T20:19:36.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "고메스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9b05c3d3f8ca",
+    "url": "https://as.com/futbol/internacional/iraola-encontraran-la-manera-de-justificarlo-f202612-n/",
+    "title": "Iraola: “Encontrarán la manera de justificarlo”",
+    "ko": "이라올라 \"그들이 정당화할 방법을 찾을 것\"…심판 판정 비판",
+    "source": "as",
+    "publishedAt": "2026-12-26T20:24:52.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Xavi Heras",
+    "transfer": null
+   },
+   {
+    "id": "11114e2232b2",
+    "url": "https://www.mirror.co.uk/sport/football/news/andoni-iraola-liverpool-hull-gomez-38015052",
+    "title": "Andoni Iraola rants about the referee after two mistakes cost Liverpool in Hull controversy",
+    "ko": "이라올라, 헐전 두 차례 실수가 리버풀에 손해…판정 논란에 분노",
+    "source": "mirror",
+    "publishedAt": "2026-12-26T20:33:13.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Felix Keith",
+    "transfer": null
+   },
+   {
+    "id": "0f6174bb1194",
+    "url": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+    "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+    "ko": "이라올라, 리버풀 무승부 불운한 판정에 \"연속 실수\" 지적",
+    "source": "sky",
+    "publishedAt": "2026-12-26T20:35:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "f6ab14c25854",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o?at_medium=RSS&at_campaign=rss",
+    "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
+    "ko": "헐 코치, 고메스 장면 휘슬에 \"놀랐다\"",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T20:47:53.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "c3d8dd0475b0",
+    "url": "https://www.kicker.de/kurzzeitige-liverpool-unterzahl-beim-gegentor-es-ist-frustrierend-1284282/artikel#omrss",
+    "title": "Kurzzeitige Liverpool-Unterzahl beim Gegentor: \"Es ist frustrierend\"",
+    "ko": "리버풀, 헐전 퇴장 후 실점에 좌절",
+    "source": "kicker",
+    "publishedAt": "2026-12-26T21:01:44.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9498e7fc6a3e",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/curious-calls-piling-up-against-35106926",
+    "title": "Curious calls piling up against Liverpool as mild-mannered Andoni Iraola's reaction speaks volumes",
+    "ko": "아이올라 감독, 리버풀전 연속 판정 실수에 격앙",
+    "source": "lecho",
+    "publishedAt": "2026-12-26T21:03:28.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "fac2a4ad50d9",
+    "url": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "title": "Hull latest: Jakirovic skips press conference due to illness",
+    "ko": "헐 시티 야키로비치 감독, 질병으로 기자회견 불참",
+    "source": "sky",
+    "publishedAt": "2026-12-26T21:08:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 10,
+  "sourceCount": 10,
+  "score": 9.04,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "virgil-van-dijk",
+   "florian-wirtz",
+   "alexander-isak",
+   "rio-ngumoha",
+   "dominik-szoboszlai"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-26T17:02:16.000Z",
+   "viaQuote": false
+  },
+  "headline": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident"
+ },
+ {
+  "slug": "rashford-bayern-transfer",
+  "mode": "llm",
+  "titleKo": "래시포드 바이에른 이적설",
+  "createdAt": "2026-12-26T18:17:04.000Z",
+  "updatedAt": "2026-12-26T21:01:23.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "man-utd",
+   "bayern"
+  ],
+  "players": [
+   "마커스 래시포드",
+   "해리 케인"
+  ],
+  "sig": [
+   "rashford"
+  ],
+  "articles": [
+   {
+    "id": "f6fec5458e0b",
+    "url": "https://www.thesun.co.uk/sport/41521835/marcus-rashford-bayern-munich-man-utd-transfer-news/",
+    "title": "Marcus Rashford a shock Bayern Munich transfer target as ‘strange situation’ give Man Utd striker chance of move",
+    "ko": "래시포드, 뮌헨의 깜짝 영입 대상으로 거론…맨유 공격수 이적 기회",
+    "source": "sun",
+    "publishedAt": "2026-12-26T18:17:04.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "bayern"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "마커스 래시포드"
+    ],
+    "playerTags": [
+     "marcus-rashford"
+    ],
+    "author": "Kostas Lianos",
+    "transfer": {
+     "player": "마커스 래시포드",
+     "from": "바르셀로나",
+     "to": "바이에른 뮌헨"
+    }
+   },
+   {
+    "id": "bd5eb9527f7f",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rashford-bayern-transfer-35107697",
+    "title": "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated",
+    "ko": "래시포드, 맨유 이적 논의 속 바이에른 뮌헨의 타깃 된 것으로 보도",
+    "source": "men",
+    "publishedAt": "2026-12-26T19:55:04.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "bayern"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "마커스 래시포드"
+    ],
+    "playerTags": [
+     "marcus-rashford"
+    ],
+    "author": "Felix Keith, Aaron Morris",
+    "transfer": {
+     "player": "마커스 래시포드",
+     "from": "바르셀로나",
+     "to": "바이에른 뮌헨"
+    }
+   },
+   {
+    "id": "7ebcdf2303fb",
+    "url": "https://www.lequipe.fr/Football/Actualites/Mercato-pour-pallier-la-longue-absence-du-ballon-d-or-harry-kane-le-bayern-munich-reflechit-a-recruter-marcus-rashford/1753320#at_medium=RSS_feeds",
+    "title": "Mercato : pour pallier la longue absence du Ballon d'Or Harry Kane, le Bayern Munich réfléchit à recruter Marcus Rashford",
+    "ko": "케인 장기 결장 대비, 바이에른 래시포드 영입 고심",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T20:32:00.000Z",
+    "credited": null,
+    "clubs": [
+     "bayern"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "해리 케인",
+     "마커스 래시포드"
+    ],
+    "playerTags": [
+     "marcus-rashford",
+     "harry-kane"
+    ],
+    "author": "Hervé Penot",
+    "transfer": {
+     "player": "마커스 래시포드",
+     "from": "바르셀로나",
+     "to": "바이에른 뮌헨"
+    }
+   },
+   {
+    "id": "889bd6878b96",
+    "url": "https://www.tz.de/sport/fc-bayern/marcus-rashford-zum-fc-bayern-drei-huerden-fuer-winter-leihe-94654794.html",
+    "title": "Marcus Rashford zum FC Bayern? Hohes Gehalt und United-Lage machen Transfer zur Mammutaufgabe",
+    "ko": "래시포드 바이에른行 가능성 거론…고액 연봉·맨유 상황이 걸림돌",
+    "source": "tz",
+    "publishedAt": "2026-12-26T21:01:23.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "마커스 래시포드"
+    ],
+    "playerTags": [
+     "marcus-rashford"
+    ],
+    "author": null,
+    "transfer": {
+     "player": "마커스 래시포드",
+     "from": "바르셀로나",
+     "to": "바이에른 뮌헨"
+    }
+   }
+  ],
+  "recentSources": 4,
+  "sourceCount": 4,
+  "score": 3.83,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "f6fec5458e0b",
+    "at": "2026-12-26T18:17:04.000Z",
+    "source": "sun",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [
+   "marcus-rashford",
+   "harry-kane"
+  ],
+  "transfer": {
+   "player": "마커스 래시포드",
+   "from": "바르셀로나",
+   "to": "바이에른 뮌헨"
+  },
+  "firstReport": {
+   "name": "The Sun",
+   "source": "sun",
+   "at": "2026-12-26T18:17:04.000Z",
+   "viaQuote": false
+  },
+  "headline": "Mercato : pour pallier la longue absence du Ballon d'Or Harry Kane, le Bayern Munich réfléchit à recruter Marcus Rashford"
+ },
+ {
+  "slug": "diogo-costa-porto-transfer",
+  "mode": "llm",
+  "titleKo": "디오구 코스타 포르투 이적 관련 발언",
+  "createdAt": "2026-12-26T11:00:00.000Z",
+  "updatedAt": "2026-12-26T21:00:00.000Z",
+  "category": "transfer",
+  "stage": "negotiation",
+  "clubs": [],
+  "players": [
+   "디오구 코스타"
+  ],
+  "sig": [
+   "costa",
+   "avb"
+  ],
+  "articles": [
+   {
+    "id": "6c96185e6cc8",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/diogo-costa-nao-tem-acordo-verbal-com-avb-para-sair-e-para-isso-que-ha-clausulas-de-rescisao",
+    "title": "Diogo Costa não tem acordo verbal com AVB para sair: «É para isso que há cláusulas de rescisão»",
+    "ko": "디오구 코스타, 아비 감독과 이적 합의 부인",
+    "source": "record",
+    "publishedAt": "2026-12-26T11:00:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "negotiation",
+    "players": [
+     "디오구 코스타"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "디오구 코스타",
+     "from": "FC 포르투",
+     "to": null
+    }
+   },
+   {
+    "id": "0de3184e1f50",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/entrevista-completa-a-diogo-costa-frustracao-com-arbitragem-e-gasolina-para-o-fc-porto-o-futuro-e-o-sporting-ainda-na-luta",
+    "title": "Entrevista completa a Diogo Costa: frustração com arbitragem é \"gasolina\" para o FC Porto, o futuro e o Sporting ainda na luta",
+    "ko": "디오구 코스타, 심판 판정 불만이 포르투의 동력이라고 말해",
+    "source": "record",
+    "publishedAt": "2026-12-26T21:00:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "디오구 코스타"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.27,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "6c96185e6cc8",
+    "at": "2026-12-26T11:00:00.000Z",
+    "source": "record",
+    "from": null,
+    "to": "negotiation"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "디오구 코스타",
+   "from": "FC 포르투",
+   "to": null
+  },
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-26T11:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Entrevista completa a Diogo Costa: frustração com arbitragem é \"gasolina\" para o FC Porto, o futuro e o Sporting ainda na luta"
+ },
+ {
+  "slug": "lecce-manager-appointment",
+  "mode": "llm",
+  "titleKo": "레체 신임 감독 선임",
+  "createdAt": "2026-12-24T16:53:03.000Z",
+  "updatedAt": "2026-12-26T20:33:11.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "leonardo",
+   "bonucci",
+   "lecce",
+   "serie"
+  ],
+  "articles": [
+   {
+    "id": "eae3a72755a4",
+    "url": "https://www.lequipe.fr/Football/Actualites/Sans-experience-en-tant-qu-entraineur-principal-leonardo-bonucci-en-pole-pour-s-asseoir-sur-le-banc-de-lecce-en-serie-a/1753119#at_medium=RSS_feeds",
+    "title": "Sans expérience en tant qu'entraîneur principal, Leonardo Bonucci en pole pour s'asseoir sur le banc de Lecce en Serie A",
+    "ko": "레체, 감독 경험 없는 보누치 감독 후보 거론",
+    "source": "lequipe",
+    "publishedAt": "2026-12-24T16:53:03.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "a85c97c522be",
+    "url": "https://www.lequipe.fr/Football/Actualites/Leonardo-bonucci-a-dit-non-a-un-poste-d-entraineur-principal-a-lecce-et-prefere-rester-adjoint-en-equipe-nationale-d-italie/1753219#at_medium=RSS_feeds",
+    "title": "Leonardo Bonucci a dit non à un poste d'entraîneur principal à Lecce et préfère rester adjoint en équipe nationale d'Italie",
+    "ko": "보누치, 레체 감독직 거절하고 이탈리아 대표팀 코치 잔류 선택",
+    "source": "lequipe",
+    "publishedAt": "2026-12-25T20:51:59.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "57a4122a68e2",
+    "url": "https://www.lequipe.fr/Football/Actualites/Apres-le-refus-de-leonardo-bonucci-lecce-choisit-antonio-calabro-pour-le-poste-d-entraineur/1753309#at_medium=RSS_feeds",
+    "title": "Après le refus de Leonardo Bonucci, Lecce choisit Antonio Calabro pour le poste d'entraîneur",
+    "ko": "레체, 보누치 거절 뒤 안토니오 칼라브로 감독 선임",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T18:46:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Hervé Penot",
+    "transfer": null
+   },
+   {
+    "id": "8ed1fbd82120",
+    "url": "https://www.record.pt/internacional/paises/italia/lecce/detalhe/antonio-calabro-e-o-novo-treinador-do-lecce",
+    "title": "António Calabro é o novo treinador do Lecce",
+    "ko": "칼라브로, 레체 신임 감독 선임",
+    "source": "record",
+    "publishedAt": "2026-12-26T20:33:11.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 2.42,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-24T16:53:03.000Z",
+   "viaQuote": false
+  },
+  "headline": "António Calabro é o novo treinador do Lecce"
+ },
+ {
+  "slug": "ramsey-championship-manager-appointment",
+  "mode": "llm",
+  "titleKo": "램지 챔피언십 감독 선임 협상",
+  "createdAt": "2026-12-25T14:12:13.000Z",
+  "updatedAt": "2026-12-26T20:32:11.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "arsenal"
+  ],
+  "players": [
+   "아론 램지"
+  ],
+  "sig": [
+   "aaron",
+   "ramsey",
+   "championship"
+  ],
+  "articles": [
+   {
+    "id": "00d218a236dc",
+    "url": "https://www.mirror.co.uk/sport/football/news/aaron-ramsey-bristol-city-oxford-38012858",
+    "title": "Ex-Arsenal star Aaron Ramsey holds talks over Championship job in huge move",
+    "ko": "아론 램지, 챔피언십 감독직 두고 협상 중",
+    "source": "mirror",
+    "publishedAt": "2026-12-25T14:12:13.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "아론 램지"
+    ],
+    "playerTags": [],
+    "author": "James Whaling",
+    "transfer": null
+   },
+   {
+    "id": "00467bd25a2f",
+    "url": "https://www.thesun.co.uk/sport/41504452/aaron-ramsey-oxford-bristol-city-manager-arsenal/",
+    "title": "Arsenal legend Aaron Ramsey holds talks over Championship job as Oxford slapped with more transfer restrictions",
+    "ko": "램지, 챔피언십 감독직 두고 협상…옥스퍼드 이적 제한 추가",
+    "source": "sun",
+    "publishedAt": "2026-12-25T16:30:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Charlie Pittock",
+    "transfer": null
+   },
+   {
+    "id": "a4ba576d3573",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+    "title": "Bristol City hold talks with Oxford boss Ramsey",
+    "ko": "브리스톨 시티, 옥스퍼드 감독 램지 영입 협상",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T13:00:15.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "01cafc12b630",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo?at_medium=RSS&at_campaign=rss",
+    "title": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways",
+    "ko": "챔피언십 우승 경쟁 치열, 램지 감독 결정 주목",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T20:32:11.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 3,
+  "score": 0.57,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Mirror",
+   "source": "mirror",
+   "at": "2026-12-25T14:12:13.000Z",
+   "viaQuote": false
+  },
+  "headline": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways"
+ },
+ {
+  "slug": "man-utd-affairs-season-rescue",
+  "mode": "llm",
+  "titleKo": "맨유 시즌 구제 방안 분석",
+  "createdAt": "2026-12-21T15:31:50.000Z",
+  "updatedAt": "2026-12-26T20:31:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [],
+  "sig": [],
+  "articles": [
+   {
+    "id": "d7637d832580",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/history-shows-what-man-united-35085125",
+    "title": "History shows what Man United should do to save their season - it's not what you might expect",
+    "ko": "역사로 보는 맨유 시즌 구제법…예상 밖의 해법은?",
+    "source": "men",
+    "publishedAt": "2026-12-21T15:31:50.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "24a35407a1be",
+    "url": "https://www.skysports.com/football/news/12040/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+    "title": "The tactical tweak that could save Man Utd from relegation",
+    "ko": "맨유 강등 위기 구할 전술 변화 제시",
+    "source": "sky",
+    "publishedAt": "2026-12-22T11:34:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "06c36e981e33",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/lenda-do-manchester-united-sugere-um-avancado-de-38-anos-para-evitar-a-descida",
+    "title": "Lenda do Manchester United sugere um avançado de 38 anos para evitar a descida",
+    "ko": "맨유, 강등 피하기 위해 38세 공격수 영입 제안 거론",
+    "source": "record",
+    "publishedAt": "2026-12-23T08:16:22.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "640ebfcde16d",
+    "url": "https://as.com/futbol/internacional/manchester-united-retrato-de-una-crisis-anunciada-f202612-n/",
+    "title": "Manchester United: retrato de una crisis anunciada",
+    "ko": "맨유 위기 진단, 예고된 붕괴 분석",
+    "source": "as",
+    "publishedAt": "2026-12-25T16:54:05.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "José Félix Díaz",
+    "transfer": null
+   },
+   {
+    "id": "f36a1cfa6e24",
+    "url": "https://www.lequipe.fr/Football/Video/Premier-league-manchester-united-pochettino-il-s-agit-de-survie/20248299#at_medium=RSS_feeds",
+    "title": "Pochettino : «Il s'agit de survie»",
+    "ko": "포체티노 \"생존의 문제다\"…맨유 다급함 드러내",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T20:31:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 5,
+  "score": 1.39,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Manchester Evening News",
+   "source": "men",
+   "at": "2026-12-21T15:31:50.000Z",
+   "viaQuote": false
+  },
+  "headline": "Pochettino : «Il s'agit de survie»"
+ },
+ {
+  "slug": "baseya-frosinone-transfer",
+  "mode": "llm",
+  "titleKo": "프로시노네 바세야 1월 영입 가능성",
+  "createdAt": "2026-12-26T20:24:24.000Z",
+  "updatedAt": "2026-12-26T20:24:24.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [],
+  "players": [
+   "스테픈 바세야"
+  ],
+  "sig": [
+   "steven",
+   "baseya"
+  ],
+  "articles": [
+   {
+    "id": "bb5fc44196d2",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/alverca/detalhe/frosinone-pode-avancar-por-steven-baseya-em-janeiro",
+    "title": "Frosinone pode avançar por Steven Baseya em janeiro",
+    "ko": "프로시노네, 1월 스테픈 바세야 영입 가능성",
+    "source": "record",
+    "publishedAt": "2026-12-26T20:24:24.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "스테픈 바세야"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "스테픈 바세야",
+     "from": null,
+     "to": "프로시노네"
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.36,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "bb5fc44196d2",
+    "at": "2026-12-26T20:24:24.000Z",
+    "source": "record",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "스테픈 바세야",
+   "from": null,
+   "to": "프로시노네"
+  },
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-26T20:24:24.000Z",
+   "viaQuote": false
+  },
+  "headline": "Frosinone pode avançar por Steven Baseya em janeiro"
+ },
+ {
+  "slug": "fifa-affairs-world-cup-2030-slots",
+  "mode": "llm",
+  "titleKo": "2030 월드컵 개최국 자동 출전 배분",
+  "createdAt": "2026-12-16T18:17:02.000Z",
+  "updatedAt": "2026-12-26T20:14:32.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "real-madrid"
+  ],
+  "players": [],
+  "sig": [
+   "coupe"
+  ],
+  "articles": [
+   {
+    "id": "b1c5ae6b01a0",
+    "url": "https://www.lequipe.fr/Football/Actualites/Les-6-pays-hotes-qualifies-d-office-la-repartition-des-places-par-confederation-pour-la-coupe-du-monde-2030-connue/1751377#at_medium=RSS_feeds",
+    "title": "Les 6 pays hôtes qualifiés d'office : la répartition des places par confédération pour la Coupe du monde 2030 connue",
+    "ko": "2030 월드컵 개최국 6개국 자동 출전권 배분 공개",
+    "source": "lequipe",
+    "publishedAt": "2026-12-16T18:17:02.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "aae163eb4fa6",
+    "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
+    "title": "FIFA says no to 64-team World Cup in 2030, entry quotas set at 48",
+    "ko": "FIFA, 2030 월드컵 64개국 확대 불가…출전 쿼터 48개국 유지",
+    "source": "espn",
+    "publishedAt": "2026-12-17T02:29:08.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Associated Press",
+    "transfer": null
+   },
+   {
+    "id": "af012b271457",
+    "url": "https://www.thesun.co.uk/sport/41419788/fifa-world-cup-moroco-concacaf-uefa-spain-africa/",
+    "title": "Fifa confirm SIX countries have automatically qualified for World Cup 2030 as fans fume ‘it’s so rigged’",
+    "ko": "FIFA, 2030 월드컵 자동 출전 6개국 확정…팬들 반발",
+    "source": "sun",
+    "publishedAt": "2026-12-17T10:41:07.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Martin Lipton",
+    "transfer": null
+   },
+   {
+    "id": "1d066b0fc782",
+    "url": "https://www.record.pt/internacional/competicoes-de-selecoes/mundial/mundial-2030/detalhe/novo-foco-de-tensao-no-mundial-2030-lisboa-esta-na-lista-mas-espanha-e-marrocos-querem-sorteio-da-fase-de-grupos",
+    "title": "Novo foco de tensão no Mundial 2030: Lisboa está na lista... mas Espanha e Marrocos querem sorteio da fase de grupos",
+    "ko": "2030 월드컵 조추첨 두고 리스본 포함 논란",
+    "source": "record",
+    "publishedAt": "2026-12-18T20:25:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "95a149c0590b",
+    "url": "https://www.record.pt/internacional/competicoes-de-selecoes/mundial/mundial-2030/detalhe/mundial-2030-sudao-invoca-crise-humanitaria-para-pedir-vaga-direta-a-fifa",
+    "title": "Mundial'2030: Sudão invoca crise humanitária para pedir vaga direta à FIFA",
+    "ko": "수단, 인도주의 위기 내세워 2030 월드컵 직행 출전 요청",
+    "source": "record",
+    "publishedAt": "2026-12-19T11:40:52.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "dde04db5d547",
+    "url": "https://www.mirror.co.uk/sport/football/news/world-cup-fifa-sudan-war-37994730",
+    "title": "African nation ask FIFA to give them automatic World Cup spot due to CIVIL WAR",
+    "ko": "내전 겪는 아프리카 국가, FIFA에 월드컵 자동 출전 요청",
+    "source": "mirror",
+    "publishedAt": "2026-12-19T13:35:41.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Meade",
+    "transfer": null
+   },
+   {
+    "id": "89914466227b",
+    "url": "https://www.record.pt/internacional/competicoes-de-selecoes/mundial/mundial-2030/detalhe/guerra-aberta-no-mundial-2030-real-madrid-exige-final-no-bernabeu-e-faz-ultimato-a-fifa",
+    "title": "Guerra aberta no Mundial'2030: Real Madrid exige final no Bernabéu e faz ultimato à FIFA",
+    "ko": "레알 마드리드, 2030 월드컵 베르나베우 결승 요구하며 FIFA에 최후통첩",
+    "source": "record",
+    "publishedAt": "2026-12-20T20:26:00.000Z",
+    "credited": null,
+    "clubs": [
+     "real-madrid"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "18c82f5c0914",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
+    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "ko": "카타르 겨울 월드컵 4년…사우디 대회는 어떨까",
+    "source": "bbc",
+    "publishedAt": "2026-12-22T15:33:06.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "27b8f3da9498",
+    "url": "https://as.com/futbol/internacional/marruecos-de-la-mano-de-fifa-hacia-el-mundial-2030-f202612-n/",
+    "title": "Marruecos, de la mano de FIFA hacia el Mundial 2030",
+    "ko": "모로코, FIFA와 함께 2030 월드컵 준비 가속",
+    "source": "as",
+    "publishedAt": "2026-12-22T18:55:11.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "As.com As.com",
+    "transfer": null
+   },
+   {
+    "id": "dbe73eae9eea",
+    "url": "https://as.com/futbol/internacional/marruecos-2030-reunion-clave-f202612-n/",
+    "title": "Marruecos 2030: reunión clave",
+    "ko": "모로코 2030 월드컵 관련 핵심 회동",
+    "source": "as",
+    "publishedAt": "2026-12-25T15:59:08.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Eduardo Burgos Rodríguez",
+    "transfer": null
+   },
+   {
+    "id": "7a06829be1d8",
+    "url": "https://as.com/futbol/primera/louzan-canarias-se-merece-ser-sede-del-mundial-2030-f202612-n/",
+    "title": "Louzán: “Canarias se merece ser sede del Mundial 2030″",
+    "ko": "루잔 \"카나리아 제도, 2030 월드컵 개최지 자격 있다\"",
+    "source": "as",
+    "publishedAt": "2026-12-26T20:14:32.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Maite Martín",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 7,
+  "score": 1.32,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-16T18:17:02.000Z",
+   "viaQuote": false
+  },
+  "headline": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?"
+ },
+ {
+  "slug": "man-utd-affairs-rule-changes",
+  "mode": "llm",
+  "titleKo": "포체티노 맨유 규칙 변경",
+  "createdAt": "2026-12-23T14:43:20.000Z",
+  "updatedAt": "2026-12-26T19:59:40.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [],
+  "sig": [
+   "pochettino"
+  ],
+  "articles": [
+   {
+    "id": "6e6e33f436cc",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-pochettino-lammens-35097265",
+    "title": "Mauricio Pochettino's two new Man United rule changes as star admits 'it was a shock'",
+    "ko": "포체티노, 맨유 규칙 두 가지 변경…스타 선수도 '충격' 인정",
+    "source": "men",
+    "publishedAt": "2026-12-23T14:43:20.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Scott Trotter",
+    "transfer": null
+   },
+   {
+    "id": "ee60ffe9f2a1",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-news-mauricio-pochettino-38008037",
+    "title": "Man Utd strugglers hit with two new Mauricio Pochettino rule changes as he cracks the whip",
+    "ko": "포체티노, 강등권 맨유 규칙 두 가지 변경 도입",
+    "source": "mirror",
+    "publishedAt": "2026-12-23T15:01:43.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Scott Trotter",
+    "transfer": null
+   },
+   {
+    "id": "ba8e5671e47e",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-hard-new-man-35100500",
+    "title": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped",
+    "ko": "포체티노, 캐릭 체제 폐지하며 맨유 엄격한 새 규칙 도입",
+    "source": "men",
+    "publishedAt": "2026-12-24T10:22:23.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jake Polden",
+    "transfer": null
+   },
+   {
+    "id": "e68a39b3ae3c",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-pochettino-rule-changes-38014853",
+    "title": "Mauricio Pochettino explains drastic Man Utd rule changes after star expresses 'shock'",
+    "ko": "포체티노, 충격받은 스타 이후 맨유의 급격한 규정 변경 설명",
+    "source": "mirror",
+    "publishedAt": "2026-12-26T19:59:40.000Z",
+    "credited": "더 미러",
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Felix Keith",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 2,
+  "score": 0.38,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "더 미러",
+   "at": "2026-12-23T14:43:20.000Z",
+   "viaQuote": true
+  },
+  "headline": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped"
+ },
+ {
+  "slug": "fulham-manager-future",
+  "mode": "llm",
+  "titleKo": "풀럼 감독 거취 논란",
+  "createdAt": "2026-12-23T20:00:00.000Z",
+  "updatedAt": "2026-12-26T19:19:28.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "fulham"
+  ],
+  "players": [],
+  "sig": [
+   "pereira",
+   "alvaro",
+   "arbeloa",
+   "expert"
+  ],
+  "articles": [
+   {
+    "id": "8479265dcf4e",
+    "url": "https://www.footballinsider247.com/fulham/vitor-pereira-is-the-man-for-fulham-after-alvaro-arbeloa-latest-expert",
+    "title": "Vitor Pereira 'is the man' for Fulham after Alvaro Arbeloa latest - Expert",
+    "ko": "풀럼, 아르벨로아 후임으로 비토르 페레이라 거론",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-23T20:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "fulham"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ec80c4cd25d5",
+    "url": "https://www.kicker.de/fulham-fans-prophezeien-arbeloa-aus-nicht-meine-mannschaft-und-nicht-meine-spieler-1284277/artikel#omrss",
+    "title": "Fulham-Fans prophezeien Arbeloa-Aus: \"Nicht meine Mannschaft und nicht meine Spieler\"",
+    "ko": "풀럼 팬들, 아르벨로아 경질 예고…\"내 팀도 내 선수도 아니다\"",
+    "source": "kicker",
+    "publishedAt": "2026-12-26T19:19:28.000Z",
+    "credited": null,
+    "clubs": [
+     "fulham"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 2,
+  "score": 1.13,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-23T20:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Fulham-Fans prophezeien Arbeloa-Aus: \"Nicht meine Mannschaft und nicht meine Spieler\""
  },
  {
   "slug": "oh-leuven-westerlo-2026-12-25",
   "mode": "llm",
-  "titleKo": "OH로이번 웨스테를로전 부상 악재",
+  "titleKo": "OH로이번 대 웨스테를로 경기 결과",
   "createdAt": "2026-12-25T14:06:00.000Z",
-  "updatedAt": "2026-12-26T18:45:00.000Z",
-  "category": "injury",
+  "updatedAt": "2026-12-26T19:13:00.000Z",
+  "category": "match",
   "stage": null,
   "clubs": [
    "westerlo"
@@ -842,12 +3027,30 @@
     "playerTags": [],
     "author": "Redactie",
     "transfer": null
+   },
+   {
+    "id": "c74644f98b57",
+    "url": "https://www.hln.be/jupiler-pro-league/geen-witte-kerst-aan-den-dreef-oh-leuven-en-westerlo-delen-de-punten-in-flauwe-wedstrijd~afd211b7/",
+    "title": "Geen witte kerst aan Den Dreef: OH Leuven en Westerlo delen de punten in flauwe wedstrijd",
+    "ko": "OH로이번·웨스테를로, 무승부로 승점 나눠",
+    "source": "hln",
+    "publishedAt": "2026-12-26T19:13:00.000Z",
+    "credited": null,
+    "clubs": [
+     "westerlo"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jérôme Caubergh",
+    "transfer": null
    }
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.59,
-  "topTier": 4,
+  "score": 0.61,
+  "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [],
@@ -858,7 +3061,7 @@
    "at": "2026-12-25T14:06:00.000Z",
    "viaQuote": false
   },
-  "headline": "LIVE. OHL en Westerlo op jacht naar de openingsgoal, krijgen we nog een winnaar aan Den Dreef?"
+  "headline": "Geen witte kerst aan Den Dreef: OH Leuven en Westerlo delen de punten in flauwe wedstrijd"
  },
  {
   "slug": "tottenham-bournemouth-2026-12-26",
@@ -1164,7 +3367,7 @@
   ],
   "recentSources": 7,
   "sourceCount": 7,
-  "score": 6.43,
+  "score": 3.55,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -1343,7 +3546,7 @@
   ],
   "recentSources": 4,
   "sourceCount": 4,
-  "score": 2.41,
+  "score": 1.26,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -1422,9 +3625,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.93,
+  "score": 0.96,
   "topTier": 2,
   "stageHistory": [
    {
@@ -1449,83 +3652,6 @@
    "viaQuote": false
   },
   "headline": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues"
- },
- {
-  "slug": "rashford-bayern-transfer",
-  "mode": "llm",
-  "titleKo": "래시포드 바이에른 이적설",
-  "createdAt": "2026-12-26T18:17:04.000Z",
-  "updatedAt": "2026-12-26T18:17:04.000Z",
-  "category": "transfer",
-  "stage": "interest",
-  "clubs": [
-   "man-utd",
-   "bayern"
-  ],
-  "players": [
-   "마커스 래시포드"
-  ],
-  "sig": [
-   "rashford"
-  ],
-  "articles": [
-   {
-    "id": "f6fec5458e0b",
-    "url": "https://www.thesun.co.uk/sport/41521835/marcus-rashford-bayern-munich-man-utd-transfer-news/",
-    "title": "Marcus Rashford a shock Bayern Munich transfer target as ‘strange situation’ give Man Utd striker chance of move",
-    "ko": "래시포드, 뮌헨의 깜짝 영입 대상으로 거론…맨유 공격수 이적 기회",
-    "source": "sun",
-    "publishedAt": "2026-12-26T18:17:04.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "bayern"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "마커스 래시포드"
-    ],
-    "playerTags": [
-     "marcus-rashford"
-    ],
-    "author": "Kostas Lianos",
-    "transfer": {
-     "player": "마커스 래시포드",
-     "from": "바르셀로나",
-     "to": "바이에른 뮌헨"
-    }
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 0.54,
-  "topTier": 4,
-  "stageHistory": [
-   {
-    "id": "f6fec5458e0b",
-    "at": "2026-12-26T18:17:04.000Z",
-    "source": "sun",
-    "from": null,
-    "to": "interest"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [
-   "marcus-rashford"
-  ],
-  "transfer": {
-   "player": "마커스 래시포드",
-   "from": "바르셀로나",
-   "to": "바이에른 뮌헨"
-  },
-  "firstReport": {
-   "name": "The Sun",
-   "source": "sun",
-   "at": "2026-12-26T18:17:04.000Z",
-   "viaQuote": false
-  },
-  "headline": "Marcus Rashford a shock Bayern Munich transfer target as ‘strange situation’ give Man Utd striker chance of move"
  },
  {
   "slug": "ipswich-manager-future",
@@ -2030,7 +4156,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 9,
-  "score": 2.65,
+  "score": 1.38,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -2109,7 +4235,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.18,
+  "score": 0.27,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -2122,6 +4248,103 @@
    "viaQuote": false
   },
   "headline": "“Ze waren erg agressief richting de spelers”: enkele heethoofden proberen kleedkamer KV Kortrijk binnen te dringen na nieuwe dreun"
+ },
+ {
+  "slug": "manzambi-injury",
+  "mode": "llm",
+  "titleKo": "만잠비 외측 인대 부상, 애스턴 빌라 박싱데이 경기",
+  "createdAt": "2026-12-26T12:51:59.299Z",
+  "updatedAt": "2026-12-26T18:00:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "aston-villa",
+   "fulham"
+  ],
+  "players": [
+   "만잠비"
+  ],
+  "sig": [
+   "manzambi",
+   "außenrist",
+   "jackson",
+   "boxing"
+  ],
+  "articles": [
+   {
+    "id": "696bd41dc145",
+    "url": "https://www.kicker.de/villa-gegen-leeds-2026-premier-league-5213430/spielbericht#omrss",
+    "title": "LIVE! Manzambi per Außenrist auf Jackson: Villa eröffnet den Boxing Day",
+    "ko": "만잠비 외측 인대 부상…빌라 박싱데이 경기 진행 중",
+    "source": "kicker",
+    "publishedAt": "2026-12-26T12:51:59.299Z",
+    "credited": null,
+    "clubs": [
+     "aston-villa"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "만잠비"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "0ffde4e990fd",
+    "url": "https://as.com/futbol/internacional/manzambi-es-papa-noel-f202612-n/",
+    "title": "Manzambi es Papá Noel",
+    "ko": "만잠비, 산타클로스 같은 활약…팀 승리 견인",
+    "source": "as",
+    "publishedAt": "2026-12-26T14:26:41.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "만잠비"
+    ],
+    "playerTags": [],
+    "author": "Pablo Montaño",
+    "transfer": null
+   },
+   {
+    "id": "cdfdfb3f1d6b",
+    "url": "https://www.skysports.com/football/news/12040/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+    "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
+    "ko": "만잠비 활약에도 풀럼, 스스로 무너지는 중",
+    "source": "sky",
+    "publishedAt": "2026-12-26T18:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "fulham"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "만잠비"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 3,
+  "sourceCount": 3,
+  "score": 1.49,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "키커",
+   "source": "kicker",
+   "at": "2026-12-26T12:51:59.299Z",
+   "viaQuote": false
+  },
+  "headline": "Magical Manzambi produces again as Fulham pushing self-destruct button"
  },
  {
   "slug": "tottenham-solanke-manager-relationship",
@@ -2209,7 +4432,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 3,
-  "score": 0.8,
+  "score": 0.42,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -2268,7 +4491,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.49,
+  "score": 0.77,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -2316,7 +4539,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.48,
+  "score": 0.77,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -2391,7 +4614,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.44,
+  "score": 0.23,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -2482,7 +4705,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 1.14,
+  "score": 0.59,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -2573,7 +4796,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 1.89,
+  "score": 0.99,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -2586,78 +4809,6 @@
    "viaQuote": false
   },
   "headline": "Brighton surclasse Fulham et redevient provisoirement dauphin d'Arsenal en Premier League, Sunderland se donne de l'air dans la course au maintien"
- },
- {
-  "slug": "hull-city-liverpool-2026-12-26",
-  "mode": "llm",
-  "titleKo": "헐 시티 대 리버풀 경기 명단",
-  "createdAt": "2026-12-26T17:02:16.000Z",
-  "updatedAt": "2026-12-26T17:02:16.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "liverpool"
-  ],
-  "players": [
-   "브래들리 바르콜라",
-   "코디 각포",
-   "버질 반 다이크",
-   "플로리안 비르츠"
-  ],
-  "sig": [
-   "barcola",
-   "gakpo",
-   "van",
-   "dijk",
-   "wirtz",
-   "reds"
-  ],
-  "articles": [
-   {
-    "id": "3a9fd8a67311",
-    "url": "https://www.lequipe.fr/Football/Actualites/Hull-city-liverpool-barcola-gakpo-et-van-dijk-absents-de-la-feuille-de-match-wirtz-sur-le-banc-des-reds/1753286#at_medium=RSS_feeds",
-    "title": "Hull City - Liverpool : Barcola, Gakpo et Van Dijk absents de la feuille de match, Wirtz sur le banc des Reds",
-    "ko": "헐 시티 대 리버풀, 바르콜라·가크포·반 다이크 명단 제외",
-    "source": "lequipe",
-    "publishedAt": "2026-12-26T17:02:16.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "브래들리 바르콜라",
-     "코디 각포",
-     "버질 반 다이크",
-     "플로리안 비르츠"
-    ],
-    "playerTags": [
-     "virgil-van-dijk",
-     "florian-wirtz"
-    ],
-    "author": "Rédaction",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.46,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "virgil-van-dijk",
-   "florian-wirtz"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-26T17:02:16.000Z",
-   "viaQuote": false
-  },
-  "headline": "Hull City - Liverpool : Barcola, Gakpo et Van Dijk absents de la feuille de match, Wirtz sur le banc des Reds"
  },
  {
   "slug": "sporting-affairs-fan-insult-fine",
@@ -2694,7 +4845,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.44,
+  "score": 0.75,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -2878,9 +5029,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 4,
+  "recentSources": 3,
   "sourceCount": 5,
-  "score": 1.57,
+  "score": 0.7,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -2941,7 +5092,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 2.12,
+  "score": 1.1,
   "topTier": 1,
   "stageHistory": [
    {
@@ -3194,9 +5345,9 @@
     }
    }
   ],
-  "recentSources": 4,
+  "recentSources": 3,
   "sourceCount": 7,
-  "score": 2.61,
+  "score": 1.29,
   "topTier": 2,
   "stageHistory": [
    {
@@ -3428,7 +5579,7 @@
   ],
   "recentSources": 3,
   "sourceCount": 4,
-  "score": 2.48,
+  "score": 1.59,
   "topTier": 1,
   "stageHistory": [
    {
@@ -3497,9 +5648,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.46,
+  "score": 0.19,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -7129,9 +9280,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 3,
+  "recentSources": 2,
   "sourceCount": 17,
-  "score": 1.52,
+  "score": 0.77,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -7361,7 +9512,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 7,
-  "score": 1.64,
+  "score": 0.85,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -7417,7 +9568,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.64,
+  "score": 0.33,
   "topTier": 3,
   "stageHistory": [
    {
@@ -7511,9 +9662,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.38,
+  "score": 0.54,
   "topTier": 2,
   "stageHistory": [
    {
@@ -7731,7 +9882,7 @@
   ],
   "recentSources": 6,
   "sourceCount": 6,
-  "score": 2.48,
+  "score": 1.58,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -7744,82 +9895,6 @@
    "viaQuote": false
   },
   "headline": "Aston Villa fait la loi face à Leeds en Premier League"
- },
- {
-  "slug": "manzambi-injury",
-  "mode": "llm",
-  "titleKo": "만잠비 외측 인대 부상, 애스턴 빌라 박싱데이 경기",
-  "createdAt": "2026-12-26T12:51:59.299Z",
-  "updatedAt": "2026-12-26T14:26:41.000Z",
-  "category": "injury",
-  "stage": null,
-  "clubs": [
-   "aston-villa"
-  ],
-  "players": [
-   "만잠비"
-  ],
-  "sig": [
-   "manzambi",
-   "außenrist",
-   "jackson",
-   "boxing"
-  ],
-  "articles": [
-   {
-    "id": "696bd41dc145",
-    "url": "https://www.kicker.de/villa-gegen-leeds-2026-premier-league-5213430/spielbericht#omrss",
-    "title": "LIVE! Manzambi per Außenrist auf Jackson: Villa eröffnet den Boxing Day",
-    "ko": "만잠비 외측 인대 부상…빌라 박싱데이 경기 진행 중",
-    "source": "kicker",
-    "publishedAt": "2026-12-26T12:51:59.299Z",
-    "credited": null,
-    "clubs": [
-     "aston-villa"
-    ],
-    "category": "injury",
-    "stage": null,
-    "players": [
-     "만잠비"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "0ffde4e990fd",
-    "url": "https://as.com/futbol/internacional/manzambi-es-papa-noel-f202612-n/",
-    "title": "Manzambi es Papá Noel",
-    "ko": "만잠비, 산타클로스 같은 활약…팀 승리 견인",
-    "source": "as",
-    "publishedAt": "2026-12-26T14:26:41.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "만잠비"
-    ],
-    "playerTags": [],
-    "author": "Pablo Montaño",
-    "transfer": null
-   }
-  ],
-  "recentSources": 2,
-  "sourceCount": 2,
-  "score": 1.14,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-12-26T12:51:59.299Z",
-   "viaQuote": false
-  },
-  "headline": "Manzambi es Papá Noel"
  },
  {
   "slug": "man-utd-affairs-schedule-change",
@@ -7899,7 +9974,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.27,
+  "score": 0.14,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -8017,95 +10092,6 @@
   "headline": "LIVE. Opnieuw spanning! Sterke Scheidler zorgt voor aansluitingstreffer, zege nog niet binnen voor Club Brugge"
  },
  {
-  "slug": "ramsey-championship-manager-appointment",
-  "mode": "llm",
-  "titleKo": "램지 챔피언십 감독 선임 협상",
-  "createdAt": "2026-12-25T14:12:13.000Z",
-  "updatedAt": "2026-12-26T13:00:15.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "arsenal"
-  ],
-  "players": [
-   "아론 램지"
-  ],
-  "sig": [
-   "aaron",
-   "ramsey",
-   "championship"
-  ],
-  "articles": [
-   {
-    "id": "00d218a236dc",
-    "url": "https://www.mirror.co.uk/sport/football/news/aaron-ramsey-bristol-city-oxford-38012858",
-    "title": "Ex-Arsenal star Aaron Ramsey holds talks over Championship job in huge move",
-    "ko": "아론 램지, 챔피언십 감독직 두고 협상 중",
-    "source": "mirror",
-    "publishedAt": "2026-12-25T14:12:13.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "아론 램지"
-    ],
-    "playerTags": [],
-    "author": "James Whaling",
-    "transfer": null
-   },
-   {
-    "id": "00467bd25a2f",
-    "url": "https://www.thesun.co.uk/sport/41504452/aaron-ramsey-oxford-bristol-city-manager-arsenal/",
-    "title": "Arsenal legend Aaron Ramsey holds talks over Championship job as Oxford slapped with more transfer restrictions",
-    "ko": "램지, 챔피언십 감독직 두고 협상…옥스퍼드 이적 제한 추가",
-    "source": "sun",
-    "publishedAt": "2026-12-25T16:30:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Charlie Pittock",
-    "transfer": null
-   },
-   {
-    "id": "a4ba576d3573",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-    "title": "Bristol City hold talks with Oxford boss Ramsey",
-    "ko": "브리스톨 시티, 옥스퍼드 감독 램지 영입 협상",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T13:00:15.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 3,
-  "score": 1.09,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Mirror",
-   "source": "mirror",
-   "at": "2026-12-25T14:12:13.000Z",
-   "viaQuote": false
-  },
-  "headline": "Bristol City hold talks with Oxford boss Ramsey"
- },
- {
   "slug": "gittens-chelsea-transfer-20261226",
   "mode": "llm",
   "titleKo": "첼시 지텐스 임대 이적 논란",
@@ -8151,7 +10137,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.2,
+  "score": 0.11,
   "topTier": 4,
   "stageHistory": [
    {
@@ -8233,7 +10219,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.68,
+  "score": 0.35,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -8291,7 +10277,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.19,
+  "score": 0.1,
   "topTier": 4,
   "stageHistory": [
    {
@@ -8357,7 +10343,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.58,
+  "score": 0.3,
   "topTier": 2,
   "stageHistory": [
    {
@@ -8413,7 +10399,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.54,
+  "score": 0.28,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -8470,7 +10456,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.54,
+  "score": 0.28,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -8531,7 +10517,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.16,
+  "score": 0.08,
   "topTier": 4,
   "stageHistory": [
    {
@@ -8556,74 +10542,6 @@
    "viaQuote": false
   },
   "headline": "Mahamadou Nagida would transform Man United's defence, his stats are seriously good"
- },
- {
-  "slug": "diogo-costa-porto-transfer",
-  "mode": "llm",
-  "titleKo": "디오구 코스타 포르투 이적 관련 발언",
-  "createdAt": "2026-12-26T11:00:00.000Z",
-  "updatedAt": "2026-12-26T11:00:00.000Z",
-  "category": "transfer",
-  "stage": "negotiation",
-  "clubs": [],
-  "players": [
-   "디오구 코스타"
-  ],
-  "sig": [
-   "costa",
-   "avb"
-  ],
-  "articles": [
-   {
-    "id": "6c96185e6cc8",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/diogo-costa-nao-tem-acordo-verbal-com-avb-para-sair-e-para-isso-que-ha-clausulas-de-rescisao",
-    "title": "Diogo Costa não tem acordo verbal com AVB para sair: «É para isso que há cláusulas de rescisão»",
-    "ko": "디오구 코스타, 아비 감독과 이적 합의 부인",
-    "source": "record",
-    "publishedAt": "2026-12-26T11:00:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "transfer",
-    "stage": "negotiation",
-    "players": [
-     "디오구 코스타"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": {
-     "player": "디오구 코스타",
-     "from": "FC 포르투",
-     "to": null
-    }
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 0.51,
-  "topTier": 2,
-  "stageHistory": [
-   {
-    "id": "6c96185e6cc8",
-    "at": "2026-12-26T11:00:00.000Z",
-    "source": "record",
-    "from": null,
-    "to": "negotiation"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": {
-   "player": "디오구 코스타",
-   "from": "FC 포르투",
-   "to": null
-  },
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-26T11:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Diogo Costa não tem acordo verbal com AVB para sair: «É para isso que há cláusulas de rescisão»"
  },
  {
   "slug": "epl-affairs-unlicensed-bookies-sponsorship",
@@ -8718,9 +10636,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 0,
   "sourceCount": 5,
-  "score": 0.82,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -9409,9 +11327,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 11,
-  "score": 0.44,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -9547,9 +11465,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 4,
-  "score": 0.44,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -9601,9 +11519,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.44,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -9703,9 +11621,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.1,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -9753,9 +11671,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.3,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -9815,9 +11733,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.43,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [
    {
@@ -9880,9 +11798,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.09,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -9984,9 +11902,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.26,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -10075,9 +11993,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.26,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -10905,72 +12823,6 @@
   "headline": "Henrique Pico chega ao Lusitânia de Lourosa como aposta de futuro"
  },
  {
-  "slug": "lecce-manager-appointment",
-  "mode": "llm",
-  "titleKo": "레체 신임 감독 보누치 후보 거론",
-  "createdAt": "2026-12-24T16:53:03.000Z",
-  "updatedAt": "2026-12-25T20:51:59.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "leonardo",
-   "bonucci",
-   "lecce",
-   "serie"
-  ],
-  "articles": [
-   {
-    "id": "eae3a72755a4",
-    "url": "https://www.lequipe.fr/Football/Actualites/Sans-experience-en-tant-qu-entraineur-principal-leonardo-bonucci-en-pole-pour-s-asseoir-sur-le-banc-de-lecce-en-serie-a/1753119#at_medium=RSS_feeds",
-    "title": "Sans expérience en tant qu'entraîneur principal, Leonardo Bonucci en pole pour s'asseoir sur le banc de Lecce en Serie A",
-    "ko": "레체, 감독 경험 없는 보누치 감독 후보 거론",
-    "source": "lequipe",
-    "publishedAt": "2026-12-24T16:53:03.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   },
-   {
-    "id": "a85c97c522be",
-    "url": "https://www.lequipe.fr/Football/Actualites/Leonardo-bonucci-a-dit-non-a-un-poste-d-entraineur-principal-a-lecce-et-prefere-rester-adjoint-en-equipe-nationale-d-italie/1753219#at_medium=RSS_feeds",
-    "title": "Leonardo Bonucci a dit non à un poste d'entraîneur principal à Lecce et préfère rester adjoint en équipe nationale d'Italie",
-    "ko": "보누치, 레체 감독직 거절하고 이탈리아 대표팀 코치 잔류 선택",
-    "source": "lequipe",
-    "publishedAt": "2026-12-25T20:51:59.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-24T16:53:03.000Z",
-   "viaQuote": false
-  },
-  "headline": "Leonardo Bonucci a dit non à un poste d'entraîneur principal à Lecce et préfère rester adjoint en équipe nationale d'Italie"
- },
- {
   "slug": "diadie-benfica-transfer",
   "mode": "llm",
   "titleKo": "모하메드 디아디에 벤피카 영입 후보",
@@ -11111,109 +12963,6 @@
   "headline": "Kevin De Bruyne dit weekend wellicht niet meer op training bij Napoli, wachten op akkoord op clubniveau met PSV"
  },
  {
-  "slug": "man-utd-affairs-season-rescue",
-  "mode": "llm",
-  "titleKo": "맨유 시즌 구제 방안 분석",
-  "createdAt": "2026-12-21T15:31:50.000Z",
-  "updatedAt": "2026-12-25T16:54:05.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [],
-  "sig": [],
-  "articles": [
-   {
-    "id": "d7637d832580",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/history-shows-what-man-united-35085125",
-    "title": "History shows what Man United should do to save their season - it's not what you might expect",
-    "ko": "역사로 보는 맨유 시즌 구제법…예상 밖의 해법은?",
-    "source": "men",
-    "publishedAt": "2026-12-21T15:31:50.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "24a35407a1be",
-    "url": "https://www.skysports.com/football/news/12040/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
-    "title": "The tactical tweak that could save Man Utd from relegation",
-    "ko": "맨유 강등 위기 구할 전술 변화 제시",
-    "source": "sky",
-    "publishedAt": "2026-12-22T11:34:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "06c36e981e33",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/lenda-do-manchester-united-sugere-um-avancado-de-38-anos-para-evitar-a-descida",
-    "title": "Lenda do Manchester United sugere um avançado de 38 anos para evitar a descida",
-    "ko": "맨유, 강등 피하기 위해 38세 공격수 영입 제안 거론",
-    "source": "record",
-    "publishedAt": "2026-12-23T08:16:22.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "640ebfcde16d",
-    "url": "https://as.com/futbol/internacional/manchester-united-retrato-de-una-crisis-anunciada-f202612-n/",
-    "title": "Manchester United: retrato de una crisis anunciada",
-    "ko": "맨유 위기 진단, 예고된 붕괴 분석",
-    "source": "as",
-    "publishedAt": "2026-12-25T16:54:05.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "José Félix Díaz",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 4,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Manchester Evening News",
-   "source": "men",
-   "at": "2026-12-21T15:31:50.000Z",
-   "viaQuote": false
-  },
-  "headline": "Manchester United: retrato de una crisis anunciada"
- },
- {
   "slug": "balogun-man-utd-transfer",
   "mode": "llm",
   "titleKo": "맨유 발로군 1월 영입 관심",
@@ -11336,201 +13085,6 @@
    "viaQuote": false
   },
   "headline": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining"
- },
- {
-  "slug": "fifa-affairs-world-cup-2030-slots",
-  "mode": "llm",
-  "titleKo": "2030 월드컵 개최국 자동 출전 배분",
-  "createdAt": "2026-12-16T18:17:02.000Z",
-  "updatedAt": "2026-12-25T15:59:08.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "real-madrid"
-  ],
-  "players": [],
-  "sig": [
-   "coupe"
-  ],
-  "articles": [
-   {
-    "id": "b1c5ae6b01a0",
-    "url": "https://www.lequipe.fr/Football/Actualites/Les-6-pays-hotes-qualifies-d-office-la-repartition-des-places-par-confederation-pour-la-coupe-du-monde-2030-connue/1751377#at_medium=RSS_feeds",
-    "title": "Les 6 pays hôtes qualifiés d'office : la répartition des places par confédération pour la Coupe du monde 2030 connue",
-    "ko": "2030 월드컵 개최국 6개국 자동 출전권 배분 공개",
-    "source": "lequipe",
-    "publishedAt": "2026-12-16T18:17:02.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   },
-   {
-    "id": "aae163eb4fa6",
-    "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
-    "title": "FIFA says no to 64-team World Cup in 2030, entry quotas set at 48",
-    "ko": "FIFA, 2030 월드컵 64개국 확대 불가…출전 쿼터 48개국 유지",
-    "source": "espn",
-    "publishedAt": "2026-12-17T02:29:08.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Associated Press",
-    "transfer": null
-   },
-   {
-    "id": "af012b271457",
-    "url": "https://www.thesun.co.uk/sport/41419788/fifa-world-cup-moroco-concacaf-uefa-spain-africa/",
-    "title": "Fifa confirm SIX countries have automatically qualified for World Cup 2030 as fans fume ‘it’s so rigged’",
-    "ko": "FIFA, 2030 월드컵 자동 출전 6개국 확정…팬들 반발",
-    "source": "sun",
-    "publishedAt": "2026-12-17T10:41:07.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Martin Lipton",
-    "transfer": null
-   },
-   {
-    "id": "1d066b0fc782",
-    "url": "https://www.record.pt/internacional/competicoes-de-selecoes/mundial/mundial-2030/detalhe/novo-foco-de-tensao-no-mundial-2030-lisboa-esta-na-lista-mas-espanha-e-marrocos-querem-sorteio-da-fase-de-grupos",
-    "title": "Novo foco de tensão no Mundial 2030: Lisboa está na lista... mas Espanha e Marrocos querem sorteio da fase de grupos",
-    "ko": "2030 월드컵 조추첨 두고 리스본 포함 논란",
-    "source": "record",
-    "publishedAt": "2026-12-18T20:25:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "95a149c0590b",
-    "url": "https://www.record.pt/internacional/competicoes-de-selecoes/mundial/mundial-2030/detalhe/mundial-2030-sudao-invoca-crise-humanitaria-para-pedir-vaga-direta-a-fifa",
-    "title": "Mundial'2030: Sudão invoca crise humanitária para pedir vaga direta à FIFA",
-    "ko": "수단, 인도주의 위기 내세워 2030 월드컵 직행 출전 요청",
-    "source": "record",
-    "publishedAt": "2026-12-19T11:40:52.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "dde04db5d547",
-    "url": "https://www.mirror.co.uk/sport/football/news/world-cup-fifa-sudan-war-37994730",
-    "title": "African nation ask FIFA to give them automatic World Cup spot due to CIVIL WAR",
-    "ko": "내전 겪는 아프리카 국가, FIFA에 월드컵 자동 출전 요청",
-    "source": "mirror",
-    "publishedAt": "2026-12-19T13:35:41.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Samuel Meade",
-    "transfer": null
-   },
-   {
-    "id": "89914466227b",
-    "url": "https://www.record.pt/internacional/competicoes-de-selecoes/mundial/mundial-2030/detalhe/guerra-aberta-no-mundial-2030-real-madrid-exige-final-no-bernabeu-e-faz-ultimato-a-fifa",
-    "title": "Guerra aberta no Mundial'2030: Real Madrid exige final no Bernabéu e faz ultimato à FIFA",
-    "ko": "레알 마드리드, 2030 월드컵 베르나베우 결승 요구하며 FIFA에 최후통첩",
-    "source": "record",
-    "publishedAt": "2026-12-20T20:26:00.000Z",
-    "credited": null,
-    "clubs": [
-     "real-madrid"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "18c82f5c0914",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
-    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "ko": "카타르 겨울 월드컵 4년…사우디 대회는 어떨까",
-    "source": "bbc",
-    "publishedAt": "2026-12-22T15:33:06.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "27b8f3da9498",
-    "url": "https://as.com/futbol/internacional/marruecos-de-la-mano-de-fifa-hacia-el-mundial-2030-f202612-n/",
-    "title": "Marruecos, de la mano de FIFA hacia el Mundial 2030",
-    "ko": "모로코, FIFA와 함께 2030 월드컵 준비 가속",
-    "source": "as",
-    "publishedAt": "2026-12-22T18:55:11.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "As.com As.com",
-    "transfer": null
-   },
-   {
-    "id": "dbe73eae9eea",
-    "url": "https://as.com/futbol/internacional/marruecos-2030-reunion-clave-f202612-n/",
-    "title": "Marruecos 2030: reunión clave",
-    "ko": "모로코 2030 월드컵 관련 핵심 회동",
-    "source": "as",
-    "publishedAt": "2026-12-25T15:59:08.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Eduardo Burgos Rodríguez",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 7,
-  "score": 0,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-16T18:17:02.000Z",
-   "viaQuote": false
-  },
-  "headline": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?"
  },
  {
   "slug": "robinson-man-utd-transfer",
@@ -16538,93 +18092,6 @@
   "headline": "Jamal Musiala, une polémique qui enfle pour le milieu du Bayern, entre maladie neurologique et blessures musculaires à répétition"
  },
  {
-  "slug": "man-utd-affairs-rule-changes",
-  "mode": "llm",
-  "titleKo": "포체티노 맨유 규칙 변경",
-  "createdAt": "2026-12-23T14:43:20.000Z",
-  "updatedAt": "2026-12-24T10:22:23.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [],
-  "sig": [
-   "pochettino"
-  ],
-  "articles": [
-   {
-    "id": "6e6e33f436cc",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-pochettino-lammens-35097265",
-    "title": "Mauricio Pochettino's two new Man United rule changes as star admits 'it was a shock'",
-    "ko": "포체티노, 맨유 규칙 두 가지 변경…스타 선수도 '충격' 인정",
-    "source": "men",
-    "publishedAt": "2026-12-23T14:43:20.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Scott Trotter",
-    "transfer": null
-   },
-   {
-    "id": "ee60ffe9f2a1",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-news-mauricio-pochettino-38008037",
-    "title": "Man Utd strugglers hit with two new Mauricio Pochettino rule changes as he cracks the whip",
-    "ko": "포체티노, 강등권 맨유 규칙 두 가지 변경 도입",
-    "source": "mirror",
-    "publishedAt": "2026-12-23T15:01:43.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Scott Trotter",
-    "transfer": null
-   },
-   {
-    "id": "ba8e5671e47e",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-hard-new-man-35100500",
-    "title": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped",
-    "ko": "포체티노, 캐릭 체제 폐지하며 맨유 엄격한 새 규칙 도입",
-    "source": "men",
-    "publishedAt": "2026-12-24T10:22:23.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Jake Polden",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 2,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Manchester Evening News",
-   "source": "men",
-   "at": "2026-12-23T14:43:20.000Z",
-   "viaQuote": false
-  },
-  "headline": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped"
- },
- {
   "slug": "mosquera-arsenal-transfer-20261224",
   "mode": "llm",
   "titleKo": "아스널 모스케라 잔류 방침",
@@ -18599,60 +20066,6 @@
    "viaQuote": false
   },
   "headline": "Portimonense-Lus. Lourosa, 1-0: Cassamá trava o líder no Algarve"
- },
- {
-  "slug": "fulham-manager-future",
-  "mode": "llm",
-  "titleKo": "풀럼 감독 후임 거론",
-  "createdAt": "2026-12-23T20:00:00.000Z",
-  "updatedAt": "2026-12-23T20:00:00.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "fulham"
-  ],
-  "players": [],
-  "sig": [
-   "pereira",
-   "alvaro",
-   "arbeloa",
-   "expert"
-  ],
-  "articles": [
-   {
-    "id": "8479265dcf4e",
-    "url": "https://www.footballinsider247.com/fulham/vitor-pereira-is-the-man-for-fulham-after-alvaro-arbeloa-latest-expert",
-    "title": "Vitor Pereira 'is the man' for Fulham after Alvaro Arbeloa latest - Expert",
-    "ko": "풀럼, 아르벨로아 후임으로 비토르 페레이라 거론",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-23T20:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "fulham"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 4,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Football Insider",
-   "source": "fbinsider",
-   "at": "2026-12-23T20:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Vitor Pereira 'is the man' for Fulham after Alvaro Arbeloa latest - Expert"
  },
  {
   "slug": "chelsea-affairs-debt-refinancing",
@@ -94020,59 +95433,6 @@
   "headline": "Motor und Torschütze beim 2:2: Wael Mohya beeindruckt Borussia-Bosse und Eintracht-Coach Adi Hütter"
  },
  {
-  "slug": "matthaus-undav-relationship",
-  "mode": "llm",
-  "titleKo": "마테우스·운데프 설전",
-  "createdAt": "2026-12-12T22:15:00.000Z",
-  "updatedAt": "2026-12-12T22:15:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "운데프"
-  ],
-  "sig": [
-   "kind",
-   "matthäus",
-   "undav"
-  ],
-  "articles": [
-   {
-    "id": "f2a5193a2d27",
-    "url": "https://www.kicker.de/wie-ein-kleines-kind-matthaeus-legt-gegenueber-undav-nach-1280547/artikel#omrss",
-    "title": "\"Wie ein kleines Kind\": Matthäus legt gegenüber Undav nach",
-    "ko": "마테우스, 운데프에 \"어린아이 같다\" 재차 비판",
-    "source": "kicker",
-    "publishedAt": "2026-12-12T22:15:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "운데프"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-12-12T22:15:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "\"Wie ein kleines Kind\": Matthäus legt gegenüber Undav nach"
- },
- {
   "slug": "vinicius-arsenal-transfer-20261212",
   "mode": "llm",
   "titleKo": "아스널 공격수 영입 후보 명단",
@@ -94140,71 +95500,6 @@
    "viaQuote": false
   },
   "headline": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table"
- },
- {
-  "slug": "brest-rennes-2026-12-13",
-  "mode": "llm",
-  "titleKo": "브레스트 대 렌 경기",
-  "createdAt": "2026-12-12T21:48:59.000Z",
-  "updatedAt": "2026-12-12T21:49:33.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "est",
-   "tor",
-   "minute"
-  ],
-  "articles": [
-   {
-    "id": "64207d3f402e",
-    "url": "https://www.kicker.de/bre-est-tor-in-der-93-minute-1280555/video#omrss",
-    "title": "BRE - EST: Tor in der 93. Minute",
-    "ko": "브레스트-스타드 렌 경기, 93분 골 터져",
-    "source": "kicker",
-    "publishedAt": "2026-12-12T21:48:59.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "b78c2600cfb7",
-    "url": "https://www.kicker.de/bre-est-elfmeter-in-der-93-minute-1280556/video#omrss",
-    "title": "BRE - EST: Elfmeter in der 93. Minute",
-    "ko": "브레스트-스타드 렌 경기, 93분 페널티킥 선언",
-    "source": "kicker",
-    "publishedAt": "2026-12-12T21:49:33.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-12-12T21:48:59.000Z",
-   "viaQuote": false
-  },
-  "headline": "BRE - EST: Elfmeter in der 93. Minute"
  },
  {
   "slug": "psg-paris-fc-2026-12-13",
@@ -94902,100 +96197,6 @@
    "viaQuote": false
   },
   "headline": "Beşiktaş'tan Antony bombası! İlk görüşme yapıldı"
- },
- {
-  "slug": "dundee-utd-st-mirren-2026-12-13",
-  "mode": "llm",
-  "titleKo": "던디 유나이티드 대 세인트미렌 경기 결과",
-  "createdAt": "2026-12-12T20:00:00.000Z",
-  "updatedAt": "2026-12-12T20:00:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "mirren"
-  ],
-  "articles": [
-   {
-    "id": "f646440d3736",
-    "url": "https://www.skysports.com/watch/video/13623198/dundee-united-0-2-st-mirren-scottish-premiership-highlights",
-    "title": "Dundee Utd 0-2 St Mirren",
-    "ko": "던디 유나이티드 0-2 세인트미렌",
-    "source": "sky",
-    "publishedAt": "2026-12-12T20:00:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Sky Sports",
-   "source": "sky",
-   "at": "2026-12-12T20:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Dundee Utd 0-2 St Mirren"
- },
- {
-  "slug": "falkirk-aberdeen-2026-12-13",
-  "mode": "llm",
-  "titleKo": "팔커크 대 애버딘 경기 결과",
-  "createdAt": "2026-12-12T20:00:00.000Z",
-  "updatedAt": "2026-12-12T20:00:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "aberdeen"
-  ],
-  "articles": [
-   {
-    "id": "bfefc257d29d",
-    "url": "https://www.skysports.com/watch/video/13623204/falkirk-0-0-aberdeen-scottish-premiership-highlights",
-    "title": "Falkirk 0-0 Aberdeen",
-    "ko": "팔커크 0-0 애버딘, 무득점 무승부",
-    "source": "sky",
-    "publishedAt": "2026-12-12T20:00:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Sky Sports",
-   "source": "sky",
-   "at": "2026-12-12T20:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Falkirk 0-0 Aberdeen"
  },
  {
   "slug": "brentford-fulham-2026-12-12",
@@ -103283,79 +104484,6 @@
    "viaQuote": false
   },
   "headline": "Sunderland hit with immediate injury blow as Noah Sadiki forced off minutes into AC Milan clash"
- },
- {
-  "slug": "donnarumma-man-city-transfer",
-  "mode": "llm",
-  "titleKo": "맨시티 도나룸마 영입 결정",
-  "createdAt": "2026-12-10T19:30:00.000Z",
-  "updatedAt": "2026-12-10T19:30:00.000Z",
-  "category": "transfer",
-  "stage": "interest",
-  "clubs": [
-   "man-city"
-  ],
-  "players": [
-   "잔루이지 도나룸마"
-  ],
-  "sig": [
-   "gianluigi",
-   "donnarumma",
-   "expert"
-  ],
-  "articles": [
-   {
-    "id": "30cb238aae81",
-    "url": "https://www.footballinsider247.com/manchester-city/man-city-make-gianluigi-donnarumma-decision-as-alarm-bells-ring-expert",
-    "title": "Man City make Gianluigi Donnarumma decision as alarm bells ring - Expert",
-    "ko": "맨시티, 도나룸마 영입 결정…경고음 울려",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-10T19:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "잔루이지 도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": {
-     "player": "잔루이지 도나룸마",
-     "from": null,
-     "to": "맨체스터 시티"
-    }
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 4,
-  "stageHistory": [
-   {
-    "id": "30cb238aae81",
-    "at": "2026-12-10T19:30:00.000Z",
-    "source": "fbinsider",
-    "from": null,
-    "to": "interest"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": {
-   "player": "잔루이지 도나룸마",
-   "from": null,
-   "to": "맨체스터 시티"
-  },
-  "firstReport": {
-   "name": "Football Insider",
-   "source": "fbinsider",
-   "at": "2026-12-10T19:30:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Man City make Gianluigi Donnarumma decision as alarm bells ring - Expert"
  },
  {
   "slug": "de-ligt-transfer",
