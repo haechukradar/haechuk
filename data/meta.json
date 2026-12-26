@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T06:31:46.215Z",
+ "updatedAt": "2026-12-26T06:58:48.113Z",
  "hot": [
   "epl-affairs-unlicensed-bookies-sponsorship",
   "chelsea-coventry-2026-12-26"
@@ -76,8 +76,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 87,
-   "added": 3,
+   "items": 84,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -87,19 +87,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
+   "items": 23,
    "added": 0,
-   "authorRate": 0
+   "authorRate": 87
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 4,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -129,31 +129,31 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 0,
    "authorRate": 82
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 3,
+   "added": 0,
    "authorRate": 83
   },
   "waz": {
@@ -175,15 +175,13 @@
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 6,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
@@ -195,19 +193,19 @@
   "stoke": {
    "ok": true,
    "items": 8,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 2,
+   "added": 0,
    "authorRate": 97
   },
   "star": {
@@ -662,20 +660,6 @@
    ]
   },
   {
-   "en": "Darwin Nunez",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "다윈 누녜스",
-     "count": 1
-    },
-    {
-     "ko": "다르윈 누녜스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Barry",
    "dictionary": null,
    "variants": [
@@ -1032,8 +1016,8 @@
    "llm": 210
   },
   "2026-12-26": {
-   "collected": 200,
-   "llm": 200
+   "collected": 201,
+   "llm": 201
   }
  },
  "llmErrors": []
