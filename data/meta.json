@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T00:11:54.801Z",
+ "updatedAt": "2026-12-26T00:54:42.024Z",
  "hot": [
   "epl-affairs-unlicensed-bookies-sponsorship",
   "newcastle-man-city-2026-12-22",
@@ -88,14 +88,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 23,
-   "added": 1,
-   "authorRate": 87
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
@@ -112,7 +112,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -124,13 +124,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 0,
    "authorRate": 82
   },
   "fblondon": {
@@ -154,7 +154,7 @@
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 83
   },
   "waz": {
@@ -176,8 +176,10 @@
    "authorRate": 100
   },
   "record": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "items": 20,
+   "added": 20,
+   "authorRate": 0
   },
   "fotomac": {
    "ok": true,
@@ -206,13 +208,13 @@
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 6,
+   "added": 0,
    "authorRate": 97
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
@@ -223,8 +225,8 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 1,
-   "added": 1,
+   "items": 0,
+   "added": 0,
    "authorRate": 0
   }
  },
@@ -351,8 +353,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 136,
-  "singleArticleRate": 48,
+  "recentIssues": 140,
+  "singleArticleRate": 49,
   "broad": []
  },
  "nameReport": [
@@ -408,6 +410,10 @@
     },
     {
      "ko": "조제 치에이라",
+     "count": 1
+    },
+    {
+     "ko": "조제 시에이라",
      "count": 1
     }
    ]
@@ -685,20 +691,6 @@
    ]
   },
   {
-   "en": "Jorge Jesus",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "조르제 제수스",
-     "count": 1
-    },
-    {
-     "ko": "조르즈 제수스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Barry",
    "dictionary": null,
    "variants": [
@@ -722,6 +714,20 @@
     },
     {
      "ko": "카세그레이라",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Schjelderup",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "셸더루프",
+     "count": 1
+    },
+    {
+     "ko": "셰르데루프",
      "count": 1
     }
    ]
@@ -1027,8 +1033,8 @@
    "llm": 210
   },
   "2026-12-26": {
-   "collected": 135,
-   "llm": 135
+   "collected": 155,
+   "llm": 155
   }
  },
  "llmErrors": []
