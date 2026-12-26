@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-26T12:51:59.299Z",
+ "updatedAt": "2026-12-26T14:03:07.235Z",
  "hot": [
+  "aston-villa-leeds-2026-12-26",
+  "epl-affairs-unlicensed-bookies-sponsorship",
   "sunderland-everton-injury",
   "newcastle-man-city-2026-12-22",
-  "epl-affairs-unlicensed-bookies-sponsorship",
-  "hull-city-liverpool-2026-12-23",
-  "aston-villa-leeds-2026-12-26"
+  "hull-city-liverpool-2026-12-23"
  ],
  "days": [
   "2026-10-18",
@@ -79,7 +79,7 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 78,
+   "items": 77,
    "added": 1,
    "authorRate": 0
   },
@@ -90,14 +90,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 7,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 18,
-   "added": 5,
-   "authorRate": 94
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
@@ -114,7 +114,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 18,
+   "added": 2,
    "authorRate": 100
   },
   "gazzetta": {
@@ -126,19 +126,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 4,
+   "added": 1,
    "authorRate": 78
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
@@ -150,7 +150,7 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
@@ -178,8 +178,10 @@
    "authorRate": 100
   },
   "record": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "items": 20,
+   "added": 20,
+   "authorRate": 0
   },
   "fotomac": {
    "ok": true,
@@ -190,7 +192,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
@@ -202,31 +204,31 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 27,
-   "added": 5,
+   "added": 4,
    "authorRate": 96
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
    "items": 3,
-   "added": 3,
+   "added": 1,
    "authorRate": 0
   }
  },
@@ -340,20 +342,20 @@
    "count": 21
   },
   {
+   "name": "잭 그릴리시",
+   "count": 20
+  },
+  {
    "name": "티에르노 배리",
    "count": 20
   },
   {
    "name": "발로군",
    "count": 20
-  },
-  {
-   "name": "잭 그릴리시",
-   "count": 19
   }
  ],
  "issueHealth": {
-  "recentIssues": 140,
+  "recentIssues": 144,
   "singleArticleRate": 49,
   "broad": []
  },
@@ -364,11 +366,11 @@
    "variants": [
     {
      "ko": "디오고 코스타",
-     "count": 10
+     "count": 11
     },
     {
      "ko": "디오구 코스타",
-     "count": 4
+     "count": 10
     }
    ]
   },
@@ -379,10 +381,6 @@
     {
      "ko": "야이슬레",
      "count": 5
-    },
-    {
-     "ko": "마티아스 야이슬레",
-     "count": 1
     },
     {
      "ko": "마티아스 야일레",
@@ -481,20 +479,6 @@
    ]
   },
   {
-   "en": "Donnarumma",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "돈나룸마",
-     "count": 3
-    },
-    {
-     "ko": "도나룸마",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Thierno Barry",
    "dictionary": null,
    "variants": [
@@ -579,6 +563,20 @@
    ]
   },
   {
+   "en": "Schjelderup",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "셰르데루프",
+     "count": 2
+    },
+    {
+     "ko": "셸더루프",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Alan Shearer",
    "dictionary": null,
    "variants": [
@@ -621,20 +619,6 @@
    ]
   },
   {
-   "en": "Wendie Renard",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "웬디 레나르",
-     "count": 1
-    },
-    {
-     "ko": "웬디 르나르",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Barry",
    "dictionary": null,
    "variants": [
@@ -658,20 +642,6 @@
     },
     {
      "ko": "카세그레이라",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Schjelderup",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "셸더루프",
-     "count": 1
-    },
-    {
-     "ko": "셰르데루프",
      "count": 1
     }
    ]
@@ -756,6 +726,20 @@
     },
     {
      "ko": "제그로바",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Scheidler",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "샤이들러",
+     "count": 1
+    },
+    {
+     "ko": "샤르",
      "count": 1
     }
    ]
@@ -1005,8 +989,8 @@
    "llm": 210
   },
   "2026-12-26": {
-   "collected": 341,
-   "llm": 341
+   "collected": 385,
+   "llm": 385
   }
  },
  "llmErrors": []
