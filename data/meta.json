@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-27T14:32:54.299Z",
+ "updatedAt": "2026-12-27T15:23:36.156Z",
  "hot": [
-  "donnarumma-manager-future",
   "chelsea-coventry-2026-12-26",
+  "donnarumma-manager-future",
+  "man-utd-nottingham-forest-2026-12-23",
   "crystal-palace-arsenal-2026-12-26",
-  "rashford-bayern-transfer",
-  "man-utd-nottingham-forest-2026-12-23"
+  "rashford-bayern-transfer"
  ],
  "days": [
   "2026-10-18",
@@ -75,7 +75,8 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "feeds": {
   "bbc": {
@@ -91,7 +92,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 7,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
@@ -115,7 +116,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 0,
+   "added": 16,
    "authorRate": 100
   },
   "gazzetta": {
@@ -127,7 +128,7 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 1,
    "authorRate": 0
   },
   "lequipe": {
@@ -139,26 +140,26 @@
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 4,
-   "authorRate": 80
+   "added": 1,
+   "authorRate": 83
   },
   "waz": {
    "ok": true,
@@ -175,13 +176,13 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 4,
    "authorRate": 0
   },
   "fotomac": {
@@ -205,13 +206,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 96
   },
   "sun": {
    "ok": true,
    "items": 28,
-   "added": 9,
+   "added": 3,
    "authorRate": 89
   },
   "star": {
@@ -223,13 +224,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 9,
-   "added": 9,
+   "items": 10,
+   "added": 2,
    "authorRate": 0
   }
  },
@@ -271,11 +272,11 @@
    "count": 33
   },
   {
-   "name": "마누엘 노이어",
-   "count": 32
+   "name": "도나룸마",
+   "count": 33
   },
   {
-   "name": "도나룸마",
+   "name": "마누엘 노이어",
    "count": 32
   },
   {
@@ -311,12 +312,12 @@
    "count": 26
   },
   {
-   "name": "알리송",
+   "name": "루카쿠",
    "count": 26
   },
   {
-   "name": "루카쿠",
-   "count": 25
+   "name": "알리송",
+   "count": 26
   },
   {
    "name": "니코 파스",
@@ -356,8 +357,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 114,
-  "singleArticleRate": 38,
+  "recentIssues": 120,
+  "singleArticleRate": 42,
   "broad": [
    {
     "slug": "newcastle-man-city-2026-12-22",
@@ -373,7 +374,7 @@
    },
    {
     "slug": "donnarumma-manager-future",
-    "count": 15
+    "count": 16
    },
    {
     "slug": "tottenham-bournemouth-2026-12-26",
@@ -388,7 +389,7 @@
    "variants": [
     {
      "ko": "도나룸마",
-     "count": 17
+     "count": 18
     },
     {
      "ko": "돈나룸마",
@@ -531,24 +532,6 @@
    ]
   },
   {
-   "en": "José Chieira",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "주제 키에이라",
-     "count": 1
-    },
-    {
-     "ko": "조제 치에이라",
-     "count": 1
-    },
-    {
-     "ko": "조제 시에이라",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Matias Fernandez-Pardo",
    "dictionary": null,
    "variants": [
@@ -670,6 +653,20 @@
     },
     {
      "ko": "라시카",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "José Chieira",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "주제 키에이라",
+     "count": 1
+    },
+    {
+     "ko": "조제 시에이라",
      "count": 1
     }
    ]
@@ -1009,6 +1006,10 @@
   "2026-12-27": {
    "collected": 499,
    "llm": 499
+  },
+  "2026-12-28": {
+   "collected": 32,
+   "llm": 32
   }
  },
  "llmErrors": []
