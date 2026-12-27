@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T08:13:09.390Z",
+ "updatedAt": "2026-12-27T11:22:51.616Z",
  "hot": [
   "donnarumma-manager-future",
   "crystal-palace-arsenal-2026-12-26",
@@ -80,8 +80,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 62,
-   "added": 0,
+   "items": 66,
+   "added": 3,
    "authorRate": 0
   },
   "guardian": {
@@ -91,7 +91,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 6,
    "authorRate": 0
   },
   "espn": {
@@ -115,7 +115,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 0,
+   "added": 11,
    "authorRate": 100
   },
   "gazzetta": {
@@ -127,13 +127,13 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 6,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 5,
    "authorRate": 86
   },
   "fblondon": {
@@ -145,13 +145,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
@@ -169,19 +169,19 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 16,
    "authorRate": 0
   },
   "fotomac": {
@@ -193,7 +193,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 5,
    "authorRate": 100
   },
   "stoke": {
@@ -205,14 +205,14 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 96
   },
   "sun": {
    "ok": true,
-   "items": 27,
-   "added": 0,
-   "authorRate": 93
+   "items": 28,
+   "added": 5,
+   "authorRate": 89
   },
   "star": {
    "ok": true,
@@ -223,13 +223,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 0,
-   "added": 0,
+   "items": 6,
+   "added": 4,
    "authorRate": 0
   }
  },
@@ -260,7 +260,7 @@
   },
   {
    "name": "마테타",
-   "count": 33
+   "count": 34
   },
   {
    "name": "뮐러",
@@ -283,6 +283,10 @@
    "count": 31
   },
   {
+   "name": "도나룸마",
+   "count": 31
+  },
+  {
    "name": "다비드 라야",
    "count": 30
   },
@@ -297,10 +301,6 @@
   {
    "name": "주앙 펠릭스",
    "count": 28
-  },
-  {
-   "name": "도나룸마",
-   "count": 27
   },
   {
    "name": "토마스 뮐러",
@@ -327,12 +327,12 @@
    "count": 24
   },
   {
-   "name": "루이스 수아레스",
+   "name": "도미니크 소보슬라이",
    "count": 23
   },
   {
-   "name": "도미니크 소보슬라이",
-   "count": 22
+   "name": "루이스 수아레스",
+   "count": 23
   },
   {
    "name": "리샤를리송",
@@ -356,12 +356,12 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 129,
-  "singleArticleRate": 38,
+  "recentIssues": 123,
+  "singleArticleRate": 37,
   "broad": [
    {
     "slug": "newcastle-man-city-2026-12-22",
-    "count": 36
+    "count": 35
    },
    {
     "slug": "hull-city-liverpool-2026-12-26",
@@ -369,7 +369,7 @@
    },
    {
     "slug": "hull-city-liverpool-2026-12-23",
-    "count": 21
+    "count": 20
    },
    {
     "slug": "tottenham-bournemouth-2026-12-26",
@@ -384,7 +384,7 @@
    "variants": [
     {
      "ko": "디오구 코스타",
-     "count": 12
+     "count": 13
     },
     {
      "ko": "디오고 코스타",
@@ -398,11 +398,11 @@
    "variants": [
     {
      "ko": "도나룸마",
-     "count": 12
+     "count": 16
     },
     {
      "ko": "돈나룸마",
-     "count": 8
+     "count": 7
     }
    ]
   },
@@ -441,10 +441,6 @@
      "count": 1
     },
     {
-     "ko": "스테판 보르손",
-     "count": 1
-    },
-    {
      "ko": "스테판 보선",
      "count": 1
     },
@@ -464,7 +460,7 @@
    "variants": [
     {
      "ko": "야이슬레",
-     "count": 5
+     "count": 4
     },
     {
      "ko": "자이슬레",
@@ -476,36 +472,6 @@
     },
     {
      "ko": "마티아스 야이슬레",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "José Chieira",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "호세 치에이라",
-     "count": 1
-    },
-    {
-     "ko": "호제이라",
-     "count": 1
-    },
-    {
-     "ko": "호세 시에이라",
-     "count": 1
-    },
-    {
-     "ko": "주제 키에이라",
-     "count": 1
-    },
-    {
-     "ko": "조제 치에이라",
-     "count": 1
-    },
-    {
-     "ko": "조제 시에이라",
      "count": 1
     }
    ]
@@ -525,6 +491,32 @@
    ]
   },
   {
+   "en": "José Chieira",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "호세 치에이라",
+     "count": 1
+    },
+    {
+     "ko": "호제이라",
+     "count": 1
+    },
+    {
+     "ko": "주제 키에이라",
+     "count": 1
+    },
+    {
+     "ko": "조제 치에이라",
+     "count": 1
+    },
+    {
+     "ko": "조제 시에이라",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Jean Philippe-Mateta",
    "dictionary": null,
    "variants": [
@@ -533,25 +525,11 @@
      "count": 2
     },
     {
-     "ko": "장필리프 마테타",
-     "count": 1
-    },
-    {
      "ko": "마테타",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Antonio Nusa",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "안토니 누사",
-     "count": 3
+     "count": 2
     },
     {
-     "ko": "안토니오 누사",
+     "ko": "장필리프 마테타",
      "count": 1
     }
    ]
@@ -562,7 +540,7 @@
    "variants": [
     {
      "ko": "키스 와이니스",
-     "count": 2
+     "count": 3
     },
     {
      "ko": "키스 와이네스",
@@ -571,15 +549,51 @@
    ]
   },
   {
-   "en": "Mourinho",
+   "en": "Frank Lampard",
    "dictionary": null,
    "variants": [
     {
-     "ko": "무리뉴",
+     "ko": "램퍼드",
      "count": 2
     },
     {
-     "ko": "모리뉴",
+     "ko": "프랭크 램퍼드",
+     "count": 1
+    },
+    {
+     "ko": "프랭크 램파드",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Vítor Bruno",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "비토르 브루노",
+     "count": 2
+    },
+    {
+     "ko": "비토르 브루누",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Darwin Núñez",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "다르윈 누녜스",
+     "count": 1
+    },
+    {
+     "ko": "다윈 누녜스",
+     "count": 1
+    },
+    {
+     "ko": "누녜스",
      "count": 1
     }
    ]
@@ -613,19 +627,15 @@
    ]
   },
   {
-   "en": "Frank Lampard",
+   "en": "Darren England",
    "dictionary": null,
    "variants": [
     {
-     "ko": "램퍼드",
-     "count": 1
+     "ko": "대런 잉글랜드",
+     "count": 2
     },
     {
-     "ko": "프랭크 램퍼드",
-     "count": 1
-    },
-    {
-     "ko": "프랭크 램파드",
+     "ko": "다렌 잉글랜드",
      "count": 1
     }
    ]
@@ -659,20 +669,6 @@
    ]
   },
   {
-   "en": "Vítor Bruno",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "비토르 브루누",
-     "count": 1
-    },
-    {
-     "ko": "비토르 브루노",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Sean Steur",
    "dictionary": null,
    "variants": [
@@ -682,34 +678,6 @@
     },
     {
      "ko": "션 스테우르",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Gakpo",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "박포",
-     "count": 1
-    },
-    {
-     "ko": "가크포",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Negreira",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "네그레이라",
-     "count": 1
-    },
-    {
-     "ko": "카세그레이라",
      "count": 1
     }
    ]
@@ -757,20 +725,6 @@
    ]
   },
   {
-   "en": "Darwin Núñez",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "다르윈 누녜스",
-     "count": 1
-    },
-    {
-     "ko": "다윈 누녜스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Rashica",
    "dictionary": null,
    "variants": [
@@ -799,6 +753,20 @@
    ]
   },
   {
+   "en": "Antonio Nusa",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "안토니오 누사",
+     "count": 1
+    },
+    {
+     "ko": "안토니 누사",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "João Henriques",
    "dictionary": null,
    "variants": [
@@ -808,6 +776,20 @@
     },
     {
      "ko": "주앙 앙리케스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Mourinho",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "모리뉴",
+     "count": 1
+    },
+    {
+     "ko": "무리뉴",
      "count": 1
     }
    ]
@@ -841,15 +823,15 @@
    ]
   },
   {
-   "en": "Darren England",
+   "en": "Marco Silva",
    "dictionary": null,
    "variants": [
     {
-     "ko": "대런 잉글랜드",
+     "ko": "마르코 실바",
      "count": 1
     },
     {
-     "ko": "다렌 잉글랜드",
+     "ko": "마르쿠 실바",
      "count": 1
     }
    ]
@@ -1089,8 +1071,8 @@
    "llm": 385
   },
   "2026-12-27": {
-   "collected": 366,
-   "llm": 366
+   "collected": 436,
+   "llm": 436
   }
  },
  "llmErrors": []
