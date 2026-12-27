@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-27T11:22:51.616Z",
+ "updatedAt": "2026-12-27T14:32:54.299Z",
  "hot": [
   "donnarumma-manager-future",
-  "crystal-palace-arsenal-2026-12-26",
-  "newcastle-man-city-2026-12-22",
   "chelsea-coventry-2026-12-26",
+  "crystal-palace-arsenal-2026-12-26",
+  "rashford-bayern-transfer",
   "man-utd-nottingham-forest-2026-12-23"
  ],
  "days": [
@@ -81,7 +81,7 @@
   "bbc": {
    "ok": true,
    "items": 66,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -91,7 +91,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 7,
    "authorRate": 0
   },
   "espn": {
@@ -115,7 +115,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 11,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -127,38 +127,38 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 3,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 5,
+   "added": 0,
    "authorRate": 86
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 4,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
-   "authorRate": 85
+   "added": 4,
+   "authorRate": 80
   },
   "waz": {
    "ok": true,
@@ -169,7 +169,7 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
@@ -181,7 +181,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 16,
+   "added": 14,
    "authorRate": 0
   },
   "fotomac": {
@@ -193,7 +193,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 5,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
@@ -205,13 +205,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 96
   },
   "sun": {
    "ok": true,
    "items": 28,
-   "added": 5,
+   "added": 9,
    "authorRate": 89
   },
   "star": {
@@ -223,13 +223,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 6,
-   "added": 4,
+   "items": 9,
+   "added": 9,
    "authorRate": 0
   }
  },
@@ -275,15 +275,15 @@
    "count": 32
   },
   {
+   "name": "도나룸마",
+   "count": 32
+  },
+  {
    "name": "노이어",
    "count": 31
   },
   {
    "name": "파블리디스",
-   "count": 31
-  },
-  {
-   "name": "도나룸마",
    "count": 31
   },
   {
@@ -311,11 +311,11 @@
    "count": 26
   },
   {
-   "name": "루카쿠",
-   "count": 25
+   "name": "알리송",
+   "count": 26
   },
   {
-   "name": "알리송",
+   "name": "루카쿠",
    "count": 25
   },
   {
@@ -335,6 +335,10 @@
    "count": 23
   },
   {
+   "name": "구스타보 바렐라",
+   "count": 22
+  },
+  {
    "name": "리샤를리송",
    "count": 22
   },
@@ -349,15 +353,11 @@
   {
    "name": "티에르노 배리",
    "count": 21
-  },
-  {
-   "name": "구스타보 바렐라",
-   "count": 21
   }
  ],
  "issueHealth": {
-  "recentIssues": 123,
-  "singleArticleRate": 37,
+  "recentIssues": 114,
+  "singleArticleRate": 38,
   "broad": [
    {
     "slug": "newcastle-man-city-2026-12-22",
@@ -372,12 +372,30 @@
     "count": 20
    },
    {
+    "slug": "donnarumma-manager-future",
+    "count": 15
+   },
+   {
     "slug": "tottenham-bournemouth-2026-12-26",
     "count": 15
    }
   ]
  },
  "nameReport": [
+  {
+   "en": "Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "도나룸마",
+     "count": 17
+    },
+    {
+     "ko": "돈나룸마",
+     "count": 7
+    }
+   ]
+  },
   {
    "en": "Diogo Costa",
    "dictionary": null,
@@ -389,20 +407,6 @@
     {
      "ko": "디오고 코스타",
      "count": 11
-    }
-   ]
-  },
-  {
-   "en": "Donnarumma",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "도나룸마",
-     "count": 16
-    },
-    {
-     "ko": "돈나룸마",
-     "count": 7
     }
    ]
   },
@@ -424,32 +428,6 @@
     },
     {
      "ko": "돈나룸마",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Stefan Borson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "스테판 보슨",
-     "count": 3
-    },
-    {
-     "ko": "스티븐 보슨",
-     "count": 1
-    },
-    {
-     "ko": "스테판 보선",
-     "count": 1
-    },
-    {
-     "ko": "스테판 보손",
-     "count": 1
-    },
-    {
-     "ko": "스테판 보송",
      "count": 1
     }
    ]
@@ -477,64 +455,6 @@
    ]
   },
   {
-   "en": "Thierno Barry",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "티에르노 배리",
-     "count": 3
-    },
-    {
-     "ko": "티에르노 바리",
-     "count": 2
-    }
-   ]
-  },
-  {
-   "en": "José Chieira",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "호세 치에이라",
-     "count": 1
-    },
-    {
-     "ko": "호제이라",
-     "count": 1
-    },
-    {
-     "ko": "주제 키에이라",
-     "count": 1
-    },
-    {
-     "ko": "조제 치에이라",
-     "count": 1
-    },
-    {
-     "ko": "조제 시에이라",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Jean Philippe-Mateta",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "장피에르 마테타",
-     "count": 2
-    },
-    {
-     "ko": "마테타",
-     "count": 2
-    },
-    {
-     "ko": "장필리프 마테타",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Keith Wyness",
    "dictionary": null,
    "variants": [
@@ -545,6 +465,50 @@
     {
      "ko": "키스 와이네스",
      "count": 2
+    },
+    {
+     "ko": "위니스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보슨",
+     "count": 2
+    },
+    {
+     "ko": "스테판 보선",
+     "count": 1
+    },
+    {
+     "ko": "스테판 보손",
+     "count": 1
+    },
+    {
+     "ko": "스테판 보송",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jean-Philippe Mateta",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마테타",
+     "count": 2
+    },
+    {
+     "ko": "장필리프 마테타",
+     "count": 1
+    },
+    {
+     "ko": "장피에르 마테타",
+     "count": 1
     }
    ]
   },
@@ -567,33 +531,19 @@
    ]
   },
   {
-   "en": "Vítor Bruno",
+   "en": "José Chieira",
    "dictionary": null,
    "variants": [
     {
-     "ko": "비토르 브루노",
-     "count": 2
-    },
-    {
-     "ko": "비토르 브루누",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Darwin Núñez",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "다르윈 누녜스",
+     "ko": "주제 키에이라",
      "count": 1
     },
     {
-     "ko": "다윈 누녜스",
+     "ko": "조제 치에이라",
      "count": 1
     },
     {
-     "ko": "누녜스",
+     "ko": "조제 시에이라",
      "count": 1
     }
    ]
@@ -608,6 +558,20 @@
     },
     {
      "ko": "마티아스 페르난데스-파르도",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Thierno Barry",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "티에르노 배리",
+     "count": 2
+    },
+    {
+     "ko": "티에르노 바리",
      "count": 1
     }
    ]
@@ -650,34 +614,6 @@
     },
     {
      "ko": "이사크",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Barry",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "배리",
-     "count": 1
-    },
-    {
-     "ko": "베리",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Sean Steur",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "션 스테르",
-     "count": 1
-    },
-    {
-     "ko": "션 스테우르",
      "count": 1
     }
    ]
@@ -827,11 +763,11 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "마르코 실바",
+     "ko": "마르쿠 실바",
      "count": 1
     },
     {
-     "ko": "마르쿠 실바",
+     "ko": "마르코 실바",
      "count": 1
     }
    ]
@@ -1071,8 +1007,8 @@
    "llm": 385
   },
   "2026-12-27": {
-   "collected": 436,
-   "llm": 436
+   "collected": 499,
+   "llm": 499
   }
  },
  "llmErrors": []
