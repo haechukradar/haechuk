@@ -1,266 +1,424 @@
 [
  {
-  "slug": "man-city-affairs-internal-discord",
+  "slug": "rashford-bayern-transfer",
   "mode": "llm",
-  "titleKo": "맨시티 내부 불협화음 부각",
-  "createdAt": "2026-12-27T04:30:00.000Z",
-  "updatedAt": "2026-12-27T04:30:00.000Z",
-  "category": "other",
-  "stage": null,
+  "titleKo": "래시포드 바이에른 이적설",
+  "createdAt": "2026-12-26T18:17:04.000Z",
+  "updatedAt": "2026-12-27T08:06:16.000Z",
+  "category": "transfer",
+  "stage": "interest",
   "clubs": [
-   "man-city"
+   "man-utd",
+   "bayern"
   ],
   "players": [
-   "엘링 홀란"
+   "마커스 래시포드",
+   "해리 케인",
+   "알레한드로 가르나초",
+   "장피에르 마테타"
   ],
   "sig": [
-   "haaland"
+   "rashford"
   ],
   "articles": [
    {
-    "id": "fd2d9ba14e9a",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/erling-haaland-fury-exposes-growing-35107721",
-    "title": "Erling Haaland fury exposes growing Man City problem",
-    "ko": "홀란 분노, 맨시티 내부 문제 드러나",
-    "source": "men",
-    "publishedAt": "2026-12-27T04:30:00.000Z",
+    "id": "f6fec5458e0b",
+    "url": "https://www.thesun.co.uk/sport/41521835/marcus-rashford-bayern-munich-man-utd-transfer-news/",
+    "title": "Marcus Rashford a shock Bayern Munich transfer target as ‘strange situation’ give Man Utd striker chance of move",
+    "ko": "래시포드, 뮌헨의 깜짝 영입 대상으로 거론…맨유 공격수 이적 기회",
+    "source": "sun",
+    "publishedAt": "2026-12-26T18:17:04.000Z",
     "credited": null,
     "clubs": [
-     "man-city"
+     "man-utd",
+     "bayern"
     ],
-    "category": "other",
-    "stage": null,
+    "category": "transfer",
+    "stage": "interest",
     "players": [
-     "엘링 홀란"
+     "마커스 래시포드"
     ],
     "playerTags": [
-     "erling-haaland"
+     "marcus-rashford"
     ],
-    "author": "Simon Bajkowski",
-    "transfer": null
+    "author": "Kostas Lianos",
+    "transfer": {
+     "player": "마커스 래시포드",
+     "from": "바르셀로나",
+     "to": "바이에른 뮌헨"
+    }
+   },
+   {
+    "id": "bd5eb9527f7f",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rashford-bayern-transfer-35107697",
+    "title": "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated",
+    "ko": "래시포드, 맨유 이적 논의 속 바이에른 뮌헨의 타깃 된 것으로 보도",
+    "source": "men",
+    "publishedAt": "2026-12-26T19:55:04.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "bayern"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "마커스 래시포드"
+    ],
+    "playerTags": [
+     "marcus-rashford"
+    ],
+    "author": "Felix Keith, Aaron Morris",
+    "transfer": {
+     "player": "마커스 래시포드",
+     "from": "바르셀로나",
+     "to": "바이에른 뮌헨"
+    }
+   },
+   {
+    "id": "7ebcdf2303fb",
+    "url": "https://www.lequipe.fr/Football/Actualites/Mercato-pour-pallier-la-longue-absence-du-ballon-d-or-harry-kane-le-bayern-munich-reflechit-a-recruter-marcus-rashford/1753320#at_medium=RSS_feeds",
+    "title": "Mercato : pour pallier la longue absence du Ballon d'Or Harry Kane, le Bayern Munich réfléchit à recruter Marcus Rashford",
+    "ko": "케인 장기 결장 대비, 바이에른 래시포드 영입 고심",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T20:32:00.000Z",
+    "credited": null,
+    "clubs": [
+     "bayern"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "해리 케인",
+     "마커스 래시포드"
+    ],
+    "playerTags": [
+     "marcus-rashford",
+     "harry-kane"
+    ],
+    "author": "Hervé Penot",
+    "transfer": {
+     "player": "마커스 래시포드",
+     "from": "바르셀로나",
+     "to": "바이에른 뮌헨"
+    }
+   },
+   {
+    "id": "889bd6878b96",
+    "url": "https://www.tz.de/sport/fc-bayern/marcus-rashford-zum-fc-bayern-drei-huerden-fuer-winter-leihe-94654794.html",
+    "title": "Marcus Rashford zum FC Bayern? Hohes Gehalt und United-Lage machen Transfer zur Mammutaufgabe",
+    "ko": "래시포드 바이에른行 가능성 거론…고액 연봉·맨유 상황이 걸림돌",
+    "source": "tz",
+    "publishedAt": "2026-12-26T21:01:23.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "마커스 래시포드"
+    ],
+    "playerTags": [
+     "marcus-rashford"
+    ],
+    "author": null,
+    "transfer": {
+     "player": "마커스 래시포드",
+     "from": "바르셀로나",
+     "to": "바이에른 뮌헨"
+    }
+   },
+   {
+    "id": "6c66977bd3af",
+    "url": "https://www.mirror.co.uk/sport/football/news/transfer-news-live-garnacho-rashford-38015332",
+    "title": "Transfer news LIVE: Garnacho bombshell, Bayern want Rashford, Mateta to Man Utd",
+    "ko": "가르나초 폭탄 소식·바이에른 래시포드 원함·맨유 마테타 이적 관심 등 이적시장 실시간",
+    "source": "mirror",
+    "publishedAt": "2026-12-27T08:06:16.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "알레한드로 가르나초",
+     "마커스 래시포드",
+     "장피에르 마테타"
+    ],
+    "playerTags": [
+     "alejandro-garnacho",
+     "marcus-rashford"
+    ],
+    "author": "Ben Husband",
+    "transfer": {
+     "player": "마커스 래시포드",
+     "from": "바르셀로나",
+     "to": "바이에른 뮌헨"
+    }
    }
   ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.83,
+  "recentSources": 3,
+  "sourceCount": 5,
+  "score": 1.03,
   "topTier": 2,
-  "stageHistory": [],
+  "stageHistory": [
+   {
+    "id": "f6fec5458e0b",
+    "at": "2026-12-26T18:17:04.000Z",
+    "source": "sun",
+    "from": null,
+    "to": "interest"
+   }
+  ],
   "stageChange": null,
   "playerTags": [
-   "erling-haaland"
+   "marcus-rashford",
+   "harry-kane",
+   "alejandro-garnacho"
   ],
-  "transfer": null,
+  "transfer": {
+   "player": "마커스 래시포드",
+   "from": "바르셀로나",
+   "to": "바이에른 뮌헨"
+  },
   "firstReport": {
-   "name": "Manchester Evening News",
-   "source": "men",
-   "at": "2026-12-27T04:30:00.000Z",
+   "name": "The Sun",
+   "source": "sun",
+   "at": "2026-12-26T18:17:04.000Z",
    "viaQuote": false
   },
-  "headline": "Erling Haaland fury exposes growing Man City problem"
+  "headline": "Mercato : pour pallier la longue absence du Ballon d'Or Harry Kane, le Bayern Munich réfléchit à recruter Marcus Rashford"
  },
  {
-  "slug": "donnarumma-manager-future",
+  "slug": "man-utd-nottingham-forest-2026-12-23",
   "mode": "llm",
-  "titleKo": "도나룸마 거취 논쟁, 마레스카 입장 표명",
-  "createdAt": "2026-12-26T22:56:18.000Z",
-  "updatedAt": "2026-12-27T04:00:00.000Z",
-  "category": "other",
+  "titleKo": "맨유 노팅엄 포레스트 전술 분석",
+  "createdAt": "2026-12-23T20:05:02.000Z",
+  "updatedAt": "2026-12-27T08:00:00.000Z",
+  "category": "match",
   "stage": null,
   "clubs": [
-   "man-city"
+   "man-utd",
+   "nottingham-forest",
+   "crystal-palace",
+   "arsenal"
   ],
   "players": [
-   "도나룸마",
-   "잔루이지 도나룸마"
+   "브루노 페르난데스",
+   "마커스 래시포드",
+   "램멘스"
   ],
   "sig": [
-   "maresca",
-   "donnarumma"
+   "bruno",
+   "fernandes",
+   "marcus",
+   "rashford"
   ],
   "articles": [
    {
-    "id": "d2c92193261c",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-says-donnarumma-could-35107897",
-    "title": "Enzo Maresca says Donnarumma could keep his place despite another Man City error and rest admission",
-    "ko": "마레스카 \"도나룸마, 또 실수에도 주전 유지 가능\"",
-    "source": "men",
-    "publishedAt": "2026-12-26T22:56:18.000Z",
+    "id": "ed723024f1ba",
+    "url": "https://www.thesun.co.uk/sport/41494700/man-utd-nottingham-forest-tactics-exposed/",
+    "title": "How Man Utd’s false ‘9-9-9’ tactic can exploit Nottingham Forest with Bruno Fernandes and Marcus Rashford in key roles",
+    "ko": "맨유, 9-9-9 전술로 노팅엄 공략 가능성 분석",
+    "source": "sun",
+    "publishedAt": "2026-12-23T20:05:02.000Z",
     "credited": null,
     "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Simon Bajkowski",
-    "transfer": null
-   },
-   {
-    "id": "9519f384c379",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-    "title": "'You have to think to change something' - Maresca on Donnarumma error",
-    "ko": "마레스카 \"뭔가 바꿔야 한다는 생각 필요\"…도나룸마 실수 언급",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T23:02:03.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "f95661e84689",
-    "url": "https://www.kicker.de/torwartwechsel-bei-mancity-maresca-zaehlt-donnarumma-an-1284301/artikel#omrss",
-    "title": "Torwartwechsel bei ManCity? Maresca zählt Donnarumma an",
-    "ko": "맨시티 골키퍼 교체? 마레스카, 도나룸마 지목",
-    "source": "kicker",
-    "publishedAt": "2026-12-26T23:19:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "675293b3176e",
-    "url": "https://www.lequipe.fr/Football/Article/-on-ne-peut-pas-continuer-a-conceder-des-buts-betes-comme-ca-malgre-la-victoire-de-manchester-city-a-newcastle-les-erreurs-a-repetition-de-gianluigi-donnarumma-font-debat/1753351#at_medium=RSS_feeds",
-    "title": "« On ne peut pas continuer à concéder des buts bêtes comme ça » : malgré la victoire de Manchester City à Newcastle, les erreurs à répétition de Gianluigi Donnarumma font débat",
-    "ko": "도나룸마 잦은 실수 논란 속 맨시티 승리",
-    "source": "lequipe",
-    "publishedAt": "2026-12-26T23:28:13.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
+     "man-utd"
     ],
     "category": "match",
     "stage": null,
     "players": [
-     "도나룸마"
+     "브루노 페르난데스",
+     "마커스 래시포드"
     ],
-    "playerTags": [],
-    "author": "Damien Degorre",
+    "playerTags": [
+     "bruno-fernandes",
+     "marcus-rashford"
+    ],
+    "author": "Dean Scoggins, Henry Tomlinson",
     "transfer": null
    },
    {
-    "id": "dcd5cf5b1d15",
-    "url": "https://www.thesun.co.uk/sport/41524156/enzo-maresca-ready-to-drop-gianluigi-donnarumma-after-mistakes/",
-    "title": "‘We cannot continue’ – Fuming Enzo Maresca ready to DROP Donnarumma as Sky Sports pundit left ‘amazed’ by interview",
-    "ko": "마레스카, 도나룸마 선발 제외 검토 격분…스카이 해설가 충격",
-    "source": "sun",
-    "publishedAt": "2026-12-26T23:38:43.000Z",
+    "id": "53fff1d8d9fa",
+    "url": "https://www.nytimes.com/athletic/7873923/2026/12/25/premier-league-predictions-gw17/",
+    "title": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17",
+    "ko": null,
+    "source": "athletic",
+    "publishedAt": "2026-12-25T05:13:03.000Z",
     "credited": null,
     "clubs": [
-     "man-city"
+     "man-utd",
+     "nottingham-forest",
+     "crystal-palace",
+     "arsenal"
     ],
-    "category": "other",
+    "category": "match",
     "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Jo Aujla",
-    "transfer": null
-   },
-   {
-    "id": "9ccb4e28f3c0",
-    "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-    "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-    "ko": "마레스카도 \"또 큰 실수\" 인정…도나룸마 휴식 필요 시사",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T23:41:23.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
+    "players": [],
     "playerTags": [],
     "author": null,
     "transfer": null
    },
    {
-    "id": "4e985e087315",
-    "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
-    "title": "Donnarumma needs to be taken out of Man City team - Rooney",
-    "ko": "루니 \"도나룸마, 맨시티 선발에서 빼야\"",
-    "source": "bbc",
-    "publishedAt": "2026-12-27T00:10:52.000Z",
+    "id": "4817220f0855",
+    "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+    "title": "Lammens insists Man United vs. Forest is 'most important of our lives'",
+    "ko": "램멘스, 맨유 대 포레스트전 \"우리 인생에서 가장 중요한 경기\"",
+    "source": "espn",
+    "publishedAt": "2026-12-25T12:47:31.000Z",
     "credited": null,
     "clubs": [
-     "man-city"
+     "man-utd",
+     "nottingham-forest"
     ],
-    "category": "other",
+    "category": "match",
     "stage": null,
     "players": [
-     "도나룸마"
+     "램멘스"
     ],
     "playerTags": [],
-    "author": null,
+    "author": "PA",
     "transfer": null
    },
    {
-    "id": "0bf82de2aab2",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/every-word-enzo-maresca-gianluigi-35107984",
-    "title": "Every word from Enzo Maresca on Gianluigi Donnarumma position at Man City - 'the correct thing'",
-    "ko": "마레스카, 맨시티 도나룸마 위치에 대해 '올바른 판단' 언급",
+    "id": "887ad1073263",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-add-three-35097171",
+    "title": "Manchester United could add three players to their strongest team vs Nottingham Forest",
+    "ko": "맨유, 노팅엄전 최선의 선발진에 선수 3명 추가 가능",
     "source": "men",
-    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "publishedAt": "2026-12-26T04:00:00.000Z",
     "credited": null,
     "clubs": [
-     "man-city"
+     "man-utd"
     ],
-    "category": "manager",
+    "category": "match",
     "stage": null,
-    "players": [
-     "잔루이지 도나룸마"
-    ],
+    "players": [],
     "playerTags": [],
-    "author": "Simon Bajkowski",
+    "author": "Ross Jackson",
+    "transfer": null
+   },
+   {
+    "id": "efb074ccae80",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-forest-35094686",
+    "title": "The 9 players set to miss Man United vs Nottingham Forest as Pochettino sweats on two stars",
+    "ko": "맨유 대 노팅엄 포레스트전 결장 선수 9명, 포체티노 두 선수 상태 주시",
+    "source": "men",
+    "publishedAt": "2026-12-26T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "nottingham-forest"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mark Whiley",
+    "transfer": null
+   },
+   {
+    "id": "0d53d47431b9",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-predicted-line-up-35098178",
+    "title": "Manchester United predicted line-up vs Nottingham Forest as Maurico Pochettino makes striker U-turn",
+    "ko": "맨유, 포체티노 감독의 공격수 기용 번복으로 노팅엄전 선발 예상",
+    "source": "men",
+    "publishedAt": "2026-12-27T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "nottingham-forest"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ross Jackson",
+    "transfer": null
+   },
+   {
+    "id": "b4c6c7e4f1f6",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35099825",
+    "title": "How Manchester United should line up vs Nottingham Forest in Premier League fixture",
+    "ko": "맨유, 노팅엄 포레스트전 선발 구상",
+    "source": "men",
+    "publishedAt": "2026-12-27T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall, Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "f56141736038",
+    "url": "https://www.thesun.co.uk/sport/41480424/manchester-united-nottingham-forest-predictions/",
+    "title": "Man Utd vs Nottingham Forest | Premier League predictions, preview and free bets",
+    "ko": "맨유 대 노팅엄 포레스트 프리미어리그 예상과 프리뷰",
+    "source": "sun",
+    "publishedAt": "2026-12-27T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Dane Massey",
+    "transfer": null
+   },
+   {
+    "id": "f9a9197f8e2e",
+    "url": "https://www.thesun.co.uk/sport/41483171/man-utd-nottingham-forest-betfred-tip/",
+    "title": "Man Utd vs Nottingham Forest: Bet £5 on a Bet Builder & Get a free £5 Bet Builder, plus our 34/1 tip | Betfred",
+    "ko": "맨유 대 노팅엄 포리스트 베팅 프로모션 안내",
+    "source": "sun",
+    "publishedAt": "2026-12-27T08:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Dane Massey",
     "transfer": null
    }
   ],
-  "recentSources": 5,
-  "sourceCount": 5,
-  "score": 3.51,
+  "recentSources": 2,
+  "sourceCount": 4,
+  "score": 1.64,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
-  "playerTags": [],
+  "playerTags": [
+   "bruno-fernandes",
+   "marcus-rashford"
+  ],
   "transfer": null,
   "firstReport": {
-   "name": "Manchester Evening News",
-   "source": "men",
-   "at": "2026-12-26T22:56:18.000Z",
+   "name": "The Sun",
+   "source": "sun",
+   "at": "2026-12-23T20:05:02.000Z",
    "viaQuote": false
   },
-  "headline": "Donnarumma needs to be taken out of Man City team - Rooney"
+  "headline": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17"
  },
  {
   "slug": "newcastle-man-city-2026-12-22",
   "mode": "llm",
   "titleKo": "뉴캐슬 대 맨시티 경기",
   "createdAt": "2026-12-22T17:00:00.000Z",
-  "updatedAt": "2026-12-26T23:21:00.000Z",
+  "updatedAt": "2026-12-27T07:42:05.000Z",
   "category": "match",
   "stage": null,
   "clubs": [
@@ -286,7 +444,10 @@
    "엘리엇 앤더슨",
    "엔소 페르난데스",
    "잔루이지 돈나룸마",
-   "셰르키"
+   "셰르키",
+   "앤투안 세메뇨",
+   "루이스 홀",
+   "마티아스 야이슬레"
   ],
   "sig": [
    "bet",
@@ -1141,11 +1302,55 @@
     "playerTags": [],
     "author": null,
     "transfer": null
+   },
+   {
+    "id": "b3d3d5f42ea2",
+    "url": "https://www.footballinsider247.com/manchester-city/antoine-semenyo-rages-dan-burn-goes-flying-four-things-you-may-have-missed-from-newcastle-vs-man-city",
+    "title": "Antoine Semenyo rages, Dan Burn goes flying: Four things you may have missed from Newcastle vs Man City",
+    "ko": "뉴캐슬 대 맨시티 경기 주요 장면 네 가지 정리",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-27T07:40:00.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle",
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "앤투안 세메뇨",
+     "댄 번"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ae04fc782d78",
+    "url": "https://www.chroniclelive.co.uk/sport/football/football-news/man-city-find-lewis-hall-35107889",
+    "title": "Man City find Lewis Hall kryptonite and Matthias Jaissle screams to Newcastle duo a concern",
+    "ko": "맨시티, 뉴캐슬 루이스 홀 공략 성공·뉴캐슬 듀오 우려 대상으로 부상",
+    "source": "chronicle",
+    "publishedAt": "2026-12-27T07:42:05.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "newcastle"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "루이스 홀",
+     "마티아스 야이슬레"
+    ],
+    "playerTags": [],
+    "author": "Sean McCormick",
+    "transfer": null
    }
   ],
   "recentSources": 11,
   "sourceCount": 11,
-  "score": 5.12,
+  "score": 3.31,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -1166,6 +1371,1507 @@
   "aliases": [
    "newcastle-man-city-2026-12-26"
   ]
+ },
+ {
+  "slug": "south-africa-england-2026-12-26",
+  "mode": "llm",
+  "titleKo": "남아공 대 잉글랜드 센추리온 2차전",
+  "createdAt": "2026-12-26T07:50:00.000Z",
+  "updatedAt": "2026-12-27T07:35:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "south",
+   "africa",
+   "england",
+   "test",
+   "centurion"
+  ],
+  "articles": [
+   {
+    "id": "16771e958b95",
+    "url": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54",
+    "title": "Scorecard: South Africa vs England, second Test, Centurion",
+    "ko": "남아공 대 잉글랜드 2차전 스코어카드",
+    "source": "sky",
+    "publishedAt": "2026-12-26T07:50:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "6862157525c6",
+    "url": "https://www.skysports.com/cricket/live-blog/12040/13627769/south-africa-vs-england-second-test-day-two-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+    "title": "England resume first innings trailing South Africa by 239 LIVE!",
+    "ko": "잉글랜드, 남아공에 239점 뒤진 채 1이닝 재개 (크리켓)",
+    "source": "sky",
+    "publishedAt": "2026-12-27T07:35:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.54,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Sky Sports",
+   "source": "sky",
+   "at": "2026-12-26T07:50:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Scorecard: South Africa vs England, second Test, Centurion"
+ },
+ {
+  "slug": "crystal-palace-arsenal-2026-12-26",
+  "mode": "llm",
+  "titleKo": "크리스털 팰리스 대 아스널 경기 라인업",
+  "createdAt": "2026-12-26T07:00:00.000Z",
+  "updatedAt": "2026-12-27T07:10:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "arsenal",
+   "crystal-palace"
+  ],
+  "players": [
+   "윌리엄 살리바",
+   "맥스 다우먼",
+   "부카요 사카"
+  ],
+  "sig": [
+   "william",
+   "saliba",
+   "max",
+   "dowman"
+  ],
+  "articles": [
+   {
+    "id": "7f79445cb524",
+    "url": "https://www.football.london/arsenal-fc/players/arsenal-lineups-crystal-palace-saliba-35098838",
+    "title": "Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made",
+    "ko": "아스널 대 크리스털 팰리스 라인업, 살리바·다우먼 결정",
+    "source": "fblondon",
+    "publishedAt": "2026-12-26T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "윌리엄 살리바",
+     "맥스 다우먼"
+    ],
+    "playerTags": [
+     "william-saliba"
+    ],
+    "author": "Tom Canton, Ryan Taylor",
+    "transfer": null
+   },
+   {
+    "id": "d31d6cc292bd",
+    "url": "https://www.football.london/arsenal-fc/news/8-players-set-miss-crystal-35098981",
+    "title": "The 8 players set to miss Crystal Palace vs Arsenal as Bukayo Saka update issued",
+    "ko": "크리스털 팰리스전 결장 선수 8명, 사카 부상 업데이트",
+    "source": "fblondon",
+    "publishedAt": "2026-12-26T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "부카요 사카"
+    ],
+    "playerTags": [
+     "bukayo-saka"
+    ],
+    "author": "Mark Whiley, Ben Crawford",
+    "transfer": null
+   },
+   {
+    "id": "cef0d3fbd519",
+    "url": "https://www.football.london/arsenal-fc/fixtures-results/arsenal-predicted-team-vs-crystal-35107456",
+    "title": "Arsenal predicted team vs Crystal Palace as William Saliba returns and three huge calls made",
+    "ko": "아스널 크리스털 팰리스전 예상 선발, 살리바 복귀",
+    "source": "fblondon",
+    "publishedAt": "2026-12-27T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "윌리엄 살리바"
+    ],
+    "playerTags": [
+     "william-saliba"
+    ],
+    "author": "Tom Canton",
+    "transfer": null
+   },
+   {
+    "id": "1d20505295a1",
+    "url": "https://www.thesun.co.uk/sport/41481309/crystal-palace-vs-arsenal-predictions/",
+    "title": "Crystal Palace vs Arsenal | Premier League predictions, preview and free bets",
+    "ko": "크리스털 팰리스 대 아스널 프리미어리그 예상과 프리뷰",
+    "source": "sun",
+    "publishedAt": "2026-12-27T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Dane Massey",
+    "transfer": null
+   },
+   {
+    "id": "e60562572047",
+    "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-crystal-palace-arsenal-en-premier-league/1752727#at_medium=RSS_feeds",
+    "title": "À quelle heure et sur quelle chaîne voir Crystal Palace - Arsenal en Premier League ?",
+    "ko": "크리스탈 팰리스 대 아스널 경기 중계 시간·채널 안내",
+    "source": "lequipe",
+    "publishedAt": "2026-12-27T07:10:00.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Lucas Pérès",
+    "transfer": null
+   }
+  ],
+  "recentSources": 3,
+  "sourceCount": 3,
+  "score": 3.54,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "william-saliba",
+   "bukayo-saka"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football.London",
+   "source": "fblondon",
+   "at": "2026-12-26T07:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "À quelle heure et sur quelle chaîne voir Crystal Palace - Arsenal en Premier League ?"
+ },
+ {
+  "slug": "hull-city-liverpool-2026-12-26",
+  "mode": "llm",
+  "titleKo": "헐 시티 대 리버풀 경기 결과",
+  "createdAt": "2026-12-26T17:02:16.000Z",
+  "updatedAt": "2026-12-27T07:00:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "liverpool"
+  ],
+  "players": [
+   "브래들리 바르콜라",
+   "코디 각포",
+   "버질 반 다이크",
+   "플로리안 비르츠",
+   "도미니크 소보슬러이",
+   "고메스",
+   "이삭",
+   "은구모하",
+   "벨루미",
+   "조 고메스",
+   "알렉산데르 이삭"
+  ],
+  "sig": [
+   "barcola",
+   "gakpo",
+   "van",
+   "dijk",
+   "wirtz",
+   "reds"
+  ],
+  "articles": [
+   {
+    "id": "3a9fd8a67311",
+    "url": "https://www.lequipe.fr/Football/Actualites/Hull-city-liverpool-barcola-gakpo-et-van-dijk-absents-de-la-feuille-de-match-wirtz-sur-le-banc-des-reds/1753286#at_medium=RSS_feeds",
+    "title": "Hull City - Liverpool : Barcola, Gakpo et Van Dijk absents de la feuille de match, Wirtz sur le banc des Reds",
+    "ko": "헐 시티 대 리버풀, 바르콜라·가크포·반 다이크 명단 제외",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T17:02:16.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "브래들리 바르콜라",
+     "코디 각포",
+     "버질 반 다이크",
+     "플로리안 비르츠"
+    ],
+    "playerTags": [
+     "virgil-van-dijk",
+     "florian-wirtz"
+    ],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "80599e85fe03",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-joe-gomez-carragher-35107584",
+    "title": "Jamie Carragher blasts 'nonsense' rule as 10-man Liverpool fume over Joe Gomez decision",
+    "ko": "캐러거, 조 고메스 판정 두고 '말도 안 되는' 규정 비판",
+    "source": "lecho",
+    "publishedAt": "2026-12-26T18:57:40.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "조 고메스"
+    ],
+    "playerTags": [],
+    "author": "Dan Burnham",
+    "transfer": null
+   },
+   {
+    "id": "4245b9cbdf84",
+    "url": "https://www.mirror.co.uk/sport/football/news/jamie-carragher-liverpool-hull-angry-38014960",
+    "title": "Furious Jamie Carragher rages at 'ridiculous' rule after Liverpool caught out by Hull",
+    "ko": "캐러거, 헐전 패배 뒤 '황당한' 규정에 분노",
+    "source": "mirror",
+    "publishedAt": "2026-12-26T19:12:12.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Felix Keith",
+    "transfer": null
+   },
+   {
+    "id": "ac00c4791e7f",
+    "url": "https://www.thesun.co.uk/sport/41522176/hull-city-liverpool-report-alexis-mac-allister-john-egan/",
+    "title": "Hull 1 Liverpool 1: Reds left to rue Isak’s missed sitter as Egan equaliser sees Tigers spring another surprise",
+    "ko": "헐 1-1 리버풀, 이삭 놓친 찬스가 발목",
+    "source": "sun",
+    "publishedAt": "2026-12-26T19:24:05.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak"
+    ],
+    "author": "Henry Tomlinson",
+    "transfer": null
+   },
+   {
+    "id": "a7cd08227766",
+    "url": "https://www.mirror.co.uk/sport/football/match-reports/hull-liverpool-premier-league-highlights-38014894",
+    "title": "Liverpool left fuming at controversial Hull goal as Andoni Iraola makes feelings clear",
+    "ko": "리버풀, 헐 골 논란에 분노",
+    "source": "mirror",
+    "publishedAt": "2026-12-26T19:24:09.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Nathan Ridley",
+    "transfer": null
+   },
+   {
+    "id": "28d5a159f278",
+    "url": "https://www.dailystar.co.uk/sport/football/breaking-andoni-iraolas-huge-mistake-38015002",
+    "title": "Andoni Iraola's huge mistake as Liverpool drop points after controversial equaliser",
+    "ko": "이라올라 실수, 논란 동점골 뒤 리버풀 승점 놓쳐",
+    "source": "star",
+    "publishedAt": "2026-12-26T19:25:13.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Will Schofield",
+    "transfer": null
+   },
+   {
+    "id": "cab1d10003d8",
+    "url": "https://as.com/futbol/internacional/el-hull-y-el-arbitro-frustran-a-iraola-f202612-n/",
+    "title": "El Hull y el árbitro frustran a Iraola",
+    "ko": "헐 시티와 심판이 이라올라 좌절시켜",
+    "source": "as",
+    "publishedAt": "2026-12-26T19:31:56.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Xavi Heras",
+    "transfer": null
+   },
+   {
+    "id": "8c27ad3cc472",
+    "url": "https://www.lequipe.fr/Football/Actualites/Rattrape-par-hull-city-liverpool-reste-au-pied-du-podium-de-la-premier-league/1753311#at_medium=RSS_feeds",
+    "title": "Rattrapé par Hull City, Liverpool reste au pied du podium de la Premier League",
+    "ko": "헐 시티에 추격당한 리버풀, 프리미어리그 3위 자리 지켜",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T19:32:16.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mathieu Grégoire",
+    "transfer": null
+   },
+   {
+    "id": "853fab01f9dc",
+    "url": "https://www.footballinsider247.com/liverpool/rio-ngumoha-exceptional-310-dreadful-duo-get-510-liverpool-player-ratings-vs-hull-city",
+    "title": "Rio Ngumoha exceptional, 3/10 dreadful, duo get 5/10: Liverpool player ratings vs Hull City",
+    "ko": "리버풀 대 헐 평점, 은구모하 뛰어났지만 다른 선수 부진",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T19:32:34.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "은구모하"
+    ],
+    "playerTags": [
+     "rio-ngumoha"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "45496d0a838e",
+    "url": "https://www.thesun.co.uk/sport/41522442/alexander-isak-darwin-nunez-misses-open-goal-hull-city/",
+    "title": "Alexander Isak ‘turns into Darwin Nunez’ as striker misses open goal in Hull vs Liverpool clash",
+    "ko": "이삭, 헐전서 골 놓쳐 비판 쇄도",
+    "source": "sun",
+    "publishedAt": "2026-12-26T19:32:39.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak"
+    ],
+    "author": "Jo Aujla",
+    "transfer": null
+   },
+   {
+    "id": "ef0d3a083e9c",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+    "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+    "ko": "헐 대 리버풀 평점, 은구모하 빛났지만 이삭 부진",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T19:34:43.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "은구모하",
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak",
+     "rio-ngumoha"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "5f145e2156e7",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-alexander-isak-35106919",
+    "title": "Liverpool player ratings as Alexander Isak and fellow attacker 5/10 after frustration at Hull",
+    "ko": "헐 원정 리버풀 평점, 이삭 5점 부진",
+    "source": "lecho",
+    "publishedAt": "2026-12-26T19:36:26.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "이삭"
+    ],
+    "playerTags": [
+     "alexander-isak"
+    ],
+    "author": "Ian Doyle",
+    "transfer": null
+   },
+   {
+    "id": "5eb13256022f",
+    "url": "https://www.footballinsider247.com/liverpool/mohamed-belloumi-sparkles-410-poor-duo-get-810-hull-city-player-ratings-vs-liverpool",
+    "title": "Mohamed Belloumi sparkles, 4/10 poor, duo get 8/10: Hull City player ratings vs Liverpool",
+    "ko": "헐 시티 대 리버풀 평점, 벨루미 맹활약",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T19:48:24.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "벨루미"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "e8604c19c62c",
+    "url": "https://www.thesun.co.uk/sport/41522757/dominik-szoboszlai-fumes-milos-kerkez-for-touching-his-hair/",
+    "title": "Watch moment Dominik Szoboszlai fumes at Liverpool team-mate for touching his HAIR during goal celebration",
+    "ko": "조슬라이, 골 세리머니 중 팀 동료 머리 만진 것에 격분",
+    "source": "sun",
+    "publishedAt": "2026-12-26T20:08:49.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "도미니크 소보슬라이"
+    ],
+    "playerTags": [
+     "dominik-szoboszlai"
+    ],
+    "author": "Jo Aujla",
+    "transfer": null
+   },
+   {
+    "id": "440d30183b4e",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+    "title": "Gomez unsure why he was asked to leave pitch",
+    "ko": "고메스, 왜 경기장을 떠나야 했는지 모르겠다고 밝혀",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T20:19:36.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "고메스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9b05c3d3f8ca",
+    "url": "https://as.com/futbol/internacional/iraola-encontraran-la-manera-de-justificarlo-f202612-n/",
+    "title": "Iraola: “Encontrarán la manera de justificarlo”",
+    "ko": "이라올라 \"그들이 정당화할 방법을 찾을 것\"…심판 판정 비판",
+    "source": "as",
+    "publishedAt": "2026-12-26T20:24:52.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Xavi Heras",
+    "transfer": null
+   },
+   {
+    "id": "11114e2232b2",
+    "url": "https://www.mirror.co.uk/sport/football/news/andoni-iraola-liverpool-hull-gomez-38015052",
+    "title": "Andoni Iraola rants about the referee after two mistakes cost Liverpool in Hull controversy",
+    "ko": "이라올라, 헐전 두 차례 실수가 리버풀에 손해…판정 논란에 분노",
+    "source": "mirror",
+    "publishedAt": "2026-12-26T20:33:13.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Felix Keith",
+    "transfer": null
+   },
+   {
+    "id": "0f6174bb1194",
+    "url": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+    "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+    "ko": "이라올라, 리버풀 무승부 불운한 판정에 \"연속 실수\" 지적",
+    "source": "sky",
+    "publishedAt": "2026-12-26T20:35:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "f6ab14c25854",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o?at_medium=RSS&at_campaign=rss",
+    "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
+    "ko": "헐 코치, 고메스 장면 휘슬에 \"놀랐다\"",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T20:47:53.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "c3d8dd0475b0",
+    "url": "https://www.kicker.de/kurzzeitige-liverpool-unterzahl-beim-gegentor-es-ist-frustrierend-1284282/artikel#omrss",
+    "title": "Kurzzeitige Liverpool-Unterzahl beim Gegentor: \"Es ist frustrierend\"",
+    "ko": "리버풀, 헐전 퇴장 후 실점에 좌절",
+    "source": "kicker",
+    "publishedAt": "2026-12-26T21:01:44.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9498e7fc6a3e",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/curious-calls-piling-up-against-35106926",
+    "title": "Curious calls piling up against Liverpool as mild-mannered Andoni Iraola's reaction speaks volumes",
+    "ko": "아이올라 감독, 리버풀전 연속 판정 실수에 격앙",
+    "source": "lecho",
+    "publishedAt": "2026-12-26T21:03:28.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "fac2a4ad50d9",
+    "url": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "title": "Hull latest: Jakirovic skips press conference due to illness",
+    "ko": "헐 시티 야키로비치 감독, 질병으로 기자회견 불참",
+    "source": "sky",
+    "publishedAt": "2026-12-26T21:08:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "3487f736db7c",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+    "title": "Contentious Hull equaliser earns draw with Liverpool",
+    "ko": "헐 시티, 논란의 동점골로 리버풀과 무승부",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T22:37:30.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "3ab9dbb0cb0d",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-alexander-isak-35106968",
+    "title": "Andoni Iraola makes Alexander Isak feelings clear after 'big chance' missed at Hull",
+    "ko": "이라올라, 헐 시티전 놓친 찬스 후 이삭에 대한 생각 밝혀",
+    "source": "lecho",
+    "publishedAt": "2026-12-27T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "알렉산데르 이삭"
+    ],
+    "playerTags": [
+     "alexander-isak"
+    ],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "58b32f081284",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/joe-gomez-speaks-out-liverpool-35106995",
+    "title": "Joe Gomez speaks out on Liverpool controversy at Hull - 'I didn't ask for treatment'",
+    "ko": "조 고메스, 헐 원정 논란에 입 열어 '치료 요청한 적 없다'",
+    "source": "lecho",
+    "publishedAt": "2026-12-27T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "조 고메스"
+    ],
+    "playerTags": [],
+    "author": "Ian Doyle",
+    "transfer": null
+   }
+  ],
+  "recentSources": 6,
+  "sourceCount": 10,
+  "score": 1.57,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "virgil-van-dijk",
+   "florian-wirtz",
+   "alexander-isak",
+   "rio-ngumoha",
+   "dominik-szoboszlai"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-26T17:02:16.000Z",
+   "viaQuote": false
+  },
+  "headline": "Contentious Hull equaliser earns draw with Liverpool"
+ },
+ {
+  "slug": "botman-newcastle-relationship",
+  "mode": "llm",
+  "titleKo": "야이슬레 보튼 관계 및 1월 이적 불허",
+  "createdAt": "2026-12-24T10:18:44.000Z",
+  "updatedAt": "2026-12-27T07:00:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "newcastle"
+  ],
+  "players": [
+   "보튼",
+   "스벤 보튼",
+   "마테우스 페르난데스파르도"
+  ],
+  "sig": [
+   "jaissle",
+   "sven",
+   "botman"
+  ],
+  "articles": [
+   {
+    "id": "50ce587594df",
+    "url": "https://www.thesun.co.uk/sport/41498134/matthias-jaissle-sven-botman-newcastle/",
+    "title": "Matthias Jaissle tells ‘unhappy’ Newcastle star Sven Botman to keep frustrations internal and rules out January transfer",
+    "ko": "야이슬레, 불만 보튼에 내부 해결 주문·1월 이적 불허",
+    "source": "sun",
+    "publishedAt": "2026-12-24T10:18:44.000Z",
+    "credited": "디 선",
+    "clubs": [
+     "newcastle"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "보튼"
+    ],
+    "playerTags": [],
+    "author": "Gary Stonehouse",
+    "transfer": null
+   },
+   {
+    "id": "e47c3436b534",
+    "url": "https://www.footballinsider247.com/newcastle-united/matthias-jaissle-could-push-sven-botman-out-of-newcastle-expert",
+    "title": "Matthias Jaissle could push Sven Botman out of Newcastle - Expert",
+    "ko": "자이슬레, 보튼 뉴캐슬서 밀어낼 수 있어 - 전문가",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-25T12:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "스벤 보튼"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "429facb73aba",
+    "url": "https://www.footballinsider247.com/newcastle-united/sven-botman-data-reveal-shows-why-newcastle-should-accept-january-offer",
+    "title": "Sven Botman data reveal shows why Newcastle should accept January offer",
+    "ko": "뉴캐슬, 보튼 데이터 분석 근거로 1월 제안 수용 권고",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-26T08:40:00.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle"
+    ],
+    "category": "transfer",
+    "stage": "negotiation",
+    "players": [
+     "보튼"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "보튼",
+     "from": "뉴캐슬",
+     "to": null
+    }
+   },
+   {
+    "id": "e77539b07840",
+    "url": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-blind-spot-needs-35107443",
+    "title": "The Newcastle United blind spot that needs addressed as Sven Botman sent clear message - 5 things",
+    "ko": "뉴캐슬, 보튼 메시지로 드러난 약점 지적",
+    "source": "chronicle",
+    "publishedAt": "2026-12-27T06:00:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "스벤 보튼"
+    ],
+    "playerTags": [],
+    "author": "Sean McCormick",
+    "transfer": null
+   },
+   {
+    "id": "80682b5ac69c",
+    "url": "https://www.chroniclelive.co.uk/sport/football/transfer-news/newcastle-united-grant-matthias-jaissle-35108000",
+    "title": "Newcastle United grant Matthias Jaissle transfer request as Matias Fernandez-Pardo left in disbelief",
+    "ko": "뉴캐슬, 마티아스 야이슬레 이적 요청 수용…페르난데스-파르도 당황",
+    "source": "chronicle",
+    "publishedAt": "2026-12-27T07:00:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "마테우스 페르난데스파르도"
+    ],
+    "playerTags": [],
+    "author": "Lee Ryder",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 3,
+  "score": 0.82,
+  "topTier": 3,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "디 선",
+   "at": "2026-12-24T10:18:44.000Z",
+   "viaQuote": true
+  },
+  "headline": "Newcastle United grant Matthias Jaissle transfer request as Matias Fernandez-Pardo left in disbelief"
+ },
+ {
+  "slug": "chelsea-coventry-2026-12-26",
+  "mode": "llm",
+  "titleKo": "첼시 대 코번트리 시티 경기 라인업과 선수 결정",
+  "createdAt": "2026-12-25T20:30:00.000Z",
+  "updatedAt": "2026-12-27T07:00:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "chelsea"
+  ],
+  "players": [
+   "라크루아",
+   "주앙 페드루",
+   "이스테방"
+  ],
+  "sig": [
+   "lacroix",
+   "coventry"
+  ],
+  "articles": [
+   {
+    "id": "aa5a69085db8",
+    "url": "https://www.footballinsider247.com/chelsea/maxence-lacroix-should-get-chelsea-recall-vs-coventry-city-after-confirmed-news",
+    "title": "Maxence Lacroix should get Chelsea recall vs Coventry City after confirmed news",
+    "ko": "맥세 라크루아, 코번트리전 첼시 복귀 가능성 제기",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-25T20:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "라크루아"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "06129dd84a00",
+    "url": "https://www.football.london/chelsea-fc/news/chelsea-injury-news-coventry-lampard-35094602",
+    "title": "The seven players set to miss Coventry vs Chelsea as Xabi Alonso hopes for attacking boost",
+    "ko": "첼시, 코번트리전 결장 선수 7명…알론소 공격 활력 기대",
+    "source": "fblondon",
+    "publishedAt": "2026-12-26T06:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jack Flintham",
+    "transfer": null
+   },
+   {
+    "id": "1005e63d8a36",
+    "url": "https://www.football.london/chelsea-fc/news/joao-pedro-agreement-reached-brutal-35091577",
+    "title": "Joao Pedro agreement reached and brutal Estevao decision - Chelsea line-ups for Coventry clash",
+    "ko": "주앙 페드루 합의 완료, 이스테방 결정 첼시 코번트리전 라인업",
+    "source": "fblondon",
+    "publishedAt": "2026-12-26T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "transfer",
+    "stage": "agreement",
+    "players": [
+     "주앙 페드루",
+     "이스테방"
+    ],
+    "playerTags": [
+     "estevao",
+     "joao-pedro"
+    ],
+    "author": "Sam Truelove, Bobby Vincent",
+    "transfer": {
+     "player": "주앙 페드루",
+     "from": null,
+     "to": null
+    }
+   },
+   {
+    "id": "66dc46f52bd5",
+    "url": "https://www.football.london/chelsea-fc/news/chelsea-injury-news-coventry-city-35101059",
+    "title": "Chelsea guaranteed to be without seven players for Coventry City as squad decided",
+    "ko": "첼시, 코번트리전 7명 결장 확정",
+    "source": "fblondon",
+    "publishedAt": "2026-12-27T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Matt Maltby",
+    "transfer": null
+   },
+   {
+    "id": "2a741db890ad",
+    "url": "https://www.football.london/chelsea-fc/news/joao-pedro-dilemma-xabi-alonso-35090891",
+    "title": "Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City",
+    "ko": "주앙 페드루 고민·사비 알론소, 이스테방 제외 첼시 예상 선발",
+    "source": "fblondon",
+    "publishedAt": "2026-12-27T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "주앙 페드루",
+     "이스테방"
+    ],
+    "playerTags": [
+     "estevao",
+     "joao-pedro"
+    ],
+    "author": "Bobby Vincent",
+    "transfer": null
+   },
+   {
+    "id": "829791e2e38b",
+    "url": "https://www.thesun.co.uk/sport/41478740/coventry-chelsea-predictions-bets/",
+    "title": "Coventry vs Chelsea | Premier League predictions, preview and free bets",
+    "ko": "코번트리 대 첼시 프리미어리그 예상과 프리뷰",
+    "source": "sun",
+    "publishedAt": "2026-12-27T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Craig Mahood",
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 3,
+  "score": 1.86,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "estevao",
+   "joao-pedro"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-25T20:30:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Joao Pedro dilemma, Xabi Alonso drops Estevao - Predicted Chelsea XI vs Coventry City"
+ },
+ {
+  "slug": "ngumoha-liverpool-contract",
+  "mode": "llm",
+  "titleKo": "은구모하 계약 불확실 속 목표 발언",
+  "createdAt": "2026-12-23T10:19:40.000Z",
+  "updatedAt": "2026-12-27T06:00:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "liverpool"
+  ],
+  "players": [
+   "리오 은구모하",
+   "은구모하"
+  ],
+  "sig": [
+   "ngumoha"
+  ],
+  "articles": [
+   {
+    "id": "3050ebd80329",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-sets-liverpool-target-35094737",
+    "title": "Rio Ngumoha sets Liverpool target amid contract uncertainty - 'I've always said it'",
+    "ko": "리오 은구모하, 계약 불확실 속 리버풀 목표 강조",
+    "source": "lecho",
+    "publishedAt": "2026-12-23T10:19:40.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "리오 은구모하"
+    ],
+    "playerTags": [
+     "rio-ngumoha"
+    ],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "b651bb2828c0",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cannot-involved-rio-35098258",
+    "title": "Andoni Iraola 'cannot get involved' in Rio Ngumoha talks as Liverpool boss makes view clear",
+    "ko": "이라올라 '은구모하 관련 논의에 관여 못 해'…리버풀 입장 재확인",
+    "source": "lecho",
+    "publishedAt": "2026-12-23T22:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "은구모하"
+    ],
+    "playerTags": [
+     "rio-ngumoha"
+    ],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "fdfeac4e6d75",
+    "url": "https://www.mirror.co.uk/sport/football/news/liverpool-iraola-ngumoha-contract-future-38009247",
+    "title": "Andoni Iraola makes Rio Ngumoha feelings clear but 'can't get involved' in Liverpool future",
+    "ko": "이라올라 '은구모하 문제 개입 못 해'…리버풀 계약 논의 선 긋기",
+    "source": "mirror",
+    "publishedAt": "2026-12-23T22:33:29.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "은구모하"
+    ],
+    "playerTags": [
+     "rio-ngumoha"
+    ],
+    "author": "Samuel Meade",
+    "transfer": null
+   },
+   {
+    "id": "4b10bccf4118",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-cannot-afford-misstep-35100354",
+    "title": "Rio Ngumoha cannot afford misstep - Liverpool can give him exactly what he wants",
+    "ko": "리오 은구모하, 실수 허용 안 돼…리버풀이 원하는 것 줄 수 있어",
+    "source": "lecho",
+    "publishedAt": "2026-12-26T05:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "리오 은구모하"
+    ],
+    "playerTags": [
+     "rio-ngumoha"
+    ],
+    "author": "Paul Gorst",
+    "transfer": null
+   },
+   {
+    "id": "991df28e3673",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-underlines-true-value-35106984",
+    "title": "Rio Ngumoha underlines true value to Liverpool as Arne Slot comparison can't be avoided",
+    "ko": "은구모하, 아르네 슬롯과 비교 속 리버풀 가치 입증",
+    "source": "lecho",
+    "publishedAt": "2026-12-27T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "리오 은구모하"
+    ],
+    "playerTags": [
+     "rio-ngumoha"
+    ],
+    "author": "Ian Doyle",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 2,
+  "score": 1.37,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "rio-ngumoha"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "Liverpool Echo",
+   "source": "lecho",
+   "at": "2026-12-23T10:19:40.000Z",
+   "viaQuote": false
+  },
+  "headline": "Rio Ngumoha underlines true value to Liverpool as Arne Slot comparison can't be avoided"
+ },
+ {
+  "slug": "donnarumma-manager-future",
+  "mode": "llm",
+  "titleKo": "도나룸마 거취 논쟁, 마레스카 입장 표명",
+  "createdAt": "2026-12-26T22:56:18.000Z",
+  "updatedAt": "2026-12-27T05:15:05.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-city",
+   "man-utd"
+  ],
+  "players": [
+   "도나룸마",
+   "잔루이지 도나룸마",
+   "마커스 래시포드"
+  ],
+  "sig": [
+   "maresca",
+   "donnarumma"
+  ],
+  "articles": [
+   {
+    "id": "d2c92193261c",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-says-donnarumma-could-35107897",
+    "title": "Enzo Maresca says Donnarumma could keep his place despite another Man City error and rest admission",
+    "ko": "마레스카 \"도나룸마, 또 실수에도 주전 유지 가능\"",
+    "source": "men",
+    "publishedAt": "2026-12-26T22:56:18.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Simon Bajkowski",
+    "transfer": null
+   },
+   {
+    "id": "9519f384c379",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+    "title": "'You have to think to change something' - Maresca on Donnarumma error",
+    "ko": "마레스카 \"뭔가 바꿔야 한다는 생각 필요\"…도나룸마 실수 언급",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T23:02:03.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "f95661e84689",
+    "url": "https://www.kicker.de/torwartwechsel-bei-mancity-maresca-zaehlt-donnarumma-an-1284301/artikel#omrss",
+    "title": "Torwartwechsel bei ManCity? Maresca zählt Donnarumma an",
+    "ko": "맨시티 골키퍼 교체? 마레스카, 도나룸마 지목",
+    "source": "kicker",
+    "publishedAt": "2026-12-26T23:19:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "675293b3176e",
+    "url": "https://www.lequipe.fr/Football/Article/-on-ne-peut-pas-continuer-a-conceder-des-buts-betes-comme-ca-malgre-la-victoire-de-manchester-city-a-newcastle-les-erreurs-a-repetition-de-gianluigi-donnarumma-font-debat/1753351#at_medium=RSS_feeds",
+    "title": "« On ne peut pas continuer à concéder des buts bêtes comme ça » : malgré la victoire de Manchester City à Newcastle, les erreurs à répétition de Gianluigi Donnarumma font débat",
+    "ko": "도나룸마 잦은 실수 논란 속 맨시티 승리",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T23:28:13.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Damien Degorre",
+    "transfer": null
+   },
+   {
+    "id": "dcd5cf5b1d15",
+    "url": "https://www.thesun.co.uk/sport/41524156/enzo-maresca-ready-to-drop-gianluigi-donnarumma-after-mistakes/",
+    "title": "‘We cannot continue’ – Fuming Enzo Maresca ready to DROP Donnarumma as Sky Sports pundit left ‘amazed’ by interview",
+    "ko": "마레스카, 도나룸마 선발 제외 검토 격분…스카이 해설가 충격",
+    "source": "sun",
+    "publishedAt": "2026-12-26T23:38:43.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Jo Aujla",
+    "transfer": null
+   },
+   {
+    "id": "9ccb4e28f3c0",
+    "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+    "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+    "ko": "마레스카도 \"또 큰 실수\" 인정…도나룸마 휴식 필요 시사",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T23:41:23.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4e985e087315",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+    "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+    "ko": "루니 \"도나룸마, 맨시티 선발에서 빼야\"",
+    "source": "bbc",
+    "publishedAt": "2026-12-27T00:10:52.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "0bf82de2aab2",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/every-word-enzo-maresca-gianluigi-35107984",
+    "title": "Every word from Enzo Maresca on Gianluigi Donnarumma position at Man City - 'the correct thing'",
+    "ko": "마레스카, 맨시티 도나룸마 위치에 대해 '올바른 판단' 언급",
+    "source": "men",
+    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "잔루이지 도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Simon Bajkowski",
+    "transfer": null
+   },
+   {
+    "id": "3b51f86bef9b",
+    "url": "https://www.nytimes.com/athletic/7889584/2026/12/27/marcus-rashford-man-utd-sell-bayern/",
+    "title": "Premier League Forum: Should Man Utd let Rashford go? Does Donnarumma have to be dropped?",
+    "ko": null,
+    "source": "athletic",
+    "publishedAt": "2026-12-27T05:15:05.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "마커스 래시포드"
+    ],
+    "playerTags": [
+     "marcus-rashford"
+    ],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 6,
+  "sourceCount": 6,
+  "score": 3.83,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "marcus-rashford"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "Manchester Evening News",
+   "source": "men",
+   "at": "2026-12-26T22:56:18.000Z",
+   "viaQuote": false
+  },
+  "headline": "Premier League Forum: Should Man Utd let Rashford go? Does Donnarumma have to be dropped?"
+ },
+ {
+  "slug": "man-city-affairs-internal-discord",
+  "mode": "llm",
+  "titleKo": "맨시티 내부 불협화음 부각",
+  "createdAt": "2026-12-27T04:30:00.000Z",
+  "updatedAt": "2026-12-27T04:30:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-city"
+  ],
+  "players": [
+   "엘링 홀란"
+  ],
+  "sig": [
+   "haaland"
+  ],
+  "articles": [
+   {
+    "id": "fd2d9ba14e9a",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/erling-haaland-fury-exposes-growing-35107721",
+    "title": "Erling Haaland fury exposes growing Man City problem",
+    "ko": "홀란 분노, 맨시티 내부 문제 드러나",
+    "source": "men",
+    "publishedAt": "2026-12-27T04:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "엘링 홀란"
+    ],
+    "playerTags": [
+     "erling-haaland"
+    ],
+    "author": "Simon Bajkowski",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.06,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "erling-haaland"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "Manchester Evening News",
+   "source": "men",
+   "at": "2026-12-27T04:30:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Erling Haaland fury exposes growing Man City problem"
  },
  {
   "slug": "hull-city-liverpool-2026-12-23",
@@ -1634,9 +3340,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 8,
+  "recentSources": 4,
   "sourceCount": 9,
-  "score": 2.6,
+  "score": 1.15,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -1654,511 +3360,6 @@
    "viaQuote": false
   },
   "headline": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal"
- },
- {
-  "slug": "hull-city-liverpool-2026-12-26",
-  "mode": "llm",
-  "titleKo": "헐 시티 대 리버풀 경기 결과",
-  "createdAt": "2026-12-26T17:02:16.000Z",
-  "updatedAt": "2026-12-26T22:37:30.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "liverpool"
-  ],
-  "players": [
-   "브래들리 바르콜라",
-   "코디 각포",
-   "버질 반 다이크",
-   "플로리안 비르츠",
-   "도미니크 소보슬러이",
-   "고메스",
-   "이삭",
-   "은구모하",
-   "벨루미",
-   "조 고메스"
-  ],
-  "sig": [
-   "barcola",
-   "gakpo",
-   "van",
-   "dijk",
-   "wirtz",
-   "reds"
-  ],
-  "articles": [
-   {
-    "id": "3a9fd8a67311",
-    "url": "https://www.lequipe.fr/Football/Actualites/Hull-city-liverpool-barcola-gakpo-et-van-dijk-absents-de-la-feuille-de-match-wirtz-sur-le-banc-des-reds/1753286#at_medium=RSS_feeds",
-    "title": "Hull City - Liverpool : Barcola, Gakpo et Van Dijk absents de la feuille de match, Wirtz sur le banc des Reds",
-    "ko": "헐 시티 대 리버풀, 바르콜라·가크포·반 다이크 명단 제외",
-    "source": "lequipe",
-    "publishedAt": "2026-12-26T17:02:16.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "브래들리 바르콜라",
-     "코디 각포",
-     "버질 반 다이크",
-     "플로리안 비르츠"
-    ],
-    "playerTags": [
-     "virgil-van-dijk",
-     "florian-wirtz"
-    ],
-    "author": "Rédaction",
-    "transfer": null
-   },
-   {
-    "id": "80599e85fe03",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-joe-gomez-carragher-35107584",
-    "title": "Jamie Carragher blasts 'nonsense' rule as 10-man Liverpool fume over Joe Gomez decision",
-    "ko": "캐러거, 조 고메스 판정 두고 '말도 안 되는' 규정 비판",
-    "source": "lecho",
-    "publishedAt": "2026-12-26T18:57:40.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "조 고메스"
-    ],
-    "playerTags": [],
-    "author": "Dan Burnham",
-    "transfer": null
-   },
-   {
-    "id": "4245b9cbdf84",
-    "url": "https://www.mirror.co.uk/sport/football/news/jamie-carragher-liverpool-hull-angry-38014960",
-    "title": "Furious Jamie Carragher rages at 'ridiculous' rule after Liverpool caught out by Hull",
-    "ko": "캐러거, 헐전 패배 뒤 '황당한' 규정에 분노",
-    "source": "mirror",
-    "publishedAt": "2026-12-26T19:12:12.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Felix Keith",
-    "transfer": null
-   },
-   {
-    "id": "ac00c4791e7f",
-    "url": "https://www.thesun.co.uk/sport/41522176/hull-city-liverpool-report-alexis-mac-allister-john-egan/",
-    "title": "Hull 1 Liverpool 1: Reds left to rue Isak’s missed sitter as Egan equaliser sees Tigers spring another surprise",
-    "ko": "헐 1-1 리버풀, 이삭 놓친 찬스가 발목",
-    "source": "sun",
-    "publishedAt": "2026-12-26T19:24:05.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "이삭"
-    ],
-    "playerTags": [
-     "alexander-isak"
-    ],
-    "author": "Henry Tomlinson",
-    "transfer": null
-   },
-   {
-    "id": "a7cd08227766",
-    "url": "https://www.mirror.co.uk/sport/football/match-reports/hull-liverpool-premier-league-highlights-38014894",
-    "title": "Liverpool left fuming at controversial Hull goal as Andoni Iraola makes feelings clear",
-    "ko": "리버풀, 헐 골 논란에 분노",
-    "source": "mirror",
-    "publishedAt": "2026-12-26T19:24:09.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Nathan Ridley",
-    "transfer": null
-   },
-   {
-    "id": "28d5a159f278",
-    "url": "https://www.dailystar.co.uk/sport/football/breaking-andoni-iraolas-huge-mistake-38015002",
-    "title": "Andoni Iraola's huge mistake as Liverpool drop points after controversial equaliser",
-    "ko": "이라올라 실수, 논란 동점골 뒤 리버풀 승점 놓쳐",
-    "source": "star",
-    "publishedAt": "2026-12-26T19:25:13.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Will Schofield",
-    "transfer": null
-   },
-   {
-    "id": "cab1d10003d8",
-    "url": "https://as.com/futbol/internacional/el-hull-y-el-arbitro-frustran-a-iraola-f202612-n/",
-    "title": "El Hull y el árbitro frustran a Iraola",
-    "ko": "헐 시티와 심판이 이라올라 좌절시켜",
-    "source": "as",
-    "publishedAt": "2026-12-26T19:31:56.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Xavi Heras",
-    "transfer": null
-   },
-   {
-    "id": "8c27ad3cc472",
-    "url": "https://www.lequipe.fr/Football/Actualites/Rattrape-par-hull-city-liverpool-reste-au-pied-du-podium-de-la-premier-league/1753311#at_medium=RSS_feeds",
-    "title": "Rattrapé par Hull City, Liverpool reste au pied du podium de la Premier League",
-    "ko": "헐 시티에 추격당한 리버풀, 프리미어리그 3위 자리 지켜",
-    "source": "lequipe",
-    "publishedAt": "2026-12-26T19:32:16.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mathieu Grégoire",
-    "transfer": null
-   },
-   {
-    "id": "853fab01f9dc",
-    "url": "https://www.footballinsider247.com/liverpool/rio-ngumoha-exceptional-310-dreadful-duo-get-510-liverpool-player-ratings-vs-hull-city",
-    "title": "Rio Ngumoha exceptional, 3/10 dreadful, duo get 5/10: Liverpool player ratings vs Hull City",
-    "ko": "리버풀 대 헐 평점, 은구모하 뛰어났지만 다른 선수 부진",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-26T19:32:34.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "은구모하"
-    ],
-    "playerTags": [
-     "rio-ngumoha"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "45496d0a838e",
-    "url": "https://www.thesun.co.uk/sport/41522442/alexander-isak-darwin-nunez-misses-open-goal-hull-city/",
-    "title": "Alexander Isak ‘turns into Darwin Nunez’ as striker misses open goal in Hull vs Liverpool clash",
-    "ko": "이삭, 헐전서 골 놓쳐 비판 쇄도",
-    "source": "sun",
-    "publishedAt": "2026-12-26T19:32:39.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "이삭"
-    ],
-    "playerTags": [
-     "alexander-isak"
-    ],
-    "author": "Jo Aujla",
-    "transfer": null
-   },
-   {
-    "id": "ef0d3a083e9c",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-    "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-    "ko": "헐 대 리버풀 평점, 은구모하 빛났지만 이삭 부진",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T19:34:43.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "은구모하",
-     "이삭"
-    ],
-    "playerTags": [
-     "alexander-isak",
-     "rio-ngumoha"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "5f145e2156e7",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-alexander-isak-35106919",
-    "title": "Liverpool player ratings as Alexander Isak and fellow attacker 5/10 after frustration at Hull",
-    "ko": "헐 원정 리버풀 평점, 이삭 5점 부진",
-    "source": "lecho",
-    "publishedAt": "2026-12-26T19:36:26.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "이삭"
-    ],
-    "playerTags": [
-     "alexander-isak"
-    ],
-    "author": "Ian Doyle",
-    "transfer": null
-   },
-   {
-    "id": "5eb13256022f",
-    "url": "https://www.footballinsider247.com/liverpool/mohamed-belloumi-sparkles-410-poor-duo-get-810-hull-city-player-ratings-vs-liverpool",
-    "title": "Mohamed Belloumi sparkles, 4/10 poor, duo get 8/10: Hull City player ratings vs Liverpool",
-    "ko": "헐 시티 대 리버풀 평점, 벨루미 맹활약",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-26T19:48:24.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "벨루미"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "e8604c19c62c",
-    "url": "https://www.thesun.co.uk/sport/41522757/dominik-szoboszlai-fumes-milos-kerkez-for-touching-his-hair/",
-    "title": "Watch moment Dominik Szoboszlai fumes at Liverpool team-mate for touching his HAIR during goal celebration",
-    "ko": "조슬라이, 골 세리머니 중 팀 동료 머리 만진 것에 격분",
-    "source": "sun",
-    "publishedAt": "2026-12-26T20:08:49.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "도미니크 소보슬라이"
-    ],
-    "playerTags": [
-     "dominik-szoboszlai"
-    ],
-    "author": "Jo Aujla",
-    "transfer": null
-   },
-   {
-    "id": "440d30183b4e",
-    "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
-    "title": "Gomez unsure why he was asked to leave pitch",
-    "ko": "고메스, 왜 경기장을 떠나야 했는지 모르겠다고 밝혀",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T20:19:36.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "고메스"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "9b05c3d3f8ca",
-    "url": "https://as.com/futbol/internacional/iraola-encontraran-la-manera-de-justificarlo-f202612-n/",
-    "title": "Iraola: “Encontrarán la manera de justificarlo”",
-    "ko": "이라올라 \"그들이 정당화할 방법을 찾을 것\"…심판 판정 비판",
-    "source": "as",
-    "publishedAt": "2026-12-26T20:24:52.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Xavi Heras",
-    "transfer": null
-   },
-   {
-    "id": "11114e2232b2",
-    "url": "https://www.mirror.co.uk/sport/football/news/andoni-iraola-liverpool-hull-gomez-38015052",
-    "title": "Andoni Iraola rants about the referee after two mistakes cost Liverpool in Hull controversy",
-    "ko": "이라올라, 헐전 두 차례 실수가 리버풀에 손해…판정 논란에 분노",
-    "source": "mirror",
-    "publishedAt": "2026-12-26T20:33:13.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Felix Keith",
-    "transfer": null
-   },
-   {
-    "id": "0f6174bb1194",
-    "url": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-    "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-    "ko": "이라올라, 리버풀 무승부 불운한 판정에 \"연속 실수\" 지적",
-    "source": "sky",
-    "publishedAt": "2026-12-26T20:35:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "f6ab14c25854",
-    "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o?at_medium=RSS&at_campaign=rss",
-    "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
-    "ko": "헐 코치, 고메스 장면 휘슬에 \"놀랐다\"",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T20:47:53.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "c3d8dd0475b0",
-    "url": "https://www.kicker.de/kurzzeitige-liverpool-unterzahl-beim-gegentor-es-ist-frustrierend-1284282/artikel#omrss",
-    "title": "Kurzzeitige Liverpool-Unterzahl beim Gegentor: \"Es ist frustrierend\"",
-    "ko": "리버풀, 헐전 퇴장 후 실점에 좌절",
-    "source": "kicker",
-    "publishedAt": "2026-12-26T21:01:44.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "9498e7fc6a3e",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/curious-calls-piling-up-against-35106926",
-    "title": "Curious calls piling up against Liverpool as mild-mannered Andoni Iraola's reaction speaks volumes",
-    "ko": "아이올라 감독, 리버풀전 연속 판정 실수에 격앙",
-    "source": "lecho",
-    "publishedAt": "2026-12-26T21:03:28.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "fac2a4ad50d9",
-    "url": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-    "title": "Hull latest: Jakirovic skips press conference due to illness",
-    "ko": "헐 시티 야키로비치 감독, 질병으로 기자회견 불참",
-    "source": "sky",
-    "publishedAt": "2026-12-26T21:08:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "3487f736db7c",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-    "title": "Contentious Hull equaliser earns draw with Liverpool",
-    "ko": "헐 시티, 논란의 동점골로 리버풀과 무승부",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T22:37:30.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 10,
-  "sourceCount": 10,
-  "score": 2.99,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "virgil-van-dijk",
-   "florian-wirtz",
-   "alexander-isak",
-   "rio-ngumoha",
-   "dominik-szoboszlai"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-26T17:02:16.000Z",
-   "viaQuote": false
-  },
-  "headline": "Contentious Hull equaliser earns draw with Liverpool"
  },
  {
   "slug": "tottenham-bournemouth-2026-12-26",
@@ -2485,9 +3686,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 5,
+  "recentSources": 1,
   "sourceCount": 8,
-  "score": 1.86,
+  "score": 0.57,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -2596,9 +3797,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 3,
-  "score": 1.24,
+  "score": 0.57,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -2795,9 +3996,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 5,
-  "score": 1.07,
+  "score": 0.57,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -2888,9 +4089,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.07,
+  "score": 0.57,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -3115,7 +4316,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 7,
-  "score": 0.99,
+  "score": 0.57,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -3170,7 +4371,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.58,
+  "score": 0.33,
   "topTier": 2,
   "stageHistory": [
    {
@@ -3238,7 +4439,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.17,
+  "score": 0.1,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -3251,166 +4452,6 @@
    "viaQuote": false
   },
   "headline": "Liverpool star Kostas Tsimikas facing possible driving ban after being caught using mobile phone behind the wheel"
- },
- {
-  "slug": "rashford-bayern-transfer",
-  "mode": "llm",
-  "titleKo": "래시포드 바이에른 이적설",
-  "createdAt": "2026-12-26T18:17:04.000Z",
-  "updatedAt": "2026-12-26T21:01:23.000Z",
-  "category": "transfer",
-  "stage": "interest",
-  "clubs": [
-   "man-utd",
-   "bayern"
-  ],
-  "players": [
-   "마커스 래시포드",
-   "해리 케인"
-  ],
-  "sig": [
-   "rashford"
-  ],
-  "articles": [
-   {
-    "id": "f6fec5458e0b",
-    "url": "https://www.thesun.co.uk/sport/41521835/marcus-rashford-bayern-munich-man-utd-transfer-news/",
-    "title": "Marcus Rashford a shock Bayern Munich transfer target as ‘strange situation’ give Man Utd striker chance of move",
-    "ko": "래시포드, 뮌헨의 깜짝 영입 대상으로 거론…맨유 공격수 이적 기회",
-    "source": "sun",
-    "publishedAt": "2026-12-26T18:17:04.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "bayern"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "마커스 래시포드"
-    ],
-    "playerTags": [
-     "marcus-rashford"
-    ],
-    "author": "Kostas Lianos",
-    "transfer": {
-     "player": "마커스 래시포드",
-     "from": "바르셀로나",
-     "to": "바이에른 뮌헨"
-    }
-   },
-   {
-    "id": "bd5eb9527f7f",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rashford-bayern-transfer-35107697",
-    "title": "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated",
-    "ko": "래시포드, 맨유 이적 논의 속 바이에른 뮌헨의 타깃 된 것으로 보도",
-    "source": "men",
-    "publishedAt": "2026-12-26T19:55:04.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "bayern"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "마커스 래시포드"
-    ],
-    "playerTags": [
-     "marcus-rashford"
-    ],
-    "author": "Felix Keith, Aaron Morris",
-    "transfer": {
-     "player": "마커스 래시포드",
-     "from": "바르셀로나",
-     "to": "바이에른 뮌헨"
-    }
-   },
-   {
-    "id": "7ebcdf2303fb",
-    "url": "https://www.lequipe.fr/Football/Actualites/Mercato-pour-pallier-la-longue-absence-du-ballon-d-or-harry-kane-le-bayern-munich-reflechit-a-recruter-marcus-rashford/1753320#at_medium=RSS_feeds",
-    "title": "Mercato : pour pallier la longue absence du Ballon d'Or Harry Kane, le Bayern Munich réfléchit à recruter Marcus Rashford",
-    "ko": "케인 장기 결장 대비, 바이에른 래시포드 영입 고심",
-    "source": "lequipe",
-    "publishedAt": "2026-12-26T20:32:00.000Z",
-    "credited": null,
-    "clubs": [
-     "bayern"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "해리 케인",
-     "마커스 래시포드"
-    ],
-    "playerTags": [
-     "marcus-rashford",
-     "harry-kane"
-    ],
-    "author": "Hervé Penot",
-    "transfer": {
-     "player": "마커스 래시포드",
-     "from": "바르셀로나",
-     "to": "바이에른 뮌헨"
-    }
-   },
-   {
-    "id": "889bd6878b96",
-    "url": "https://www.tz.de/sport/fc-bayern/marcus-rashford-zum-fc-bayern-drei-huerden-fuer-winter-leihe-94654794.html",
-    "title": "Marcus Rashford zum FC Bayern? Hohes Gehalt und United-Lage machen Transfer zur Mammutaufgabe",
-    "ko": "래시포드 바이에른行 가능성 거론…고액 연봉·맨유 상황이 걸림돌",
-    "source": "tz",
-    "publishedAt": "2026-12-26T21:01:23.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "마커스 래시포드"
-    ],
-    "playerTags": [
-     "marcus-rashford"
-    ],
-    "author": null,
-    "transfer": {
-     "player": "마커스 래시포드",
-     "from": "바르셀로나",
-     "to": "바이에른 뮌헨"
-    }
-   }
-  ],
-  "recentSources": 4,
-  "sourceCount": 4,
-  "score": 1.27,
-  "topTier": 2,
-  "stageHistory": [
-   {
-    "id": "f6fec5458e0b",
-    "at": "2026-12-26T18:17:04.000Z",
-    "source": "sun",
-    "from": null,
-    "to": "interest"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [
-   "marcus-rashford",
-   "harry-kane"
-  ],
-  "transfer": {
-   "player": "마커스 래시포드",
-   "from": "바르셀로나",
-   "to": "바이에른 뮌헨"
-  },
-  "firstReport": {
-   "name": "The Sun",
-   "source": "sun",
-   "at": "2026-12-26T18:17:04.000Z",
-   "viaQuote": false
-  },
-  "headline": "Mercato : pour pallier la longue absence du Ballon d'Or Harry Kane, le Bayern Munich réfléchit à recruter Marcus Rashford"
  },
  {
   "slug": "diogo-costa-porto-transfer",
@@ -3472,7 +4513,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.5,
+  "score": 0.29,
   "topTier": 2,
   "stageHistory": [
    {
@@ -3580,9 +4621,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.8,
+  "score": 0.27,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3687,7 +4728,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.69,
+  "score": 0.4,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -3808,7 +4849,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 5,
-  "score": 0.46,
+  "score": 0.26,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3864,7 +4905,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.45,
+  "score": 0.26,
   "topTier": 2,
   "stageHistory": [
    {
@@ -4087,7 +5128,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 7,
-  "score": 0.44,
+  "score": 0.25,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -4190,9 +5231,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.13,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4261,9 +5302,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.37,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4359,9 +5400,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.2,
+  "score": 0,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -4440,9 +5481,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.32,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -4969,9 +6010,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 9,
-  "score": 0.46,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -5048,9 +6089,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.18,
+  "score": 0,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -5145,9 +6186,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 3,
-  "score": 0.3,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5205,9 +6246,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.29,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -5317,9 +6358,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 3,
-  "score": 0.09,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5379,9 +6420,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.29,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -5450,9 +6491,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.28,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -5519,9 +6560,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.26,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5567,9 +6608,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.26,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5658,9 +6699,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.33,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -12196,158 +13237,6 @@
   "headline": "Gerrard on ex-Liverpool boss Slot: 'Respectfully, don't speak'"
  },
  {
-  "slug": "botman-newcastle-relationship",
-  "mode": "llm",
-  "titleKo": "야이슬레 보튼 관계 및 1월 이적 불허",
-  "createdAt": "2026-12-24T10:18:44.000Z",
-  "updatedAt": "2026-12-26T08:40:00.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "newcastle"
-  ],
-  "players": [
-   "보튼",
-   "스벤 보튼"
-  ],
-  "sig": [
-   "jaissle",
-   "sven",
-   "botman"
-  ],
-  "articles": [
-   {
-    "id": "50ce587594df",
-    "url": "https://www.thesun.co.uk/sport/41498134/matthias-jaissle-sven-botman-newcastle/",
-    "title": "Matthias Jaissle tells ‘unhappy’ Newcastle star Sven Botman to keep frustrations internal and rules out January transfer",
-    "ko": "야이슬레, 불만 보튼에 내부 해결 주문·1월 이적 불허",
-    "source": "sun",
-    "publishedAt": "2026-12-24T10:18:44.000Z",
-    "credited": "디 선",
-    "clubs": [
-     "newcastle"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "보튼"
-    ],
-    "playerTags": [],
-    "author": "Gary Stonehouse",
-    "transfer": null
-   },
-   {
-    "id": "e47c3436b534",
-    "url": "https://www.footballinsider247.com/newcastle-united/matthias-jaissle-could-push-sven-botman-out-of-newcastle-expert",
-    "title": "Matthias Jaissle could push Sven Botman out of Newcastle - Expert",
-    "ko": "자이슬레, 보튼 뉴캐슬서 밀어낼 수 있어 - 전문가",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-25T12:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "newcastle"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "스벤 보튼"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "429facb73aba",
-    "url": "https://www.footballinsider247.com/newcastle-united/sven-botman-data-reveal-shows-why-newcastle-should-accept-january-offer",
-    "title": "Sven Botman data reveal shows why Newcastle should accept January offer",
-    "ko": "뉴캐슬, 보튼 데이터 분석 근거로 1월 제안 수용 권고",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-26T08:40:00.000Z",
-    "credited": null,
-    "clubs": [
-     "newcastle"
-    ],
-    "category": "transfer",
-    "stage": "negotiation",
-    "players": [
-     "보튼"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": {
-     "player": "보튼",
-     "from": "뉴캐슬",
-     "to": null
-    }
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 2,
-  "score": 0,
-  "topTier": 4,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "디 선",
-   "at": "2026-12-24T10:18:44.000Z",
-   "viaQuote": true
-  },
-  "headline": "Sven Botman data reveal shows why Newcastle should accept January offer"
- },
- {
-  "slug": "south-africa-england-2026-12-26",
-  "mode": "llm",
-  "titleKo": "남아공 대 잉글랜드 센추리온 2차전",
-  "createdAt": "2026-12-26T07:50:00.000Z",
-  "updatedAt": "2026-12-26T07:50:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "south",
-   "africa",
-   "england",
-   "test",
-   "centurion"
-  ],
-  "articles": [
-   {
-    "id": "16771e958b95",
-    "url": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54",
-    "title": "Scorecard: South Africa vs England, second Test, Centurion",
-    "ko": "남아공 대 잉글랜드 2차전 스코어카드",
-    "source": "sky",
-    "publishedAt": "2026-12-26T07:50:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Sky Sports",
-   "source": "sky",
-   "at": "2026-12-26T07:50:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Scorecard: South Africa vs England, second Test, Centurion"
- },
- {
   "slug": "real-madrid-nico-paz-transfer",
   "mode": "llm",
   "titleKo": "레알 마드리드 니코 파스 영입 관심",
@@ -12475,204 +13364,6 @@
   "headline": "Jeff Bezos' consortium to complete 'lock, stock and barrel' Liverpool takeover - Finance Guru"
  },
  {
-  "slug": "chelsea-coventry-2026-12-26",
-  "mode": "llm",
-  "titleKo": "첼시 대 코번트리 시티 경기 라인업과 선수 결정",
-  "createdAt": "2026-12-25T20:30:00.000Z",
-  "updatedAt": "2026-12-26T07:00:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "chelsea"
-  ],
-  "players": [
-   "라크루아",
-   "주앙 페드루",
-   "이스테방"
-  ],
-  "sig": [
-   "lacroix",
-   "coventry"
-  ],
-  "articles": [
-   {
-    "id": "aa5a69085db8",
-    "url": "https://www.footballinsider247.com/chelsea/maxence-lacroix-should-get-chelsea-recall-vs-coventry-city-after-confirmed-news",
-    "title": "Maxence Lacroix should get Chelsea recall vs Coventry City after confirmed news",
-    "ko": "맥세 라크루아, 코번트리전 첼시 복귀 가능성 제기",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-25T20:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "chelsea"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "라크루아"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "06129dd84a00",
-    "url": "https://www.football.london/chelsea-fc/news/chelsea-injury-news-coventry-lampard-35094602",
-    "title": "The seven players set to miss Coventry vs Chelsea as Xabi Alonso hopes for attacking boost",
-    "ko": "첼시, 코번트리전 결장 선수 7명…알론소 공격 활력 기대",
-    "source": "fblondon",
-    "publishedAt": "2026-12-26T06:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "chelsea"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Jack Flintham",
-    "transfer": null
-   },
-   {
-    "id": "1005e63d8a36",
-    "url": "https://www.football.london/chelsea-fc/news/joao-pedro-agreement-reached-brutal-35091577",
-    "title": "Joao Pedro agreement reached and brutal Estevao decision - Chelsea line-ups for Coventry clash",
-    "ko": "주앙 페드루 합의 완료, 이스테방 결정 첼시 코번트리전 라인업",
-    "source": "fblondon",
-    "publishedAt": "2026-12-26T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "chelsea"
-    ],
-    "category": "transfer",
-    "stage": "agreement",
-    "players": [
-     "주앙 페드루",
-     "이스테방"
-    ],
-    "playerTags": [
-     "estevao",
-     "joao-pedro"
-    ],
-    "author": "Sam Truelove, Bobby Vincent",
-    "transfer": {
-     "player": "주앙 페드루",
-     "from": null,
-     "to": null
-    }
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 2,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "estevao",
-   "joao-pedro"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "Football Insider",
-   "source": "fbinsider",
-   "at": "2026-12-25T20:30:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Joao Pedro agreement reached and brutal Estevao decision - Chelsea line-ups for Coventry clash"
- },
- {
-  "slug": "crystal-palace-arsenal-2026-12-26",
-  "mode": "llm",
-  "titleKo": "크리스털 팰리스 대 아스널 경기 라인업",
-  "createdAt": "2026-12-26T07:00:00.000Z",
-  "updatedAt": "2026-12-26T07:00:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "arsenal",
-   "crystal-palace"
-  ],
-  "players": [
-   "윌리엄 살리바",
-   "맥스 다우먼",
-   "부카요 사카"
-  ],
-  "sig": [
-   "william",
-   "saliba",
-   "max",
-   "dowman"
-  ],
-  "articles": [
-   {
-    "id": "7f79445cb524",
-    "url": "https://www.football.london/arsenal-fc/players/arsenal-lineups-crystal-palace-saliba-35098838",
-    "title": "Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made",
-    "ko": "아스널 대 크리스털 팰리스 라인업, 살리바·다우먼 결정",
-    "source": "fblondon",
-    "publishedAt": "2026-12-26T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "윌리엄 살리바",
-     "맥스 다우먼"
-    ],
-    "playerTags": [
-     "william-saliba"
-    ],
-    "author": "Tom Canton, Ryan Taylor",
-    "transfer": null
-   },
-   {
-    "id": "d31d6cc292bd",
-    "url": "https://www.football.london/arsenal-fc/news/8-players-set-miss-crystal-35098981",
-    "title": "The 8 players set to miss Crystal Palace vs Arsenal as Bukayo Saka update issued",
-    "ko": "크리스털 팰리스전 결장 선수 8명, 사카 부상 업데이트",
-    "source": "fblondon",
-    "publishedAt": "2026-12-26T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "injury",
-    "stage": null,
-    "players": [
-     "부카요 사카"
-    ],
-    "playerTags": [
-     "bukayo-saka"
-    ],
-    "author": "Mark Whiley, Ben Crawford",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "william-saliba",
-   "bukayo-saka"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "Football.London",
-   "source": "fblondon",
-   "at": "2026-12-26T07:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made"
- },
- {
   "slug": "nuno-santos-fonseca-relationship",
   "mode": "llm",
   "titleKo": "폰세카, 누노 산투스 향한 발언",
@@ -12793,155 +13484,6 @@
    "viaQuote": false
   },
   "headline": "Paulo Fonseca, um hóspede muito especial em Alcochete"
- },
- {
-  "slug": "man-utd-nottingham-forest-2026-12-23",
-  "mode": "llm",
-  "titleKo": "맨유 노팅엄 포레스트 전술 분석",
-  "createdAt": "2026-12-23T20:05:02.000Z",
-  "updatedAt": "2026-12-26T06:00:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "man-utd",
-   "nottingham-forest",
-   "crystal-palace",
-   "arsenal"
-  ],
-  "players": [
-   "브루노 페르난데스",
-   "마커스 래시포드",
-   "램멘스"
-  ],
-  "sig": [
-   "bruno",
-   "fernandes",
-   "marcus",
-   "rashford"
-  ],
-  "articles": [
-   {
-    "id": "ed723024f1ba",
-    "url": "https://www.thesun.co.uk/sport/41494700/man-utd-nottingham-forest-tactics-exposed/",
-    "title": "How Man Utd’s false ‘9-9-9’ tactic can exploit Nottingham Forest with Bruno Fernandes and Marcus Rashford in key roles",
-    "ko": "맨유, 9-9-9 전술로 노팅엄 공략 가능성 분석",
-    "source": "sun",
-    "publishedAt": "2026-12-23T20:05:02.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스",
-     "마커스 래시포드"
-    ],
-    "playerTags": [
-     "bruno-fernandes",
-     "marcus-rashford"
-    ],
-    "author": "Dean Scoggins, Henry Tomlinson",
-    "transfer": null
-   },
-   {
-    "id": "53fff1d8d9fa",
-    "url": "https://www.nytimes.com/athletic/7873923/2026/12/25/premier-league-predictions-gw17/",
-    "title": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17",
-    "ko": null,
-    "source": "athletic",
-    "publishedAt": "2026-12-25T05:13:03.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "nottingham-forest",
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "4817220f0855",
-    "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
-    "title": "Lammens insists Man United vs. Forest is 'most important of our lives'",
-    "ko": "램멘스, 맨유 대 포레스트전 \"우리 인생에서 가장 중요한 경기\"",
-    "source": "espn",
-    "publishedAt": "2026-12-25T12:47:31.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "nottingham-forest"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "램멘스"
-    ],
-    "playerTags": [],
-    "author": "PA",
-    "transfer": null
-   },
-   {
-    "id": "887ad1073263",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-add-three-35097171",
-    "title": "Manchester United could add three players to their strongest team vs Nottingham Forest",
-    "ko": "맨유, 노팅엄전 최선의 선발진에 선수 3명 추가 가능",
-    "source": "men",
-    "publishedAt": "2026-12-26T04:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Ross Jackson",
-    "transfer": null
-   },
-   {
-    "id": "efb074ccae80",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-forest-35094686",
-    "title": "The 9 players set to miss Man United vs Nottingham Forest as Pochettino sweats on two stars",
-    "ko": "맨유 대 노팅엄 포레스트전 결장 선수 9명, 포체티노 두 선수 상태 주시",
-    "source": "men",
-    "publishedAt": "2026-12-26T06:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "nottingham-forest"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mark Whiley",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 4,
-  "score": 0,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "bruno-fernandes",
-   "marcus-rashford"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "The Sun",
-   "source": "sun",
-   "at": "2026-12-23T20:05:02.000Z",
-   "viaQuote": false
-  },
-  "headline": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17"
  },
  {
   "slug": "neave-newcastle-transfer",
@@ -13149,132 +13691,6 @@
    "viaQuote": false
   },
   "headline": "David Moyes shares encouraging Everton transfer update as clear message sent to Friedkin Group"
- },
- {
-  "slug": "ngumoha-liverpool-contract",
-  "mode": "llm",
-  "titleKo": "은구모하 계약 불확실 속 목표 발언",
-  "createdAt": "2026-12-23T10:19:40.000Z",
-  "updatedAt": "2026-12-26T05:30:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "liverpool"
-  ],
-  "players": [
-   "리오 은구모하",
-   "은구모하"
-  ],
-  "sig": [
-   "ngumoha"
-  ],
-  "articles": [
-   {
-    "id": "3050ebd80329",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-sets-liverpool-target-35094737",
-    "title": "Rio Ngumoha sets Liverpool target amid contract uncertainty - 'I've always said it'",
-    "ko": "리오 은구모하, 계약 불확실 속 리버풀 목표 강조",
-    "source": "lecho",
-    "publishedAt": "2026-12-23T10:19:40.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "리오 은구모하"
-    ],
-    "playerTags": [
-     "rio-ngumoha"
-    ],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "b651bb2828c0",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cannot-involved-rio-35098258",
-    "title": "Andoni Iraola 'cannot get involved' in Rio Ngumoha talks as Liverpool boss makes view clear",
-    "ko": "이라올라 '은구모하 관련 논의에 관여 못 해'…리버풀 입장 재확인",
-    "source": "lecho",
-    "publishedAt": "2026-12-23T22:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "은구모하"
-    ],
-    "playerTags": [
-     "rio-ngumoha"
-    ],
-    "author": "Paul Gorst",
-    "transfer": null
-   },
-   {
-    "id": "fdfeac4e6d75",
-    "url": "https://www.mirror.co.uk/sport/football/news/liverpool-iraola-ngumoha-contract-future-38009247",
-    "title": "Andoni Iraola makes Rio Ngumoha feelings clear but 'can't get involved' in Liverpool future",
-    "ko": "이라올라 '은구모하 문제 개입 못 해'…리버풀 계약 논의 선 긋기",
-    "source": "mirror",
-    "publishedAt": "2026-12-23T22:33:29.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "은구모하"
-    ],
-    "playerTags": [
-     "rio-ngumoha"
-    ],
-    "author": "Samuel Meade",
-    "transfer": null
-   },
-   {
-    "id": "4b10bccf4118",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-cannot-afford-misstep-35100354",
-    "title": "Rio Ngumoha cannot afford misstep - Liverpool can give him exactly what he wants",
-    "ko": "리오 은구모하, 실수 허용 안 돼…리버풀이 원하는 것 줄 수 있어",
-    "source": "lecho",
-    "publishedAt": "2026-12-26T05:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "리오 은구모하"
-    ],
-    "playerTags": [
-     "rio-ngumoha"
-    ],
-    "author": "Paul Gorst",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 2,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "rio-ngumoha"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "Liverpool Echo",
-   "source": "lecho",
-   "at": "2026-12-23T10:19:40.000Z",
-   "viaQuote": false
-  },
-  "headline": "Rio Ngumoha cannot afford misstep - Liverpool can give him exactly what he wants"
  },
  {
   "slug": "tony-strata-transfer",
@@ -94871,53 +95287,6 @@
    "viaQuote": false
   },
   "headline": "Fabio Miretti'den transfer sözleri! Geleceğiyle ilgili konuştu"
- },
- {
-  "slug": "kone-injury",
-  "mode": "llm",
-  "titleKo": "코네 신체 문제와 감독 언급",
-  "createdAt": "2026-12-13T08:01:00.000Z",
-  "updatedAt": "2026-12-13T08:01:00.000Z",
-  "category": "injury",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "koné"
-  ],
-  "articles": [
-   {
-    "id": "8969f1db8625",
-    "url": "https://www.lequipe.fr/Football/Video/Serie-a-as-rome-gian-piero-gasperini-justifie-la-baisse-de-forme-de-manu-kone-avec-l-as-rome-il-a-connu-divers-problemes-physiques/20247561#at_medium=RSS_feeds",
-    "title": "Gasperini : «Koné a connu divers problèmes physiques»",
-    "ko": "가스페리니, 코네의 다양한 신체 문제 언급",
-    "source": "lequipe",
-    "publishedAt": "2026-12-13T08:01:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "injury",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-13T08:01:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Gasperini : «Koné a connu divers problèmes physiques»"
  },
  {
   "slug": "ryan-naderi-rangers-transfer-20261213",
