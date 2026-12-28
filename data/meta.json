@@ -1,11 +1,10 @@
 {
- "updatedAt": "2026-12-28T05:21:16.139Z",
+ "updatedAt": "2026-12-28T08:31:19.330Z",
  "hot": [
-  "crystal-palace-arsenal-2026-12-26",
-  "man-utd-nottingham-forest-2026-12-27",
   "rashford-bayern-transfer",
-  "chelsea-coventry-2026-12-26",
-  "man-utd-nottingham-forest-2026-12-23"
+  "crystal-palace-arsenal-2026-12-26",
+  "man-utd-affairs-january-transfer-plan",
+  "man-utd-nottingham-forest-2026-12-27"
  ],
  "days": [
   "2026-10-18",
@@ -81,8 +80,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 70,
-   "added": 0,
+   "items": 73,
+   "added": 3,
    "authorRate": 0
   },
   "guardian": {
@@ -92,7 +91,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 6,
    "authorRate": 0
   },
   "espn": {
@@ -104,7 +103,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -116,7 +115,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -128,38 +127,38 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 4,
    "authorRate": 82
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
-   "authorRate": 83
+   "added": 2,
+   "authorRate": 80
   },
   "waz": {
    "ok": true,
@@ -176,25 +175,25 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 8,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 8,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 8,
    "authorRate": 100
   },
   "stoke": {
@@ -206,13 +205,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 3,
    "authorRate": 96
   },
   "sun": {
    "ok": true,
    "items": 27,
-   "added": 0,
+   "added": 2,
    "authorRate": 96
   },
   "star": {
@@ -224,13 +223,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 0,
-   "added": 0,
+   "items": 4,
+   "added": 4,
    "authorRate": 0
   }
  },
@@ -256,12 +255,12 @@
    "count": 37
   },
   {
-   "name": "이스테방",
+   "name": "마테타",
    "count": 36
   },
   {
-   "name": "마테타",
-   "count": 35
+   "name": "이스테방",
+   "count": 36
   },
   {
    "name": "도나룸마",
@@ -357,8 +356,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 134,
-  "singleArticleRate": 46,
+  "recentIssues": 131,
+  "singleArticleRate": 45,
   "broad": [
    {
     "slug": "newcastle-man-city-2026-12-22",
@@ -366,7 +365,7 @@
    },
    {
     "slug": "crystal-palace-arsenal-2026-12-26",
-    "count": 29
+    "count": 31
    },
    {
     "slug": "chelsea-coventry-2026-12-26",
@@ -464,6 +463,24 @@
    ]
   },
   {
+   "en": "Keith Wyness",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "키스 와이니스",
+     "count": 3
+    },
+    {
+     "ko": "키스 와이네스",
+     "count": 1
+    },
+    {
+     "ko": "위니스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Frank Lampard",
    "dictionary": null,
    "variants": [
@@ -486,6 +503,20 @@
    ]
   },
   {
+   "en": "Matias Fernandez-Pardo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마테우스 페르난데스파르도",
+     "count": 3
+    },
+    {
+     "ko": "마티아스 페르난데스-파르도",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Stefan Borson",
    "dictionary": null,
    "variants": [
@@ -494,61 +525,7 @@
      "count": 2
     },
     {
-     "ko": "스테판 보선",
-     "count": 1
-    },
-    {
      "ko": "스테판 보송",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Keith Wyness",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "키스 와이니스",
-     "count": 2
-    },
-    {
-     "ko": "키스 와이네스",
-     "count": 1
-    },
-    {
-     "ko": "위니스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Jean-Philippe Mateta",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마테타",
-     "count": 2
-    },
-    {
-     "ko": "장필리프 마테타",
-     "count": 1
-    },
-    {
-     "ko": "장피에르 마테타",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Matias Fernandez-Pardo",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마테우스 페르난데스파르도",
-     "count": 2
-    },
-    {
-     "ko": "마티아스 페르난데스-파르도",
      "count": 1
     }
    ]
@@ -582,6 +559,20 @@
    ]
   },
   {
+   "en": "Mourinho",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "무리뉴",
+     "count": 2
+    },
+    {
+     "ko": "모리뉴",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Darren England",
    "dictionary": null,
    "variants": [
@@ -591,6 +582,20 @@
     },
     {
      "ko": "다렌 잉글랜드",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Marco Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르쿠 실바",
+     "count": 2
+    },
+    {
+     "ko": "마르코 실바",
      "count": 1
     }
    ]
@@ -624,6 +629,24 @@
    ]
   },
   {
+   "en": "Philippe Clement",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "클레망",
+     "count": 1
+    },
+    {
+     "ko": "필립 클레멘트",
+     "count": 1
+    },
+    {
+     "ko": "필립 클레망",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Aaron Ramsey",
    "dictionary": null,
    "variants": [
@@ -647,20 +670,6 @@
     },
     {
      "ko": "제그로바",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Myles Lewis-Skelly",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마일스 루이스스켈리",
-     "count": 1
-    },
-    {
-     "ko": "마일스 루이스-스켈리",
      "count": 1
     }
    ]
@@ -708,20 +717,6 @@
    ]
   },
   {
-   "en": "Mourinho",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "모리뉴",
-     "count": 1
-    },
-    {
-     "ko": "무리뉴",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Kai Rooney",
    "dictionary": null,
    "variants": [
@@ -764,20 +759,6 @@
    ]
   },
   {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르쿠 실바",
-     "count": 1
-    },
-    {
-     "ko": "마르코 실바",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Rashica",
    "dictionary": null,
    "variants": [
@@ -787,20 +768,6 @@
     },
     {
      "ko": "라시차",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Philippe Clement",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "클레망",
-     "count": 1
-    },
-    {
-     "ko": "필립 클레멘트",
      "count": 1
     }
    ]
@@ -1044,8 +1011,8 @@
    "llm": 499
   },
   "2026-12-28": {
-   "collected": 284,
-   "llm": 284
+   "collected": 340,
+   "llm": 340
   }
  },
  "llmErrors": []
