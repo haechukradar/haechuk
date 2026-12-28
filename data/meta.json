@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-28T03:20:18.534Z",
+ "updatedAt": "2026-12-28T05:21:16.139Z",
  "hot": [
   "crystal-palace-arsenal-2026-12-26",
   "man-utd-nottingham-forest-2026-12-27",
-  "chelsea-coventry-2026-12-26",
   "rashford-bayern-transfer",
-  "fulham-manager-future"
+  "chelsea-coventry-2026-12-26",
+  "man-utd-nottingham-forest-2026-12-23"
  ],
  "days": [
   "2026-10-18",
@@ -104,7 +104,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "marca": {
@@ -134,7 +134,7 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 2,
    "authorRate": 82
   },
   "fblondon": {
@@ -146,19 +146,19 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 1,
    "authorRate": 83
   },
   "waz": {
@@ -182,13 +182,13 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 5,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 8,
    "authorRate": 0
   },
   "hln": {
@@ -224,7 +224,7 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
@@ -324,16 +324,20 @@
    "count": 24
   },
   {
+   "name": "도미니크 소보슬라이",
+   "count": 24
+  },
+  {
    "name": "웨슬리 포파나",
    "count": 24
   },
   {
-   "name": "도미니크 소보슬라이",
+   "name": "루이스 수아레스",
    "count": 23
   },
   {
-   "name": "루이스 수아레스",
-   "count": 23
+   "name": "잭 그릴리시",
+   "count": 22
   },
   {
    "name": "구스타보 바렐라",
@@ -342,10 +346,6 @@
   {
    "name": "리샤를리송",
    "count": 22
-  },
-  {
-   "name": "잭 그릴리시",
-   "count": 21
   },
   {
    "name": "반 다이크",
@@ -750,6 +750,20 @@
    ]
   },
   {
+   "en": "Kike Salas",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "키케 살라스",
+     "count": 1
+    },
+    {
+     "ko": "카이케 살라스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Marco Silva",
    "dictionary": null,
    "variants": [
@@ -759,6 +773,20 @@
     },
     {
      "ko": "마르코 실바",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Rashica",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "라시카",
+     "count": 1
+    },
+    {
+     "ko": "라시차",
      "count": 1
     }
    ]
@@ -1016,8 +1044,8 @@
    "llm": 499
   },
   "2026-12-28": {
-   "collected": 261,
-   "llm": 261
+   "collected": 284,
+   "llm": 284
   }
  },
  "llmErrors": []
