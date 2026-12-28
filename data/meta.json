@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:41:28.283Z",
+ "updatedAt": "2026-12-28T12:06:54.916Z",
  "hot": [
   "crystal-palace-arsenal-2026-12-26",
   "rashford-bayern-transfer",
@@ -81,7 +81,7 @@
   "bbc": {
    "ok": true,
    "items": 75,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -91,19 +91,19 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 1,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 20,
-   "added": 12,
-   "authorRate": 90
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 5,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -115,7 +115,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 18,
+   "added": 10,
    "authorRate": 100
   },
   "gazzetta": {
@@ -127,37 +127,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 1,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 6,
+   "added": 0,
    "authorRate": 84
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 2,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 80
   },
   "waz": {
@@ -169,7 +169,7 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
@@ -179,19 +179,21 @@
    "authorRate": 100
   },
   "record": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "items": 20,
+   "added": 20,
+   "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -203,31 +205,31 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 96
   },
   "sun": {
    "ok": true,
    "items": 28,
-   "added": 7,
+   "added": 1,
    "authorRate": 96
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 4,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 14,
-   "added": 11,
+   "items": 15,
+   "added": 2,
    "authorRate": 0
   }
  },
@@ -354,8 +356,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 140,
-  "singleArticleRate": 49,
+  "recentIssues": 146,
+  "singleArticleRate": 51,
   "broad": [
    {
     "slug": "crystal-palace-arsenal-2026-12-26",
@@ -371,7 +373,7 @@
    },
    {
     "slug": "hull-city-liverpool-2026-12-26",
-    "count": 25
+    "count": 26
    },
    {
     "slug": "donnarumma-manager-future",
@@ -455,10 +457,6 @@
      "count": 4
     },
     {
-     "ko": "자이슬레",
-     "count": 1
-    },
-    {
      "ko": "마티아스 재이슬레",
      "count": 1
     },
@@ -519,6 +517,20 @@
     {
      "ko": "위니스",
      "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Darren England",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "대런 잉글랜드",
+     "count": 2
+    },
+    {
+     "ko": "다렌 잉글랜드",
+     "count": 2
     }
    ]
   },
@@ -593,20 +605,6 @@
    ]
   },
   {
-   "en": "Darren England",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "대런 잉글랜드",
-     "count": 2
-    },
-    {
-     "ko": "다렌 잉글랜드",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Marco Silva",
    "dictionary": null,
    "variants": [
@@ -630,6 +628,20 @@
     },
     {
      "ko": "이사크",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Rashica",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "라시차",
+     "count": 2
+    },
+    {
+     "ko": "라시카",
      "count": 1
     }
    ]
@@ -751,15 +763,15 @@
    ]
   },
   {
-   "en": "Rashica",
+   "en": "Sven Botman",
    "dictionary": null,
    "variants": [
     {
-     "ko": "라시카",
+     "ko": "스벤 보튼",
      "count": 1
     },
     {
-     "ko": "라시차",
+     "ko": "야이슬레 보튼",
      "count": 1
     }
    ]
@@ -1017,8 +1029,8 @@
    "llm": 499
   },
   "2026-12-28": {
-   "collected": 436,
-   "llm": 436
+   "collected": 479,
+   "llm": 479
   }
  },
  "llmErrors": []
