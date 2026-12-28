@@ -1,10 +1,11 @@
 {
- "updatedAt": "2026-12-28T12:06:54.916Z",
+ "updatedAt": "2026-12-28T14:51:17.115Z",
  "hot": [
   "crystal-palace-arsenal-2026-12-26",
+  "hull-city-liverpool-2026-12-26",
   "rashford-bayern-transfer",
-  "alonso-fofana-relationship",
-  "man-utd-nottingham-forest-2026-12-27"
+  "man-utd-affairs-january-transfer-plan",
+  "ipswich-manager-future"
  ],
  "days": [
   "2026-10-18",
@@ -80,8 +81,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 75,
-   "added": 0,
+   "items": 76,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -91,7 +92,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 4,
    "authorRate": 0
   },
   "espn": {
@@ -115,7 +116,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 10,
+   "added": 11,
    "authorRate": 100
   },
   "gazzetta": {
@@ -127,37 +128,37 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 7,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
-   "authorRate": 84
+   "added": 4,
+   "authorRate": 86
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 7,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 4,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 5,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 1,
    "authorRate": 80
   },
   "waz": {
@@ -169,37 +170,37 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 19,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 7,
-   "added": 0,
+   "items": 8,
+   "added": 1,
    "authorRate": 100
   },
   "chronicle": {
@@ -210,26 +211,26 @@
   },
   "sun": {
    "ok": true,
-   "items": 28,
-   "added": 1,
-   "authorRate": 96
+   "items": 29,
+   "added": 6,
+   "authorRate": 97
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 15,
-   "added": 2,
+   "items": 16,
+   "added": 10,
    "authorRate": 0
   }
  },
@@ -251,16 +252,16 @@
    "count": 41
   },
   {
+   "name": "마테타",
+   "count": 37
+  },
+  {
    "name": "누사",
    "count": 37
   },
   {
    "name": "도나룸마",
    "count": 37
-  },
-  {
-   "name": "마테타",
-   "count": 36
   },
   {
    "name": "이스테방",
@@ -300,11 +301,15 @@
   },
   {
    "name": "루카쿠",
-   "count": 28
+   "count": 29
   },
   {
    "name": "주앙 펠릭스",
-   "count": 28
+   "count": 29
+  },
+  {
+   "name": "알리송",
+   "count": 27
   },
   {
    "name": "토마스 뮐러",
@@ -315,8 +320,8 @@
    "count": 26
   },
   {
-   "name": "알리송",
-   "count": 26
+   "name": "웨슬리 포파나",
+   "count": 25
   },
   {
    "name": "니코 파스",
@@ -327,11 +332,11 @@
    "count": 24
   },
   {
-   "name": "웨슬리 포파나",
-   "count": 24
+   "name": "루이스 수아레스",
+   "count": 23
   },
   {
-   "name": "루이스 수아레스",
+   "name": "하베르츠",
    "count": 23
   },
   {
@@ -347,21 +352,17 @@
    "count": 22
   },
   {
-   "name": "하베르츠",
-   "count": 22
-  },
-  {
    "name": "반 다이크",
    "count": 21
   }
  ],
  "issueHealth": {
-  "recentIssues": 146,
+  "recentIssues": 145,
   "singleArticleRate": 51,
   "broad": [
    {
     "slug": "crystal-palace-arsenal-2026-12-26",
-    "count": 38
+    "count": 39
    },
    {
     "slug": "newcastle-man-city-2026-12-22",
@@ -373,7 +374,7 @@
    },
    {
     "slug": "hull-city-liverpool-2026-12-26",
-    "count": 26
+    "count": 27
    },
    {
     "slug": "donnarumma-manager-future",
@@ -385,7 +386,7 @@
    },
    {
     "slug": "man-utd-nottingham-forest-2026-12-27",
-    "count": 16
+    "count": 17
    },
    {
     "slug": "rashford-bayern-transfer",
@@ -449,6 +450,20 @@
    ]
   },
   {
+   "en": "Marco Silva",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마르코 실바",
+     "count": 5
+    },
+    {
+     "ko": "마르쿠 실바",
+     "count": 2
+    }
+   ]
+  },
+  {
    "en": "Matthias Jaissle",
    "dictionary": null,
    "variants": [
@@ -462,6 +477,24 @@
     },
     {
      "ko": "마티아스 야이슬레",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Keith Wyness",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "키스 와이네스",
+     "count": 2
+    },
+    {
+     "ko": "키스 와이니스",
+     "count": 2
+    },
+    {
+     "ko": "위니스",
      "count": 1
     }
    ]
@@ -503,24 +536,6 @@
    ]
   },
   {
-   "en": "Keith Wyness",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "키스 와이니스",
-     "count": 2
-    },
-    {
-     "ko": "키스 와이네스",
-     "count": 1
-    },
-    {
-     "ko": "위니스",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Darren England",
    "dictionary": null,
    "variants": [
@@ -544,20 +559,6 @@
     },
     {
      "ko": "글래스너",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Stefan Borson",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "스테판 보슨",
-     "count": 2
-    },
-    {
-     "ko": "스테판 보송",
      "count": 1
     }
    ]
@@ -600,20 +601,6 @@
     },
     {
      "ko": "모리뉴",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Marco Silva",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마르쿠 실바",
-     "count": 2
-    },
-    {
-     "ko": "마르코 실바",
      "count": 1
     }
    ]
@@ -665,20 +652,6 @@
    ]
   },
   {
-   "en": "Aaron Ramsey",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아론 램지",
-     "count": 1
-    },
-    {
-     "ko": "아런 램지",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Scheidler",
    "dictionary": null,
    "variants": [
@@ -702,6 +675,20 @@
     },
     {
      "ko": "안토니 누사",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Stefan Borson",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "스테판 보슨",
+     "count": 1
+    },
+    {
+     "ko": "스테판 보송",
      "count": 1
     }
    ]
@@ -777,6 +764,20 @@
    ]
   },
   {
+   "en": "Mastantuono",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마스탄토노",
+     "count": 1
+    },
+    {
+     "ko": "마스탄투오노",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Martin Keown",
    "dictionary": null,
    "variants": [
@@ -786,6 +787,20 @@
     },
     {
      "ko": "마틴 킨",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Vogel",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "포겔",
+     "count": 1
+    },
+    {
+     "ko": "보겔",
      "count": 1
     }
    ]
@@ -1029,8 +1044,8 @@
    "llm": 499
   },
   "2026-12-28": {
-   "collected": 479,
-   "llm": 479
+   "collected": 567,
+   "llm": 567
   }
  },
  "llmErrors": []

@@ -1,136 +1,640 @@
 [
  {
-  "slug": "newcastle-affairs-pif-stadium",
+  "slug": "ipswich-manager-future",
   "mode": "llm",
-  "titleKo": "뉴캐슬 PIF 구장 결정 논란",
-  "createdAt": "2026-12-28T12:00:00.000Z",
-  "updatedAt": "2026-12-28T12:00:00.000Z",
-  "category": "other",
+  "titleKo": "입스위치 감독 거취 불투명",
+  "createdAt": "2026-12-17T12:50:33.000Z",
+  "updatedAt": "2026-12-28T14:43:09.000Z",
+  "category": "manager",
   "stage": null,
   "clubs": [
-   "newcastle"
+   "brighton"
   ],
-  "players": [],
+  "players": [
+   "키프레"
+  ],
   "sig": [
-   "pif"
+   "neil"
   ],
   "articles": [
    {
-    "id": "eb31e0fe3591",
-    "url": "https://www.chroniclelive.co.uk/sport/football/football-news/ex-premier-league-chief-sends-35110332",
-    "title": "Ex-Premier League chief sends Newcastle new PIF warning amid stadium decision - 'I am pretty clear'",
-    "ko": "전 EPL 수장, 뉴캐슬 PIF 구장 결정에 새 경고",
-    "source": "chronicle",
-    "publishedAt": "2026-12-28T12:00:00.000Z",
+    "id": "f216e0399482",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+    "title": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
+    "ko": "입스위치 오닐 감독 거취 불투명…브라이턴전 앞두고",
+    "source": "bbc",
+    "publishedAt": "2026-12-17T12:50:33.000Z",
     "credited": null,
     "clubs": [
-     "newcastle"
+     "brighton"
     ],
-    "category": "other",
+    "category": "manager",
     "stage": null,
     "players": [],
     "playerTags": [],
-    "author": "Sean McCormick",
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ee98ac782af9",
+    "url": "https://www.footballinsider247.com/premier-league-news/sources-ipswich-town-make-gary-oneil-decision-after-confirmed-news",
+    "title": "Sources: Ipswich Town make Gary O’Neil decision after confirmed news",
+    "ko": "입스위치, 게리 오닐 감독 결정 임박 보도",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-18T07:40:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "e0cebfea06fb",
+    "url": "https://www.footballinsider247.com/premier-league-news/sources-ipswich-town-doing-due-diligence-on-landing-gary-oneil-replacement",
+    "title": "Sources: Ipswich Town ‘doing due diligence’ on landing Gary O’Neil replacement",
+    "ko": "입스위치, 게리 오닐 후임 물색 중…실사 진행",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-19T13:24:43.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "279047380bce",
+    "url": "https://www.footballinsider247.com/premier-league-news/sources-reveal-how-close-gary-oneil-is-to-ipswich-sack",
+    "title": "Sources reveal how close Gary O'Neil is to Ipswich sack",
+    "ko": "게리 오닐, 입스위치 경질 임박 보도",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-20T08:00:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9074832ba312",
+    "url": "https://www.footballinsider247.com/premier-league-news/ipswich-town-tipped-to-move-for-ambitious-manager-with-gary-oneil-on-the-brink-of-sack",
+    "title": "Ipswich Town tipped to move for 'ambitious' manager with Gary O'Neil on the brink of sack",
+    "ko": "입스위치, 오닐 경질 임박 속 야심찬 감독 영입 물망",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-20T15:56:21.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "3fb3b9674ccb",
+    "url": "https://www.dailystar.co.uk/sport/football/breaking-premier-league-manager-gary-37997730",
+    "title": "Premier League manager Gary O'Neil sacked on eve of Christmas after latest heavy defeat",
+    "ko": "입스위치, 최근 대패 후 크리스마스 이브에 게리 오닐 경질",
+    "source": "star",
+    "publishedAt": "2026-12-20T19:47:55.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Will Schofield",
+    "transfer": null
+   },
+   {
+    "id": "03ba9723d97d",
+    "url": "https://www.mirror.co.uk/sport/football/news/ipswich-town-sack-gary-oneil-37997734",
+    "title": "Ipswich Town sack Gary O'Neil after furious fans turn on boss in heavy Brighton loss",
+    "ko": "입스위치, 브라이턴 대패 후 게리 오닐 감독 경질",
+    "source": "mirror",
+    "publishedAt": "2026-12-20T19:55:35.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Press Association",
+    "transfer": null
+   },
+   {
+    "id": "1382553fa56d",
+    "url": "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat/",
+    "title": "Gary O’Neil, 43, SACKED by Ipswich just hours after 4-0 mauling at Brighton left them 19th in Premier League table",
+    "ko": "입스위치, 브라이턴 대패 직후 게리 오닐 감독 경질",
+    "source": "sun",
+    "publishedAt": "2026-12-20T19:56:29.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Daisy Redhead",
+    "transfer": null
+   },
+   {
+    "id": "b57ff2cbdd77",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+    "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+    "ko": "브라이턴, 입스위치 완파…오닐 감독 체제 종료",
+    "source": "bbc",
+    "publishedAt": "2026-12-20T20:02:26.000Z",
+    "credited": null,
+    "clubs": [
+     "brighton"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "3f4229fc8514",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+    "title": "Ipswich sack manager O'Neil after just six months",
+    "ko": "입스위치, 오닐 감독 경질…부임 6개월 만",
+    "source": "bbc",
+    "publishedAt": "2026-12-20T20:18:17.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "18f5db83e9c6",
+    "url": "https://www.lequipe.fr/Football/Actualites/Parti-de-strasbourg-l-ete-dernier-gary-o-neil-n-est-plus-l-entraineur-d-ipswich-town/1752358#at_medium=RSS_feeds",
+    "title": "Parti de Strasbourg l'été dernier, Gary O'Neil n'est plus l'entraîneur d'Ipswich Town",
+    "ko": "지난 여름 스트라스부르 떠난 오닐, 입스위치 감독직에서 물러나",
+    "source": "lequipe",
+    "publishedAt": "2026-12-20T20:54:31.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "19c2c9496b77",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/ipswich/detalhe/gary-o-neil-demitido-do-comando-tecnico-do-ipswich",
+    "title": "Gary O'Neil demitido do comando técnico do Ipswich",
+    "ko": "가레스 오닐, 입스위치 감독직서 경질",
+    "source": "record",
+    "publishedAt": "2026-12-20T21:20:44.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9bd088cf054e",
+    "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
+    "title": "O'Neil sacked by Ipswich as fear of Premier League relegation hots up",
+    "ko": "입스위치, 오닐 경질…프리미어리그 강등 위기 고조",
+    "source": "espn",
+    "publishedAt": "2026-12-20T22:29:14.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "96a2ae0966c0",
+    "url": "https://www.footballinsider247.com/premier-league-news/sean-dyche-in-pole-position-to-be-next-ipswich-town-manager-expert",
+    "title": "Sean Dyche 'in pole position' to be next Ipswich Town manager - Expert",
+    "ko": "딕 입스위치 감독 1순위 평가…전문가 전망",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-21T12:21:40.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "e70c66642b92",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+    "title": "England assistant Barry on Ipswich job shortlist",
+    "ko": "배리 잉글랜드 코치, 입스위치 감독 후보 명단 포함",
+    "source": "bbc",
+    "publishedAt": "2026-12-21T12:35:27.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "15baec5678ef",
+    "url": "https://www.thesun.co.uk/sport/41472581/ipswich-calendar-gary-oneil-premier-league-brentford/",
+    "title": "Ipswich slash price of 2027 calendar in awkward gaffe with sacked manager Gary O’Neil front and centre",
+    "ko": "입스위치, 해고된 게리 오닐 달력 가격 인하 논란",
+    "source": "sun",
+    "publishedAt": "2026-12-21T16:54:15.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rahman Osman",
+    "transfer": null
+   },
+   {
+    "id": "ed323b7fd040",
+    "url": "https://www.footballinsider247.com/premier-league-news/ipswich-town-working-on-landing-surprise-new-manager-expert",
+    "title": "Ipswich Town 'working on' landing 'surprise' new manager - Expert",
+    "ko": "입스위치, 깜짝 신임 감독 선임 작업 중이라는 전문가 보도",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-22T09:57:53.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "cc1e4e449210",
+    "url": "https://www.footballinsider247.com/premier-league-news/next-manager/anthony-barry-set-for-interview-as-hot-favourite-for-ipswich-job-emerges-expert",
+    "title": "Anthony Barry set for 'interview' as 'hot favourite' for Ipswich job emerges - Expert",
+    "ko": "입스위치 감독직 앤서니 배리 유력 후보로 떠올라",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-22T13:39:51.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "df50a68d13e0",
+    "url": "https://www.thesun.co.uk/sport/41482222/thomas-tuchel-ipswich-anthony-barry-gary-oneil/",
+    "title": "Betting suspended on next Ipswich manager in huge blow to England and Thomas Tuchel",
+    "ko": "입스위치 차기 감독 베팅 중단…토헬 잉글랜드 감독 변수 부각",
+    "source": "sun",
+    "publishedAt": "2026-12-22T15:21:36.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "James Graham",
+    "transfer": null
+   },
+   {
+    "id": "f2ca2032c65c",
+    "url": "https://www.mirror.co.uk/sport/football/news/anthony-barry-ipswich-england-tuchel-38005014",
+    "title": "Anthony Barry poised to join Ipswich in blow to Thomas Tuchel and England before Euro 2028",
+    "ko": "앤서니 배리, 입스위치 합류 임박…토마스 투헬과 잉글랜드에 타격",
+    "source": "mirror",
+    "publishedAt": "2026-12-22T19:17:59.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "John Cross",
+    "transfer": null
+   },
+   {
+    "id": "d5db549eaa82",
+    "url": "https://www.thesun.co.uk/sport/41485788/anthony-barry-verge-replacing-gary-oneil-ipswich-manager/",
+    "title": "Thomas Tuchel’s England No2 Anthony Barry on verge of replacing Gary O’Neil at Ipswich after entering advanced talks",
+    "ko": "앤서니 배리, 입스위치 감독 부임 임박…잉글랜드 코치 이탈 우려",
+    "source": "sun",
+    "publishedAt": "2026-12-22T19:21:34.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jack Rosser, Tom Barclay",
+    "transfer": null
+   },
+   {
+    "id": "7c8b75c2bd1e",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+    "title": "Ipswich close to appointing England assistant Barry",
+    "ko": "입스위치, 잉글랜드 코치 배리 선임 근접",
+    "source": "bbc",
+    "publishedAt": "2026-12-22T20:19:51.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "8233e0858ca9",
+    "url": "https://www.lequipe.fr/Football/Actualites/Un-adjoint-de-thomas-tuchel-sans-experience-de-n-1-aux-portes-de-la-premier-league-qui-est-anthony-barry-pressenti-pour-devenir-l-entraineur-d-ipswich-town/1752835#at_medium=RSS_feeds",
+    "title": "Un adjoint de Thomas Tuchel sans expérience de n°1 aux portes de la Premier League : qui est Anthony Barry, pressenti pour devenir l'entraîneur d'Ipswich Town ?",
+    "ko": "토마스 투헬 코치 앤서니 배리, 입스위치 감독 후보로 거론",
+    "source": "lequipe",
+    "publishedAt": "2026-12-23T07:13:58.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Timothée Thomas-Collignon",
+    "transfer": null
+   },
+   {
+    "id": "49103266b3bf",
+    "url": "https://www.footballinsider247.com/premier-league-news/anthony-barry-will-struggle-at-ipswich-town-after-what-ive-heard-expert",
+    "title": "Anthony Barry will 'struggle' at Ipswich Town after what I've heard - expert",
+    "ko": "배리, 입스위치에서 고전할 것이란 전문가 전망",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-23T11:21:16.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "7ead37f66d1d",
+    "url": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
+    "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
+    "ko": "입스위치, 베리와 신임 감독 합의 불발",
+    "source": "sky",
+    "publishedAt": "2026-12-24T11:55:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "639931fe6df3",
+    "url": "https://www.mirror.co.uk/sport/football/news/anthony-barry-ipswich-next-manager-38003610",
+    "title": "Ipswich make Anthony Barry U-turn in boost for Thomas Tuchel and England",
+    "ko": "입스위치, 앤서니 배리 선임 번복…튜헬·잉글랜드에 호재",
+    "source": "mirror",
+    "publishedAt": "2026-12-24T12:18:48.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ben Husband, Samuel Meade",
+    "transfer": null
+   },
+   {
+    "id": "03ef7ff55f3d",
+    "url": "https://www.lequipe.fr/Football/Actualites/Anthony-barry-privilegie-son-poste-d-entraineur-adjoint-de-thomas-tuchel-avec-l-angleterre-et-ne-rejoindra-finalement-pas-ipswich-town/1753059#at_medium=RSS_feeds",
+    "title": "Anthony Barry privilégie son poste d'entraîneur adjoint de Thomas Tuchel avec l'Angleterre et ne rejoindra finalement pas Ipswich Town",
+    "ko": "앤서니 배리, 입스위치 대신 잉글랜드 코치직 유지",
+    "source": "lequipe",
+    "publishedAt": "2026-12-24T12:23:32.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "6a2f7c9f2028",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+    "title": "Barry to remain with England as Ipswich move off",
+    "ko": "배리, 입스위치 이적 무산…잉글랜드 코치직 유지",
+    "source": "bbc",
+    "publishedAt": "2026-12-24T12:59:24.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "6447195b0506",
+    "url": "https://www.thesun.co.uk/sport/41499250/anthony-barry-rejects-ipswich-england-thomas-tuchel-pereira-corberan/",
+    "title": "Anthony Barry TURNS DOWN Ipswich job with England No 2 set to stay with Tuchel as he waits for something bigger",
+    "ko": "바리, 입스위치 감독직 고사…잉글랜드 코치는 더 큰 기회 기다리며 투헬 곁에 남을 듯",
+    "source": "sun",
+    "publishedAt": "2026-12-24T13:02:39.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Kostas Lianos",
+    "transfer": null
+   },
+   {
+    "id": "13cbb78b54a7",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o?at_medium=RSS&at_campaign=rss",
+    "title": "Performance made me proud - Ipswich caretaker head coach Aluko",
+    "ko": "입스위치 임시 감독 알루코, 경기 내용에 자부심",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T18:08:37.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "208b518226fa",
+    "url": "https://www.footballinsider247.com/premier-league-news/next-manager/cedric-kipre-set-for-boost-as-ipswich-in-advanced-talks-with-new-manager",
+    "title": "Cedric Kipre set for boost as Ipswich in 'advanced talks' with new manager",
+    "ko": "입스위치, 신임 감독과 협상 진전 속 키프레 반등 기대",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-28T13:11:29.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "키프레"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "1aa42324882e",
+    "url": "https://www.thesun.co.uk/sport/41533302/ipswich-target-carlos-corberan-manager/",
+    "title": "Ipswich closing in on appointment of Carlos Corberan as next manager after Anthony Barry move collapsed",
+    "ko": "입스위치, 앤서니 배리 이적 무산 후 카를로스 코베란 감독 선임 임박",
+    "source": "sun",
+    "publishedAt": "2026-12-28T14:43:09.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jack Rosser",
     "transfer": null
    }
   ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.96,
-  "topTier": 2,
+  "recentSources": 2,
+  "sourceCount": 9,
+  "score": 1.04,
+  "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [],
   "transfer": null,
   "firstReport": {
-   "name": "Chronicle Live (뉴캐슬)",
-   "source": "chronicle",
-   "at": "2026-12-28T12:00:00.000Z",
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-12-17T12:50:33.000Z",
    "viaQuote": false
   },
-  "headline": "Ex-Premier League chief sends Newcastle new PIF warning amid stadium decision - 'I am pretty clear'"
+  "headline": "Performance made me proud - Ipswich caretaker head coach Aluko"
  },
  {
-  "slug": "alvarez-injury",
+  "slug": "fink-ksc-appointment",
   "mode": "llm",
-  "titleKo": "알바레스 복귀 일정 차질",
-  "createdAt": "2026-12-28T11:55:45.000Z",
-  "updatedAt": "2026-12-28T11:55:45.000Z",
-  "category": "injury",
+  "titleKo": "KSC 신임 감독 핑크 선임",
+  "createdAt": "2026-12-23T11:18:52.000Z",
+  "updatedAt": "2026-12-28T14:40:14.000Z",
+  "category": "manager",
   "stage": null,
   "clubs": [
-   "atletico"
+   "chelsea"
   ],
   "players": [
-   "훌리안 알바레스"
+   "펜더스"
   ],
   "sig": [
-   "julián"
+   "ksc",
+   "trainer",
+   "fink",
+   "senft"
   ],
   "articles": [
    {
-    "id": "7cdb2ede84b4",
-    "url": "https://as.com/futbol/primera/simeone-recupera-a-julian-los-virus-trastocan-los-regresos-f202612-n/",
-    "title": "Simeone recupera a Julián; los virus trastocan los regresos",
-    "ko": "시메오네, 훌리안 복귀 준비…바이러스로 복귀 일정 흔들",
-    "source": "as",
-    "publishedAt": "2026-12-28T11:55:45.000Z",
-    "credited": null,
-    "clubs": [
-     "atletico"
-    ],
-    "category": "injury",
-    "stage": null,
-    "players": [
-     "훌리안 알바레스"
-    ],
-    "playerTags": [
-     "julian-alvarez"
-    ],
-    "author": "Sergio Picos",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.94,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "julian-alvarez"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "AS",
-   "source": "as",
-   "at": "2026-12-28T11:55:45.000Z",
-   "viaQuote": false
-  },
-  "headline": "Simeone recupera a Julián; los virus trastocan los regresos"
- },
- {
-  "slug": "northern-ireland-player-death-incident",
-  "mode": "llm",
-  "titleKo": "북아일랜드 선수 사망",
-  "createdAt": "2026-12-28T11:52:30.000Z",
-  "updatedAt": "2026-12-28T11:52:30.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [],
-  "articles": [
-   {
-    "id": "6bde2256c74e",
-    "url": "https://www.record.pt/internacional/detalhe/futebolista-norte-irlandes-morre-aos-25-anos",
-    "title": "Futebolista norte-irlandês morre aos 25 anos",
-    "ko": "북아일랜드 선수, 25세에 사망",
-    "source": "record",
-    "publishedAt": "2026-12-28T11:52:30.000Z",
+    "id": "923ffa1f7d1c",
+    "url": "https://www.kicker.de/neuer-ksc-trainer-bestaetigt-fink-folgt-auf-senft-1283787/artikel#omrss",
+    "title": "Neuer KSC-Trainer bestätigt: Fink folgt auf Senft",
+    "ko": "KSC 신임 감독 핑크 선임 확정, 젠프트 후임",
+    "source": "kicker",
+    "publishedAt": "2026-12-23T11:18:52.000Z",
     "credited": null,
     "clubs": [],
-    "category": "other",
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4fa396c8da50",
+    "url": "https://www.kicker.de/als-fink-fuer-den-ksc-die-bayern-aus-dem-pokal-schoss-1283886/video#omrss",
+    "title": "Als Fink für den KSC die Bayern aus dem Pokal schoss",
+    "ko": "핑크, KSC 시절 바이에른 뮌헨 상대 컵 대결 승리 회고",
+    "source": "kicker",
+    "publishedAt": "2026-12-23T13:33:15.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "bd931701388e",
+    "url": "https://www.hln.be/voetbal/thorsten-fink-ex-racing-genk-en-stvv-heeft-nieuwe-uitdaging-beet-bij-duitse-tweedeklasser-mike-penders-verlengt-contract-bij-chelsea-tot-2033~a42e00ca/",
+    "title": "Thorsten Fink (ex-Racing Genk en STVV) heeft nieuwe uitdaging beet bij Duitse tweedeklasser - Mike Penders verlengt contract bij Chelsea tot 2033",
+    "ko": "핑크, 독일 2부 팀 새 도전 확정, 펜더스 첼시와 2033년까지 재계약",
+    "source": "hln",
+    "publishedAt": "2026-12-25T08:36:00.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "펜더스"
+    ],
+    "playerTags": [],
+    "author": "Redactie",
+    "transfer": null
+   },
+   {
+    "id": "add82edf9420",
+    "url": "https://www.kicker.de/der-ksc-ist-mir-im-herzen-geblieben-fink-sendet-erste-botschaft-1284625/artikel#omrss",
+    "title": "\"Der KSC ist mir im Herzen geblieben\": Fink sendet erste Botschaft",
+    "ko": "핑크, KSC 감독 취임 후 첫 메시지 전달",
+    "source": "kicker",
+    "publishedAt": "2026-12-28T14:40:14.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
     "stage": null,
     "players": [],
     "playerTags": [],
@@ -139,27 +643,1451 @@
    }
   ],
   "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.92,
+  "sourceCount": 2,
+  "score": 1.94,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [],
   "transfer": null,
   "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-28T11:52:30.000Z",
+   "name": "키커",
+   "source": "kicker",
+   "at": "2026-12-23T11:18:52.000Z",
    "viaQuote": false
   },
-  "headline": "Futebolista norte-irlandês morre aos 25 anos"
+  "headline": "\"Der KSC ist mir im Herzen geblieben\": Fink sendet erste Botschaft"
+ },
+ {
+  "slug": "man-utd-affairs-relegation-odds",
+  "mode": "llm",
+  "titleKo": "맨유 강등 가능성 경고",
+  "createdAt": "2026-12-14T18:37:21.000Z",
+  "updatedAt": "2026-12-28T14:15:20.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-utd",
+   "arsenal",
+   "man-city"
+  ],
+  "players": [
+   "포체티노",
+   "브루노 페르난데스",
+   "페르난데스",
+   "세네 라멘스",
+   "람멘스",
+   "틸레망스"
+  ],
+  "sig": [
+   "championship"
+  ],
+  "articles": [
+   {
+    "id": "2585e614f271",
+    "url": "https://www.lequipe.fr/Football/Actualites/Manchester-united-va-t-il-descendre-en-championship-ce-que-disent-les-statistiques-des-chances-de-maintien-en-premier-league-des-red-devils/1750961#at_medium=RSS_feeds",
+    "title": "Manchester United va-t-il descendre en Championship ? Ce que disent les statistiques des chances de maintien en Premier League des Red Devils",
+    "ko": "맨유, 챔피언십 강등까지 갈 수 있을까…통계로 본 잔류 가능성",
+    "source": "lequipe",
+    "publishedAt": "2026-12-14T18:37:21.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Elio Bono",
+    "transfer": null
+   },
+   {
+    "id": "10ffd64082c7",
+    "url": "https://www.dailystar.co.uk/sport/football/man-utd-face-bleak-relegation-37979627",
+    "title": "Man Utd face bleak relegation reality THIRTY sides have failed to overcome",
+    "ko": "맨유, 강등 가능성 암울…30개 팀이 넘지 못한 현실",
+    "source": "star",
+    "publishedAt": "2026-12-15T11:48:01.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Meade",
+    "transfer": null
+   },
+   {
+    "id": "aea288bf97c5",
+    "url": "https://www.thesun.co.uk/sport/41399475/man-united-relegation-vote/",
+    "title": "Are Man United going to get relegated this season? VOTE NOW",
+    "ko": "맨유 올 시즌 강등될까? 독자 투표 진행",
+    "source": "sun",
+    "publishedAt": "2026-12-15T15:22:51.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Emma Conaghan",
+    "transfer": null
+   },
+   {
+    "id": "e8b81d971228",
+    "url": "https://www.thesun.co.uk/sport/41400103/patrice-evra-wants-man-utd-relegation-glazers-sale/",
+    "title": "Man Utd legend Patrice Evra admits he WANTS club to be relegated – and reveals how it could do them good",
+    "ko": "에브라, 맨유 강등을 바란다고 인정하며 이유 설명",
+    "source": "sun",
+    "publishedAt": "2026-12-15T15:58:41.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tony Robertson",
+    "transfer": null
+   },
+   {
+    "id": "8650e1bdae99",
+    "url": "https://www.thesun.co.uk/sport/41409146/baba-vanga-predicts-manchester-united-relegation/",
+    "title": "Britain’s Baba Vanga predicts Manchester United WILL get relegated – but there’s a silver lining for the Red Devils",
+    "ko": "바바 반가, 맨유 강등 예언…구단에도 위안 요소 있다는 보도",
+    "source": "sun",
+    "publishedAt": "2026-12-16T17:16:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Sam Creed",
+    "transfer": null
+   },
+   {
+    "id": "6ac689feaef1",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+    "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+    "ko": "맨유 일부 팬들이 강등을 바라는 이유 분석",
+    "source": "bbc",
+    "publishedAt": "2026-12-18T08:13:49.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "76bfba62752f",
+    "url": "https://www.thesun.co.uk/sport/41442903/man-utd-relegation-mauricio-pochettino-troy-deeney-arsenal/",
+    "title": "Man Utd’s players don’t have the mentality to stay up and Poch doesn’t seem to understand quite how bad the situation is",
+    "ko": "맨유 선수들, 강등권 탈출 정신력 부족…포체티노 상황 인식 의문",
+    "source": "sun",
+    "publishedAt": "2026-12-19T10:42:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "포체티노"
+    ],
+    "playerTags": [],
+    "author": "Troy Deeney",
+    "transfer": null
+   },
+   {
+    "id": "eff7eac57571",
+    "url": "https://www.mirror.co.uk/sport/football/news/three-reasons-man-utd-can-37995000",
+    "title": "Three reasons Man Utd can avoid the drop and three more that could end in relegation",
+    "ko": "맨유 강등 회피 가능성과 강등 시나리오 세 가지씩 분석",
+    "source": "mirror",
+    "publishedAt": "2026-12-19T16:07:54.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Samuel Meade",
+    "transfer": null
+   },
+   {
+    "id": "d35e8ca0662d",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/neville-afasta-descida-do-man-united-la-para-marco-ou-abril-vai-comecar-a-sair-disto-o-que-e-ridiculo",
+    "title": "Neville descarta descida do Man. United: «Lá para março ou abril vai começar a sair disto, o que é ridículo»",
+    "ko": "네빌 \"맨유 강등 가능성 없다…3~4월쯤 상황 나아질 것\"",
+    "source": "record",
+    "publishedAt": "2026-12-20T15:12:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "e19fc775bc6a",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-next-five-fixtures-35082353",
+    "title": "Man United's next five fixtures compared to relegation rivals after Arsenal loss",
+    "ko": "맨유, 아스널전 패배 후 강등권 경쟁팀과 남은 일정 비교",
+    "source": "men",
+    "publishedAt": "2026-12-20T18:24:39.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mikael McKenzie",
+    "transfer": null
+   },
+   {
+    "id": "d14db6183b08",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+    "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+    "ko": "맨유, 크리스마스 시점 최하위…역사가 말하는 것",
+    "source": "bbc",
+    "publishedAt": "2026-12-20T18:53:52.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "1b80af68463a",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/it-wont-happen-bruno-fernandes-35081754",
+    "title": "'It won't happen' - Bruno Fernandes comes out fighting after Manchester United defeat to Arsenal",
+    "ko": "브루노 페르난데스, 맨유 아스널전 패배 후 \"강등은 없다\"",
+    "source": "men",
+    "publishedAt": "2026-12-20T19:02:16.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "arsenal"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "브루노 페르난데스"
+    ],
+    "playerTags": [
+     "bruno-fernandes"
+    ],
+    "author": "Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "8459a34d3115",
+    "url": "https://www.skysports.com/football/news/12040/13626270/bruno-fernandes-insists-relegation-wont-happen-to-man-utd-despite-club-being-bottom-of-table-at-christmas",
+    "title": "Fernandes says relegation 'won't happen' to Man Utd",
+    "ko": "페르난데스 \"맨유 강등은 일어나지 않을 것\"",
+    "source": "sky",
+    "publishedAt": "2026-12-20T19:03:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "페르난데스"
+    ],
+    "playerTags": [
+     "enzo-fernandez",
+     "bruno-fernandes"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "0b1ee2189f4c",
+    "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-manutd-premier-league-37997648",
+    "title": "Bruno Fernandes dismisses Man Utd relegation fears despite being bottom at Christmas",
+    "ko": "브루노, 크리스마스 최하위에도 강등 우려 일축",
+    "source": "mirror",
+    "publishedAt": "2026-12-20T19:06:20.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "브루노 페르난데스"
+    ],
+    "playerTags": [
+     "bruno-fernandes"
+    ],
+    "author": "Samuel Meade",
+    "transfer": null
+   },
+   {
+    "id": "754d46af0066",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/man-united-passa-o-natal-em-ultimo-96-anos-depois-e-precisa-de-repetir-milagre-do-wolves-de-lopetegui",
+    "title": "Man. United passa o Natal em último 90 anos depois e precisa de repetir milagre do Wolves de... Lopetegui",
+    "ko": "맨유, 지난 90년 만에 크리스마스 최하위…기적 필요",
+    "source": "record",
+    "publishedAt": "2026-12-20T19:10:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "59509c352e44",
+    "url": "https://www.dailystar.co.uk/sport/football/bruno-fernandes-makes-man-utd-37997754",
+    "title": "Bruno Fernandes makes Man Utd relegation admission with Red Devils bottom at Christmas",
+    "ko": "브루노 페르난데스, 크리스마스 앞두고 맨유 강등 가능성 인정",
+    "source": "star",
+    "publishedAt": "2026-12-20T20:20:46.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "브루노 페르난데스"
+    ],
+    "playerTags": [
+     "bruno-fernandes"
+    ],
+    "author": "Will Schofield, Tom Victor",
+    "transfer": null
+   },
+   {
+    "id": "055c0c0321c6",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-you-agree-bruno-fernandes-35082836",
+    "title": "POLL: Do you agree with Bruno Fernandes that Manchester United definitely won't get relegated?",
+    "ko": "브루노 페르난데스의 맨유 강등 불가 발언에 독자 의견 여론조사",
+    "source": "men",
+    "publishedAt": "2026-12-20T21:07:19.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "브루노 페르난데스"
+    ],
+    "playerTags": [
+     "bruno-fernandes"
+    ],
+    "author": "Ross Jackson",
+    "transfer": null
+   },
+   {
+    "id": "58301783392e",
+    "url": "https://www.thesun.co.uk/sport/41463723/fernandes-vows-man-utd-avoid-relegation/",
+    "title": "‘It won’t happen to us’ – Fernandes vows Man Utd will NOT get relegated despite horror stats suggesting they’re doomed",
+    "ko": "브루노 페르난데스, 맨유 강등 우려 일축…“그런 일은 없다”",
+    "source": "sun",
+    "publishedAt": "2026-12-20T21:18:17.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "브루노 페르난데스"
+    ],
+    "playerTags": [
+     "bruno-fernandes"
+    ],
+    "author": "Samuel Luckhurst, Daisy Redhead",
+    "transfer": null
+   },
+   {
+    "id": "51ab5cc5402d",
+    "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+    "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
+    "ko": "맨유, 크리스마스 시점 리그 최하위…강등 우려 고조",
+    "source": "espn",
+    "publishedAt": "2026-12-20T22:29:14.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Mark Ogden",
+    "transfer": null
+   },
+   {
+    "id": "8037b613cbbc",
+    "url": "https://www.lequipe.fr/Football/Actualites/Dernier-de-premier-league-a-noel-manchester-united-est-il-en-danger/1752412#at_medium=RSS_feeds",
+    "title": "Dernier de Premier League à Noël, une garantie de relégation pour Manchester United ? Les contre-exemples sont rares, mais...",
+    "ko": "크리스마스에 프리미어리그 꼴찌 맨유, 강등 가능성은?",
+    "source": "lequipe",
+    "publishedAt": "2026-12-20T23:18:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "2ce9f029b152",
+    "url": "https://www.kicker.de/manuniteds-wunschzettel-wie-oft-rettete-sich-ein-weihnachts-schlusslicht-1283106/artikel#omrss",
+    "title": "ManUniteds Wunschzettel: Wie oft rettete sich ein Weihnachts-Schlusslicht?",
+    "ko": "맨유의 꿈의 목록…최하위 팀은 얼마나 자주 살아남았나",
+    "source": "kicker",
+    "publishedAt": "2026-12-21T06:47:01.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "87fc454e1799",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-united-transfers-relegation-christmas-37999287",
+    "title": "Bottom at Christmas with transfer issues - history says Man Utd need a miracle to stay up",
+    "ko": "이적 문제 속 맨유, 잔류 위해 기적 필요하다는 역사적 분석",
+    "source": "mirror",
+    "publishedAt": "2026-12-21T14:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "John Cross",
+    "transfer": null
+   },
+   {
+    "id": "5e5c7e1913de",
+    "url": "https://www.dailystar.co.uk/sport/football/manchester-united-relegation-clause-wage-38002741",
+    "title": "Man Utd face nightmare £302m bill if relegated from Premier League",
+    "ko": "맨유, 강등 시 3억 200만 파운드 청구서 위기",
+    "source": "star",
+    "publishedAt": "2026-12-22T11:27:35.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "James Whaling, Cameron Winstanley",
+    "transfer": null
+   },
+   {
+    "id": "ead95a11b220",
+    "url": "https://www.thesun.co.uk/sport/41486886/man-utd-alex-stepney-senne-lammens-lost-authority-relegation/",
+    "title": "Iconic Man Utd goalie claims Senne Lammens has ‘lost his authority’ and makes bold offer to avoid ‘disaster’ relegation",
+    "ko": "맨유 전설 골키퍼, 세네 라멘스 \"권위 잃었다\" 주장",
+    "source": "sun",
+    "publishedAt": "2026-12-22T22:38:03.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "세네 라멘스"
+    ],
+    "playerTags": [],
+    "author": "Ken Lawrence",
+    "transfer": null
+   },
+   {
+    "id": "44596f7c4d97",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+    "title": "'What happened to us can happen today' - Man Utd's relegation warning",
+    "ko": "\"우리에게 일어난 일이 오늘도 일어날 수 있다\" - 맨유 강등 경고",
+    "source": "bbc",
+    "publishedAt": "2026-12-23T06:57:24.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "76498b6bd780",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-premier-league-relegation-35097831",
+    "title": "Man United told relegation moment of no return - and it's sooner than feared",
+    "ko": "맨유, 강등 전환점 임박 경고…예상보다 빨라",
+    "source": "men",
+    "publishedAt": "2026-12-23T15:50:16.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jack Flintham",
+    "transfer": null
+   },
+   {
+    "id": "9c6dfb5d879c",
+    "url": "https://www.thesun.co.uk/sport/41496373/senne-lammens-man-utd-relegation-warning-admission/",
+    "title": "Senne Lammens fires Man Utd relgation warning and admits situation is ‘very drastic’ with Red Devils bottom at Christmas",
+    "ko": "람멘스 '맨유 강등 경고'…크리스마스 바닥권에 '상황 매우 심각'",
+    "source": "sun",
+    "publishedAt": "2026-12-23T22:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "람멘스"
+    ],
+    "playerTags": [],
+    "author": "Katherine Walsh",
+    "transfer": null
+   },
+   {
+    "id": "d3f9451e67f5",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/fire-sale-glazers-view-ticket-35094426",
+    "title": "Fire sale, Glazers' view and ticket prices - How much relegation will cost Manchester United",
+    "ko": "맨유 강등 시 비용 분석: 자산 매각, 글레이저 가문 입장, 티켓 가격",
+    "source": "men",
+    "publishedAt": "2026-12-24T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "536b4ee89bcc",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utds-doomsday-relegation-scenario-38010671",
+    "title": "Man Utd's doomsday relegation scenario including fire sale, more debt and Glazer reality",
+    "ko": "맨유 강등 시나리오…헐값 매각·부채 증가 우려",
+    "source": "mirror",
+    "publishedAt": "2026-12-24T12:57:55.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "e6f72fb36beb",
+    "url": "https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
+    "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
+    "ko": "맨유, 레스터처럼 최하위권 추락…리그 바닥에서 반전 과정",
+    "source": "sky",
+    "publishedAt": "2026-12-24T13:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "791d00ff0c0d",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-gives-latest-thoughts-35100052",
+    "title": "Mauricio Pochettino gives latest thoughts on Manchester United's survival chances",
+    "ko": "포체티노, 맨유 잔류 가능성에 대한 최근 생각 밝혀",
+    "source": "men",
+    "publishedAt": "2026-12-24T14:32:35.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "4c2aaeac79b3",
+    "url": "https://www.dailystar.co.uk/sport/football/what-would-happen-man-utd-38012341",
+    "title": "What would happen if Man Utd are relegated - collapse, fire sale and debt crisis",
+    "ko": "맨유 강등 시 붕괴·헐값 매각·부채 위기 시나리오",
+    "source": "star",
+    "publishedAt": "2026-12-25T09:52:57.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "ed96e12dc495",
+    "url": "https://www.hln.be/voetbal/het-is-waanzin-britse-analist-over-de-degradatiezorgen-van-manchester-united-en-het-loodzware-schema-van-youri-tielemans-en-senne-lammens~affc2dca/",
+    "title": "“Het is waanzin”: Britse analist over de degradatiezorgen van Manchester United en het loodzware schema van Youri Tielemans en Senne Lammens",
+    "ko": "영국 분석가, 맨유 강등 위기와 틸레망스·레머스의 살인적 일정 지적",
+    "source": "hln",
+    "publishedAt": "2026-12-25T10:07:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "틸레망스",
+     "람멘스"
+    ],
+    "playerTags": [],
+    "author": "Redactie",
+    "transfer": null
+   },
+   {
+    "id": "6f8292129bdd",
+    "url": "https://www.lequipe.fr/Football/Article/United-dernier-du-championnat-city-sous-la-menace-de-sanctions-a-manchester-le-boxing-day-de-l-angoisse/1753112#at_medium=RSS_feeds",
+    "title": "United dernier du Championnat, City sous la menace de sanctions : à Manchester, le Boxing Day de l'angoisse",
+    "ko": "맨유 리그 최하위, 맨시티는 제재 위협 속 박싱데이 맞이",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T10:05:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Damien Degorre",
+    "transfer": null
+   },
+   {
+    "id": "f2589f202fe0",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/manchester-united-derrocada-para-o-championship-daria-origem-a-um-autentico-abismo-financeiro",
+    "title": "Manchester United: \"derrocada\" para o Championship daria origem a um autêntico 'abismo' financeiro",
+    "ko": "맨유, 챔피언십 강등 시 재정 붕괴 우려",
+    "source": "record",
+    "publishedAt": "2026-12-27T10:05:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "e41f044df53b",
+    "url": "https://www.thesun.co.uk/sport/41533089/man-utd-arsenal-supercomputer-premier-league-table/",
+    "title": "Man Utd to SURVIVE relegation fight predicts supercomputer but will Arsenal retain title after Palace slip-up?",
+    "ko": "슈퍼컴퓨터 예측, 맨유 강등 탈출 전망",
+    "source": "sun",
+    "publishedAt": "2026-12-28T14:15:20.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "arsenal"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Charlie Gordon",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 11,
+  "score": 0.54,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "bruno-fernandes",
+   "enzo-fernandez"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-14T18:37:21.000Z",
+   "viaQuote": false
+  },
+  "headline": "'What happened to us can happen today' - Man Utd's relegation warning"
+ },
+ {
+  "slug": "havertz-gyokeres-relationship",
+  "mode": "llm",
+  "titleKo": "하베르츠·요케레스 갈등, 아르테타 고민",
+  "createdAt": "2026-12-28T13:52:27.000Z",
+  "updatedAt": "2026-12-28T13:52:27.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "arsenal"
+  ],
+  "players": [
+   "하베르츠",
+   "요케레스"
+  ],
+  "sig": [
+   "gyökeres",
+   "moment"
+  ],
+  "articles": [
+   {
+    "id": "7543caec2db9",
+    "url": "https://www.kicker.de/havertz-sorgt-fuer-bitteren-gyoekeres-moment-und-laesst-arteta-hadern-1284608/artikel#omrss",
+    "title": "Havertz sorgt für bitteren Gyökeres-Moment - und lässt Arteta hadern",
+    "ko": "하베르츠, 요케레스와 교체 장면 연출…아르테타 불만",
+    "source": "kicker",
+    "publishedAt": "2026-12-28T13:52:27.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "하베르츠",
+     "요케레스"
+    ],
+    "playerTags": [
+     "viktor-gyokeres"
+    ],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.69,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "viktor-gyokeres"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "키커",
+   "source": "kicker",
+   "at": "2026-12-28T13:52:27.000Z",
+   "viaQuote": false
+  },
+  "headline": "Havertz sorgt für bitteren Gyökeres-Moment - und lässt Arteta hadern"
+ },
+ {
+  "slug": "man-utd-affairs-january-transfer-plan",
+  "mode": "llm",
+  "titleKo": "맨유 1월 이적시장 계획",
+  "createdAt": "2026-12-22T08:30:51.000Z",
+  "updatedAt": "2026-12-28T13:46:57.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [
+   "달롯",
+   "매과이어",
+   "마테타"
+  ],
+  "sig": [
+   "state"
+  ],
+  "articles": [
+   {
+    "id": "fb0eee6381c3",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-news-latest-38001962",
+    "title": "Man Utd's stunning starting XI after January window with £229m transfers approved",
+    "ko": "맨유, 1월 이적시장 후 선발 라인업 구상 공개",
+    "source": "mirror",
+    "publishedAt": "2026-12-22T08:30:51.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "done",
+    "players": [],
+    "playerTags": [],
+    "author": "Mikael McKenzie",
+    "transfer": null
+   },
+   {
+    "id": "91f68aa82b50",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-something-up-sleeve-35089310",
+    "title": "Manchester United have something up their sleeve for the January transfer window",
+    "ko": "맨유, 1월 이적시장에 숨겨둔 카드 준비",
+    "source": "men",
+    "publishedAt": "2026-12-22T13:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "2448f1ed0ee0",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfers-chido-obi-38004225",
+    "title": "Man Utd make double January transfer window decision with striker poised to leave",
+    "ko": "맨유, 1월 이적시장 두 건 결정…공격수 이적 임박",
+    "source": "mirror",
+    "publishedAt": "2026-12-22T15:35:27.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "agreement",
+    "players": [],
+    "playerTags": [],
+    "author": "Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "8769b5ccd83a",
+    "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-january-transfer-news-38004790",
+    "title": "Man Utd January transfers: State of play with three stars targeted and six ready to leave",
+    "ko": "맨유 1월 이적 현황, 표적 3명과 이적 대기 6명 정리",
+    "source": "mirror",
+    "publishedAt": "2026-12-22T18:56:56.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Felix Keith",
+    "transfer": null
+   },
+   {
+    "id": "54ed7d96b996",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-window-amad-35093786",
+    "title": "Man United have given 7 stars January transfer green lights for £143million boost",
+    "ko": "맨유, 선수 7명 1월 이적 허가로 1억 4300만 파운드 확보 기회",
+    "source": "men",
+    "publishedAt": "2026-12-23T05:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Ben Crawford",
+    "transfer": null
+   },
+   {
+    "id": "a9511e0cd4ae",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-live-35105512",
+    "title": "Man United transfer news LIVE: Target responds as Mauricio Pochettino makes decisive call",
+    "ko": "맨유 이적 라이브: 포체티노의 결정적 발언에 타깃 반응",
+    "source": "men",
+    "publishedAt": "2026-12-26T08:27:06.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Scott Trotter",
+    "transfer": null
+   },
+   {
+    "id": "824f96ad5dcf",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-mauricio-pochettino-35106603",
+    "title": "Man United can save millions in transfer window with three players",
+    "ko": "맨유, 이적시장에서 세 선수 정리하면 수백만 파운드 절약 가능",
+    "source": "men",
+    "publishedAt": "2026-12-26T14:16:33.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Scott Trotter",
+    "transfer": null
+   },
+   {
+    "id": "3095635438c9",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-mauricio-pochettino-told-manchester-35105592",
+    "title": "What Mauricio Pochettino told Manchester United players during January transfer meeting",
+    "ko": "포체티노, 1월 이적시장 앞두고 맨유 선수들과 회의 내용 공개",
+    "source": "men",
+    "publishedAt": "2026-12-26T14:31:05.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "1c6f059c1878",
+    "url": "https://www.thesun.co.uk/sport/41509212/pochettino-warns-man-utd-transfer-market-mateta/",
+    "title": "Pochettino says Man Utd need to act quickly in transfer market as he targets signings who can make instant impact",
+    "ko": "포체티노, 맨유 즉시 전력 될 영입 타깃 밝혀",
+    "source": "sun",
+    "publishedAt": "2026-12-26T15:28:58.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Martin Blackburn",
+    "transfer": null
+   },
+   {
+    "id": "4b4572f487c6",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+    "ko": "포체티노, 맨유 선수들에게 이적설 무시 주문",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T15:56:53.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "2e5cf6190b3b",
+    "url": "https://www.kicker.de/united-coach-pochettino-ueber-moegliche-winter-transfers-natuerlich-bemuehen-wir-uns-1284335/video#omrss",
+    "title": "United-Coach Pochettino über mögliche Winter-Transfers: \"Natürlich bemühen wir uns\"",
+    "ko": "포체티노, 겨울 이적 추진 \"당연히 노력 중\"",
+    "source": "kicker",
+    "publishedAt": "2026-12-27T10:02:59.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "3758e2bbc8c3",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-first-transfer-window-35109530",
+    "title": "Manchester United's first transfer window decision is their easiest after Nottingham Forest win",
+    "ko": "맨유, 노팅엄전 승리로 1월 이적시장 첫 결정 쉬워져",
+    "source": "men",
+    "publishedAt": "2026-12-27T18:40:41.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "31261ac2dbc1",
+    "url": "https://www.footballinsider247.com/manchester-united/mauricio-pochettino-cannot-fall-for-diogo-dalot-trap-92-man-united-alternative-is-key",
+    "title": "Mauricio Pochettino cannot fall for Diogo Dalot trap, 92% Man United alternative is key",
+    "ko": "포체티노, 달롯 대체 자원 찾기…맨유 92% 대안 핵심",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-27T20:42:18.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "달롯"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4be704f7e934",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-maguire-35110034",
+    "title": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
+    "ko": "맨유, 해리 매과이어 대체자로 2500만 파운드 선수 점찍어",
+    "source": "men",
+    "publishedAt": "2026-12-28T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "매과이어"
+    ],
+    "playerTags": [],
+    "author": "Mikael McKenzie",
+    "transfer": null
+   },
+   {
+    "id": "ece6e69ccb9d",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-make-january-transfer-35110540",
+    "title": "Manchester United make January transfer decision as player Mauricio Pochettino loves forces rethink",
+    "ko": "맨유, 포체티노 관련 1월 이적 결정…선수 반응이 재검토 변수",
+    "source": "men",
+    "publishedAt": "2026-12-28T11:03:54.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "8b21f84e1a79",
+    "url": "https://www.dailystar.co.uk/sport/football/man-utd-january-transfers-ineos-38017767",
+    "title": "Man Utd 'could agree three deals before January' as Pochettino looks to avoid the drop",
+    "ko": "맨유, 1월 전 3건 영입 가능성…포체티노 강등 회피 목표",
+    "source": "star",
+    "publishedAt": "2026-12-28T13:34:08.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Archie Griggs, Will Schofield",
+    "transfer": null
+   },
+   {
+    "id": "210c8d7536d4",
+    "url": "https://www.thesun.co.uk/sport/41532474/man-utd-line-up-january-transfer-window-mateta-stones/",
+    "title": "How Man Utd could line up at end of January transfer window with Mateta up front and forgotten England star in defence",
+    "ko": "맨유, 1월 이적시장 후 선발 구상…마테타 공격 배치 가능성",
+    "source": "sun",
+    "publishedAt": "2026-12-28T13:46:57.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "마테타"
+    ],
+    "playerTags": [],
+    "author": "Oli Gamp",
+    "transfer": null
+   }
+  ],
+  "recentSources": 3,
+  "sourceCount": 7,
+  "score": 1.49,
+  "topTier": 1,
+  "stageHistory": [
+   {
+    "id": "fb0eee6381c3",
+    "at": "2026-12-22T08:30:51.000Z",
+    "source": "mirror",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Mirror",
+   "source": "mirror",
+   "at": "2026-12-22T08:30:51.000Z",
+   "viaQuote": false
+  },
+  "headline": "Pochettino wants Man Utd players to ignore transfer rumours"
+ },
+ {
+  "slug": "frimpong-discipline",
+  "mode": "llm",
+  "titleKo": "프림퐁 속임수 논란",
+  "createdAt": "2026-12-28T13:24:08.000Z",
+  "updatedAt": "2026-12-28T13:24:08.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "liverpool"
+  ],
+  "players": [
+   "프림퐁"
+  ],
+  "sig": [
+   "jeremie",
+   "frimpong"
+  ],
+  "articles": [
+   {
+    "id": "b6ab4dd77a56",
+    "url": "https://www.footballinsider247.com/liverpool/ex-refs-chief-blasts-cheating-jeremie-frimpong-as-liverpool-footage-re-analysed",
+    "title": "Ex-refs chief blasts 'cheating' Jeremie Frimpong as Liverpool footage re-analysed",
+    "ko": "전 심판장, 리버풀 영상 재분석 후 프림퐁 '속임수' 비판",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-28T13:24:08.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "프림퐁"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.47,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-28T13:24:08.000Z",
+   "viaQuote": false
+  },
+  "headline": "Ex-refs chief blasts 'cheating' Jeremie Frimpong as Liverpool footage re-analysed"
+ },
+ {
+  "slug": "diallo-sunderland-transfer",
+  "mode": "llm",
+  "titleKo": "아마드 디알로 선덜랜드 이적설",
+  "createdAt": "2026-12-28T10:47:22.000Z",
+  "updatedAt": "2026-12-28T12:45:33.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [
+   "아마드 디알로"
+  ],
+  "sig": [
+   "diallo",
+   "sunderland"
+  ],
+  "articles": [
+   {
+    "id": "9b74290628ea",
+    "url": "https://www.footballinsider247.com/sunderland/transfers/amad-diallo-to-sunderland-takes-twist-as-man-united-in-contact-with-clubs",
+    "title": "Amad Diallo to Sunderland takes twist as Man United in contact with clubs",
+    "ko": "아마드 디알로, 선덜랜드行 가능성…맨유도 클럽들과 접촉",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-28T10:47:22.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "아마드 디알로"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "아마드 디알로",
+     "from": "맨유",
+     "to": "선덜랜드"
+    }
+   },
+   {
+    "id": "7b8e677a4a99",
+    "url": "https://www.thesun.co.uk/sport/41532265/amad-diallo-psg-milan-atletico-madrid-man-utd/",
+    "title": "Man Utd outcast Amad Diallo wanted by three European giants including PSG in January window",
+    "ko": "맨유 아마드 디알로, 파리 생제르맹 등 유럽 빅클럽 세 곳의 1월 영입 대상",
+    "source": "sun",
+    "publishedAt": "2026-12-28T12:45:33.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "아마드 디알로"
+    ],
+    "playerTags": [],
+    "author": "Kostas Lianos",
+    "transfer": {
+     "player": "아마드 디알로",
+     "from": "맨유",
+     "to": null
+    }
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 0.71,
+  "topTier": 4,
+  "stageHistory": [
+   {
+    "id": "9b74290628ea",
+    "at": "2026-12-28T10:47:22.000Z",
+    "source": "fbinsider",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "아마드 디알로",
+   "from": "맨유",
+   "to": "선덜랜드"
+  },
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-28T10:47:22.000Z",
+   "viaQuote": false
+  },
+  "headline": "Man Utd outcast Amad Diallo wanted by three European giants including PSG in January window"
+ },
+ {
+  "slug": "man-utd-affairs-rule-changes",
+  "mode": "llm",
+  "titleKo": "포체티노 맨유 규칙 변경",
+  "createdAt": "2026-12-23T14:43:20.000Z",
+  "updatedAt": "2026-12-28T12:41:33.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [],
+  "sig": [
+   "pochettino"
+  ],
+  "articles": [
+   {
+    "id": "6e6e33f436cc",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-pochettino-lammens-35097265",
+    "title": "Mauricio Pochettino's two new Man United rule changes as star admits 'it was a shock'",
+    "ko": "포체티노, 맨유 규칙 두 가지 변경…스타 선수도 '충격' 인정",
+    "source": "men",
+    "publishedAt": "2026-12-23T14:43:20.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Scott Trotter",
+    "transfer": null
+   },
+   {
+    "id": "ee60ffe9f2a1",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-news-mauricio-pochettino-38008037",
+    "title": "Man Utd strugglers hit with two new Mauricio Pochettino rule changes as he cracks the whip",
+    "ko": "포체티노, 강등권 맨유 규칙 두 가지 변경 도입",
+    "source": "mirror",
+    "publishedAt": "2026-12-23T15:01:43.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Scott Trotter",
+    "transfer": null
+   },
+   {
+    "id": "ba8e5671e47e",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-hard-new-man-35100500",
+    "title": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped",
+    "ko": "포체티노, 캐릭 체제 폐지하며 맨유 엄격한 새 규칙 도입",
+    "source": "men",
+    "publishedAt": "2026-12-24T10:22:23.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jake Polden",
+    "transfer": null
+   },
+   {
+    "id": "e68a39b3ae3c",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-pochettino-rule-changes-38014853",
+    "title": "Mauricio Pochettino explains drastic Man Utd rule changes after star expresses 'shock'",
+    "ko": "포체티노, 충격받은 스타 이후 맨유의 급격한 규정 변경 설명",
+    "source": "mirror",
+    "publishedAt": "2026-12-26T19:59:40.000Z",
+    "credited": "더 미러",
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Felix Keith",
+    "transfer": null
+   },
+   {
+    "id": "d46dab97de3f",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mount-neville-var-35111074",
+    "title": "Man United star’s ‘horrible’ behaviour sparks calls for Premier League rule change",
+    "ko": "맨유 선수의 \"끔찍한\" 행동에 프리미어리그 규정 변경 요구 확산",
+    "source": "men",
+    "publishedAt": "2026-12-28T12:41:33.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Aaron Morris",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 2,
+  "score": 1.38,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "더 미러",
+   "at": "2026-12-23T14:43:20.000Z",
+   "viaQuote": true
+  },
+  "headline": "Man United star’s ‘horrible’ behaviour sparks calls for Premier League rule change"
  },
  {
   "slug": "hull-city-liverpool-2026-12-26",
   "mode": "llm",
   "titleKo": "헐 시티 대 리버풀 경기 결과",
   "createdAt": "2026-12-26T17:02:16.000Z",
-  "updatedAt": "2026-12-28T11:51:02.000Z",
+  "updatedAt": "2026-12-28T12:37:49.000Z",
   "category": "match",
   "stage": null,
   "clubs": [
@@ -696,11 +2624,31 @@
     "playerTags": [],
     "author": null,
     "transfer": null
+   },
+   {
+    "id": "13a240ec12a5",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-goal-joe-gomez-35110882",
+    "title": "'Get yourself up!' - Ref Watch gives Joe Gomez blunt advice after controversial Hull goal",
+    "ko": "심판 평가관, 헐전 논란의 골 뒤 조 고메스에게 조언",
+    "source": "lecho",
+    "publishedAt": "2026-12-28T12:37:49.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "조 고메스"
+    ],
+    "playerTags": [],
+    "author": "Scott Trotter",
+    "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 2,
   "sourceCount": 10,
-  "score": 0.57,
+  "score": 1.72,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -719,6 +2667,1112 @@
    "viaQuote": false
   },
   "headline": "Contentious Hull equaliser earns draw with Liverpool"
+ },
+ {
+  "slug": "crystal-palace-arsenal-2026-12-26",
+  "mode": "llm",
+  "titleKo": "크리스털 팰리스 대 아스널 경기",
+  "createdAt": "2026-12-26T07:00:00.000Z",
+  "updatedAt": "2026-12-28T12:00:28.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "arsenal",
+   "crystal-palace"
+  ],
+  "players": [
+   "윌리엄 살리바",
+   "맥스 다우먼",
+   "부카요 사카",
+   "다우먼",
+   "라야",
+   "하베르츠",
+   "살리바",
+   "칼라피오리",
+   "요케레스",
+   "디사시",
+   "에제",
+   "촐리스",
+   "카이 하베르츠"
+  ],
+  "sig": [
+   "william",
+   "saliba",
+   "max",
+   "dowman"
+  ],
+  "articles": [
+   {
+    "id": "7f79445cb524",
+    "url": "https://www.football.london/arsenal-fc/players/arsenal-lineups-crystal-palace-saliba-35098838",
+    "title": "Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made",
+    "ko": "아스널 대 크리스털 팰리스 라인업, 살리바·다우먼 결정",
+    "source": "fblondon",
+    "publishedAt": "2026-12-26T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "윌리엄 살리바",
+     "맥스 다우먼"
+    ],
+    "playerTags": [
+     "william-saliba"
+    ],
+    "author": "Tom Canton, Ryan Taylor",
+    "transfer": null
+   },
+   {
+    "id": "d31d6cc292bd",
+    "url": "https://www.football.london/arsenal-fc/news/8-players-set-miss-crystal-35098981",
+    "title": "The 8 players set to miss Crystal Palace vs Arsenal as Bukayo Saka update issued",
+    "ko": "크리스털 팰리스전 결장 선수 8명, 사카 부상 업데이트",
+    "source": "fblondon",
+    "publishedAt": "2026-12-26T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "부카요 사카"
+    ],
+    "playerTags": [
+     "bukayo-saka"
+    ],
+    "author": "Mark Whiley, Ben Crawford",
+    "transfer": null
+   },
+   {
+    "id": "cef0d3fbd519",
+    "url": "https://www.football.london/arsenal-fc/fixtures-results/arsenal-predicted-team-vs-crystal-35107456",
+    "title": "Arsenal predicted team vs Crystal Palace as William Saliba returns and three huge calls made",
+    "ko": "아스널 크리스털 팰리스전 예상 선발, 살리바 복귀",
+    "source": "fblondon",
+    "publishedAt": "2026-12-27T06:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "윌리엄 살리바"
+    ],
+    "playerTags": [
+     "william-saliba"
+    ],
+    "author": "Tom Canton",
+    "transfer": null
+   },
+   {
+    "id": "1d20505295a1",
+    "url": "https://www.thesun.co.uk/sport/41481309/crystal-palace-vs-arsenal-predictions/",
+    "title": "Crystal Palace vs Arsenal | Premier League predictions, preview and free bets",
+    "ko": "크리스털 팰리스 대 아스널 프리미어리그 예상과 프리뷰",
+    "source": "sun",
+    "publishedAt": "2026-12-27T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Dane Massey",
+    "transfer": null
+   },
+   {
+    "id": "e60562572047",
+    "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-crystal-palace-arsenal-en-premier-league/1752727#at_medium=RSS_feeds",
+    "title": "À quelle heure et sur quelle chaîne voir Crystal Palace - Arsenal en Premier League ?",
+    "ko": "크리스탈 팰리스 대 아스널 경기 중계 시간·채널 안내",
+    "source": "lequipe",
+    "publishedAt": "2026-12-27T07:10:00.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Lucas Pérès",
+    "transfer": null
+   },
+   {
+    "id": "c11551d7c2f8",
+    "url": "https://www.mirror.co.uk/sport/football/news/arsenal-team-news-crystal-palace-38015885",
+    "title": "Arsenal without four players for Crystal Palace clash with Gunners squad confirmed",
+    "ko": "아스널, 크리스털 팰리스전 4명 결장…명단 확정",
+    "source": "mirror",
+    "publishedAt": "2026-12-27T12:34:41.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ben Husband, Tom Canton",
+    "transfer": null
+   },
+   {
+    "id": "3fd1f5fc045c",
+    "url": "https://www.football.london/arsenal-fc/news/arsenal-four-players-crystal-palace-35098608",
+    "title": "Arsenal guaranteed to be without four players vs Crystal Palace as squad decided",
+    "ko": "아스널, 크리스털 팰리스전 4명 결장 확정",
+    "source": "fblondon",
+    "publishedAt": "2026-12-27T15:07:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tom Canton",
+    "transfer": null
+   },
+   {
+    "id": "ba15534048d8",
+    "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
+    "title": "Dowman denied as Palace frustrate Arsenal LIVE! & highlights",
+    "ko": "팰리스, 아스널 상대로 다우먼 득점 저지하며 라이브 경기",
+    "source": "sky",
+    "publishedAt": "2026-12-27T17:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "다우먼"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "f5f94a69fec1",
+    "url": "https://www.football.london/arsenal-fc/news/crystal-palace-arsenal-live-dowman-35109315",
+    "title": "Crystal Palace vs Arsenal LIVE: Dowman and Pino go close as London derby catches fire",
+    "ko": "크리스털 팰리스 대 아스널, 런던 더비 열기 고조",
+    "source": "fblondon",
+    "publishedAt": "2026-12-27T19:29:24.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tom Canton",
+    "transfer": null
+   },
+   {
+    "id": "43e2de54753c",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261227-104945-crystal-palace-arsenal-em-direto",
+    "title": "Crystal Palace-Arsenal, em direto",
+    "ko": "크리스털 팰리스 대 아스널 생중계",
+    "source": "record",
+    "publishedAt": "2026-12-27T19:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "e01b60fbfc9c",
+    "url": "https://as.com/futbol/internacional/crystal-palace-arsenal-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+    "title": "Crystal Palace - Arsenal, en directo: Premier League, en vivo hoy",
+    "ko": "크리스털 팰리스 대 아스널, 프리미어리그 현장 생중계",
+    "source": "as",
+    "publishedAt": "2026-12-27T19:46:35.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Juan Lopesino",
+    "transfer": null
+   },
+   {
+    "id": "5a9a56ee2210",
+    "url": "https://www.football.london/arsenal-fc/news/arsenal-player-ratings-crystal-palace-35109747",
+    "title": "Arsenal player ratings vs Crystal Palace as Eze gifts old side equaliser and three 4/10s flop",
+    "ko": "에제, 옛 팀 상대 동점골…아스널 선수 평점 공개",
+    "source": "fblondon",
+    "publishedAt": "2026-12-27T20:52:55.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "에제"
+    ],
+    "playerTags": [
+     "eberechi-eze"
+    ],
+    "author": "Tom Canton",
+    "transfer": null
+   },
+   {
+    "id": "fb26fb78f435",
+    "url": "https://www.thesun.co.uk/sport/41529257/crystal-palace-arsenal-match-report/",
+    "title": "Crystal Palace 1 Arsenal 1: Gunners just 4 points clear despite getting controversial goal as defensive woes continue",
+    "ko": "팰리스 1-1 아스널, 논란 골에도 아스널 수비 불안 지속",
+    "source": "sun",
+    "publishedAt": "2026-12-27T20:53:24.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Charlie Wyett",
+    "transfer": null
+   },
+   {
+    "id": "01e4d6468f2e",
+    "url": "https://www.footballinsider247.com/arsenal/max-dowman-shines-910-exceptional-due-get-410-arsenal-player-ratings-vs-crystal-palace",
+    "title": "Max Dowman shines, 9/10 exceptional, duo get 4/10: Arsenal player ratings vs Crystal Palace",
+    "ko": "맥스 다우먼 맹활약, 아스널 선수 평점 공개",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-27T20:54:50.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "맥스 다우먼"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "2b1cc648ab69",
+    "url": "https://www.footballinsider247.com/crystal-palace-fc/axel-disasi-the-hero-210-awful-quartet-get-710-crystal-palace-player-ratings-vs-arsenal",
+    "title": "Axel Disasi the hero, 2/10 awful, quartet get 7/10: Crystal Palace player ratings vs Arsenal",
+    "ko": "디사시 영웅 평가, 팰리스 선수 평점 공개",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-27T20:59:57.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "디사시"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "efaea93f5f68",
+    "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+    "title": "Crystal Palace fight back to frustrate Arsenal in draw",
+    "ko": "크리스털 팰리스, 역전 끝 아스널과 무승부",
+    "source": "sky",
+    "publishedAt": "2026-12-27T21:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "da915afc279a",
+    "url": "https://www.mirror.co.uk/sport/football/match-reports/crystal-palace-arsenal-premier-league-38016631",
+    "title": "Insipid Arsenal slump to Crystal Palace draw as Mikel Arteta given clear January objective",
+    "ko": "아스널, 팰리스와 무승부…아르테타에 1월 과제",
+    "source": "mirror",
+    "publishedAt": "2026-12-27T21:03:03.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "John Cross",
+    "transfer": null
+   },
+   {
+    "id": "b2de514ef6bb",
+    "url": "https://www.lequipe.fr/Football/Actualites/Arsenal-incapable-de-s-imposer-chez-la-lanterne-rouge-crystal-palace-qui-gagne-une-place/1753435#at_medium=RSS_feeds",
+    "title": "Arsenal incapable de s'imposer chez la lanterne rouge, Crystal Palace, qui gagne une place",
+    "ko": "아스널, 꼴찌권 팰리스 상대로 또 승리 실패",
+    "source": "lequipe",
+    "publishedAt": "2026-12-27T21:07:44.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Vincent Duluc",
+    "transfer": null
+   },
+   {
+    "id": "58b89c392850",
+    "url": "https://as.com/futbol/videos/resumen-y-goles-del-crystal-palace-vs-arsenal-jornada-17-de-premier-league-f202612-v/",
+    "title": "Resumen y goles del Crystal Palace vs Arsenal, jornada 17 de Premier League",
+    "ko": "크리스털 팰리스 대 아스널 경기 요약과 골 장면",
+    "source": "as",
+    "publishedAt": "2026-12-27T21:07:55.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "DAZN",
+    "transfer": null
+   },
+   {
+    "id": "6d907682a371",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
+    "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+    "ko": "디사시 분전·촐리스 고전…팰리스 대 아스널 평점",
+    "source": "bbc",
+    "publishedAt": "2026-12-27T21:09:17.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "디사시",
+     "촐리스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "201ed59ae40c",
+    "url": "https://as.com/futbol/internacional/tropezon-del-arsenal-f202612-n/",
+    "title": "Tropezón del Arsenal",
+    "ko": "아스널, 크리스털 팰리스에 발목 잡혀 승점 실패",
+    "source": "as",
+    "publishedAt": "2026-12-27T21:09:22.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Pablo Montaño",
+    "transfer": null
+   },
+   {
+    "id": "d98215730664",
+    "url": "https://www.footballinsider247.com/arsenal/ref-watch-max-dowman-wrongly-booked-among-three-paul-tierney-shockers-in-crystal-palace-vs-arsenal",
+    "title": "Ref Watch: Max Dowman wrongly booked among three Paul Tierney shockers in Crystal Palace vs Arsenal",
+    "ko": "레프리 워치: 맥스 다우먼 부당 경고, 팰리스 대 아스널 심판 논란",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-27T21:12:04.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "맥스 다우먼"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "93a5e3c12068",
+    "url": "https://www.thesun.co.uk/sport/41529281/arsenal-player-ratings-saliba-dowman/",
+    "title": "Arsenal ratings: Saliba a rock at the back but Calafiori hooked early and mixed bag Max Dowman gets booked for diving",
+    "ko": "아스널 평점: 살리바 수비 중심, 칼라피오리 조기 교체",
+    "source": "sun",
+    "publishedAt": "2026-12-27T21:13:03.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "살리바",
+     "칼라피오리",
+     "맥스 다우먼"
+    ],
+    "playerTags": [
+     "william-saliba"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "f05bff1b1710",
+    "url": "https://www.football.london/arsenal-fc/arsenal-crystal-palace-arteta-gyokeres-35110089",
+    "title": "Why Mikel Arteta apologised to Crystal Palace bench as brutal Viktor Gyokeres moment spotted",
+    "ko": "아르테타, 팰리스 벤치에 사과한 이유…그요케레스 장면 주목",
+    "source": "fblondon",
+    "publishedAt": "2026-12-27T21:14:16.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "요케레스"
+    ],
+    "playerTags": [
+     "viktor-gyokeres"
+    ],
+    "author": "Ryan Taylor",
+    "transfer": null
+   },
+   {
+    "id": "bd0922269ec9",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+    "title": "Disasi header earns Palace deserved draw against Arsenal",
+    "ko": "디사시 헤더골, 팰리스 아스널과 값진 무승부",
+    "source": "bbc",
+    "publishedAt": "2026-12-27T21:32:28.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "디사시"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "800651a56c01",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
+    "title": "Arsenal goal was handball - Frank",
+    "ko": "프랭크 감독, 아스널 득점은 핸드볼 반칙이었다고 주장",
+    "source": "bbc",
+    "publishedAt": "2026-12-27T21:50:12.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "8d6a806d01e6",
+    "url": "https://www.mirror.co.uk/sport/football/news/david-raya-arsenal-crystal-palace-38016699",
+    "title": "David Raya points finger at 'silly' Arsenal mistakes after Crystal Palace draw",
+    "ko": "라야, 크리스털 팰리스전 무승부 후 아스널의 '바보 같은' 실수 지적",
+    "source": "mirror",
+    "publishedAt": "2026-12-27T21:57:15.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "라야"
+    ],
+    "playerTags": [],
+    "author": "John Cross",
+    "transfer": null
+   },
+   {
+    "id": "1840eb0befb6",
+    "url": "https://www.mirror.co.uk/sport/football/news/crystal-palace-thomas-frank-arsenal-38016711",
+    "title": "Crystal Palace boss Thomas Frank fumes over VAR decision in Arsenal draw - 'So clear'",
+    "ko": "프랑크 감독, 아스널전 무승부 후 VAR 판정에 분노",
+    "source": "mirror",
+    "publishedAt": "2026-12-27T22:32:10.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Nathan Ridley",
+    "transfer": null
+   },
+   {
+    "id": "8f3053afdde2",
+    "url": "https://www.thesun.co.uk/sport/41530121/thomas-frank-var-arsenal-crystal-palace-kai-havertz/",
+    "title": "Thomas Frank blasts controversial Kai Havertz goal for Arsenal as Crystal Palace boss demands MORE VAR cameras in Prem",
+    "ko": "프랑크 감독, 하베르츠 골 논란에 VAR 카메라 증설 요구",
+    "source": "sun",
+    "publishedAt": "2026-12-27T22:55:38.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "하베르츠"
+    ],
+    "playerTags": [],
+    "author": "Charlie Wyett",
+    "transfer": null
+   },
+   {
+    "id": "20ef41d03018",
+    "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
+    "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+    "ko": "프랭크, VAR의 아스널 득점 인정에 불만…“하베르츠 반칙 의심 여지 없어”",
+    "source": "espn",
+    "publishedAt": "2026-12-28T01:01:15.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "하베르츠"
+    ],
+    "playerTags": [],
+    "author": "James Olley",
+    "transfer": null
+   },
+   {
+    "id": "7e7c0920e73a",
+    "url": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
+    "title": "Arteta tells Arsenal to 'look in the mirror' after draw with Palace",
+    "ko": "아르테타, 팰리스전 무승부 후 “거울을 보라”며 선수단 질책",
+    "source": "espn",
+    "publishedAt": "2026-12-28T01:01:15.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "PA",
+    "transfer": null
+   },
+   {
+    "id": "a9a072e99826",
+    "url": "https://www.lequipe.fr/Football/Article/Une-circulation-de-balle-qui-endort-une-defense-secouee-arsenal-est-a-la-peine/1753456#at_medium=RSS_feeds",
+    "title": "Une circulation de balle qui endort, une défense secouée et, au bout du compte, deux points envolés : rattrapé par Crystal Palace, Arsenal est à la peine",
+    "ko": "아스널, 크리스털 팰리스에 따라잡혀 승점 놓쳐…수비 흔들림",
+    "source": "lequipe",
+    "publishedAt": "2026-12-28T07:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Vincent Duluc",
+    "transfer": null
+   },
+   {
+    "id": "c922831ba2d4",
+    "url": "https://www.footballinsider247.com/arsenal/max-dowman-leaves-manager-in-disbelief-three-things-you-may-have-missed-from-arsenal-vs-crystal-palace",
+    "title": "Max Dowman leaves manager in disbelief: Three things you may have missed from Arsenal vs Crystal Palace",
+    "ko": "맥스 다우먼, 아스널 대 크리스털 팰리스전서 감독 놀라게 해",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-28T07:50:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "맥스 다우먼"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "b67e5459c7b5",
+    "url": "https://www.footballinsider247.com/arsenal/match/martin-keown-is-miles-off-it-with-motd-verdict-on-arsenal-vs-crystal-palace-controversy",
+    "title": "Martin Keown is miles off it with MOTD verdict on Crystal Palace vs Arsenal controversy",
+    "ko": "킨, 크리스털 팰리스 대 아스널 논란 판정 평가",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-28T08:56:42.000Z",
+    "credited": null,
+    "clubs": [
+     "crystal-palace",
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9c52511dae2a",
+    "url": "https://www.thesun.co.uk/sport/41531250/crystal-palace-arsenal-martin-keown-axel-disasi-william-saliba/",
+    "title": "Crystal Palace’s equaliser against Arsenal should NOT have stood, claims Martin Keown",
+    "ko": "키온, 팰리스 동점골은 인정되면 안 됐다고 주장",
+    "source": "sun",
+    "publishedAt": "2026-12-28T10:04:56.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Charlie Gordon",
+    "transfer": null
+   },
+   {
+    "id": "e3a49556a0c0",
+    "url": "https://www.lequipe.fr/Football/Video/Premier-league-frank-denonce-le-var-face-a-arsenal-le-but-d-havertz-devait-etre-refuse/20248362#at_medium=RSS_feeds",
+    "title": "Frank dénonce le VAR face à Arsenal : « Le but d’Havertz devait être refusé »",
+    "ko": "프랭크, 아스널전 VAR 비판…'하베르츠 골은 무효였어야'",
+    "source": "lequipe",
+    "publishedAt": "2026-12-28T10:22:00.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "하베르츠"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "35c2230964fa",
+    "url": "https://www.football.london/arsenal-fc/news/arsenal-injury-news-lewis-skelly-35110454",
+    "title": "Arsenal dealt injury worry after Crystal Palace clash and why absent star has been in Spain",
+    "ko": "아스널, 팰리스전 후 부상 우려…결장 스타는 스페인에",
+    "source": "fblondon",
+    "publishedAt": "2026-12-28T10:22:14.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ryan Taylor",
+    "transfer": null
+   },
+   {
+    "id": "a16154267797",
+    "url": "https://www.footballinsider247.com/crystal-palace-fc/ex-refs-chief-fumes-at-officials-not-doing-their-job-during-arsenal-vs-crystal-palace-penalty-controversy",
+    "title": "Ex-refs chief fumes at officials 'not doing their job' during Arsenal vs Crystal Palace penalty controversy",
+    "ko": "전 심판장, 아스널-팰리스 페널티 논란에 심판진 질타",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-28T10:41:06.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal",
+     "crystal-palace"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "a880c601681c",
+    "url": "https://www.football.london/arsenal-fc/news/arsenal-havertz-crystal-palace-goal-35110835",
+    "title": "Ref Watch explains why Kai Havertz handball wasn't given before Arsenal goal",
+    "ko": "아스널 골 앞 카이 하베르츠 핸드볼, 심판이 안 준 이유 설명",
+    "source": "fblondon",
+    "publishedAt": "2026-12-28T12:00:28.000Z",
+    "credited": null,
+    "clubs": [
+     "arsenal"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "카이 하베르츠"
+    ],
+    "playerTags": [],
+    "author": "Aaron Morris",
+    "transfer": null
+   }
+  ],
+  "recentSources": 4,
+  "sourceCount": 10,
+  "score": 1.92,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "william-saliba",
+   "bukayo-saka",
+   "eberechi-eze",
+   "viktor-gyokeres"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football.London",
+   "source": "fblondon",
+   "at": "2026-12-26T07:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Arsenal goal was handball - Frank"
+ },
+ {
+  "slug": "newcastle-affairs-pif-stadium",
+  "mode": "llm",
+  "titleKo": "뉴캐슬 PIF 구장 결정 논란",
+  "createdAt": "2026-12-28T12:00:00.000Z",
+  "updatedAt": "2026-12-28T12:00:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "newcastle"
+  ],
+  "players": [],
+  "sig": [
+   "pif"
+  ],
+  "articles": [
+   {
+    "id": "eb31e0fe3591",
+    "url": "https://www.chroniclelive.co.uk/sport/football/football-news/ex-premier-league-chief-sends-35110332",
+    "title": "Ex-Premier League chief sends Newcastle new PIF warning amid stadium decision - 'I am pretty clear'",
+    "ko": "전 EPL 수장, 뉴캐슬 PIF 구장 결정에 새 경고",
+    "source": "chronicle",
+    "publishedAt": "2026-12-28T12:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "newcastle"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Sean McCormick",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.22,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Chronicle Live (뉴캐슬)",
+   "source": "chronicle",
+   "at": "2026-12-28T12:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Ex-Premier League chief sends Newcastle new PIF warning amid stadium decision - 'I am pretty clear'"
+ },
+ {
+  "slug": "fulham-manager-future",
+  "mode": "llm",
+  "titleKo": "풀럼 감독 거취 논란",
+  "createdAt": "2026-12-23T20:00:00.000Z",
+  "updatedAt": "2026-12-28T11:56:55.000Z",
+  "category": "manager",
+  "stage": null,
+  "clubs": [
+   "fulham"
+  ],
+  "players": [],
+  "sig": [
+   "pereira",
+   "alvaro",
+   "arbeloa",
+   "expert"
+  ],
+  "articles": [
+   {
+    "id": "8479265dcf4e",
+    "url": "https://www.footballinsider247.com/fulham/vitor-pereira-is-the-man-for-fulham-after-alvaro-arbeloa-latest-expert",
+    "title": "Vitor Pereira 'is the man' for Fulham after Alvaro Arbeloa latest - Expert",
+    "ko": "풀럼, 아르벨로아 후임으로 비토르 페레이라 거론",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-23T20:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "fulham"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ec80c4cd25d5",
+    "url": "https://www.kicker.de/fulham-fans-prophezeien-arbeloa-aus-nicht-meine-mannschaft-und-nicht-meine-spieler-1284277/artikel#omrss",
+    "title": "Fulham-Fans prophezeien Arbeloa-Aus: \"Nicht meine Mannschaft und nicht meine Spieler\"",
+    "ko": "풀럼 팬들, 아르벨로아 경질 예고…\"내 팀도 내 선수도 아니다\"",
+    "source": "kicker",
+    "publishedAt": "2026-12-26T19:19:28.000Z",
+    "credited": null,
+    "clubs": [
+     "fulham"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ef4b11fbed97",
+    "url": "https://www.thesun.co.uk/sport/41526521/alvaro-arbeloa-fulham-threat-eddie-howe/",
+    "title": "Alvaro Arbeloa’s position as Fulham boss ‘under threat’ with Eddie Howe among contenders to replace him",
+    "ko": "풀럼 감독 아르벨로아 입지 흔들…하우 후임 후보 거론",
+    "source": "sun",
+    "publishedAt": "2026-12-27T15:41:13.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "James Hilsum",
+    "transfer": null
+   },
+   {
+    "id": "d8b44fa806bc",
+    "url": "https://www.record.pt/internacional/paises/inglaterra/fulham/detalhe/fulham-perde-a-paciencia-com-arbeloa-e-o-proximo-treinador-pode-ser-portugues",
+    "title": "Fulham perde a paciência com Arbeloa e o próximo treinador pode ser português",
+    "ko": "풀럼, 아르벨로아 경질 인내심 바닥…포르투갈 감독 후임 가능성",
+    "source": "record",
+    "publishedAt": "2026-12-27T23:53:29.000Z",
+    "credited": null,
+    "clubs": [
+     "fulham"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "27773c8bc13e",
+    "url": "https://www.footballinsider247.com/fulham/fulham-tipped-to-sack-alvaro-arbeloa-before-new-years-day-expert",
+    "title": "Fulham tipped to sack Alvaro Arbeloa 'before New Year's Day' - Expert",
+    "ko": "풀럼, 아르벨로아 경질 가능성…새해 전 결정 전망",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-28T11:56:55.000Z",
+    "credited": null,
+    "clubs": [
+     "fulham"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 4,
+  "score": 0.36,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-23T20:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Fulham perde a paciência com Arbeloa e o próximo treinador pode ser português"
+ },
+ {
+  "slug": "alvarez-injury",
+  "mode": "llm",
+  "titleKo": "알바레스 복귀 일정 차질",
+  "createdAt": "2026-12-28T11:55:45.000Z",
+  "updatedAt": "2026-12-28T11:55:45.000Z",
+  "category": "injury",
+  "stage": null,
+  "clubs": [
+   "atletico"
+  ],
+  "players": [
+   "훌리안 알바레스"
+  ],
+  "sig": [
+   "julián"
+  ],
+  "articles": [
+   {
+    "id": "7cdb2ede84b4",
+    "url": "https://as.com/futbol/primera/simeone-recupera-a-julian-los-virus-trastocan-los-regresos-f202612-n/",
+    "title": "Simeone recupera a Julián; los virus trastocan los regresos",
+    "ko": "시메오네, 훌리안 복귀 준비…바이러스로 복귀 일정 흔들",
+    "source": "as",
+    "publishedAt": "2026-12-28T11:55:45.000Z",
+    "credited": null,
+    "clubs": [
+     "atletico"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "훌리안 알바레스"
+    ],
+    "playerTags": [
+     "julian-alvarez"
+    ],
+    "author": "Sergio Picos",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.2,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "julian-alvarez"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "AS",
+   "source": "as",
+   "at": "2026-12-28T11:55:45.000Z",
+   "viaQuote": false
+  },
+  "headline": "Simeone recupera a Julián; los virus trastocan los regresos"
+ },
+ {
+  "slug": "northern-ireland-player-death-incident",
+  "mode": "llm",
+  "titleKo": "북아일랜드 선수 사망",
+  "createdAt": "2026-12-28T11:52:30.000Z",
+  "updatedAt": "2026-12-28T11:52:30.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [],
+  "articles": [
+   {
+    "id": "6bde2256c74e",
+    "url": "https://www.record.pt/internacional/detalhe/futebolista-norte-irlandes-morre-aos-25-anos",
+    "title": "Futebolista norte-irlandês morre aos 25 anos",
+    "ko": "북아일랜드 선수, 25세에 사망",
+    "source": "record",
+    "publishedAt": "2026-12-28T11:52:30.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.19,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-28T11:52:30.000Z",
+   "viaQuote": false
+  },
+  "headline": "Futebolista norte-irlandês morre aos 25 anos"
  },
  {
   "slug": "rashica-besiktas-transfer",
@@ -767,7 +3821,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.91,
+  "score": 1.19,
   "topTier": 2,
   "stageHistory": [
    {
@@ -826,7 +3880,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.9,
+  "score": 1.18,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -882,7 +3936,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.86,
+  "score": 1.16,
   "topTier": 2,
   "stageHistory": [
    {
@@ -4544,7 +7598,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 17,
-  "score": 1.78,
+  "score": 1.11,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -4613,7 +7667,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.72,
+  "score": 1.07,
   "topTier": 2,
   "stageHistory": [
    {
@@ -4687,7 +7741,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.51,
+  "score": 0.32,
   "topTier": 4,
   "stageHistory": [
    {
@@ -4753,7 +7807,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.51,
+  "score": 0.32,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -4766,324 +7820,6 @@
    "viaQuote": false
   },
   "headline": "Italian footballer Samuele Esposito, 19, dies in his sleep on Christmas Eve"
- },
- {
-  "slug": "man-utd-affairs-january-transfer-plan",
-  "mode": "llm",
-  "titleKo": "맨유 1월 이적시장 계획",
-  "createdAt": "2026-12-22T08:30:51.000Z",
-  "updatedAt": "2026-12-28T11:03:54.000Z",
-  "category": "transfer",
-  "stage": "interest",
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [
-   "달롯",
-   "매과이어"
-  ],
-  "sig": [
-   "state"
-  ],
-  "articles": [
-   {
-    "id": "fb0eee6381c3",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-news-latest-38001962",
-    "title": "Man Utd's stunning starting XI after January window with £229m transfers approved",
-    "ko": "맨유, 1월 이적시장 후 선발 라인업 구상 공개",
-    "source": "mirror",
-    "publishedAt": "2026-12-22T08:30:51.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "done",
-    "players": [],
-    "playerTags": [],
-    "author": "Mikael McKenzie",
-    "transfer": null
-   },
-   {
-    "id": "91f68aa82b50",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-something-up-sleeve-35089310",
-    "title": "Manchester United have something up their sleeve for the January transfer window",
-    "ko": "맨유, 1월 이적시장에 숨겨둔 카드 준비",
-    "source": "men",
-    "publishedAt": "2026-12-22T13:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [],
-    "playerTags": [],
-    "author": "Steven Railston",
-    "transfer": null
-   },
-   {
-    "id": "2448f1ed0ee0",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfers-chido-obi-38004225",
-    "title": "Man Utd make double January transfer window decision with striker poised to leave",
-    "ko": "맨유, 1월 이적시장 두 건 결정…공격수 이적 임박",
-    "source": "mirror",
-    "publishedAt": "2026-12-22T15:35:27.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "agreement",
-    "players": [],
-    "playerTags": [],
-    "author": "Steven Railston",
-    "transfer": null
-   },
-   {
-    "id": "8769b5ccd83a",
-    "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-january-transfer-news-38004790",
-    "title": "Man Utd January transfers: State of play with three stars targeted and six ready to leave",
-    "ko": "맨유 1월 이적 현황, 표적 3명과 이적 대기 6명 정리",
-    "source": "mirror",
-    "publishedAt": "2026-12-22T18:56:56.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [],
-    "playerTags": [],
-    "author": "Felix Keith",
-    "transfer": null
-   },
-   {
-    "id": "54ed7d96b996",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-window-amad-35093786",
-    "title": "Man United have given 7 stars January transfer green lights for £143million boost",
-    "ko": "맨유, 선수 7명 1월 이적 허가로 1억 4300만 파운드 확보 기회",
-    "source": "men",
-    "publishedAt": "2026-12-23T05:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [],
-    "playerTags": [],
-    "author": "Ben Crawford",
-    "transfer": null
-   },
-   {
-    "id": "a9511e0cd4ae",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-live-35105512",
-    "title": "Man United transfer news LIVE: Target responds as Mauricio Pochettino makes decisive call",
-    "ko": "맨유 이적 라이브: 포체티노의 결정적 발언에 타깃 반응",
-    "source": "men",
-    "publishedAt": "2026-12-26T08:27:06.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Scott Trotter",
-    "transfer": null
-   },
-   {
-    "id": "824f96ad5dcf",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-mauricio-pochettino-35106603",
-    "title": "Man United can save millions in transfer window with three players",
-    "ko": "맨유, 이적시장에서 세 선수 정리하면 수백만 파운드 절약 가능",
-    "source": "men",
-    "publishedAt": "2026-12-26T14:16:33.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Scott Trotter",
-    "transfer": null
-   },
-   {
-    "id": "3095635438c9",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-mauricio-pochettino-told-manchester-35105592",
-    "title": "What Mauricio Pochettino told Manchester United players during January transfer meeting",
-    "ko": "포체티노, 1월 이적시장 앞두고 맨유 선수들과 회의 내용 공개",
-    "source": "men",
-    "publishedAt": "2026-12-26T14:31:05.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "1c6f059c1878",
-    "url": "https://www.thesun.co.uk/sport/41509212/pochettino-warns-man-utd-transfer-market-mateta/",
-    "title": "Pochettino says Man Utd need to act quickly in transfer market as he targets signings who can make instant impact",
-    "ko": "포체티노, 맨유 즉시 전력 될 영입 타깃 밝혀",
-    "source": "sun",
-    "publishedAt": "2026-12-26T15:28:58.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [],
-    "playerTags": [],
-    "author": "Martin Blackburn",
-    "transfer": null
-   },
-   {
-    "id": "4b4572f487c6",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-    "ko": "포체티노, 맨유 선수들에게 이적설 무시 주문",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T15:56:53.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "2e5cf6190b3b",
-    "url": "https://www.kicker.de/united-coach-pochettino-ueber-moegliche-winter-transfers-natuerlich-bemuehen-wir-uns-1284335/video#omrss",
-    "title": "United-Coach Pochettino über mögliche Winter-Transfers: \"Natürlich bemühen wir uns\"",
-    "ko": "포체티노, 겨울 이적 추진 \"당연히 노력 중\"",
-    "source": "kicker",
-    "publishedAt": "2026-12-27T10:02:59.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "3758e2bbc8c3",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-first-transfer-window-35109530",
-    "title": "Manchester United's first transfer window decision is their easiest after Nottingham Forest win",
-    "ko": "맨유, 노팅엄전 승리로 1월 이적시장 첫 결정 쉬워져",
-    "source": "men",
-    "publishedAt": "2026-12-27T18:40:41.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "31261ac2dbc1",
-    "url": "https://www.footballinsider247.com/manchester-united/mauricio-pochettino-cannot-fall-for-diogo-dalot-trap-92-man-united-alternative-is-key",
-    "title": "Mauricio Pochettino cannot fall for Diogo Dalot trap, 92% Man United alternative is key",
-    "ko": "포체티노, 달롯 대체 자원 찾기…맨유 92% 대안 핵심",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-27T20:42:18.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "달롯"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "4be704f7e934",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-maguire-35110034",
-    "title": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
-    "ko": "맨유, 해리 매과이어 대체자로 2500만 파운드 선수 점찍어",
-    "source": "men",
-    "publishedAt": "2026-12-28T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "매과이어"
-    ],
-    "playerTags": [],
-    "author": "Mikael McKenzie",
-    "transfer": null
-   },
-   {
-    "id": "ece6e69ccb9d",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-make-january-transfer-35110540",
-    "title": "Manchester United make January transfer decision as player Mauricio Pochettino loves forces rethink",
-    "ko": "맨유, 포체티노 관련 1월 이적 결정…선수 반응이 재검토 변수",
-    "source": "men",
-    "publishedAt": "2026-12-28T11:03:54.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 6,
-  "score": 0.82,
-  "topTier": 1,
-  "stageHistory": [
-   {
-    "id": "fb0eee6381c3",
-    "at": "2026-12-22T08:30:51.000Z",
-    "source": "mirror",
-    "from": null,
-    "to": "interest"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Mirror",
-   "source": "mirror",
-   "at": "2026-12-22T08:30:51.000Z",
-   "viaQuote": false
-  },
-  "headline": "Pochettino wants Man Utd players to ignore transfer rumours"
  },
  {
   "slug": "ramsey-man-city-discipline",
@@ -5127,7 +7863,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.5,
+  "score": 0.31,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -5180,7 +7916,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.64,
+  "score": 1.02,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5193,884 +7929,6 @@
    "viaQuote": false
   },
   "headline": "Gary Neville sends David Moyes warning as he points finger at Everton owners - 'The reality is'"
- },
- {
-  "slug": "diallo-sunderland-transfer",
-  "mode": "llm",
-  "titleKo": "아마드 디알로 선덜랜드 이적설",
-  "createdAt": "2026-12-28T10:47:22.000Z",
-  "updatedAt": "2026-12-28T10:47:22.000Z",
-  "category": "transfer",
-  "stage": "interest",
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [
-   "아마드 디알로"
-  ],
-  "sig": [
-   "diallo",
-   "sunderland"
-  ],
-  "articles": [
-   {
-    "id": "9b74290628ea",
-    "url": "https://www.footballinsider247.com/sunderland/transfers/amad-diallo-to-sunderland-takes-twist-as-man-united-in-contact-with-clubs",
-    "title": "Amad Diallo to Sunderland takes twist as Man United in contact with clubs",
-    "ko": "아마드 디알로, 선덜랜드行 가능성…맨유도 클럽들과 접촉",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-28T10:47:22.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "아마드 디알로"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": {
-     "player": "아마드 디알로",
-     "from": "맨유",
-     "to": "선덜랜드"
-    }
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 0.48,
-  "topTier": 4,
-  "stageHistory": [
-   {
-    "id": "9b74290628ea",
-    "at": "2026-12-28T10:47:22.000Z",
-    "source": "fbinsider",
-    "from": null,
-    "to": "interest"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": {
-   "player": "아마드 디알로",
-   "from": "맨유",
-   "to": "선덜랜드"
-  },
-  "firstReport": {
-   "name": "Football Insider",
-   "source": "fbinsider",
-   "at": "2026-12-28T10:47:22.000Z",
-   "viaQuote": false
-  },
-  "headline": "Amad Diallo to Sunderland takes twist as Man United in contact with clubs"
- },
- {
-  "slug": "crystal-palace-arsenal-2026-12-26",
-  "mode": "llm",
-  "titleKo": "크리스털 팰리스 대 아스널 경기",
-  "createdAt": "2026-12-26T07:00:00.000Z",
-  "updatedAt": "2026-12-28T10:41:06.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "arsenal",
-   "crystal-palace"
-  ],
-  "players": [
-   "윌리엄 살리바",
-   "맥스 다우먼",
-   "부카요 사카",
-   "다우먼",
-   "라야",
-   "하베르츠",
-   "살리바",
-   "칼라피오리",
-   "요케레스",
-   "디사시",
-   "에제",
-   "촐리스"
-  ],
-  "sig": [
-   "william",
-   "saliba",
-   "max",
-   "dowman"
-  ],
-  "articles": [
-   {
-    "id": "7f79445cb524",
-    "url": "https://www.football.london/arsenal-fc/players/arsenal-lineups-crystal-palace-saliba-35098838",
-    "title": "Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made",
-    "ko": "아스널 대 크리스털 팰리스 라인업, 살리바·다우먼 결정",
-    "source": "fblondon",
-    "publishedAt": "2026-12-26T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "윌리엄 살리바",
-     "맥스 다우먼"
-    ],
-    "playerTags": [
-     "william-saliba"
-    ],
-    "author": "Tom Canton, Ryan Taylor",
-    "transfer": null
-   },
-   {
-    "id": "d31d6cc292bd",
-    "url": "https://www.football.london/arsenal-fc/news/8-players-set-miss-crystal-35098981",
-    "title": "The 8 players set to miss Crystal Palace vs Arsenal as Bukayo Saka update issued",
-    "ko": "크리스털 팰리스전 결장 선수 8명, 사카 부상 업데이트",
-    "source": "fblondon",
-    "publishedAt": "2026-12-26T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "injury",
-    "stage": null,
-    "players": [
-     "부카요 사카"
-    ],
-    "playerTags": [
-     "bukayo-saka"
-    ],
-    "author": "Mark Whiley, Ben Crawford",
-    "transfer": null
-   },
-   {
-    "id": "cef0d3fbd519",
-    "url": "https://www.football.london/arsenal-fc/fixtures-results/arsenal-predicted-team-vs-crystal-35107456",
-    "title": "Arsenal predicted team vs Crystal Palace as William Saliba returns and three huge calls made",
-    "ko": "아스널 크리스털 팰리스전 예상 선발, 살리바 복귀",
-    "source": "fblondon",
-    "publishedAt": "2026-12-27T06:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "윌리엄 살리바"
-    ],
-    "playerTags": [
-     "william-saliba"
-    ],
-    "author": "Tom Canton",
-    "transfer": null
-   },
-   {
-    "id": "1d20505295a1",
-    "url": "https://www.thesun.co.uk/sport/41481309/crystal-palace-vs-arsenal-predictions/",
-    "title": "Crystal Palace vs Arsenal | Premier League predictions, preview and free bets",
-    "ko": "크리스털 팰리스 대 아스널 프리미어리그 예상과 프리뷰",
-    "source": "sun",
-    "publishedAt": "2026-12-27T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Dane Massey",
-    "transfer": null
-   },
-   {
-    "id": "e60562572047",
-    "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-crystal-palace-arsenal-en-premier-league/1752727#at_medium=RSS_feeds",
-    "title": "À quelle heure et sur quelle chaîne voir Crystal Palace - Arsenal en Premier League ?",
-    "ko": "크리스탈 팰리스 대 아스널 경기 중계 시간·채널 안내",
-    "source": "lequipe",
-    "publishedAt": "2026-12-27T07:10:00.000Z",
-    "credited": null,
-    "clubs": [
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Lucas Pérès",
-    "transfer": null
-   },
-   {
-    "id": "c11551d7c2f8",
-    "url": "https://www.mirror.co.uk/sport/football/news/arsenal-team-news-crystal-palace-38015885",
-    "title": "Arsenal without four players for Crystal Palace clash with Gunners squad confirmed",
-    "ko": "아스널, 크리스털 팰리스전 4명 결장…명단 확정",
-    "source": "mirror",
-    "publishedAt": "2026-12-27T12:34:41.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Ben Husband, Tom Canton",
-    "transfer": null
-   },
-   {
-    "id": "3fd1f5fc045c",
-    "url": "https://www.football.london/arsenal-fc/news/arsenal-four-players-crystal-palace-35098608",
-    "title": "Arsenal guaranteed to be without four players vs Crystal Palace as squad decided",
-    "ko": "아스널, 크리스털 팰리스전 4명 결장 확정",
-    "source": "fblondon",
-    "publishedAt": "2026-12-27T15:07:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tom Canton",
-    "transfer": null
-   },
-   {
-    "id": "ba15534048d8",
-    "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
-    "title": "Dowman denied as Palace frustrate Arsenal LIVE! & highlights",
-    "ko": "팰리스, 아스널 상대로 다우먼 득점 저지하며 라이브 경기",
-    "source": "sky",
-    "publishedAt": "2026-12-27T17:15:00.000Z",
-    "credited": null,
-    "clubs": [
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "다우먼"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "f5f94a69fec1",
-    "url": "https://www.football.london/arsenal-fc/news/crystal-palace-arsenal-live-dowman-35109315",
-    "title": "Crystal Palace vs Arsenal LIVE: Dowman and Pino go close as London derby catches fire",
-    "ko": "크리스털 팰리스 대 아스널, 런던 더비 열기 고조",
-    "source": "fblondon",
-    "publishedAt": "2026-12-27T19:29:24.000Z",
-    "credited": null,
-    "clubs": [
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tom Canton",
-    "transfer": null
-   },
-   {
-    "id": "43e2de54753c",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261227-104945-crystal-palace-arsenal-em-direto",
-    "title": "Crystal Palace-Arsenal, em direto",
-    "ko": "크리스털 팰리스 대 아스널 생중계",
-    "source": "record",
-    "publishedAt": "2026-12-27T19:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "e01b60fbfc9c",
-    "url": "https://as.com/futbol/internacional/crystal-palace-arsenal-en-directo-premier-league-en-vivo-hoy-f202612-d/",
-    "title": "Crystal Palace - Arsenal, en directo: Premier League, en vivo hoy",
-    "ko": "크리스털 팰리스 대 아스널, 프리미어리그 현장 생중계",
-    "source": "as",
-    "publishedAt": "2026-12-27T19:46:35.000Z",
-    "credited": null,
-    "clubs": [
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Juan Lopesino",
-    "transfer": null
-   },
-   {
-    "id": "5a9a56ee2210",
-    "url": "https://www.football.london/arsenal-fc/news/arsenal-player-ratings-crystal-palace-35109747",
-    "title": "Arsenal player ratings vs Crystal Palace as Eze gifts old side equaliser and three 4/10s flop",
-    "ko": "에제, 옛 팀 상대 동점골…아스널 선수 평점 공개",
-    "source": "fblondon",
-    "publishedAt": "2026-12-27T20:52:55.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "에제"
-    ],
-    "playerTags": [
-     "eberechi-eze"
-    ],
-    "author": "Tom Canton",
-    "transfer": null
-   },
-   {
-    "id": "fb26fb78f435",
-    "url": "https://www.thesun.co.uk/sport/41529257/crystal-palace-arsenal-match-report/",
-    "title": "Crystal Palace 1 Arsenal 1: Gunners just 4 points clear despite getting controversial goal as defensive woes continue",
-    "ko": "팰리스 1-1 아스널, 논란 골에도 아스널 수비 불안 지속",
-    "source": "sun",
-    "publishedAt": "2026-12-27T20:53:24.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Charlie Wyett",
-    "transfer": null
-   },
-   {
-    "id": "01e4d6468f2e",
-    "url": "https://www.footballinsider247.com/arsenal/max-dowman-shines-910-exceptional-due-get-410-arsenal-player-ratings-vs-crystal-palace",
-    "title": "Max Dowman shines, 9/10 exceptional, duo get 4/10: Arsenal player ratings vs Crystal Palace",
-    "ko": "맥스 다우먼 맹활약, 아스널 선수 평점 공개",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-27T20:54:50.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "맥스 다우먼"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "2b1cc648ab69",
-    "url": "https://www.footballinsider247.com/crystal-palace-fc/axel-disasi-the-hero-210-awful-quartet-get-710-crystal-palace-player-ratings-vs-arsenal",
-    "title": "Axel Disasi the hero, 2/10 awful, quartet get 7/10: Crystal Palace player ratings vs Arsenal",
-    "ko": "디사시 영웅 평가, 팰리스 선수 평점 공개",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-27T20:59:57.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "디사시"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "efaea93f5f68",
-    "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
-    "title": "Crystal Palace fight back to frustrate Arsenal in draw",
-    "ko": "크리스털 팰리스, 역전 끝 아스널과 무승부",
-    "source": "sky",
-    "publishedAt": "2026-12-27T21:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "da915afc279a",
-    "url": "https://www.mirror.co.uk/sport/football/match-reports/crystal-palace-arsenal-premier-league-38016631",
-    "title": "Insipid Arsenal slump to Crystal Palace draw as Mikel Arteta given clear January objective",
-    "ko": "아스널, 팰리스와 무승부…아르테타에 1월 과제",
-    "source": "mirror",
-    "publishedAt": "2026-12-27T21:03:03.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "John Cross",
-    "transfer": null
-   },
-   {
-    "id": "b2de514ef6bb",
-    "url": "https://www.lequipe.fr/Football/Actualites/Arsenal-incapable-de-s-imposer-chez-la-lanterne-rouge-crystal-palace-qui-gagne-une-place/1753435#at_medium=RSS_feeds",
-    "title": "Arsenal incapable de s'imposer chez la lanterne rouge, Crystal Palace, qui gagne une place",
-    "ko": "아스널, 꼴찌권 팰리스 상대로 또 승리 실패",
-    "source": "lequipe",
-    "publishedAt": "2026-12-27T21:07:44.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Vincent Duluc",
-    "transfer": null
-   },
-   {
-    "id": "58b89c392850",
-    "url": "https://as.com/futbol/videos/resumen-y-goles-del-crystal-palace-vs-arsenal-jornada-17-de-premier-league-f202612-v/",
-    "title": "Resumen y goles del Crystal Palace vs Arsenal, jornada 17 de Premier League",
-    "ko": "크리스털 팰리스 대 아스널 경기 요약과 골 장면",
-    "source": "as",
-    "publishedAt": "2026-12-27T21:07:55.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "DAZN",
-    "transfer": null
-   },
-   {
-    "id": "6d907682a371",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-    "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-    "ko": "디사시 분전·촐리스 고전…팰리스 대 아스널 평점",
-    "source": "bbc",
-    "publishedAt": "2026-12-27T21:09:17.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "디사시",
-     "촐리스"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "201ed59ae40c",
-    "url": "https://as.com/futbol/internacional/tropezon-del-arsenal-f202612-n/",
-    "title": "Tropezón del Arsenal",
-    "ko": "아스널, 크리스털 팰리스에 발목 잡혀 승점 실패",
-    "source": "as",
-    "publishedAt": "2026-12-27T21:09:22.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Pablo Montaño",
-    "transfer": null
-   },
-   {
-    "id": "d98215730664",
-    "url": "https://www.footballinsider247.com/arsenal/ref-watch-max-dowman-wrongly-booked-among-three-paul-tierney-shockers-in-crystal-palace-vs-arsenal",
-    "title": "Ref Watch: Max Dowman wrongly booked among three Paul Tierney shockers in Crystal Palace vs Arsenal",
-    "ko": "레프리 워치: 맥스 다우먼 부당 경고, 팰리스 대 아스널 심판 논란",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-27T21:12:04.000Z",
-    "credited": null,
-    "clubs": [
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "맥스 다우먼"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "93a5e3c12068",
-    "url": "https://www.thesun.co.uk/sport/41529281/arsenal-player-ratings-saliba-dowman/",
-    "title": "Arsenal ratings: Saliba a rock at the back but Calafiori hooked early and mixed bag Max Dowman gets booked for diving",
-    "ko": "아스널 평점: 살리바 수비 중심, 칼라피오리 조기 교체",
-    "source": "sun",
-    "publishedAt": "2026-12-27T21:13:03.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "살리바",
-     "칼라피오리",
-     "맥스 다우먼"
-    ],
-    "playerTags": [
-     "william-saliba"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "f05bff1b1710",
-    "url": "https://www.football.london/arsenal-fc/arsenal-crystal-palace-arteta-gyokeres-35110089",
-    "title": "Why Mikel Arteta apologised to Crystal Palace bench as brutal Viktor Gyokeres moment spotted",
-    "ko": "아르테타, 팰리스 벤치에 사과한 이유…그요케레스 장면 주목",
-    "source": "fblondon",
-    "publishedAt": "2026-12-27T21:14:16.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "요케레스"
-    ],
-    "playerTags": [
-     "viktor-gyokeres"
-    ],
-    "author": "Ryan Taylor",
-    "transfer": null
-   },
-   {
-    "id": "bd0922269ec9",
-    "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-    "title": "Disasi header earns Palace deserved draw against Arsenal",
-    "ko": "디사시 헤더골, 팰리스 아스널과 값진 무승부",
-    "source": "bbc",
-    "publishedAt": "2026-12-27T21:32:28.000Z",
-    "credited": null,
-    "clubs": [
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "디사시"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "800651a56c01",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
-    "title": "Arsenal goal was handball - Frank",
-    "ko": "프랭크 감독, 아스널 득점은 핸드볼 반칙이었다고 주장",
-    "source": "bbc",
-    "publishedAt": "2026-12-27T21:50:12.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "8d6a806d01e6",
-    "url": "https://www.mirror.co.uk/sport/football/news/david-raya-arsenal-crystal-palace-38016699",
-    "title": "David Raya points finger at 'silly' Arsenal mistakes after Crystal Palace draw",
-    "ko": "라야, 크리스털 팰리스전 무승부 후 아스널의 '바보 같은' 실수 지적",
-    "source": "mirror",
-    "publishedAt": "2026-12-27T21:57:15.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "라야"
-    ],
-    "playerTags": [],
-    "author": "John Cross",
-    "transfer": null
-   },
-   {
-    "id": "1840eb0befb6",
-    "url": "https://www.mirror.co.uk/sport/football/news/crystal-palace-thomas-frank-arsenal-38016711",
-    "title": "Crystal Palace boss Thomas Frank fumes over VAR decision in Arsenal draw - 'So clear'",
-    "ko": "프랑크 감독, 아스널전 무승부 후 VAR 판정에 분노",
-    "source": "mirror",
-    "publishedAt": "2026-12-27T22:32:10.000Z",
-    "credited": null,
-    "clubs": [
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Nathan Ridley",
-    "transfer": null
-   },
-   {
-    "id": "8f3053afdde2",
-    "url": "https://www.thesun.co.uk/sport/41530121/thomas-frank-var-arsenal-crystal-palace-kai-havertz/",
-    "title": "Thomas Frank blasts controversial Kai Havertz goal for Arsenal as Crystal Palace boss demands MORE VAR cameras in Prem",
-    "ko": "프랑크 감독, 하베르츠 골 논란에 VAR 카메라 증설 요구",
-    "source": "sun",
-    "publishedAt": "2026-12-27T22:55:38.000Z",
-    "credited": null,
-    "clubs": [
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "하베르츠"
-    ],
-    "playerTags": [],
-    "author": "Charlie Wyett",
-    "transfer": null
-   },
-   {
-    "id": "20ef41d03018",
-    "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
-    "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
-    "ko": "프랭크, VAR의 아스널 득점 인정에 불만…“하베르츠 반칙 의심 여지 없어”",
-    "source": "espn",
-    "publishedAt": "2026-12-28T01:01:15.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "하베르츠"
-    ],
-    "playerTags": [],
-    "author": "James Olley",
-    "transfer": null
-   },
-   {
-    "id": "7e7c0920e73a",
-    "url": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
-    "title": "Arteta tells Arsenal to 'look in the mirror' after draw with Palace",
-    "ko": "아르테타, 팰리스전 무승부 후 “거울을 보라”며 선수단 질책",
-    "source": "espn",
-    "publishedAt": "2026-12-28T01:01:15.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "PA",
-    "transfer": null
-   },
-   {
-    "id": "a9a072e99826",
-    "url": "https://www.lequipe.fr/Football/Article/Une-circulation-de-balle-qui-endort-une-defense-secouee-arsenal-est-a-la-peine/1753456#at_medium=RSS_feeds",
-    "title": "Une circulation de balle qui endort, une défense secouée et, au bout du compte, deux points envolés : rattrapé par Crystal Palace, Arsenal est à la peine",
-    "ko": "아스널, 크리스털 팰리스에 따라잡혀 승점 놓쳐…수비 흔들림",
-    "source": "lequipe",
-    "publishedAt": "2026-12-28T07:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Vincent Duluc",
-    "transfer": null
-   },
-   {
-    "id": "c922831ba2d4",
-    "url": "https://www.footballinsider247.com/arsenal/max-dowman-leaves-manager-in-disbelief-three-things-you-may-have-missed-from-arsenal-vs-crystal-palace",
-    "title": "Max Dowman leaves manager in disbelief: Three things you may have missed from Arsenal vs Crystal Palace",
-    "ko": "맥스 다우먼, 아스널 대 크리스털 팰리스전서 감독 놀라게 해",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-28T07:50:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "맥스 다우먼"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "b67e5459c7b5",
-    "url": "https://www.footballinsider247.com/arsenal/match/martin-keown-is-miles-off-it-with-motd-verdict-on-arsenal-vs-crystal-palace-controversy",
-    "title": "Martin Keown is miles off it with MOTD verdict on Crystal Palace vs Arsenal controversy",
-    "ko": "킨, 크리스털 팰리스 대 아스널 논란 판정 평가",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-28T08:56:42.000Z",
-    "credited": null,
-    "clubs": [
-     "crystal-palace",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "9c52511dae2a",
-    "url": "https://www.thesun.co.uk/sport/41531250/crystal-palace-arsenal-martin-keown-axel-disasi-william-saliba/",
-    "title": "Crystal Palace’s equaliser against Arsenal should NOT have stood, claims Martin Keown",
-    "ko": "키온, 팰리스 동점골은 인정되면 안 됐다고 주장",
-    "source": "sun",
-    "publishedAt": "2026-12-28T10:04:56.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Charlie Gordon",
-    "transfer": null
-   },
-   {
-    "id": "e3a49556a0c0",
-    "url": "https://www.lequipe.fr/Football/Video/Premier-league-frank-denonce-le-var-face-a-arsenal-le-but-d-havertz-devait-etre-refuse/20248362#at_medium=RSS_feeds",
-    "title": "Frank dénonce le VAR face à Arsenal : « Le but d’Havertz devait être refusé »",
-    "ko": "프랭크, 아스널전 VAR 비판…'하베르츠 골은 무효였어야'",
-    "source": "lequipe",
-    "publishedAt": "2026-12-28T10:22:00.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "하베르츠"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "35c2230964fa",
-    "url": "https://www.football.london/arsenal-fc/news/arsenal-injury-news-lewis-skelly-35110454",
-    "title": "Arsenal dealt injury worry after Crystal Palace clash and why absent star has been in Spain",
-    "ko": "아스널, 팰리스전 후 부상 우려…결장 스타는 스페인에",
-    "source": "fblondon",
-    "publishedAt": "2026-12-28T10:22:14.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "injury",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Ryan Taylor",
-    "transfer": null
-   },
-   {
-    "id": "a16154267797",
-    "url": "https://www.footballinsider247.com/crystal-palace-fc/ex-refs-chief-fumes-at-officials-not-doing-their-job-during-arsenal-vs-crystal-palace-penalty-controversy",
-    "title": "Ex-refs chief fumes at officials 'not doing their job' during Arsenal vs Crystal Palace penalty controversy",
-    "ko": "전 심판장, 아스널-팰리스 페널티 논란에 심판진 질타",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-28T10:41:06.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal",
-     "crystal-palace"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 5,
-  "sourceCount": 10,
-  "score": 3.38,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "william-saliba",
-   "bukayo-saka",
-   "eberechi-eze",
-   "viktor-gyokeres"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "Football.London",
-   "source": "fblondon",
-   "at": "2026-12-26T07:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Arsenal goal was handball - Frank"
  },
  {
   "slug": "donnarumma-manager-future",
@@ -6504,7 +8362,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 10,
-  "score": 1.56,
+  "score": 0.97,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -6600,9 +8458,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 3,
-  "score": 1.73,
+  "score": 0.89,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -6688,7 +8546,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.43,
+  "score": 0.27,
   "topTier": 2,
   "stageHistory": [
    {
@@ -6731,7 +8589,9 @@
    "틸레망스",
    "람멘스",
    "리엄 델랍",
-   "메이슨 마운트"
+   "메이슨 마운트",
+   "유리 틸레망스",
+   "센네 람멘스"
   ],
   "sig": [
    "rashford"
@@ -6793,6 +8653,27 @@
     "players": [
      "틸레망스",
      "람멘스"
+    ],
+    "playerTags": [],
+    "author": "Joram Van Ossel",
+    "transfer": null
+   },
+   {
+    "id": "157548bdeaf6",
+    "url": "https://www.hln.be/voetbal/een-scorende-youri-tielemans-en-een-clean-sheet-voor-senne-lammens-man-united-boekt-deugddoende-zege-en-kruipt-uit-de-degradatiezone~affc2dca/",
+    "title": "Een scorende Youri Tielemans en een clean sheet voor Senne Lammens: Man United boekt deugddoende zege en kruipt uit de degradatiezone",
+    "ko": "틸레망스 득점, 람메스 클린시트…맨유 승리로 강등권 탈출",
+    "source": "hln",
+    "publishedAt": "2026-12-27T18:23:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "유리 틸레망스",
+     "센네 람멘스"
     ],
     "playerTags": [],
     "author": "Joram Van Ossel",
@@ -7059,9 +8940,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 3,
+  "recentSources": 2,
   "sourceCount": 9,
-  "score": 1.3,
+  "score": 0.63,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -7126,7 +9007,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.4,
+  "score": 0.25,
   "topTier": 4,
   "stageHistory": [
    {
@@ -7192,7 +9073,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.34,
+  "score": 0.84,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -7241,7 +9122,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.22,
+  "score": 0.76,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -7301,7 +9182,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.35,
+  "score": 0.22,
   "topTier": 4,
   "stageHistory": [
    {
@@ -7467,7 +9348,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.93,
+  "score": 0.58,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -7935,9 +9816,9 @@
     }
    }
   ],
-  "recentSources": 4,
+  "recentSources": 3,
   "sourceCount": 9,
-  "score": 3.04,
+  "score": 1.71,
   "topTier": 1,
   "stageHistory": [
    {
@@ -8013,7 +9894,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.35,
+  "score": 0.21,
   "topTier": 4,
   "stageHistory": [
    {
@@ -8161,7 +10042,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.3,
+  "score": 0.18,
   "topTier": 4,
   "stageHistory": [
    {
@@ -8278,7 +10159,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.51,
+  "score": 0.32,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -8355,7 +10236,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.48,
+  "score": 0.3,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -8429,7 +10310,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.42,
+  "score": 0.26,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -8491,7 +10372,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.69,
+  "score": 0.43,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -9131,9 +11012,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 10,
-  "score": 0.29,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -9150,112 +11031,6 @@
    "viaQuote": false
   },
   "headline": "Joao Pedro scores hat-trick as Chelsea win at Coventry"
- },
- {
-  "slug": "fulham-manager-future",
-  "mode": "llm",
-  "titleKo": "풀럼 감독 거취 논란",
-  "createdAt": "2026-12-23T20:00:00.000Z",
-  "updatedAt": "2026-12-27T23:53:29.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "fulham"
-  ],
-  "players": [],
-  "sig": [
-   "pereira",
-   "alvaro",
-   "arbeloa",
-   "expert"
-  ],
-  "articles": [
-   {
-    "id": "8479265dcf4e",
-    "url": "https://www.footballinsider247.com/fulham/vitor-pereira-is-the-man-for-fulham-after-alvaro-arbeloa-latest-expert",
-    "title": "Vitor Pereira 'is the man' for Fulham after Alvaro Arbeloa latest - Expert",
-    "ko": "풀럼, 아르벨로아 후임으로 비토르 페레이라 거론",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-23T20:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "fulham"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "ec80c4cd25d5",
-    "url": "https://www.kicker.de/fulham-fans-prophezeien-arbeloa-aus-nicht-meine-mannschaft-und-nicht-meine-spieler-1284277/artikel#omrss",
-    "title": "Fulham-Fans prophezeien Arbeloa-Aus: \"Nicht meine Mannschaft und nicht meine Spieler\"",
-    "ko": "풀럼 팬들, 아르벨로아 경질 예고…\"내 팀도 내 선수도 아니다\"",
-    "source": "kicker",
-    "publishedAt": "2026-12-26T19:19:28.000Z",
-    "credited": null,
-    "clubs": [
-     "fulham"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "ef4b11fbed97",
-    "url": "https://www.thesun.co.uk/sport/41526521/alvaro-arbeloa-fulham-threat-eddie-howe/",
-    "title": "Alvaro Arbeloa’s position as Fulham boss ‘under threat’ with Eddie Howe among contenders to replace him",
-    "ko": "풀럼 감독 아르벨로아 입지 흔들…하우 후임 후보 거론",
-    "source": "sun",
-    "publishedAt": "2026-12-27T15:41:13.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "James Hilsum",
-    "transfer": null
-   },
-   {
-    "id": "d8b44fa806bc",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/fulham/detalhe/fulham-perde-a-paciencia-com-arbeloa-e-o-proximo-treinador-pode-ser-portugues",
-    "title": "Fulham perde a paciência com Arbeloa e o próximo treinador pode ser português",
-    "ko": "풀럼, 아르벨로아 경질 인내심 바닥…포르투갈 감독 후임 가능성",
-    "source": "record",
-    "publishedAt": "2026-12-27T23:53:29.000Z",
-    "credited": null,
-    "clubs": [
-     "fulham"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 4,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Football Insider",
-   "source": "fbinsider",
-   "at": "2026-12-23T20:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Fulham perde a paciência com Arbeloa e o próximo treinador pode ser português"
  },
  {
   "slug": "mateus-pivo-injury",
@@ -14078,718 +15853,6 @@
   "headline": "Manchester United guaranteed to be without four players for crucial Nottingham Forest game"
  },
  {
-  "slug": "man-utd-affairs-relegation-odds",
-  "mode": "llm",
-  "titleKo": "맨유 강등 가능성 경고",
-  "createdAt": "2026-12-14T18:37:21.000Z",
-  "updatedAt": "2026-12-27T10:05:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "man-utd",
-   "arsenal",
-   "man-city"
-  ],
-  "players": [
-   "포체티노",
-   "브루노 페르난데스",
-   "페르난데스",
-   "세네 라멘스",
-   "람멘스",
-   "틸레망스"
-  ],
-  "sig": [
-   "championship"
-  ],
-  "articles": [
-   {
-    "id": "2585e614f271",
-    "url": "https://www.lequipe.fr/Football/Actualites/Manchester-united-va-t-il-descendre-en-championship-ce-que-disent-les-statistiques-des-chances-de-maintien-en-premier-league-des-red-devils/1750961#at_medium=RSS_feeds",
-    "title": "Manchester United va-t-il descendre en Championship ? Ce que disent les statistiques des chances de maintien en Premier League des Red Devils",
-    "ko": "맨유, 챔피언십 강등까지 갈 수 있을까…통계로 본 잔류 가능성",
-    "source": "lequipe",
-    "publishedAt": "2026-12-14T18:37:21.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Elio Bono",
-    "transfer": null
-   },
-   {
-    "id": "10ffd64082c7",
-    "url": "https://www.dailystar.co.uk/sport/football/man-utd-face-bleak-relegation-37979627",
-    "title": "Man Utd face bleak relegation reality THIRTY sides have failed to overcome",
-    "ko": "맨유, 강등 가능성 암울…30개 팀이 넘지 못한 현실",
-    "source": "star",
-    "publishedAt": "2026-12-15T11:48:01.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Samuel Meade",
-    "transfer": null
-   },
-   {
-    "id": "aea288bf97c5",
-    "url": "https://www.thesun.co.uk/sport/41399475/man-united-relegation-vote/",
-    "title": "Are Man United going to get relegated this season? VOTE NOW",
-    "ko": "맨유 올 시즌 강등될까? 독자 투표 진행",
-    "source": "sun",
-    "publishedAt": "2026-12-15T15:22:51.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Emma Conaghan",
-    "transfer": null
-   },
-   {
-    "id": "e8b81d971228",
-    "url": "https://www.thesun.co.uk/sport/41400103/patrice-evra-wants-man-utd-relegation-glazers-sale/",
-    "title": "Man Utd legend Patrice Evra admits he WANTS club to be relegated – and reveals how it could do them good",
-    "ko": "에브라, 맨유 강등을 바란다고 인정하며 이유 설명",
-    "source": "sun",
-    "publishedAt": "2026-12-15T15:58:41.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tony Robertson",
-    "transfer": null
-   },
-   {
-    "id": "8650e1bdae99",
-    "url": "https://www.thesun.co.uk/sport/41409146/baba-vanga-predicts-manchester-united-relegation/",
-    "title": "Britain’s Baba Vanga predicts Manchester United WILL get relegated – but there’s a silver lining for the Red Devils",
-    "ko": "바바 반가, 맨유 강등 예언…구단에도 위안 요소 있다는 보도",
-    "source": "sun",
-    "publishedAt": "2026-12-16T17:16:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Sam Creed",
-    "transfer": null
-   },
-   {
-    "id": "6ac689feaef1",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-    "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-    "ko": "맨유 일부 팬들이 강등을 바라는 이유 분석",
-    "source": "bbc",
-    "publishedAt": "2026-12-18T08:13:49.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "76bfba62752f",
-    "url": "https://www.thesun.co.uk/sport/41442903/man-utd-relegation-mauricio-pochettino-troy-deeney-arsenal/",
-    "title": "Man Utd’s players don’t have the mentality to stay up and Poch doesn’t seem to understand quite how bad the situation is",
-    "ko": "맨유 선수들, 강등권 탈출 정신력 부족…포체티노 상황 인식 의문",
-    "source": "sun",
-    "publishedAt": "2026-12-19T10:42:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "포체티노"
-    ],
-    "playerTags": [],
-    "author": "Troy Deeney",
-    "transfer": null
-   },
-   {
-    "id": "eff7eac57571",
-    "url": "https://www.mirror.co.uk/sport/football/news/three-reasons-man-utd-can-37995000",
-    "title": "Three reasons Man Utd can avoid the drop and three more that could end in relegation",
-    "ko": "맨유 강등 회피 가능성과 강등 시나리오 세 가지씩 분석",
-    "source": "mirror",
-    "publishedAt": "2026-12-19T16:07:54.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Samuel Meade",
-    "transfer": null
-   },
-   {
-    "id": "d35e8ca0662d",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/neville-afasta-descida-do-man-united-la-para-marco-ou-abril-vai-comecar-a-sair-disto-o-que-e-ridiculo",
-    "title": "Neville descarta descida do Man. United: «Lá para março ou abril vai começar a sair disto, o que é ridículo»",
-    "ko": "네빌 \"맨유 강등 가능성 없다…3~4월쯤 상황 나아질 것\"",
-    "source": "record",
-    "publishedAt": "2026-12-20T15:12:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "e19fc775bc6a",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-next-five-fixtures-35082353",
-    "title": "Man United's next five fixtures compared to relegation rivals after Arsenal loss",
-    "ko": "맨유, 아스널전 패배 후 강등권 경쟁팀과 남은 일정 비교",
-    "source": "men",
-    "publishedAt": "2026-12-20T18:24:39.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mikael McKenzie",
-    "transfer": null
-   },
-   {
-    "id": "d14db6183b08",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-    "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
-    "ko": "맨유, 크리스마스 시점 최하위…역사가 말하는 것",
-    "source": "bbc",
-    "publishedAt": "2026-12-20T18:53:52.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "1b80af68463a",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/it-wont-happen-bruno-fernandes-35081754",
-    "title": "'It won't happen' - Bruno Fernandes comes out fighting after Manchester United defeat to Arsenal",
-    "ko": "브루노 페르난데스, 맨유 아스널전 패배 후 \"강등은 없다\"",
-    "source": "men",
-    "publishedAt": "2026-12-20T19:02:16.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "arsenal"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스"
-    ],
-    "playerTags": [
-     "bruno-fernandes"
-    ],
-    "author": "Steven Railston",
-    "transfer": null
-   },
-   {
-    "id": "8459a34d3115",
-    "url": "https://www.skysports.com/football/news/12040/13626270/bruno-fernandes-insists-relegation-wont-happen-to-man-utd-despite-club-being-bottom-of-table-at-christmas",
-    "title": "Fernandes says relegation 'won't happen' to Man Utd",
-    "ko": "페르난데스 \"맨유 강등은 일어나지 않을 것\"",
-    "source": "sky",
-    "publishedAt": "2026-12-20T19:03:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "페르난데스"
-    ],
-    "playerTags": [
-     "enzo-fernandez",
-     "bruno-fernandes"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "0b1ee2189f4c",
-    "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-manutd-premier-league-37997648",
-    "title": "Bruno Fernandes dismisses Man Utd relegation fears despite being bottom at Christmas",
-    "ko": "브루노, 크리스마스 최하위에도 강등 우려 일축",
-    "source": "mirror",
-    "publishedAt": "2026-12-20T19:06:20.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스"
-    ],
-    "playerTags": [
-     "bruno-fernandes"
-    ],
-    "author": "Samuel Meade",
-    "transfer": null
-   },
-   {
-    "id": "754d46af0066",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/man-united-passa-o-natal-em-ultimo-96-anos-depois-e-precisa-de-repetir-milagre-do-wolves-de-lopetegui",
-    "title": "Man. United passa o Natal em último 90 anos depois e precisa de repetir milagre do Wolves de... Lopetegui",
-    "ko": "맨유, 지난 90년 만에 크리스마스 최하위…기적 필요",
-    "source": "record",
-    "publishedAt": "2026-12-20T19:10:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "59509c352e44",
-    "url": "https://www.dailystar.co.uk/sport/football/bruno-fernandes-makes-man-utd-37997754",
-    "title": "Bruno Fernandes makes Man Utd relegation admission with Red Devils bottom at Christmas",
-    "ko": "브루노 페르난데스, 크리스마스 앞두고 맨유 강등 가능성 인정",
-    "source": "star",
-    "publishedAt": "2026-12-20T20:20:46.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스"
-    ],
-    "playerTags": [
-     "bruno-fernandes"
-    ],
-    "author": "Will Schofield, Tom Victor",
-    "transfer": null
-   },
-   {
-    "id": "055c0c0321c6",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-you-agree-bruno-fernandes-35082836",
-    "title": "POLL: Do you agree with Bruno Fernandes that Manchester United definitely won't get relegated?",
-    "ko": "브루노 페르난데스의 맨유 강등 불가 발언에 독자 의견 여론조사",
-    "source": "men",
-    "publishedAt": "2026-12-20T21:07:19.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스"
-    ],
-    "playerTags": [
-     "bruno-fernandes"
-    ],
-    "author": "Ross Jackson",
-    "transfer": null
-   },
-   {
-    "id": "58301783392e",
-    "url": "https://www.thesun.co.uk/sport/41463723/fernandes-vows-man-utd-avoid-relegation/",
-    "title": "‘It won’t happen to us’ – Fernandes vows Man Utd will NOT get relegated despite horror stats suggesting they’re doomed",
-    "ko": "브루노 페르난데스, 맨유 강등 우려 일축…“그런 일은 없다”",
-    "source": "sun",
-    "publishedAt": "2026-12-20T21:18:17.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "브루노 페르난데스"
-    ],
-    "playerTags": [
-     "bruno-fernandes"
-    ],
-    "author": "Samuel Luckhurst, Daisy Redhead",
-    "transfer": null
-   },
-   {
-    "id": "51ab5cc5402d",
-    "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-    "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-    "ko": "맨유, 크리스마스 시점 리그 최하위…강등 우려 고조",
-    "source": "espn",
-    "publishedAt": "2026-12-20T22:29:14.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Mark Ogden",
-    "transfer": null
-   },
-   {
-    "id": "8037b613cbbc",
-    "url": "https://www.lequipe.fr/Football/Actualites/Dernier-de-premier-league-a-noel-manchester-united-est-il-en-danger/1752412#at_medium=RSS_feeds",
-    "title": "Dernier de Premier League à Noël, une garantie de relégation pour Manchester United ? Les contre-exemples sont rares, mais...",
-    "ko": "크리스마스에 프리미어리그 꼴찌 맨유, 강등 가능성은?",
-    "source": "lequipe",
-    "publishedAt": "2026-12-20T23:18:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   },
-   {
-    "id": "2ce9f029b152",
-    "url": "https://www.kicker.de/manuniteds-wunschzettel-wie-oft-rettete-sich-ein-weihnachts-schlusslicht-1283106/artikel#omrss",
-    "title": "ManUniteds Wunschzettel: Wie oft rettete sich ein Weihnachts-Schlusslicht?",
-    "ko": "맨유의 꿈의 목록…최하위 팀은 얼마나 자주 살아남았나",
-    "source": "kicker",
-    "publishedAt": "2026-12-21T06:47:01.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "87fc454e1799",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-united-transfers-relegation-christmas-37999287",
-    "title": "Bottom at Christmas with transfer issues - history says Man Utd need a miracle to stay up",
-    "ko": "이적 문제 속 맨유, 잔류 위해 기적 필요하다는 역사적 분석",
-    "source": "mirror",
-    "publishedAt": "2026-12-21T14:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "John Cross",
-    "transfer": null
-   },
-   {
-    "id": "5e5c7e1913de",
-    "url": "https://www.dailystar.co.uk/sport/football/manchester-united-relegation-clause-wage-38002741",
-    "title": "Man Utd face nightmare £302m bill if relegated from Premier League",
-    "ko": "맨유, 강등 시 3억 200만 파운드 청구서 위기",
-    "source": "star",
-    "publishedAt": "2026-12-22T11:27:35.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "James Whaling, Cameron Winstanley",
-    "transfer": null
-   },
-   {
-    "id": "ead95a11b220",
-    "url": "https://www.thesun.co.uk/sport/41486886/man-utd-alex-stepney-senne-lammens-lost-authority-relegation/",
-    "title": "Iconic Man Utd goalie claims Senne Lammens has ‘lost his authority’ and makes bold offer to avoid ‘disaster’ relegation",
-    "ko": "맨유 전설 골키퍼, 세네 라멘스 \"권위 잃었다\" 주장",
-    "source": "sun",
-    "publishedAt": "2026-12-22T22:38:03.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "세네 라멘스"
-    ],
-    "playerTags": [],
-    "author": "Ken Lawrence",
-    "transfer": null
-   },
-   {
-    "id": "44596f7c4d97",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-    "title": "'What happened to us can happen today' - Man Utd's relegation warning",
-    "ko": "\"우리에게 일어난 일이 오늘도 일어날 수 있다\" - 맨유 강등 경고",
-    "source": "bbc",
-    "publishedAt": "2026-12-23T06:57:24.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "76498b6bd780",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-premier-league-relegation-35097831",
-    "title": "Man United told relegation moment of no return - and it's sooner than feared",
-    "ko": "맨유, 강등 전환점 임박 경고…예상보다 빨라",
-    "source": "men",
-    "publishedAt": "2026-12-23T15:50:16.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Jack Flintham",
-    "transfer": null
-   },
-   {
-    "id": "9c6dfb5d879c",
-    "url": "https://www.thesun.co.uk/sport/41496373/senne-lammens-man-utd-relegation-warning-admission/",
-    "title": "Senne Lammens fires Man Utd relgation warning and admits situation is ‘very drastic’ with Red Devils bottom at Christmas",
-    "ko": "람멘스 '맨유 강등 경고'…크리스마스 바닥권에 '상황 매우 심각'",
-    "source": "sun",
-    "publishedAt": "2026-12-23T22:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "람멘스"
-    ],
-    "playerTags": [],
-    "author": "Katherine Walsh",
-    "transfer": null
-   },
-   {
-    "id": "d3f9451e67f5",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/fire-sale-glazers-view-ticket-35094426",
-    "title": "Fire sale, Glazers' view and ticket prices - How much relegation will cost Manchester United",
-    "ko": "맨유 강등 시 비용 분석: 자산 매각, 글레이저 가문 입장, 티켓 가격",
-    "source": "men",
-    "publishedAt": "2026-12-24T05:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "536b4ee89bcc",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-utds-doomsday-relegation-scenario-38010671",
-    "title": "Man Utd's doomsday relegation scenario including fire sale, more debt and Glazer reality",
-    "ko": "맨유 강등 시나리오…헐값 매각·부채 증가 우려",
-    "source": "mirror",
-    "publishedAt": "2026-12-24T12:57:55.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "e6f72fb36beb",
-    "url": "https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
-    "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
-    "ko": "맨유, 레스터처럼 최하위권 추락…리그 바닥에서 반전 과정",
-    "source": "sky",
-    "publishedAt": "2026-12-24T13:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "791d00ff0c0d",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-gives-latest-thoughts-35100052",
-    "title": "Mauricio Pochettino gives latest thoughts on Manchester United's survival chances",
-    "ko": "포체티노, 맨유 잔류 가능성에 대한 최근 생각 밝혀",
-    "source": "men",
-    "publishedAt": "2026-12-24T14:32:35.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Steven Railston",
-    "transfer": null
-   },
-   {
-    "id": "4c2aaeac79b3",
-    "url": "https://www.dailystar.co.uk/sport/football/what-would-happen-man-utd-38012341",
-    "title": "What would happen if Man Utd are relegated - collapse, fire sale and debt crisis",
-    "ko": "맨유 강등 시 붕괴·헐값 매각·부채 위기 시나리오",
-    "source": "star",
-    "publishedAt": "2026-12-25T09:52:57.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "ed96e12dc495",
-    "url": "https://www.hln.be/voetbal/het-is-waanzin-britse-analist-over-de-degradatiezorgen-van-manchester-united-en-het-loodzware-schema-van-youri-tielemans-en-senne-lammens~affc2dca/",
-    "title": "“Het is waanzin”: Britse analist over de degradatiezorgen van Manchester United en het loodzware schema van Youri Tielemans en Senne Lammens",
-    "ko": "영국 분석가, 맨유 강등 위기와 틸레망스·레머스의 살인적 일정 지적",
-    "source": "hln",
-    "publishedAt": "2026-12-25T10:07:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "틸레망스",
-     "람멘스"
-    ],
-    "playerTags": [],
-    "author": "Redactie",
-    "transfer": null
-   },
-   {
-    "id": "6f8292129bdd",
-    "url": "https://www.lequipe.fr/Football/Article/United-dernier-du-championnat-city-sous-la-menace-de-sanctions-a-manchester-le-boxing-day-de-l-angoisse/1753112#at_medium=RSS_feeds",
-    "title": "United dernier du Championnat, City sous la menace de sanctions : à Manchester, le Boxing Day de l'angoisse",
-    "ko": "맨유 리그 최하위, 맨시티는 제재 위협 속 박싱데이 맞이",
-    "source": "lequipe",
-    "publishedAt": "2026-12-26T10:05:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Damien Degorre",
-    "transfer": null
-   },
-   {
-    "id": "f2589f202fe0",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/detalhe/manchester-united-derrocada-para-o-championship-daria-origem-a-um-autentico-abismo-financeiro",
-    "title": "Manchester United: \"derrocada\" para o Championship daria origem a um autêntico 'abismo' financeiro",
-    "ko": "맨유, 챔피언십 강등 시 재정 붕괴 우려",
-    "source": "record",
-    "publishedAt": "2026-12-27T10:05:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 11,
-  "score": 0,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "bruno-fernandes",
-   "enzo-fernandez"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "레퀴프",
-   "source": "lequipe",
-   "at": "2026-12-14T18:37:21.000Z",
-   "viaQuote": false
-  },
-  "headline": "'What happened to us can happen today' - Man Utd's relegation warning"
- },
- {
   "slug": "schjelderup-benfica-contract",
   "mode": "llm",
   "titleKo": "셰르데루프 벤피카 재계약 난항",
@@ -17645,110 +18708,6 @@
   "headline": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?"
  },
  {
-  "slug": "man-utd-affairs-rule-changes",
-  "mode": "llm",
-  "titleKo": "포체티노 맨유 규칙 변경",
-  "createdAt": "2026-12-23T14:43:20.000Z",
-  "updatedAt": "2026-12-26T19:59:40.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [],
-  "sig": [
-   "pochettino"
-  ],
-  "articles": [
-   {
-    "id": "6e6e33f436cc",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-pochettino-lammens-35097265",
-    "title": "Mauricio Pochettino's two new Man United rule changes as star admits 'it was a shock'",
-    "ko": "포체티노, 맨유 규칙 두 가지 변경…스타 선수도 '충격' 인정",
-    "source": "men",
-    "publishedAt": "2026-12-23T14:43:20.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Scott Trotter",
-    "transfer": null
-   },
-   {
-    "id": "ee60ffe9f2a1",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-news-mauricio-pochettino-38008037",
-    "title": "Man Utd strugglers hit with two new Mauricio Pochettino rule changes as he cracks the whip",
-    "ko": "포체티노, 강등권 맨유 규칙 두 가지 변경 도입",
-    "source": "mirror",
-    "publishedAt": "2026-12-23T15:01:43.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Scott Trotter",
-    "transfer": null
-   },
-   {
-    "id": "ba8e5671e47e",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-hard-new-man-35100500",
-    "title": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped",
-    "ko": "포체티노, 캐릭 체제 폐지하며 맨유 엄격한 새 규칙 도입",
-    "source": "men",
-    "publishedAt": "2026-12-24T10:22:23.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Jake Polden",
-    "transfer": null
-   },
-   {
-    "id": "e68a39b3ae3c",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-pochettino-rule-changes-38014853",
-    "title": "Mauricio Pochettino explains drastic Man Utd rule changes after star expresses 'shock'",
-    "ko": "포체티노, 충격받은 스타 이후 맨유의 급격한 규정 변경 설명",
-    "source": "mirror",
-    "publishedAt": "2026-12-26T19:59:40.000Z",
-    "credited": "더 미러",
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Felix Keith",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 2,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "더 미러",
-   "at": "2026-12-23T14:43:20.000Z",
-   "viaQuote": true
-  },
-  "headline": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped"
- },
- {
   "slug": "oh-leuven-westerlo-2026-12-25",
   "mode": "llm",
   "titleKo": "OH로이번 대 웨스테를로 경기 결과",
@@ -17938,523 +18897,6 @@
    "viaQuote": false
   },
   "headline": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues"
- },
- {
-  "slug": "ipswich-manager-future",
-  "mode": "llm",
-  "titleKo": "입스위치 감독 거취 불투명",
-  "createdAt": "2026-12-17T12:50:33.000Z",
-  "updatedAt": "2026-12-26T18:08:37.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "brighton"
-  ],
-  "players": [],
-  "sig": [
-   "neil"
-  ],
-  "articles": [
-   {
-    "id": "f216e0399482",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
-    "title": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
-    "ko": "입스위치 오닐 감독 거취 불투명…브라이턴전 앞두고",
-    "source": "bbc",
-    "publishedAt": "2026-12-17T12:50:33.000Z",
-    "credited": null,
-    "clubs": [
-     "brighton"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "ee98ac782af9",
-    "url": "https://www.footballinsider247.com/premier-league-news/sources-ipswich-town-make-gary-oneil-decision-after-confirmed-news",
-    "title": "Sources: Ipswich Town make Gary O’Neil decision after confirmed news",
-    "ko": "입스위치, 게리 오닐 감독 결정 임박 보도",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-18T07:40:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "e0cebfea06fb",
-    "url": "https://www.footballinsider247.com/premier-league-news/sources-ipswich-town-doing-due-diligence-on-landing-gary-oneil-replacement",
-    "title": "Sources: Ipswich Town ‘doing due diligence’ on landing Gary O’Neil replacement",
-    "ko": "입스위치, 게리 오닐 후임 물색 중…실사 진행",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-19T13:24:43.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "279047380bce",
-    "url": "https://www.footballinsider247.com/premier-league-news/sources-reveal-how-close-gary-oneil-is-to-ipswich-sack",
-    "title": "Sources reveal how close Gary O'Neil is to Ipswich sack",
-    "ko": "게리 오닐, 입스위치 경질 임박 보도",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-20T08:00:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "9074832ba312",
-    "url": "https://www.footballinsider247.com/premier-league-news/ipswich-town-tipped-to-move-for-ambitious-manager-with-gary-oneil-on-the-brink-of-sack",
-    "title": "Ipswich Town tipped to move for 'ambitious' manager with Gary O'Neil on the brink of sack",
-    "ko": "입스위치, 오닐 경질 임박 속 야심찬 감독 영입 물망",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-20T15:56:21.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "3fb3b9674ccb",
-    "url": "https://www.dailystar.co.uk/sport/football/breaking-premier-league-manager-gary-37997730",
-    "title": "Premier League manager Gary O'Neil sacked on eve of Christmas after latest heavy defeat",
-    "ko": "입스위치, 최근 대패 후 크리스마스 이브에 게리 오닐 경질",
-    "source": "star",
-    "publishedAt": "2026-12-20T19:47:55.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Will Schofield",
-    "transfer": null
-   },
-   {
-    "id": "03ba9723d97d",
-    "url": "https://www.mirror.co.uk/sport/football/news/ipswich-town-sack-gary-oneil-37997734",
-    "title": "Ipswich Town sack Gary O'Neil after furious fans turn on boss in heavy Brighton loss",
-    "ko": "입스위치, 브라이턴 대패 후 게리 오닐 감독 경질",
-    "source": "mirror",
-    "publishedAt": "2026-12-20T19:55:35.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Press Association",
-    "transfer": null
-   },
-   {
-    "id": "1382553fa56d",
-    "url": "https://www.thesun.co.uk/sport/41464102/gary-oneil-sacked-ipswich-brighton-defeat/",
-    "title": "Gary O’Neil, 43, SACKED by Ipswich just hours after 4-0 mauling at Brighton left them 19th in Premier League table",
-    "ko": "입스위치, 브라이턴 대패 직후 게리 오닐 감독 경질",
-    "source": "sun",
-    "publishedAt": "2026-12-20T19:56:29.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Daisy Redhead",
-    "transfer": null
-   },
-   {
-    "id": "b57ff2cbdd77",
-    "url": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
-    "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
-    "ko": "브라이턴, 입스위치 완파…오닐 감독 체제 종료",
-    "source": "bbc",
-    "publishedAt": "2026-12-20T20:02:26.000Z",
-    "credited": null,
-    "clubs": [
-     "brighton"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "3f4229fc8514",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-    "title": "Ipswich sack manager O'Neil after just six months",
-    "ko": "입스위치, 오닐 감독 경질…부임 6개월 만",
-    "source": "bbc",
-    "publishedAt": "2026-12-20T20:18:17.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "18f5db83e9c6",
-    "url": "https://www.lequipe.fr/Football/Actualites/Parti-de-strasbourg-l-ete-dernier-gary-o-neil-n-est-plus-l-entraineur-d-ipswich-town/1752358#at_medium=RSS_feeds",
-    "title": "Parti de Strasbourg l'été dernier, Gary O'Neil n'est plus l'entraîneur d'Ipswich Town",
-    "ko": "지난 여름 스트라스부르 떠난 오닐, 입스위치 감독직에서 물러나",
-    "source": "lequipe",
-    "publishedAt": "2026-12-20T20:54:31.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   },
-   {
-    "id": "19c2c9496b77",
-    "url": "https://www.record.pt/internacional/paises/inglaterra/ipswich/detalhe/gary-o-neil-demitido-do-comando-tecnico-do-ipswich",
-    "title": "Gary O'Neil demitido do comando técnico do Ipswich",
-    "ko": "가레스 오닐, 입스위치 감독직서 경질",
-    "source": "record",
-    "publishedAt": "2026-12-20T21:20:44.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "9bd088cf054e",
-    "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
-    "title": "O'Neil sacked by Ipswich as fear of Premier League relegation hots up",
-    "ko": "입스위치, 오닐 경질…프리미어리그 강등 위기 고조",
-    "source": "espn",
-    "publishedAt": "2026-12-20T22:29:14.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "96a2ae0966c0",
-    "url": "https://www.footballinsider247.com/premier-league-news/sean-dyche-in-pole-position-to-be-next-ipswich-town-manager-expert",
-    "title": "Sean Dyche 'in pole position' to be next Ipswich Town manager - Expert",
-    "ko": "딕 입스위치 감독 1순위 평가…전문가 전망",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-21T12:21:40.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "e70c66642b92",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
-    "title": "England assistant Barry on Ipswich job shortlist",
-    "ko": "배리 잉글랜드 코치, 입스위치 감독 후보 명단 포함",
-    "source": "bbc",
-    "publishedAt": "2026-12-21T12:35:27.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "15baec5678ef",
-    "url": "https://www.thesun.co.uk/sport/41472581/ipswich-calendar-gary-oneil-premier-league-brentford/",
-    "title": "Ipswich slash price of 2027 calendar in awkward gaffe with sacked manager Gary O’Neil front and centre",
-    "ko": "입스위치, 해고된 게리 오닐 달력 가격 인하 논란",
-    "source": "sun",
-    "publishedAt": "2026-12-21T16:54:15.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Rahman Osman",
-    "transfer": null
-   },
-   {
-    "id": "ed323b7fd040",
-    "url": "https://www.footballinsider247.com/premier-league-news/ipswich-town-working-on-landing-surprise-new-manager-expert",
-    "title": "Ipswich Town 'working on' landing 'surprise' new manager - Expert",
-    "ko": "입스위치, 깜짝 신임 감독 선임 작업 중이라는 전문가 보도",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-22T09:57:53.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "cc1e4e449210",
-    "url": "https://www.footballinsider247.com/premier-league-news/next-manager/anthony-barry-set-for-interview-as-hot-favourite-for-ipswich-job-emerges-expert",
-    "title": "Anthony Barry set for 'interview' as 'hot favourite' for Ipswich job emerges - Expert",
-    "ko": "입스위치 감독직 앤서니 배리 유력 후보로 떠올라",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-22T13:39:51.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "df50a68d13e0",
-    "url": "https://www.thesun.co.uk/sport/41482222/thomas-tuchel-ipswich-anthony-barry-gary-oneil/",
-    "title": "Betting suspended on next Ipswich manager in huge blow to England and Thomas Tuchel",
-    "ko": "입스위치 차기 감독 베팅 중단…토헬 잉글랜드 감독 변수 부각",
-    "source": "sun",
-    "publishedAt": "2026-12-22T15:21:36.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "James Graham",
-    "transfer": null
-   },
-   {
-    "id": "f2ca2032c65c",
-    "url": "https://www.mirror.co.uk/sport/football/news/anthony-barry-ipswich-england-tuchel-38005014",
-    "title": "Anthony Barry poised to join Ipswich in blow to Thomas Tuchel and England before Euro 2028",
-    "ko": "앤서니 배리, 입스위치 합류 임박…토마스 투헬과 잉글랜드에 타격",
-    "source": "mirror",
-    "publishedAt": "2026-12-22T19:17:59.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "John Cross",
-    "transfer": null
-   },
-   {
-    "id": "d5db549eaa82",
-    "url": "https://www.thesun.co.uk/sport/41485788/anthony-barry-verge-replacing-gary-oneil-ipswich-manager/",
-    "title": "Thomas Tuchel’s England No2 Anthony Barry on verge of replacing Gary O’Neil at Ipswich after entering advanced talks",
-    "ko": "앤서니 배리, 입스위치 감독 부임 임박…잉글랜드 코치 이탈 우려",
-    "source": "sun",
-    "publishedAt": "2026-12-22T19:21:34.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Jack Rosser, Tom Barclay",
-    "transfer": null
-   },
-   {
-    "id": "7c8b75c2bd1e",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-    "title": "Ipswich close to appointing England assistant Barry",
-    "ko": "입스위치, 잉글랜드 코치 배리 선임 근접",
-    "source": "bbc",
-    "publishedAt": "2026-12-22T20:19:51.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "8233e0858ca9",
-    "url": "https://www.lequipe.fr/Football/Actualites/Un-adjoint-de-thomas-tuchel-sans-experience-de-n-1-aux-portes-de-la-premier-league-qui-est-anthony-barry-pressenti-pour-devenir-l-entraineur-d-ipswich-town/1752835#at_medium=RSS_feeds",
-    "title": "Un adjoint de Thomas Tuchel sans expérience de n°1 aux portes de la Premier League : qui est Anthony Barry, pressenti pour devenir l'entraîneur d'Ipswich Town ?",
-    "ko": "토마스 투헬 코치 앤서니 배리, 입스위치 감독 후보로 거론",
-    "source": "lequipe",
-    "publishedAt": "2026-12-23T07:13:58.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Timothée Thomas-Collignon",
-    "transfer": null
-   },
-   {
-    "id": "49103266b3bf",
-    "url": "https://www.footballinsider247.com/premier-league-news/anthony-barry-will-struggle-at-ipswich-town-after-what-ive-heard-expert",
-    "title": "Anthony Barry will 'struggle' at Ipswich Town after what I've heard - expert",
-    "ko": "배리, 입스위치에서 고전할 것이란 전문가 전망",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-23T11:21:16.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "7ead37f66d1d",
-    "url": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
-    "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
-    "ko": "입스위치, 베리와 신임 감독 합의 불발",
-    "source": "sky",
-    "publishedAt": "2026-12-24T11:55:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "639931fe6df3",
-    "url": "https://www.mirror.co.uk/sport/football/news/anthony-barry-ipswich-next-manager-38003610",
-    "title": "Ipswich make Anthony Barry U-turn in boost for Thomas Tuchel and England",
-    "ko": "입스위치, 앤서니 배리 선임 번복…튜헬·잉글랜드에 호재",
-    "source": "mirror",
-    "publishedAt": "2026-12-24T12:18:48.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Ben Husband, Samuel Meade",
-    "transfer": null
-   },
-   {
-    "id": "03ef7ff55f3d",
-    "url": "https://www.lequipe.fr/Football/Actualites/Anthony-barry-privilegie-son-poste-d-entraineur-adjoint-de-thomas-tuchel-avec-l-angleterre-et-ne-rejoindra-finalement-pas-ipswich-town/1753059#at_medium=RSS_feeds",
-    "title": "Anthony Barry privilégie son poste d'entraîneur adjoint de Thomas Tuchel avec l'Angleterre et ne rejoindra finalement pas Ipswich Town",
-    "ko": "앤서니 배리, 입스위치 대신 잉글랜드 코치직 유지",
-    "source": "lequipe",
-    "publishedAt": "2026-12-24T12:23:32.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   },
-   {
-    "id": "6a2f7c9f2028",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-    "title": "Barry to remain with England as Ipswich move off",
-    "ko": "배리, 입스위치 이적 무산…잉글랜드 코치직 유지",
-    "source": "bbc",
-    "publishedAt": "2026-12-24T12:59:24.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "6447195b0506",
-    "url": "https://www.thesun.co.uk/sport/41499250/anthony-barry-rejects-ipswich-england-thomas-tuchel-pereira-corberan/",
-    "title": "Anthony Barry TURNS DOWN Ipswich job with England No 2 set to stay with Tuchel as he waits for something bigger",
-    "ko": "바리, 입스위치 감독직 고사…잉글랜드 코치는 더 큰 기회 기다리며 투헬 곁에 남을 듯",
-    "source": "sun",
-    "publishedAt": "2026-12-24T13:02:39.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Kostas Lianos",
-    "transfer": null
-   },
-   {
-    "id": "13cbb78b54a7",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o?at_medium=RSS&at_campaign=rss",
-    "title": "Performance made me proud - Ipswich caretaker head coach Aluko",
-    "ko": "입스위치 임시 감독 알루코, 경기 내용에 자부심",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T18:08:37.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 9,
-  "score": 0,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-12-17T12:50:33.000Z",
-   "viaQuote": false
-  },
-  "headline": "Performance made me proud - Ipswich caretaker head coach Aluko"
  },
  {
   "slug": "kv-kortrijk-affairs-protest",
@@ -22422,96 +22864,6 @@
    "viaQuote": false
   },
   "headline": "Man United could have £145m added to January transfer warchest in boost for Mauricio Pochettino"
- },
- {
-  "slug": "fink-ksc-appointment",
-  "mode": "llm",
-  "titleKo": "KSC 신임 감독 핑크 선임",
-  "createdAt": "2026-12-23T11:18:52.000Z",
-  "updatedAt": "2026-12-25T08:36:00.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "chelsea"
-  ],
-  "players": [
-   "펜더스"
-  ],
-  "sig": [
-   "ksc",
-   "trainer",
-   "fink",
-   "senft"
-  ],
-  "articles": [
-   {
-    "id": "923ffa1f7d1c",
-    "url": "https://www.kicker.de/neuer-ksc-trainer-bestaetigt-fink-folgt-auf-senft-1283787/artikel#omrss",
-    "title": "Neuer KSC-Trainer bestätigt: Fink folgt auf Senft",
-    "ko": "KSC 신임 감독 핑크 선임 확정, 젠프트 후임",
-    "source": "kicker",
-    "publishedAt": "2026-12-23T11:18:52.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "4fa396c8da50",
-    "url": "https://www.kicker.de/als-fink-fuer-den-ksc-die-bayern-aus-dem-pokal-schoss-1283886/video#omrss",
-    "title": "Als Fink für den KSC die Bayern aus dem Pokal schoss",
-    "ko": "핑크, KSC 시절 바이에른 뮌헨 상대 컵 대결 승리 회고",
-    "source": "kicker",
-    "publishedAt": "2026-12-23T13:33:15.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "bd931701388e",
-    "url": "https://www.hln.be/voetbal/thorsten-fink-ex-racing-genk-en-stvv-heeft-nieuwe-uitdaging-beet-bij-duitse-tweedeklasser-mike-penders-verlengt-contract-bij-chelsea-tot-2033~a42e00ca/",
-    "title": "Thorsten Fink (ex-Racing Genk en STVV) heeft nieuwe uitdaging beet bij Duitse tweedeklasser - Mike Penders verlengt contract bij Chelsea tot 2033",
-    "ko": "핑크, 독일 2부 팀 새 도전 확정, 펜더스 첼시와 2033년까지 재계약",
-    "source": "hln",
-    "publishedAt": "2026-12-25T08:36:00.000Z",
-    "credited": null,
-    "clubs": [
-     "chelsea"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "펜더스"
-    ],
-    "playerTags": [],
-    "author": "Redactie",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 2,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-12-23T11:18:52.000Z",
-   "viaQuote": false
-  },
-  "headline": "Als Fink für den KSC die Bayern aus dem Pokal schoss"
  },
  {
   "slug": "everton-manager-future-20261225",
@@ -96889,59 +97241,6 @@
   "headline": "McGinn, Jackson and the pass that showed Aston Villa were going to run riot against Coventry"
  },
  {
-  "slug": "felix-discipline",
-  "mode": "llm",
-  "titleKo": "주앙 펠릭스 모욕 논란",
-  "createdAt": "2026-12-14T13:11:25.000Z",
-  "updatedAt": "2026-12-14T13:11:25.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "주앙 펠릭스"
-  ],
-  "sig": [
-   "prem",
-   "joao",
-   "felix"
-  ],
-  "articles": [
-   {
-    "id": "a5c8ca6c2d38",
-    "url": "https://www.thesun.co.uk/sport/41385792/chelsea-joao-felix-wolves-daniel-podence-cristiano-ronaldo/",
-    "title": "Ex-Prem star accuses Joao Felix of calling him ‘f***ing dwarf’ – ‘nothing like this has happened to me in 12 years’",
-    "ko": "전 프리미어리그 선수, 주앙 펠릭스에게 인종·신체 모욕 당했다고 주장",
-    "source": "sun",
-    "publishedAt": "2026-12-14T13:11:25.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "주앙 펠릭스"
-    ],
-    "playerTags": [],
-    "author": "Kostas Lianos",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 4,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "The Sun",
-   "source": "sun",
-   "at": "2026-12-14T13:11:25.000Z",
-   "viaQuote": false
-  },
-  "headline": "Ex-Prem star accuses Joao Felix of calling him ‘f***ing dwarf’ – ‘nothing like this has happened to me in 12 years’"
- },
- {
   "slug": "de-ligt-man-utd-transfer",
   "mode": "llm",
   "titleKo": "맨유 드 리흐트 1월 거취 결정",
@@ -97012,55 +97311,6 @@
    "viaQuote": false
   },
   "headline": "Sources: Man United make January decision on Matthijs de Ligt"
- },
- {
-  "slug": "ipswich-manager-future-20261214",
-  "mode": "llm",
-  "titleKo": "입스위치 오닐 감독 거취",
-  "createdAt": "2026-12-14T12:59:32.000Z",
-  "updatedAt": "2026-12-14T12:59:32.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "town",
-   "gary",
-   "neil"
-  ],
-  "articles": [
-   {
-    "id": "500909c51966",
-    "url": "https://www.footballinsider247.com/premier-league-news/ipswich-town-could-be-forced-to-sack-gary-oneil-ex-chief-scout",
-    "title": "Ipswich Town could be 'forced' to sack Gary O'Neil - Ex-chief scout",
-    "ko": "입스위치, 게리 오닐 경질 압박 받을 수도",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-14T12:59:32.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 4,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Football Insider",
-   "source": "fbinsider",
-   "at": "2026-12-14T12:59:32.000Z",
-   "viaQuote": false
-  },
-  "headline": "Ipswich Town could be 'forced' to sack Gary O'Neil - Ex-chief scout"
  },
  {
   "slug": "osorio-crystal-palace-transfer-20261214",
