@@ -1,85 +1,10 @@
 [
  {
-  "slug": "cherki-man-city-transfer",
-  "mode": "llm",
-  "titleKo": "셰르키 맨시티 미래 고민",
-  "createdAt": "2026-12-28T22:15:00.000Z",
-  "updatedAt": "2026-12-28T22:15:00.000Z",
-  "category": "transfer",
-  "stage": "interest",
-  "clubs": [
-   "man-city"
-  ],
-  "players": [
-   "라얀 셰르키"
-  ],
-  "sig": [
-   "cherki"
-  ],
-  "articles": [
-   {
-    "id": "ce327b595ac8",
-    "url": "https://www.skysports.com/football/news/12040/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
-    "title": "Papers: Cherki considering his Man City future",
-    "ko": "셰르키, 맨시티 미래 고민 중…기사 제목 속 보도",
-    "source": "sky",
-    "publishedAt": "2026-12-28T22:15:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "라얀 셰르키"
-    ],
-    "playerTags": [
-     "rayan-cherki"
-    ],
-    "author": null,
-    "transfer": {
-     "player": "라얀 셰르키",
-     "from": "맨체스터 시티",
-     "to": null
-    }
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.93,
-  "topTier": 2,
-  "stageHistory": [
-   {
-    "id": "ce327b595ac8",
-    "at": "2026-12-28T22:15:00.000Z",
-    "source": "sky",
-    "from": null,
-    "to": "interest"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [
-   "rayan-cherki"
-  ],
-  "transfer": {
-   "player": "라얀 셰르키",
-   "from": "맨체스터 시티",
-   "to": null
-  },
-  "firstReport": {
-   "name": "Sky Sports",
-   "source": "sky",
-   "at": "2026-12-28T22:15:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Papers: Cherki considering his Man City future"
- },
- {
   "slug": "porto-nacional-2026-12-28",
   "mode": "llm",
   "titleKo": "포르투 대 나시오날 경기",
   "createdAt": "2026-12-28T21:41:00.000Z",
-  "updatedAt": "2026-12-28T22:01:00.000Z",
+  "updatedAt": "2026-12-29T01:17:00.000Z",
   "category": "match",
   "stage": null,
   "clubs": [
@@ -224,11 +149,101 @@
     "playerTags": [],
     "author": null,
     "transfer": null
+   },
+   {
+    "id": "76c535472fd4",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/20261228-225222-os-casos-do-fc-porto-nacional",
+    "title": "Os casos do FC Porto-Nacional",
+    "ko": "FC 포르투-나시오날 경기 관련 사안 정리",
+    "source": "record",
+    "publishedAt": "2026-12-28T22:52:00.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ad00a59276ff",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/a-cronica-do-fc-porto-nacional-3-1-relampago-no-meio-e-trovoada-no-canto",
+    "title": "A crónica do FC Porto-Nacional, 3-1: relâmpago no meio e trovoada no canto",
+    "ko": "FC 포르투 나시오날 3-1 격파, 중반 번개와 막판 천둥",
+    "source": "record",
+    "publishedAt": "2026-12-29T00:37:00.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "54badd482a5b",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/as-notas-dos-jogadores-do-fc-porto-diante-do-nacional-nao-ha-quem-pare-a-furia-espanhola",
+    "title": "As notas dos jogadores do FC Porto diante do Nacional: não há quem pare a fúria espanhola",
+    "ko": "FC 포르투 나시오날전 선수 평점, 스페인 광기 돋보여",
+    "source": "record",
+    "publishedAt": "2026-12-29T00:38:45.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "6b2c0f15fdc1",
+    "url": "https://www.record.pt/opiniao/cronistas/sergio-krithinas/detalhe/nada-a-ganhar-muito-a-perder",
+    "title": "Nada a ganhar, muito a perder",
+    "ko": "잃을 것 없지만 잃을 게 많은 한판",
+    "source": "record",
+    "publishedAt": "2026-12-29T00:46:47.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "df3f2d09f94b",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/gabriel-silva-aproveitar-mais-os-espacos",
+    "title": "Gabriel Silva: «Aproveitar mais os espaços»",
+    "ko": "가브리엘 실바 \"공간을 더 잘 활용해야\"",
+    "source": "record",
+    "publishedAt": "2026-12-29T01:17:00.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
    }
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 2.81,
+  "score": 1.47,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -240,7 +255,474 @@
    "at": "2026-12-28T20:18:00.000Z",
    "viaQuote": false
   },
-  "headline": "O golo caricato de Borja Sainz que restabeleceu a vantagem do FC Porto contra o Nacional"
+  "headline": "Gabriel Silva: «Aproveitar mais os espaços»"
+ },
+ {
+  "slug": "farioli-discipline",
+  "mode": "llm",
+  "titleKo": "파리올리 심판위 제소 절차",
+  "createdAt": "2026-12-20T19:30:00.000Z",
+  "updatedAt": "2026-12-28T23:54:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "porto"
+  ],
+  "players": [
+   "로드리구 레이스",
+   "프르피치",
+   "사무"
+  ],
+  "sig": [
+   "arbitragem",
+   "francesco",
+   "farioli"
+  ],
+  "articles": [
+   {
+    "id": "771ad14d3ea4",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/conselho-de-arbitragem-avanca-com-queixa-contra-francesco-farioli",
+    "title": "Conselho de Arbitragem avança com queixa contra Francesco Farioli",
+    "ko": "심판위원회, 파리올리 상대 제소 절차 진행",
+    "source": "record",
+    "publishedAt": "2026-12-20T19:30:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "01e0caa23688",
+    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/criticas-a-arbitragem-nao-percebo-que-haja-queixa-contra-farioli-e-nao-contra-marco-silva",
+    "title": "Críticas à arbitragem: «Não percebo que haja queixa contra Farioli e não contra Marco Silva»",
+    "ko": "심판 비판 논란…파리올리는 문제없고 마르코 실바는 왜 제외냐는 지적",
+    "source": "record",
+    "publishedAt": "2026-12-20T21:00:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "a172f792b2db",
+    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/criterios-diferentes-para-farioli-e-marco-silva-queixa-do-conselho-de-arbitragem-em-discussao-no-record-na-hora",
+    "title": "Critérios diferentes para Farioli e Marco Silva? Queixa do Conselho de Arbitragem em discussão no 'Record na Hora'",
+    "ko": "파리올리·마르코 실바 판정 기준 차이 논란…심판위 불만 제기",
+    "source": "record",
+    "publishedAt": "2026-12-20T21:30:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "41dea73be76a",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-reage-queixa-do-ca-contra-farioli-seria-intoleravel-que-nao-pudesse-manifestar-surpresa",
+    "title": "FC Porto reage queixa do CA contra Farioli: «Seria intolerável que não pudesse manifestar surpresa...»",
+    "ko": "포르투, 파리올리 관련 CA 제소에 반발",
+    "source": "record",
+    "publishedAt": "2026-12-20T22:14:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "10c97f590a0b",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/rodolfo-reis-farioli-disse-a-verdade-os-arbitros-portugueses-sao-muito-muito-fracos",
+    "title": "Rodolfo Reis: «Farioli disse a verdade. Os árbitros portugueses são muito, muito fracos»",
+    "ko": "로드리구 레이스, 파리올리 발언 옹호…포르투갈 심판 비판",
+    "source": "record",
+    "publishedAt": "2026-12-21T09:11:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "로드리구 레이스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4c2350ec5b2b",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/em-direto-siga-a-conferencia-de-farioli-apos-a-vitoria-em-famalicao",
+    "title": "Farioli e a queixa do Conselho de Arbitragem: «Verifiquei o meu e-mail e não recebi nenhuma notificação...»",
+    "ko": "파리올리, 심판위원회 통보 미수신 주장하며 불만 표출",
+    "source": "record",
+    "publishedAt": "2026-12-21T23:29:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "a3ca152373ee",
+    "url": "https://www.record.pt/multimedia/videos/fc-porto/detalhe/vitor-pinto-e-a-queixa-contra-farioli-digam-me-se-mourinho-foi-banido-para-melilha-se-lhe-foi-colocada-uma-mordaca",
+    "title": "Vítor Pinto e a queixa contra Farioli: «Digam-me se Mourinho foi banido para Melilha, se lhe foi colocada uma mordaça...»",
+    "ko": "비토르 피녜이루의 파리올리 제소 논란",
+    "source": "record",
+    "publishedAt": "2026-12-22T13:53:00.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4a3e62d231d4",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/francesco-farioli-a-chegar-aos-50-sem-sair-do-topo",
+    "title": "Francesco Farioli a chegar aos 50 sem sair do topo",
+    "ko": "파리올리, 50세 되도록 정상 유지",
+    "source": "record",
+    "publishedAt": "2026-12-24T08:30:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d389592dc6dd",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/em-direto-siga-a-conferencia-de-francesco-farioli-de-antevisao-ao-jogo-com-o-nacional",
+    "title": "Farioli: a nova série da Netflix 'House of Yellow Cards', saída de Prpic e o dérbi que \"não pode distrair\" do Nacional",
+    "ko": "파리올리 감독, 넷플릭스 시리즈·프르피치 이탈·나시오날 더비 언급",
+    "source": "record",
+    "publishedAt": "2026-12-27T13:06:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "프르피치"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d4fa3a968aa8",
+    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/numeros-provam-que-farioli-nao-tem-razao-treinador-do-fc-porto-desmentido-na-teoria-dos-amarelos",
+    "title": "«Números provam que Farioli não tem razão»: treinador do FC Porto desmentido na teoria dos amarelos",
+    "ko": "\"수치는 파리올리 판단이 틀렸음을 증명\"…포르투 감독 옐로카드 이론 반박",
+    "source": "record",
+    "publishedAt": "2026-12-27T21:10:00.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "79d0500d0bf6",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/em-direto-a-conferencia-de-imprensa-de-francesco-farioli-apos-a-vitoria-do-fc-porto",
+    "title": "Farioli: o silêncio sobre o processo da FPF, a receita de Natal para Samu e as séries que ficam... em segredo",
+    "ko": "파리올리, FPF 절차 침묵·삼무 크리스마스 준비 등 근황",
+    "source": "record",
+    "publishedAt": "2026-12-28T23:54:00.000Z",
+    "credited": null,
+    "clubs": [
+     "porto"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "사무"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.35,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-20T19:30:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Farioli: o silêncio sobre o processo da FPF, a receita de Natal para Samu e as séries que ficam... em segredo"
+ },
+ {
+  "slug": "gil-vicente-arouca-2026-12-28",
+  "mode": "llm",
+  "titleKo": "질 비센트 대 아로우카 경기",
+  "createdAt": "2026-12-28T20:41:00.000Z",
+  "updatedAt": "2026-12-28T23:42:05.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [],
+  "players": [
+   "라우센"
+  ],
+  "sig": [
+   "vicente",
+   "arouca"
+  ],
+  "articles": [
+   {
+    "id": "167e3aa377d0",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/20261228-183537-gil-vicente-arouca-em-direto",
+    "title": "Gil Vicente-Arouca, 1-1",
+    "ko": "질 비센트 대 아로우카 1-1 무승부",
+    "source": "record",
+    "publishedAt": "2026-12-28T20:41:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "5846d5dc717d",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/a-cronica-do-gil-vicente-arouca-1-1-golaco-de-lausen-fez-jus-ao-equilibrio",
+    "title": "A crónica do Gil Vicente-Arouca, 1-1: golaço de Lausen fez jus ao equilíbrio",
+    "ko": "질 비센트-아로우카 1-1, 라우센 골이 균형 맞춰",
+    "source": "record",
+    "publishedAt": "2026-12-28T23:42:05.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "라우센"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.77,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-28T20:41:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "A crónica do Gil Vicente-Arouca, 1-1: golaço de Lausen fez jus ao equilíbrio"
+ },
+ {
+  "slug": "roberto-fernandez-everton-transfer",
+  "mode": "llm",
+  "titleKo": "에버턴 로베르토 페르난데스 영입 관심",
+  "createdAt": "2026-12-28T22:48:58.000Z",
+  "updatedAt": "2026-12-28T22:54:08.000Z",
+  "category": "transfer",
+  "stage": "negotiation",
+  "clubs": [
+   "man-utd",
+   "everton"
+  ],
+  "players": [
+   "로베르토 페르난데스"
+  ],
+  "sig": [
+   "roberto",
+   "fernandez"
+  ],
+  "articles": [
+   {
+    "id": "7160dc687ed6",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
+    "title": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
+    "ko": "맨유 경쟁자들, 로베르토 페르난데스 영입 협상 먼저 착수",
+    "source": "men",
+    "publishedAt": "2026-12-28T22:48:58.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "negotiation",
+    "players": [
+     "로베르토 페르난데스"
+    ],
+    "playerTags": [],
+    "author": "Felix Keith, Dan Burnham",
+    "transfer": {
+     "player": "로베르토 페르난데스",
+     "from": null,
+     "to": null
+    }
+   },
+   {
+    "id": "1016bd45e8bc",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/roberto-fernandez-everton-transfer-espanyol-35112486",
+    "title": "Everton step up Roberto Fernandez interest as transfer details emerge",
+    "ko": "에버턴, 로베르토 페르난데스 영입 관심 높여",
+    "source": "lecho",
+    "publishedAt": "2026-12-28T22:54:08.000Z",
+    "credited": null,
+    "clubs": [
+     "everton"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "로베르토 페르난데스"
+    ],
+    "playerTags": [],
+    "author": "Connor O'Neill",
+    "transfer": {
+     "player": "로베르토 페르난데스",
+     "from": null,
+     "to": "에버턴"
+    }
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 2.25,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "7160dc687ed6",
+    "at": "2026-12-28T22:48:58.000Z",
+    "source": "men",
+    "from": null,
+    "to": "negotiation"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "로베르토 페르난데스",
+   "from": null,
+   "to": "에버턴"
+  },
+  "firstReport": {
+   "name": "Manchester Evening News",
+   "source": "men",
+   "at": "2026-12-28T22:48:58.000Z",
+   "viaQuote": false
+  },
+  "headline": "Everton step up Roberto Fernandez interest as transfer details emerge"
+ },
+ {
+  "slug": "cherki-man-city-transfer",
+  "mode": "llm",
+  "titleKo": "셰르키 맨시티 미래 고민",
+  "createdAt": "2026-12-28T22:15:00.000Z",
+  "updatedAt": "2026-12-28T22:15:00.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "man-city"
+  ],
+  "players": [
+   "라얀 셰르키"
+  ],
+  "sig": [
+   "cherki"
+  ],
+  "articles": [
+   {
+    "id": "ce327b595ac8",
+    "url": "https://www.skysports.com/football/news/12040/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+    "title": "Papers: Cherki considering his Man City future",
+    "ko": "셰르키, 맨시티 미래 고민 중…기사 제목 속 보도",
+    "source": "sky",
+    "publishedAt": "2026-12-28T22:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "라얀 셰르키"
+    ],
+    "playerTags": [
+     "rayan-cherki"
+    ],
+    "author": null,
+    "transfer": {
+     "player": "라얀 셰르키",
+     "from": "맨체스터 시티",
+     "to": null
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.01,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "ce327b595ac8",
+    "at": "2026-12-28T22:15:00.000Z",
+    "source": "sky",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [
+   "rayan-cherki"
+  ],
+  "transfer": {
+   "player": "라얀 셰르키",
+   "from": "맨체스터 시티",
+   "to": null
+  },
+  "firstReport": {
+   "name": "Sky Sports",
+   "source": "sky",
+   "at": "2026-12-28T22:15:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Papers: Cherki considering his Man City future"
  },
  {
   "slug": "ramsey-championship-manager-appointment",
@@ -356,7 +838,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.53,
+  "score": 0.28,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -407,7 +889,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.7,
+  "score": 0.89,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -420,54 +902,6 @@
    "viaQuote": false
   },
   "headline": "Bientôt sélectionneur de l'Algérie ? Après le Championnat brésilien, peut-être un nouveau challenge pour Leonardo Jardim"
- },
- {
-  "slug": "gil-vicente-arouca-2026-12-28",
-  "mode": "llm",
-  "titleKo": "질 비센트 대 아로우카 경기",
-  "createdAt": "2026-12-28T20:41:00.000Z",
-  "updatedAt": "2026-12-28T20:41:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "vicente",
-   "arouca"
-  ],
-  "articles": [
-   {
-    "id": "167e3aa377d0",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/20261228-183537-gil-vicente-arouca-em-direto",
-    "title": "Gil Vicente-Arouca, 1-1",
-    "ko": "질 비센트 대 아로우카 1-1 무승부",
-    "source": "record",
-    "publishedAt": "2026-12-28T20:41:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.47,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-28T20:41:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Gil Vicente-Arouca, 1-1"
  },
  {
   "slug": "lloyd-kelly-man-utd-transfer",
@@ -539,7 +973,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.43,
+  "score": 0.22,
   "topTier": 4,
   "stageHistory": [
    {
@@ -625,7 +1059,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.43,
+  "score": 0.22,
   "topTier": 4,
   "stageHistory": [
    {
@@ -688,7 +1122,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.41,
+  "score": 0.22,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -750,7 +1184,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.4,
+  "score": 0.21,
   "topTier": 4,
   "stageHistory": [
    {
@@ -818,7 +1252,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.34,
+  "score": 0.18,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -908,7 +1342,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.66,
+  "score": 0.35,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -1039,9 +1473,9 @@
     }
    }
   ],
-  "recentSources": 4,
+  "recentSources": 2,
   "sourceCount": 4,
-  "score": 1.77,
+  "score": 0.83,
   "topTier": 1,
   "stageHistory": [
    {
@@ -1517,9 +1951,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 10,
-  "score": 0.58,
+  "score": 0.17,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -1603,7 +2037,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.96,
+  "score": 0.5,
   "topTier": 2,
   "stageHistory": [
    {
@@ -1678,7 +2112,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.4,
+  "score": 0.74,
   "topTier": 1,
   "stageHistory": [
    {
@@ -1737,7 +2171,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.55,
+  "score": 0.29,
   "topTier": 3,
   "stageHistory": [],
   "stageChange": null,
@@ -2051,7 +2485,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 7,
-  "score": 1.03,
+  "score": 0.54,
   "topTier": 2,
   "stageHistory": [
    {
@@ -2170,7 +2604,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.81,
+  "score": 0.42,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -2215,7 +2649,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.9,
+  "score": 0.47,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -2340,7 +2774,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.55,
+  "score": 0.29,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -2893,9 +3327,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 9,
-  "score": 0.28,
+  "score": 0.08,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -3001,7 +3435,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.52,
+  "score": 0.27,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3729,7 +4163,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 11,
-  "score": 0.15,
+  "score": 0.08,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -3790,9 +4224,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.45,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4141,9 +4575,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 3,
+  "recentSources": 0,
   "sourceCount": 7,
-  "score": 0.54,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [
    {
@@ -4205,9 +4639,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.13,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -4328,9 +4762,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.37,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4907,9 +5341,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 0,
   "sourceCount": 10,
-  "score": 0.46,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -5735,9 +6169,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 0,
   "sourceCount": 10,
-  "score": 0.41,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -5791,9 +6225,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.33,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5915,9 +6349,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 4,
-  "score": 0.1,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5972,9 +6406,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.32,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -6019,9 +6453,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.32,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -6080,9 +6514,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.32,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -6139,9 +6573,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.32,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -6195,9 +6629,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.31,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -9857,9 +10291,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 17,
-  "score": 0.3,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -9926,9 +10360,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.29,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -10000,9 +10434,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.09,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [
    {
@@ -10064,9 +10498,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.43,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -10118,9 +10552,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.08,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -10174,9 +10608,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.08,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -10227,9 +10661,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.27,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -13163,212 +13597,6 @@
    "viaQuote": false
   },
   "headline": "Pepa e a goleada sofrida pelo Estrela: «Um jogo horrível. Dos piores que me lembro»"
- },
- {
-  "slug": "farioli-discipline",
-  "mode": "llm",
-  "titleKo": "파리올리 심판위 제소 절차",
-  "createdAt": "2026-12-20T19:30:00.000Z",
-  "updatedAt": "2026-12-27T21:10:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "porto"
-  ],
-  "players": [
-   "로드리구 레이스",
-   "프르피치"
-  ],
-  "sig": [
-   "arbitragem",
-   "francesco",
-   "farioli"
-  ],
-  "articles": [
-   {
-    "id": "771ad14d3ea4",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/conselho-de-arbitragem-avanca-com-queixa-contra-francesco-farioli",
-    "title": "Conselho de Arbitragem avança com queixa contra Francesco Farioli",
-    "ko": "심판위원회, 파리올리 상대 제소 절차 진행",
-    "source": "record",
-    "publishedAt": "2026-12-20T19:30:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "01e0caa23688",
-    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/criticas-a-arbitragem-nao-percebo-que-haja-queixa-contra-farioli-e-nao-contra-marco-silva",
-    "title": "Críticas à arbitragem: «Não percebo que haja queixa contra Farioli e não contra Marco Silva»",
-    "ko": "심판 비판 논란…파리올리는 문제없고 마르코 실바는 왜 제외냐는 지적",
-    "source": "record",
-    "publishedAt": "2026-12-20T21:00:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "a172f792b2db",
-    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/criterios-diferentes-para-farioli-e-marco-silva-queixa-do-conselho-de-arbitragem-em-discussao-no-record-na-hora",
-    "title": "Critérios diferentes para Farioli e Marco Silva? Queixa do Conselho de Arbitragem em discussão no 'Record na Hora'",
-    "ko": "파리올리·마르코 실바 판정 기준 차이 논란…심판위 불만 제기",
-    "source": "record",
-    "publishedAt": "2026-12-20T21:30:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "41dea73be76a",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-reage-queixa-do-ca-contra-farioli-seria-intoleravel-que-nao-pudesse-manifestar-surpresa",
-    "title": "FC Porto reage queixa do CA contra Farioli: «Seria intolerável que não pudesse manifestar surpresa...»",
-    "ko": "포르투, 파리올리 관련 CA 제소에 반발",
-    "source": "record",
-    "publishedAt": "2026-12-20T22:14:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "10c97f590a0b",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/rodolfo-reis-farioli-disse-a-verdade-os-arbitros-portugueses-sao-muito-muito-fracos",
-    "title": "Rodolfo Reis: «Farioli disse a verdade. Os árbitros portugueses são muito, muito fracos»",
-    "ko": "로드리구 레이스, 파리올리 발언 옹호…포르투갈 심판 비판",
-    "source": "record",
-    "publishedAt": "2026-12-21T09:11:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "로드리구 레이스"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "4c2350ec5b2b",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/em-direto-siga-a-conferencia-de-farioli-apos-a-vitoria-em-famalicao",
-    "title": "Farioli e a queixa do Conselho de Arbitragem: «Verifiquei o meu e-mail e não recebi nenhuma notificação...»",
-    "ko": "파리올리, 심판위원회 통보 미수신 주장하며 불만 표출",
-    "source": "record",
-    "publishedAt": "2026-12-21T23:29:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "a3ca152373ee",
-    "url": "https://www.record.pt/multimedia/videos/fc-porto/detalhe/vitor-pinto-e-a-queixa-contra-farioli-digam-me-se-mourinho-foi-banido-para-melilha-se-lhe-foi-colocada-uma-mordaca",
-    "title": "Vítor Pinto e a queixa contra Farioli: «Digam-me se Mourinho foi banido para Melilha, se lhe foi colocada uma mordaça...»",
-    "ko": "비토르 피녜이루의 파리올리 제소 논란",
-    "source": "record",
-    "publishedAt": "2026-12-22T13:53:00.000Z",
-    "credited": null,
-    "clubs": [
-     "porto"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "4a3e62d231d4",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/francesco-farioli-a-chegar-aos-50-sem-sair-do-topo",
-    "title": "Francesco Farioli a chegar aos 50 sem sair do topo",
-    "ko": "파리올리, 50세 되도록 정상 유지",
-    "source": "record",
-    "publishedAt": "2026-12-24T08:30:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "d389592dc6dd",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/em-direto-siga-a-conferencia-de-francesco-farioli-de-antevisao-ao-jogo-com-o-nacional",
-    "title": "Farioli: a nova série da Netflix 'House of Yellow Cards', saída de Prpic e o dérbi que \"não pode distrair\" do Nacional",
-    "ko": "파리올리 감독, 넷플릭스 시리즈·프르피치 이탈·나시오날 더비 언급",
-    "source": "record",
-    "publishedAt": "2026-12-27T13:06:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "프르피치"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "d4fa3a968aa8",
-    "url": "https://www.record.pt/multimedia/record-na-hora/detalhe/numeros-provam-que-farioli-nao-tem-razao-treinador-do-fc-porto-desmentido-na-teoria-dos-amarelos",
-    "title": "«Números provam que Farioli não tem razão»: treinador do FC Porto desmentido na teoria dos amarelos",
-    "ko": "\"수치는 파리올리 판단이 틀렸음을 증명\"…포르투 감독 옐로카드 이론 반박",
-    "source": "record",
-    "publishedAt": "2026-12-27T21:10:00.000Z",
-    "credited": null,
-    "clubs": [
-     "porto"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-20T19:30:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "«Números provam que Farioli não tem razão»: treinador do FC Porto desmentido na teoria dos amarelos"
  },
  {
   "slug": "dani-barcia-alverca-transfer",
@@ -95344,54 +95572,6 @@
    "viaQuote": false
   },
   "headline": "Anthony Gordon pushing Barcelona to splash out as he admits 'missing' Newcastle United benefit"
- },
- {
-  "slug": "scottish-women-football-affairs-bullying-claims",
-  "mode": "llm",
-  "titleKo": "스코틀랜드 여자축구 괴롭힘 대응 논란",
-  "createdAt": "2026-12-14T22:50:52.000Z",
-  "updatedAt": "2026-12-14T22:50:52.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "women",
-   "uefa"
-  ],
-  "articles": [
-   {
-    "id": "e8704e4a0e6d",
-    "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
-    "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
-    "ko": "스코틀랜드 여자축구, 클럽 괴롭힘 대응 문제로 UEFA에 제소",
-    "source": "bbc",
-    "publishedAt": "2026-12-14T22:50:52.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-12-14T22:50:52.000Z",
-   "viaQuote": false
-  },
-  "headline": "Scottish Women's Football reported to Uefa over handling of bullying claims at club"
  },
  {
   "slug": "baumgartl-st-louis-contract",
