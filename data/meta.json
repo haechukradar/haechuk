@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-29T20:38:29.572Z",
+ "updatedAt": "2026-12-29T23:10:06.755Z",
  "hot": [
-  "everton-man-city-2026-12-29",
   "tottenham-brighton-2026-12-30",
-  "man-utd-affairs-sporting-director-20261229",
-  "donnarumma-manager-future",
-  "aston-villa-liverpool-2026-12-29"
+  "everton-man-city-2026-12-29",
+  "hull-city-leeds-2026-12-28",
+  "blackburn-wrexham-2026-12-29",
+  "benfica-sporting-2026-12-29"
  ],
  "days": [
   "2026-10-18",
@@ -83,8 +83,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 76,
-   "added": 5,
+   "items": 73,
+   "added": 7,
    "authorRate": 0
   },
   "guardian": {
@@ -94,14 +94,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 12,
+   "added": 15,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 0,
-   "added": 0,
-   "authorRate": 0
+   "items": 19,
+   "added": 14,
+   "authorRate": 79
   },
   "athletic": {
    "ok": true,
@@ -118,7 +118,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 16,
+   "added": 7,
    "authorRate": 100
   },
   "gazzetta": {
@@ -130,19 +130,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 8,
+   "added": 1,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 16,
+   "added": 8,
    "authorRate": 82
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 10,
+   "added": 5,
    "authorRate": 100
   },
   "men": {
@@ -154,13 +154,13 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 4,
+   "added": 1,
    "authorRate": 70
   },
   "waz": {
@@ -172,31 +172,29 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
-   "ok": true,
-   "items": 20,
-   "added": 20,
-   "authorRate": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 5,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -208,14 +206,14 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 2,
-   "added": 2,
-   "authorRate": 100
+   "items": 14,
+   "added": 11,
+   "authorRate": 93
   },
   "star": {
    "ok": true,
@@ -232,14 +230,18 @@
   "fbinsider": {
    "ok": true,
    "items": 10,
-   "added": 10,
+   "added": 8,
    "authorRate": 0
   }
  },
  "playerCandidates": [
   {
    "name": "도나룸마",
-   "count": 42
+   "count": 48
+  },
+  {
+   "name": "마테타",
+   "count": 37
   },
   {
    "name": "바르콜라",
@@ -250,16 +252,12 @@
    "count": 36
   },
   {
-   "name": "마테타",
-   "count": 36
-  },
-  {
    "name": "이스테방",
    "count": 35
   },
   {
    "name": "포파나",
-   "count": 33
+   "count": 35
   },
   {
    "name": "웨인 루니",
@@ -294,6 +292,10 @@
    "count": 26
   },
   {
+   "name": "루카쿠",
+   "count": 24
+  },
+  {
    "name": "돈나룸마",
    "count": 24
   },
@@ -302,12 +304,12 @@
    "count": 23
   },
   {
-   "name": "루카쿠",
+   "name": "하베르츠",
    "count": 23
   },
   {
-   "name": "하베르츠",
-   "count": 23
+   "name": "발로군",
+   "count": 22
   },
   {
    "name": "구스타보 바렐라",
@@ -315,10 +317,6 @@
   },
   {
    "name": "주앙 펠릭스",
-   "count": 21
-  },
-  {
-   "name": "발로군",
    "count": 21
   },
   {
@@ -331,6 +329,10 @@
   },
   {
    "name": "니코 파스",
+   "count": 20
+  },
+  {
+   "name": "마르무시",
    "count": 20
   },
   {
@@ -352,19 +354,19 @@
   {
    "name": "리샬리송",
    "count": 19
-  },
-  {
-   "name": "레니 요로",
-   "count": 18
   }
  ],
  "issueHealth": {
-  "recentIssues": 166,
-  "singleArticleRate": 56,
+  "recentIssues": 165,
+  "singleArticleRate": 58,
   "broad": [
    {
     "slug": "crystal-palace-arsenal-2026-12-26",
     "count": 38
+   },
+   {
+    "slug": "everton-man-city-2026-12-29",
+    "count": 26
    },
    {
     "slug": "chelsea-coventry-2026-12-26",
@@ -375,16 +377,12 @@
     "count": 24
    },
    {
-    "slug": "newcastle-man-city-2026-12-22",
+    "slug": "tottenham-brighton-2026-12-30",
     "count": 23
    },
    {
     "slug": "man-utd-nottingham-forest-2026-12-27",
     "count": 18
-   },
-   {
-    "slug": "rashford-bayern-transfer",
-    "count": 15
    }
   ]
  },
@@ -395,32 +393,10 @@
    "variants": [
     {
      "ko": "도나룸마",
-     "count": 24
+     "count": 21
     },
     {
      "ko": "돈나룸마",
-     "count": 7
-    }
-   ]
-  },
-  {
-   "en": "Gianluigi Donnarumma",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "도나룸마",
-     "count": 8
-    },
-    {
-     "ko": "돈나룸마",
-     "count": 4
-    },
-    {
-     "ko": "잔루이지 도나룸마",
-     "count": 3
-    },
-    {
-     "ko": "잔루이지 돈나룸마",
      "count": 3
     }
    ]
@@ -435,10 +411,32 @@
     },
     {
      "ko": "모예스",
-     "count": 4
+     "count": 3
     },
     {
      "ko": "모이스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Gianluigi Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "도나룸마",
+     "count": 6
+    },
+    {
+     "ko": "잔루이지 도나룸마",
+     "count": 3
+    },
+    {
+     "ko": "돈나룸마",
+     "count": 3
+    },
+    {
+     "ko": "잔루이지 돈나룸마",
      "count": 1
     }
    ]
@@ -526,28 +524,6 @@
    ]
   },
   {
-   "en": "Frank Lampard",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "램퍼드",
-     "count": 1
-    },
-    {
-     "ko": "프랭크 램퍼드",
-     "count": 1
-    },
-    {
-     "ko": "프랭크 램파드",
-     "count": 1
-    },
-    {
-     "ko": "램파드",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Philippe Clement",
    "dictionary": null,
    "variants": [
@@ -580,15 +556,19 @@
    ]
   },
   {
-   "en": "Darren England",
+   "en": "Frank Lampard",
    "dictionary": null,
    "variants": [
     {
-     "ko": "대런 잉글랜드",
-     "count": 2
+     "ko": "램퍼드",
+     "count": 1
     },
     {
-     "ko": "다렌 잉글랜드",
+     "ko": "프랭크 램퍼드",
+     "count": 1
+    },
+    {
+     "ko": "램파드",
      "count": 1
     }
    ]
@@ -663,6 +643,20 @@
     },
     {
      "ko": "프랑클림 카르발류",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Darren England",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "대런 잉글랜드",
+     "count": 1
+    },
+    {
+     "ko": "다렌 잉글랜드",
      "count": 1
     }
    ]
@@ -1046,8 +1040,8 @@
    "llm": 483
   },
   "2026-12-30": {
-   "collected": 127,
-   "llm": 127
+   "collected": 216,
+   "llm": 216
   }
  },
  "llmErrors": []
