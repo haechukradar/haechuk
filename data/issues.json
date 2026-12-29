@@ -1,5 +1,809 @@
 [
  {
+  "slug": "roberto-fernandez-espanyol-transfer",
+  "mode": "llm",
+  "titleKo": "에스파뇰, 로베르투 페르난데스 완전 영입 확정",
+  "createdAt": "2026-12-29T12:39:26.000Z",
+  "updatedAt": "2026-12-29T12:39:26.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [],
+  "players": [
+   "로베르투 페르난데스"
+  ],
+  "sig": [
+   "roberto",
+   "fernández",
+   "braga"
+  ],
+  "articles": [
+   {
+    "id": "0088ad864554",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/espanyol-adquire-a-totalidade-do-passe-de-roberto-fernandez-e-sp-braga-encaixa-12-4-m",
+    "title": "Espanyol adquire a totalidade do passe de Roberto Fernández e Sp. Braga encaixa 12,4 M€",
+    "ko": "에스파뇰, 로베르투 페르난데스 완전 영입 — 브라가 1240만 유로 수령",
+    "source": "record",
+    "publishedAt": "2026-12-29T12:39:26.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "done",
+    "players": [
+     "로베르투 페르난데스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "로베르투 페르난데스",
+     "from": "브라가",
+     "to": "에스파뇰"
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.91,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "0088ad864554",
+    "at": "2026-12-29T12:39:26.000Z",
+    "source": "record",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "로베르투 페르난데스",
+   "from": "브라가",
+   "to": "에스파뇰"
+  },
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-29T12:39:26.000Z",
+   "viaQuote": false
+  },
+  "headline": "Espanyol adquire a totalidade do passe de Roberto Fernández e Sp. Braga encaixa 12,4 M€"
+ },
+ {
+  "slug": "man-utd-affairs-january-transfer-plan",
+  "mode": "llm",
+  "titleKo": "맨유 1월 이적시장 계획",
+  "createdAt": "2026-12-22T08:30:51.000Z",
+  "updatedAt": "2026-12-29T12:28:39.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [
+   "달롯",
+   "매과이어",
+   "마테타"
+  ],
+  "sig": [
+   "state"
+  ],
+  "articles": [
+   {
+    "id": "fb0eee6381c3",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-news-latest-38001962",
+    "title": "Man Utd's stunning starting XI after January window with £229m transfers approved",
+    "ko": "맨유, 1월 이적시장 후 선발 라인업 구상 공개",
+    "source": "mirror",
+    "publishedAt": "2026-12-22T08:30:51.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "done",
+    "players": [],
+    "playerTags": [],
+    "author": "Mikael McKenzie",
+    "transfer": null
+   },
+   {
+    "id": "91f68aa82b50",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-something-up-sleeve-35089310",
+    "title": "Manchester United have something up their sleeve for the January transfer window",
+    "ko": "맨유, 1월 이적시장에 숨겨둔 카드 준비",
+    "source": "men",
+    "publishedAt": "2026-12-22T13:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "2448f1ed0ee0",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfers-chido-obi-38004225",
+    "title": "Man Utd make double January transfer window decision with striker poised to leave",
+    "ko": "맨유, 1월 이적시장 두 건 결정…공격수 이적 임박",
+    "source": "mirror",
+    "publishedAt": "2026-12-22T15:35:27.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "agreement",
+    "players": [],
+    "playerTags": [],
+    "author": "Steven Railston",
+    "transfer": null
+   },
+   {
+    "id": "8769b5ccd83a",
+    "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-january-transfer-news-38004790",
+    "title": "Man Utd January transfers: State of play with three stars targeted and six ready to leave",
+    "ko": "맨유 1월 이적 현황, 표적 3명과 이적 대기 6명 정리",
+    "source": "mirror",
+    "publishedAt": "2026-12-22T18:56:56.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Felix Keith",
+    "transfer": null
+   },
+   {
+    "id": "54ed7d96b996",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-window-amad-35093786",
+    "title": "Man United have given 7 stars January transfer green lights for £143million boost",
+    "ko": "맨유, 선수 7명 1월 이적 허가로 1억 4300만 파운드 확보 기회",
+    "source": "men",
+    "publishedAt": "2026-12-23T05:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Ben Crawford",
+    "transfer": null
+   },
+   {
+    "id": "a9511e0cd4ae",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-live-35105512",
+    "title": "Man United transfer news LIVE: Target responds as Mauricio Pochettino makes decisive call",
+    "ko": "맨유 이적 라이브: 포체티노의 결정적 발언에 타깃 반응",
+    "source": "men",
+    "publishedAt": "2026-12-26T08:27:06.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Scott Trotter",
+    "transfer": null
+   },
+   {
+    "id": "824f96ad5dcf",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-mauricio-pochettino-35106603",
+    "title": "Man United can save millions in transfer window with three players",
+    "ko": "맨유, 이적시장에서 세 선수 정리하면 수백만 파운드 절약 가능",
+    "source": "men",
+    "publishedAt": "2026-12-26T14:16:33.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Scott Trotter",
+    "transfer": null
+   },
+   {
+    "id": "3095635438c9",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-mauricio-pochettino-told-manchester-35105592",
+    "title": "What Mauricio Pochettino told Manchester United players during January transfer meeting",
+    "ko": "포체티노, 1월 이적시장 앞두고 맨유 선수들과 회의 내용 공개",
+    "source": "men",
+    "publishedAt": "2026-12-26T14:31:05.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "1c6f059c1878",
+    "url": "https://www.thesun.co.uk/sport/41509212/pochettino-warns-man-utd-transfer-market-mateta/",
+    "title": "Pochettino says Man Utd need to act quickly in transfer market as he targets signings who can make instant impact",
+    "ko": "포체티노, 맨유 즉시 전력 될 영입 타깃 밝혀",
+    "source": "sun",
+    "publishedAt": "2026-12-26T15:28:58.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Martin Blackburn",
+    "transfer": null
+   },
+   {
+    "id": "4b4572f487c6",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+    "ko": "포체티노, 맨유 선수들에게 이적설 무시 주문",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T15:56:53.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "2e5cf6190b3b",
+    "url": "https://www.kicker.de/united-coach-pochettino-ueber-moegliche-winter-transfers-natuerlich-bemuehen-wir-uns-1284335/video#omrss",
+    "title": "United-Coach Pochettino über mögliche Winter-Transfers: \"Natürlich bemühen wir uns\"",
+    "ko": "포체티노, 겨울 이적 추진 \"당연히 노력 중\"",
+    "source": "kicker",
+    "publishedAt": "2026-12-27T10:02:59.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "3758e2bbc8c3",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-first-transfer-window-35109530",
+    "title": "Manchester United's first transfer window decision is their easiest after Nottingham Forest win",
+    "ko": "맨유, 노팅엄전 승리로 1월 이적시장 첫 결정 쉬워져",
+    "source": "men",
+    "publishedAt": "2026-12-27T18:40:41.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "31261ac2dbc1",
+    "url": "https://www.footballinsider247.com/manchester-united/mauricio-pochettino-cannot-fall-for-diogo-dalot-trap-92-man-united-alternative-is-key",
+    "title": "Mauricio Pochettino cannot fall for Diogo Dalot trap, 92% Man United alternative is key",
+    "ko": "포체티노, 달롯 대체 자원 찾기…맨유 92% 대안 핵심",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-27T20:42:18.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "달롯"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4be704f7e934",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-maguire-35110034",
+    "title": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
+    "ko": "맨유, 해리 매과이어 대체자로 2500만 파운드 선수 점찍어",
+    "source": "men",
+    "publishedAt": "2026-12-28T07:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "매과이어"
+    ],
+    "playerTags": [],
+    "author": "Mikael McKenzie",
+    "transfer": null
+   },
+   {
+    "id": "ece6e69ccb9d",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-make-january-transfer-35110540",
+    "title": "Manchester United make January transfer decision as player Mauricio Pochettino loves forces rethink",
+    "ko": "맨유, 포체티노 관련 1월 이적 결정…선수 반응이 재검토 변수",
+    "source": "men",
+    "publishedAt": "2026-12-28T11:03:54.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   },
+   {
+    "id": "8b21f84e1a79",
+    "url": "https://www.dailystar.co.uk/sport/football/man-utd-january-transfers-ineos-38017767",
+    "title": "Man Utd 'could agree three deals before January' as Pochettino looks to avoid the drop",
+    "ko": "맨유, 1월 전 3건 영입 가능성…포체티노 강등 회피 목표",
+    "source": "star",
+    "publishedAt": "2026-12-28T13:34:08.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Archie Griggs, Will Schofield",
+    "transfer": null
+   },
+   {
+    "id": "210c8d7536d4",
+    "url": "https://www.thesun.co.uk/sport/41532474/man-utd-line-up-january-transfer-window-mateta-stones/",
+    "title": "How Man Utd could line up at end of January transfer window with Mateta up front and forgotten England star in defence",
+    "ko": "맨유, 1월 이적시장 후 선발 구상…마테타 공격 배치 가능성",
+    "source": "sun",
+    "publishedAt": "2026-12-28T13:46:57.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "마테타"
+    ],
+    "playerTags": [],
+    "author": "Oli Gamp",
+    "transfer": null
+   },
+   {
+    "id": "9dacc4eb4a49",
+    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-warchest-boosted-38020266",
+    "title": "Man Utd transfer warchest 'boosted by £100m' as Mauricio Pochettino targets two players",
+    "ko": "맨유, 1억 파운드 이적 자금 확보 — 포체티노 두 선수 노려",
+    "source": "mirror",
+    "publishedAt": "2026-12-29T12:28:39.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [],
+    "playerTags": [],
+    "author": "Jake Polden",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 7,
+  "score": 0.55,
+  "topTier": 1,
+  "stageHistory": [
+   {
+    "id": "fb0eee6381c3",
+    "at": "2026-12-22T08:30:51.000Z",
+    "source": "mirror",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Mirror",
+   "source": "mirror",
+   "at": "2026-12-22T08:30:51.000Z",
+   "viaQuote": false
+  },
+  "headline": "Pochettino wants Man Utd players to ignore transfer rumours"
+ },
+ {
+  "slug": "diomande-gencler-transfer",
+  "mode": "llm",
+  "titleKo": "시날리 디오망데 장틀레르비를리위 이적 협상",
+  "createdAt": "2026-12-29T12:27:35.000Z",
+  "updatedAt": "2026-12-29T12:27:35.000Z",
+  "category": "transfer",
+  "stage": "negotiation",
+  "clubs": [],
+  "players": [
+   "시날리 디오망데"
+  ],
+  "sig": [
+   "gençlerbirligi",
+   "auxerre",
+   "sinaly",
+   "diomandé"
+  ],
+  "articles": [
+   {
+    "id": "8d7bc587751b",
+    "url": "https://www.lequipe.fr/Football/Actualites/Le-club-turc-genclerbirligi-negocie-pour-le-defenseur-d-auxerre-sinaly-diomande/1753683#at_medium=RSS_feeds",
+    "title": "Mercato : le club turc Gençlerbirligi négocie pour le défenseur d'Auxerre Sinaly Diomandé",
+    "ko": "장틀레르비를리위, 오세르 수비수 시날리 디오망데 협상 중",
+    "source": "lequipe",
+    "publishedAt": "2026-12-29T12:27:35.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "negotiation",
+    "players": [
+     "시날리 디오망데"
+    ],
+    "playerTags": [],
+    "author": "Loïc Tanzi",
+    "transfer": {
+     "player": "시날리 디오망데",
+     "from": "오세르",
+     "to": "장틀레르비를리위"
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.84,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "8d7bc587751b",
+    "at": "2026-12-29T12:27:35.000Z",
+    "source": "lequipe",
+    "from": null,
+    "to": "negotiation"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "시날리 디오망데",
+   "from": "오세르",
+   "to": "장틀레르비를리위"
+  },
+  "firstReport": {
+   "name": "레퀴프",
+   "source": "lequipe",
+   "at": "2026-12-29T12:27:35.000Z",
+   "viaQuote": false
+  },
+  "headline": "Mercato : le club turc Gençlerbirligi négocie pour le défenseur d'Auxerre Sinaly Diomandé"
+ },
+ {
+  "slug": "sunderland-man-utd-2026-12-29",
+  "mode": "llm",
+  "titleKo": "맨유 대 선덜랜드 경기 명단",
+  "createdAt": "2026-12-29T12:18:11.000Z",
+  "updatedAt": "2026-12-29T12:18:11.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [],
+  "sig": [
+   "sunderland"
+  ],
+  "articles": [
+   {
+    "id": "17772b9f0d20",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-training-squad-vs-35113868",
+    "title": "Manchester United training squad vs Sunderland confirmed as key player returns but two more out",
+    "ko": "맨유, 선덜랜드전 훈련 명단 확정 — 핵심 선수 복귀, 두 명 결장",
+    "source": "men",
+    "publishedAt": "2026-12-29T12:18:11.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Tyrone Marshall",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.79,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Manchester Evening News",
+   "source": "men",
+   "at": "2026-12-29T12:18:11.000Z",
+   "viaQuote": false
+  },
+  "headline": "Manchester United training squad vs Sunderland confirmed as key player returns but two more out"
+ },
+ {
+  "slug": "man-utd-affairs-musk-investment",
+  "mode": "llm",
+  "titleKo": "머스크 맨유 투자설",
+  "createdAt": "2026-12-28T20:15:00.000Z",
+  "updatedAt": "2026-12-29T12:12:11.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [],
+  "sig": [
+   "musk"
+  ],
+  "articles": [
+   {
+    "id": "c8456f529f1f",
+    "url": "https://www.mirror.co.uk/sport/football/news/elon-musk-man-utd-investment-38018736",
+    "title": "Elon Musk tipped to invest in Man Utd amid trend and after billionaire's admission",
+    "ko": "머스크, 맨유 투자 가능성 제기",
+    "source": "mirror",
+    "publishedAt": "2026-12-28T20:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Felix Keith",
+    "transfer": null
+   },
+   {
+    "id": "8b7212147de0",
+    "url": "https://www.mirror.co.uk/sport/football/news/elon-musk-man-utd-takeover-38020231",
+    "title": "Elon Musk's staggering net worth amid Man Utd takeover rumours",
+    "ko": "머스크 순자산 조명, 맨유 인수설 속 관심 집중",
+    "source": "mirror",
+    "publishedAt": "2026-12-29T12:12:11.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ben Crawford",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.53,
+  "topTier": 4,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Mirror",
+   "source": "mirror",
+   "at": "2026-12-28T20:15:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Elon Musk's staggering net worth amid Man Utd takeover rumours"
+ },
+ {
+  "slug": "pitarch-racing-transfer",
+  "mode": "llm",
+  "titleKo": "피타르크 레이싱 이적 합의",
+  "createdAt": "2026-12-28T11:42:09.000Z",
+  "updatedAt": "2026-12-29T12:10:00.000Z",
+  "category": "transfer",
+  "stage": "done",
+  "clubs": [
+   "real-madrid"
+  ],
+  "players": [
+   "피타르크",
+   "티아고 피타르크",
+   "티아구 피타르크"
+  ],
+  "sig": [
+   "pitarch",
+   "racing"
+  ],
+  "articles": [
+   {
+    "id": "9b7f1790aeaa",
+    "url": "https://as.com/futbol/hay-acuerdo-pitarch-al-racing-f202612-n/",
+    "title": "Hay acuerdo: Pitarch, al Racing",
+    "ko": "피타르크, 레이싱行 합의",
+    "source": "as",
+    "publishedAt": "2026-12-28T11:42:09.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "agreement",
+    "players": [
+     "피타르크"
+    ],
+    "playerTags": [],
+    "author": "Marco Ruiz,Fernando S. Tavero",
+    "transfer": {
+     "player": "피타르크",
+     "from": null,
+     "to": "레이싱"
+    }
+   },
+   {
+    "id": "acafd523ea80",
+    "url": "https://as.com/futbol/oficial-thiago-pitarch-cedido-al-racing-f202612-n/",
+    "title": "Oficial: Thiago Pitarch, cedido al Racing",
+    "ko": "공식 발표: 티아고 피타르크, 레이싱 임대",
+    "source": "as",
+    "publishedAt": "2026-12-29T09:59:34.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "done",
+    "players": [
+     "티아고 피타르크"
+    ],
+    "playerTags": [],
+    "author": "As.com As.com",
+    "transfer": {
+     "player": "티아고 피타르크",
+     "from": null,
+     "to": "레이싱"
+    }
+   },
+   {
+    "id": "41224a2075a2",
+    "url": "https://www.lequipe.fr/Football/Actualites/Mercato-le-real-madrid-prete-son-jeune-milieu-thiago-pitarch-a-santander/1753671#at_medium=RSS_feeds",
+    "title": "Mercato : le Real Madrid prête son jeune milieu Thiago Pitarch à Santander",
+    "ko": "레알 마드리드, 젊은 미드필더 티아고 피타르크 산탄데르 임대",
+    "source": "lequipe",
+    "publishedAt": "2026-12-29T10:44:30.000Z",
+    "credited": null,
+    "clubs": [
+     "real-madrid"
+    ],
+    "category": "transfer",
+    "stage": "done",
+    "players": [
+     "티아고 피타르크"
+    ],
+    "playerTags": [],
+    "author": "Elio Bono",
+    "transfer": {
+     "player": "티아고 피타르크",
+     "from": "레알 마드리드",
+     "to": "산탄데르"
+    }
+   },
+   {
+    "id": "65017e2e4124",
+    "url": "https://www.record.pt/internacional/paises/espanha/racing-santander/detalhe/oficial-real-madrid-empresta-thiago-pitarch-ao-racing-santander",
+    "title": "Oficial: Real Madrid empresta Thiago Pitarch ao Racing Santander",
+    "ko": "레알 마드리드, 티아구 피타르크 레이싱 산탄데르에 임대",
+    "source": "record",
+    "publishedAt": "2026-12-29T12:10:00.000Z",
+    "credited": null,
+    "clubs": [
+     "real-madrid"
+    ],
+    "category": "transfer",
+    "stage": "done",
+    "players": [
+     "티아구 피타르크"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "티아구 피타르크",
+     "from": "레알 마드리드",
+     "to": "레이싱 산탄데르"
+    }
+   }
+  ],
+  "recentSources": 3,
+  "sourceCount": 3,
+  "score": 4.32,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "9b7f1790aeaa",
+    "at": "2026-12-28T11:42:09.000Z",
+    "source": "as",
+    "from": null,
+    "to": "agreement"
+   },
+   {
+    "id": "41224a2075a2",
+    "at": "2026-12-29T10:44:30.000Z",
+    "source": "lequipe",
+    "from": "agreement",
+    "to": "done"
+   }
+  ],
+  "stageChange": {
+   "from": "agreement",
+   "to": "done",
+   "at": "2026-12-29T10:44:30.000Z",
+   "source": "lequipe"
+  },
+  "playerTags": [],
+  "transfer": {
+   "player": "티아고 피타르크",
+   "from": "레알 마드리드",
+   "to": "레이싱"
+  },
+  "firstReport": {
+   "name": "AS",
+   "source": "as",
+   "at": "2026-12-28T11:42:09.000Z",
+   "viaQuote": false
+  },
+  "headline": "Oficial: Real Madrid empresta Thiago Pitarch ao Racing Santander",
+  "resolution": {
+   "result": "done",
+   "at": "2026-12-29T10:44:30.000Z",
+   "inferred": false,
+   "manual": false,
+   "durationDays": 1,
+   "summary": {
+    "scored": 2,
+    "hits": 2,
+    "excluded": 0,
+    "firstCorrect": {
+     "source": "as",
+     "leadHours": 23
+    }
+   }
+  }
+ },
+ {
   "slug": "everton-man-city-2026-12-29",
   "mode": "llm",
   "titleKo": "에버턴 대 맨시티 경기 전망",
@@ -36,7 +840,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.6,
+  "score": 0.46,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -542,9 +1346,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 1,
   "sourceCount": 10,
-  "score": 2.13,
+  "score": 1.43,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -654,7 +1458,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.55,
+  "score": 0.43,
   "topTier": 2,
   "stageHistory": [
    {
@@ -717,7 +1521,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.81,
+  "score": 1.42,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -730,151 +1534,6 @@
    "viaQuote": false
   },
   "headline": "Le capitaine du PSG, Marquinhos, visé par une tentative de cambriolage"
- },
- {
-  "slug": "pitarch-racing-transfer",
-  "mode": "llm",
-  "titleKo": "피타르크 레이싱 이적 합의",
-  "createdAt": "2026-12-28T11:42:09.000Z",
-  "updatedAt": "2026-12-29T10:44:30.000Z",
-  "category": "transfer",
-  "stage": "done",
-  "clubs": [
-   "real-madrid"
-  ],
-  "players": [
-   "피타르크",
-   "티아고 피타르크"
-  ],
-  "sig": [
-   "pitarch",
-   "racing"
-  ],
-  "articles": [
-   {
-    "id": "9b7f1790aeaa",
-    "url": "https://as.com/futbol/hay-acuerdo-pitarch-al-racing-f202612-n/",
-    "title": "Hay acuerdo: Pitarch, al Racing",
-    "ko": "피타르크, 레이싱行 합의",
-    "source": "as",
-    "publishedAt": "2026-12-28T11:42:09.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "transfer",
-    "stage": "agreement",
-    "players": [
-     "피타르크"
-    ],
-    "playerTags": [],
-    "author": "Marco Ruiz,Fernando S. Tavero",
-    "transfer": {
-     "player": "피타르크",
-     "from": null,
-     "to": "레이싱"
-    }
-   },
-   {
-    "id": "acafd523ea80",
-    "url": "https://as.com/futbol/oficial-thiago-pitarch-cedido-al-racing-f202612-n/",
-    "title": "Oficial: Thiago Pitarch, cedido al Racing",
-    "ko": "공식 발표: 티아고 피타르크, 레이싱 임대",
-    "source": "as",
-    "publishedAt": "2026-12-29T09:59:34.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "transfer",
-    "stage": "done",
-    "players": [
-     "티아고 피타르크"
-    ],
-    "playerTags": [],
-    "author": "As.com As.com",
-    "transfer": {
-     "player": "티아고 피타르크",
-     "from": null,
-     "to": "레이싱"
-    }
-   },
-   {
-    "id": "41224a2075a2",
-    "url": "https://www.lequipe.fr/Football/Actualites/Mercato-le-real-madrid-prete-son-jeune-milieu-thiago-pitarch-a-santander/1753671#at_medium=RSS_feeds",
-    "title": "Mercato : le Real Madrid prête son jeune milieu Thiago Pitarch à Santander",
-    "ko": "레알 마드리드, 젊은 미드필더 티아고 피타르크 산탄데르 임대",
-    "source": "lequipe",
-    "publishedAt": "2026-12-29T10:44:30.000Z",
-    "credited": null,
-    "clubs": [
-     "real-madrid"
-    ],
-    "category": "transfer",
-    "stage": "done",
-    "players": [
-     "티아고 피타르크"
-    ],
-    "playerTags": [],
-    "author": "Elio Bono",
-    "transfer": {
-     "player": "티아고 피타르크",
-     "from": "레알 마드리드",
-     "to": "산탄데르"
-    }
-   }
-  ],
-  "recentSources": 2,
-  "sourceCount": 2,
-  "score": 3.29,
-  "topTier": 2,
-  "stageHistory": [
-   {
-    "id": "9b7f1790aeaa",
-    "at": "2026-12-28T11:42:09.000Z",
-    "source": "as",
-    "from": null,
-    "to": "agreement"
-   },
-   {
-    "id": "41224a2075a2",
-    "at": "2026-12-29T10:44:30.000Z",
-    "source": "lequipe",
-    "from": "agreement",
-    "to": "done"
-   }
-  ],
-  "stageChange": {
-   "from": "agreement",
-   "to": "done",
-   "at": "2026-12-29T10:44:30.000Z",
-   "source": "lequipe"
-  },
-  "playerTags": [],
-  "transfer": {
-   "player": "티아고 피타르크",
-   "from": "레알 마드리드",
-   "to": "레이싱"
-  },
-  "firstReport": {
-   "name": "AS",
-   "source": "as",
-   "at": "2026-12-28T11:42:09.000Z",
-   "viaQuote": false
-  },
-  "headline": "Mercato : le Real Madrid prête son jeune milieu Thiago Pitarch à Santander",
-  "resolution": {
-   "result": "done",
-   "at": "2026-12-29T10:44:30.000Z",
-   "inferred": false,
-   "manual": false,
-   "durationDays": 1,
-   "summary": {
-    "scored": 2,
-    "hits": 2,
-    "excluded": 0,
-    "firstCorrect": {
-     "source": "as",
-     "leadHours": 23
-    }
-   }
-  }
  },
  {
   "slug": "south-africa-england-2026-12-26",
@@ -1048,7 +1707,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.03,
+  "score": 0.8,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -1170,6 +1829,24 @@
     "transfer": null
    },
    {
+    "id": "7583469a64a3",
+    "url": "https://www.skysports.com/football/live-blog/12040/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
+    "ko": "아르벨로아, 풀럼 반전 가능한 적임자라고 강조",
+    "source": "sky",
+    "publishedAt": "2026-12-28T12:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "fulham"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
     "id": "33ad6175788b",
     "url": "https://www.footballinsider247.com/fulham/sources-fulham-eye-kieran-mckenna-move-as-alvaro-arbeloa-edges-close-to-exit",
     "title": "Sources: Fulham eye Kieran McKenna move as Alvaro Arbeloa edges close to exit",
@@ -1225,8 +1902,8 @@
    }
   ],
   "recentSources": 2,
-  "sourceCount": 4,
-  "score": 0.66,
+  "sourceCount": 5,
+  "score": 0.52,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -1314,7 +1991,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.69,
+  "score": 1.32,
   "topTier": 2,
   "stageHistory": [
    {
@@ -1862,7 +2539,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 9,
-  "score": 0.65,
+  "score": 0.51,
   "topTier": 1,
   "stageHistory": [
    {
@@ -1953,7 +2630,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.47,
+  "score": 0.37,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -2015,7 +2692,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.92,
+  "score": 0.72,
   "topTier": 3,
   "stageHistory": [
    {
@@ -2086,7 +2763,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.45,
+  "score": 0.35,
   "topTier": 4,
   "stageHistory": [
    {
@@ -2161,7 +2838,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.32,
+  "score": 1.03,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -2212,7 +2889,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.39,
+  "score": 0.31,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -2267,7 +2944,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.39,
+  "score": 0.3,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -2343,7 +3020,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 1.39,
+  "score": 1.09,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -2675,7 +3352,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 7,
-  "score": 0.31,
+  "score": 0.24,
   "topTier": 2,
   "stageHistory": [
    {
@@ -3524,7 +4201,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 10,
-  "score": 0.3,
+  "score": 0.24,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -3612,7 +4289,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.29,
+  "score": 0.22,
   "topTier": 2,
   "stageHistory": [
    {
@@ -3686,7 +4363,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.28,
+  "score": 0.22,
   "topTier": 4,
   "stageHistory": [
    {
@@ -3770,7 +4447,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.77,
+  "score": 0.6,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3857,7 +4534,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.65,
+  "score": 0.51,
   "topTier": 2,
   "stageHistory": [
    {
@@ -3926,7 +4603,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.65,
+  "score": 0.51,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4186,7 +4863,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.3,
+  "score": 0.27,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4411,9 +5088,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.27,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4479,9 +5156,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.26,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4878,57 +5555,6 @@
    "viaQuote": false
   },
   "headline": "Man United must pull the plug on signing Lloyd Kelly, the data is clear"
- },
- {
-  "slug": "man-utd-affairs-musk-investment",
-  "mode": "llm",
-  "titleKo": "머스크 맨유 투자설",
-  "createdAt": "2026-12-28T20:15:00.000Z",
-  "updatedAt": "2026-12-28T20:15:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [],
-  "sig": [
-   "musk"
-  ],
-  "articles": [
-   {
-    "id": "c8456f529f1f",
-    "url": "https://www.mirror.co.uk/sport/football/news/elon-musk-man-utd-investment-38018736",
-    "title": "Elon Musk tipped to invest in Man Utd amid trend and after billionaire's admission",
-    "ko": "머스크, 맨유 투자 가능성 제기",
-    "source": "mirror",
-    "publishedAt": "2026-12-28T20:15:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Felix Keith",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 4,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Mirror",
-   "source": "mirror",
-   "at": "2026-12-28T20:15:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Elon Musk tipped to invest in Man Utd amid trend and after billionaire's admission"
  },
  {
   "slug": "carreras-liverpool-chelsea-transfer",
@@ -7426,363 +8052,6 @@
    "viaQuote": false
   },
   "headline": "Havertz sorgt für bitteren Gyökeres-Moment - und lässt Arteta hadern"
- },
- {
-  "slug": "man-utd-affairs-january-transfer-plan",
-  "mode": "llm",
-  "titleKo": "맨유 1월 이적시장 계획",
-  "createdAt": "2026-12-22T08:30:51.000Z",
-  "updatedAt": "2026-12-28T13:46:57.000Z",
-  "category": "transfer",
-  "stage": "interest",
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [
-   "달롯",
-   "매과이어",
-   "마테타"
-  ],
-  "sig": [
-   "state"
-  ],
-  "articles": [
-   {
-    "id": "fb0eee6381c3",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-news-latest-38001962",
-    "title": "Man Utd's stunning starting XI after January window with £229m transfers approved",
-    "ko": "맨유, 1월 이적시장 후 선발 라인업 구상 공개",
-    "source": "mirror",
-    "publishedAt": "2026-12-22T08:30:51.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "done",
-    "players": [],
-    "playerTags": [],
-    "author": "Mikael McKenzie",
-    "transfer": null
-   },
-   {
-    "id": "91f68aa82b50",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-something-up-sleeve-35089310",
-    "title": "Manchester United have something up their sleeve for the January transfer window",
-    "ko": "맨유, 1월 이적시장에 숨겨둔 카드 준비",
-    "source": "men",
-    "publishedAt": "2026-12-22T13:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [],
-    "playerTags": [],
-    "author": "Steven Railston",
-    "transfer": null
-   },
-   {
-    "id": "2448f1ed0ee0",
-    "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfers-chido-obi-38004225",
-    "title": "Man Utd make double January transfer window decision with striker poised to leave",
-    "ko": "맨유, 1월 이적시장 두 건 결정…공격수 이적 임박",
-    "source": "mirror",
-    "publishedAt": "2026-12-22T15:35:27.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "agreement",
-    "players": [],
-    "playerTags": [],
-    "author": "Steven Railston",
-    "transfer": null
-   },
-   {
-    "id": "8769b5ccd83a",
-    "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-january-transfer-news-38004790",
-    "title": "Man Utd January transfers: State of play with three stars targeted and six ready to leave",
-    "ko": "맨유 1월 이적 현황, 표적 3명과 이적 대기 6명 정리",
-    "source": "mirror",
-    "publishedAt": "2026-12-22T18:56:56.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [],
-    "playerTags": [],
-    "author": "Felix Keith",
-    "transfer": null
-   },
-   {
-    "id": "54ed7d96b996",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-window-amad-35093786",
-    "title": "Man United have given 7 stars January transfer green lights for £143million boost",
-    "ko": "맨유, 선수 7명 1월 이적 허가로 1억 4300만 파운드 확보 기회",
-    "source": "men",
-    "publishedAt": "2026-12-23T05:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [],
-    "playerTags": [],
-    "author": "Ben Crawford",
-    "transfer": null
-   },
-   {
-    "id": "a9511e0cd4ae",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-live-35105512",
-    "title": "Man United transfer news LIVE: Target responds as Mauricio Pochettino makes decisive call",
-    "ko": "맨유 이적 라이브: 포체티노의 결정적 발언에 타깃 반응",
-    "source": "men",
-    "publishedAt": "2026-12-26T08:27:06.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Scott Trotter",
-    "transfer": null
-   },
-   {
-    "id": "824f96ad5dcf",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-mauricio-pochettino-35106603",
-    "title": "Man United can save millions in transfer window with three players",
-    "ko": "맨유, 이적시장에서 세 선수 정리하면 수백만 파운드 절약 가능",
-    "source": "men",
-    "publishedAt": "2026-12-26T14:16:33.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Scott Trotter",
-    "transfer": null
-   },
-   {
-    "id": "3095635438c9",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-mauricio-pochettino-told-manchester-35105592",
-    "title": "What Mauricio Pochettino told Manchester United players during January transfer meeting",
-    "ko": "포체티노, 1월 이적시장 앞두고 맨유 선수들과 회의 내용 공개",
-    "source": "men",
-    "publishedAt": "2026-12-26T14:31:05.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "1c6f059c1878",
-    "url": "https://www.thesun.co.uk/sport/41509212/pochettino-warns-man-utd-transfer-market-mateta/",
-    "title": "Pochettino says Man Utd need to act quickly in transfer market as he targets signings who can make instant impact",
-    "ko": "포체티노, 맨유 즉시 전력 될 영입 타깃 밝혀",
-    "source": "sun",
-    "publishedAt": "2026-12-26T15:28:58.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [],
-    "playerTags": [],
-    "author": "Martin Blackburn",
-    "transfer": null
-   },
-   {
-    "id": "4b4572f487c6",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-    "ko": "포체티노, 맨유 선수들에게 이적설 무시 주문",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T15:56:53.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "2e5cf6190b3b",
-    "url": "https://www.kicker.de/united-coach-pochettino-ueber-moegliche-winter-transfers-natuerlich-bemuehen-wir-uns-1284335/video#omrss",
-    "title": "United-Coach Pochettino über mögliche Winter-Transfers: \"Natürlich bemühen wir uns\"",
-    "ko": "포체티노, 겨울 이적 추진 \"당연히 노력 중\"",
-    "source": "kicker",
-    "publishedAt": "2026-12-27T10:02:59.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "3758e2bbc8c3",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-first-transfer-window-35109530",
-    "title": "Manchester United's first transfer window decision is their easiest after Nottingham Forest win",
-    "ko": "맨유, 노팅엄전 승리로 1월 이적시장 첫 결정 쉬워져",
-    "source": "men",
-    "publishedAt": "2026-12-27T18:40:41.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "31261ac2dbc1",
-    "url": "https://www.footballinsider247.com/manchester-united/mauricio-pochettino-cannot-fall-for-diogo-dalot-trap-92-man-united-alternative-is-key",
-    "title": "Mauricio Pochettino cannot fall for Diogo Dalot trap, 92% Man United alternative is key",
-    "ko": "포체티노, 달롯 대체 자원 찾기…맨유 92% 대안 핵심",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-27T20:42:18.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "달롯"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "4be704f7e934",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-maguire-35110034",
-    "title": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
-    "ko": "맨유, 해리 매과이어 대체자로 2500만 파운드 선수 점찍어",
-    "source": "men",
-    "publishedAt": "2026-12-28T07:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "매과이어"
-    ],
-    "playerTags": [],
-    "author": "Mikael McKenzie",
-    "transfer": null
-   },
-   {
-    "id": "ece6e69ccb9d",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-make-january-transfer-35110540",
-    "title": "Manchester United make January transfer decision as player Mauricio Pochettino loves forces rethink",
-    "ko": "맨유, 포체티노 관련 1월 이적 결정…선수 반응이 재검토 변수",
-    "source": "men",
-    "publishedAt": "2026-12-28T11:03:54.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   },
-   {
-    "id": "8b21f84e1a79",
-    "url": "https://www.dailystar.co.uk/sport/football/man-utd-january-transfers-ineos-38017767",
-    "title": "Man Utd 'could agree three deals before January' as Pochettino looks to avoid the drop",
-    "ko": "맨유, 1월 전 3건 영입 가능성…포체티노 강등 회피 목표",
-    "source": "star",
-    "publishedAt": "2026-12-28T13:34:08.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [],
-    "playerTags": [],
-    "author": "Archie Griggs, Will Schofield",
-    "transfer": null
-   },
-   {
-    "id": "210c8d7536d4",
-    "url": "https://www.thesun.co.uk/sport/41532474/man-utd-line-up-january-transfer-window-mateta-stones/",
-    "title": "How Man Utd could line up at end of January transfer window with Mateta up front and forgotten England star in defence",
-    "ko": "맨유, 1월 이적시장 후 선발 구상…마테타 공격 배치 가능성",
-    "source": "sun",
-    "publishedAt": "2026-12-28T13:46:57.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "마테타"
-    ],
-    "playerTags": [],
-    "author": "Oli Gamp",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 7,
-  "score": 0,
-  "topTier": 1,
-  "stageHistory": [
-   {
-    "id": "fb0eee6381c3",
-    "at": "2026-12-22T08:30:51.000Z",
-    "source": "mirror",
-    "from": null,
-    "to": "interest"
-   }
-  ],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Mirror",
-   "source": "mirror",
-   "at": "2026-12-22T08:30:51.000Z",
-   "viaQuote": false
-  },
-  "headline": "Pochettino wants Man Utd players to ignore transfer rumours"
  },
  {
   "slug": "frimpong-discipline",
@@ -93784,263 +94053,6 @@
   "headline": "Tottenham tipped to offer two players in January part-exchange for Mateta - ex-Spurs employee"
  },
  {
-  "slug": "sporting-braga-egnatia-manager-appointment",
-  "mode": "llm",
-  "titleKo": "스포르팅 브라가-에그나티아 감독 선임",
-  "createdAt": "2026-12-15T12:39:47.000Z",
-  "updatedAt": "2026-12-15T12:39:47.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "matosa",
-   "braga",
-   "egnatia"
-  ],
-  "articles": [
-   {
-    "id": "9798726f4c34",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/martin-matosa-nomeado-para-o-sp-braga-egnatia",
-    "title": "Martin Matosa nomeado para o Sp. Braga-Egnatia",
-    "ko": "마르틴 마토사, 스포르팅 브라가-에그나티아 감독으로 지명",
-    "source": "record",
-    "publishedAt": "2026-12-15T12:39:47.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-15T12:39:47.000Z",
-   "viaQuote": false
-  },
-  "headline": "Martin Matosa nomeado para o Sp. Braga-Egnatia"
- },
- {
-  "slug": "chelsea-manager-future-20261215",
-  "mode": "llm",
-  "titleKo": "첼시 감독 거취와 사비 알론소",
-  "createdAt": "2026-12-15T12:38:29.000Z",
-  "updatedAt": "2026-12-15T12:38:29.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "chelsea"
-  ],
-  "players": [],
-  "sig": [
-   "alonso"
-  ],
-  "articles": [
-   {
-    "id": "628790ee0639",
-    "url": "https://www.football.london/chelsea-fc/news/xabi-alonso-what-hes-been-35057687",
-    "title": "Xabi Alonso is about to get what he's been crying out for at Chelsea",
-    "ko": "사비 알론소, 첼시에서 원하던 것 얻게 될 전망",
-    "source": "fblondon",
-    "publishedAt": "2026-12-15T12:38:29.000Z",
-    "credited": null,
-    "clubs": [
-     "chelsea"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Bobby Vincent",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Football.London",
-   "source": "fblondon",
-   "at": "2026-12-15T12:38:29.000Z",
-   "viaQuote": false
-  },
-  "headline": "Xabi Alonso is about to get what he's been crying out for at Chelsea"
- },
- {
-  "slug": "goncalo-reis-affairs-payment",
-  "mode": "llm",
-  "titleKo": "곤살루 헤이스 회장 재임 중 자금 수령 의혹",
-  "createdAt": "2026-12-15T12:34:52.000Z",
-  "updatedAt": "2026-12-15T12:34:52.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "gonçalo",
-   "reis",
-   "autoestradas",
-   "douro",
-   "litoral"
-  ],
-  "articles": [
-   {
-    "id": "38b0ff760ea4",
-    "url": "https://www.record.pt/fora-de-campo/detalhe/empresa-de-goncalo-reis-recebeu-1-5-milhoes-na-autoestradas-do-douro-litoral-quando-ele-era-o-chairman",
-    "title": "Empresa de Gonçalo Reis recebeu 1,5 milhões na Autoestradas do Douro Litoral quando ele era o chairman",
-    "ko": "곤살루 헤이스 관련 업체, 회장 재임 시절 도루 자동차도로 회사로부터 150만 유로 수령 의혹",
-    "source": "record",
-    "publishedAt": "2026-12-15T12:34:52.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-15T12:34:52.000Z",
-   "viaQuote": false
-  },
-  "headline": "Empresa de Gonçalo Reis recebeu 1,5 milhões na Autoestradas do Douro Litoral quando ele era o chairman"
- },
- {
-  "slug": "murphy-newcastle-contract",
-  "mode": "llm",
-  "titleKo": "제이콥 머피 뉴캐슬 새 계약",
-  "createdAt": "2026-12-15T12:30:00.000Z",
-  "updatedAt": "2026-12-15T12:30:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "newcastle"
-  ],
-  "players": [
-   "제이콥 머피"
-  ],
-  "sig": [
-   "wilson",
-   "jacob",
-   "murphy"
-  ],
-  "articles": [
-   {
-    "id": "c7346824823b",
-    "url": "https://www.chroniclelive.co.uk/sport/football/football-news/ross-wilson-explains-newcastle-handed-35057810",
-    "title": "Ross Wilson explains why Newcastle have handed Jacob Murphy new contract - 'Who he is'",
-    "ko": "뉴캐슬, 제이콥 머피에게 새 계약 안겨…로스 윌슨 설명",
-    "source": "chronicle",
-    "publishedAt": "2026-12-15T12:30:00.000Z",
-    "credited": null,
-    "clubs": [
-     "newcastle"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "제이콥 머피"
-    ],
-    "playerTags": [],
-    "author": "Ross Gregory",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Chronicle Live (뉴캐슬)",
-   "source": "chronicle",
-   "at": "2026-12-15T12:30:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Ross Wilson explains why Newcastle have handed Jacob Murphy new contract - 'Who he is'"
- },
- {
-  "slug": "arsenal-manager-appointment",
-  "mode": "llm",
-  "titleKo": "아스널 신임 감독 후보 커싱",
-  "createdAt": "2026-12-15T12:29:24.000Z",
-  "updatedAt": "2026-12-15T12:29:24.000Z",
-  "category": "manager",
-  "stage": null,
-  "clubs": [
-   "arsenal"
-  ],
-  "players": [],
-  "sig": [],
-  "articles": [
-   {
-    "id": "04caf4ed21ce",
-    "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-    "title": "Cushing leading candidate to become Arsenal head coach",
-    "ko": "커싱, 아스널 감독 유력 후보로 부상",
-    "source": "bbc",
-    "publishedAt": "2026-12-15T12:29:24.000Z",
-    "credited": null,
-    "clubs": [
-     "arsenal"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-12-15T12:29:24.000Z",
-   "viaQuote": false
-  },
-  "headline": "Cushing leading candidate to become Arsenal head coach"
- },
- {
   "slug": "marcussen-leipzig-transfer",
   "mode": "llm",
   "titleKo": "라이프치히 마르쿠센 영입",
@@ -94187,184 +94199,6 @@
    "viaQuote": false
   },
   "headline": "Brentford's response to Liverpool's Michael Kayode interest revealed"
- },
- {
-  "slug": "man-utd-arsenal-2026-12-15",
-  "mode": "llm",
-  "titleKo": "맨유 대 아스널 경기 선발 논쟁",
-  "createdAt": "2026-12-15T12:03:12.000Z",
-  "updatedAt": "2026-12-15T12:03:12.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [
-   "man-utd",
-   "arsenal"
-  ],
-  "players": [
-   "조슈아 지르크지"
-  ],
-  "sig": [
-   "joshua",
-   "zirkzee"
-  ],
-  "articles": [
-   {
-    "id": "94b22b6c85e0",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-should-joshua-zirkzee-dropped-35057764",
-    "title": "Poll: Should Joshua Zirkzee be dropped for Manchester United vs Arsenal?",
-    "ko": "맨유 vs 아스널전, 조슈아 지르크지를 빼야 할까?",
-    "source": "men",
-    "publishedAt": "2026-12-15T12:03:12.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "arsenal"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "조슈아 지르크지"
-    ],
-    "playerTags": [],
-    "author": "Ross Jackson",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Manchester Evening News",
-   "source": "men",
-   "at": "2026-12-15T12:03:12.000Z",
-   "viaQuote": false
-  },
-  "headline": "Poll: Should Joshua Zirkzee be dropped for Manchester United vs Arsenal?"
- },
- {
-  "slug": "man-utd-affairs-advice-ignored",
-  "mode": "llm",
-  "titleKo": "맨유 경영진 조언 무시 논란",
-  "createdAt": "2026-12-15T12:00:00.000Z",
-  "updatedAt": "2026-12-15T12:00:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "man-utd"
-  ],
-  "players": [],
-  "sig": [],
-  "articles": [
-   {
-    "id": "1e14812d878a",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-bosses-ignored-best-35054755",
-    "title": "Man United bosses ignored the best advice they've ever had - but it's not too late to fix it",
-    "ko": "맨유 경영진, 최고의 조언 무시…지금이라도 고칠 수 있다",
-    "source": "men",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Tyrone Marshall",
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Manchester Evening News",
-   "source": "men",
-   "at": "2026-12-15T12:00:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "Man United bosses ignored the best advice they've ever had - but it's not too late to fix it"
- },
- {
-  "slug": "espanyol-vigo-2026-12-13",
-  "mode": "llm",
-  "titleKo": "에스파뇰 대 비고 경기 결과",
-  "createdAt": "2026-12-14T21:49:50.000Z",
-  "updatedAt": "2026-12-15T11:39:12.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "일라이스 모리바"
-  ],
-  "sig": [
-   "vigo",
-   "tor",
-   "ilaix",
-   "moriba",
-   "minute"
-  ],
-  "articles": [
-   {
-    "id": "62f137369bed",
-    "url": "https://www.kicker.de/espanyol-vigo-tor-zum-1-1-durch-ilaix-moriba-in-der-84-minute-1281221/video#omrss",
-    "title": "Espanyol - Vigo: Tor zum 1:1 durch Ilaix Moriba in der 84. Minute",
-    "ko": "에스파뇰, 84분 모리바 동점골로 비고와 1-1",
-    "source": "kicker",
-    "publishedAt": "2026-12-14T21:49:50.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "일라이스 모리바"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "bc50c97fb5eb",
-    "url": "https://www.kicker.de/doppelter-elfer-fehlschuss-in-der-nachspielzeit-espanyol-verpasst-sieg-1281398/video#omrss",
-    "title": "Doppelter Elfer-Fehlschuss in der Nachspielzeit: Espanyol verpasst Sieg",
-    "ko": "추가시간 이중 PK 실축…에스파뇰, 승리 놓쳐",
-    "source": "kicker",
-    "publishedAt": "2026-12-15T11:39:12.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 0,
-  "sourceCount": 1,
-  "score": 0,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "키커",
-   "source": "kicker",
-   "at": "2026-12-14T21:49:50.000Z",
-   "viaQuote": false
-  },
-  "headline": "Doppelter Elfer-Fehlschuss in der Nachspielzeit: Espanyol verpasst Sieg"
  },
  {
   "slug": "gerrard-slot-relationship",

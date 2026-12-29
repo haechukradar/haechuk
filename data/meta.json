@@ -1,8 +1,7 @@
 {
- "updatedAt": "2026-12-29T11:30:07.366Z",
+ "updatedAt": "2026-12-29T12:55:44.261Z",
  "hot": [
   "pitarch-racing-transfer",
-  "donnarumma-manager-future",
   "newcastle-nottingham-forest-2026-12-29",
   "fulham-manager-future"
  ],
@@ -82,7 +81,7 @@
   "bbc": {
    "ok": true,
    "items": 85,
-   "added": 5,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -92,7 +91,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 2,
    "authorRate": 0
   },
   "espn": {
@@ -104,7 +103,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -116,7 +115,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 14,
+   "added": 2,
    "authorRate": 100
   },
   "gazzetta": {
@@ -128,19 +127,19 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 4,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 8,
+   "added": 3,
    "authorRate": 84
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 4,
    "authorRate": 100
   },
   "men": {
@@ -152,13 +151,13 @@
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 3,
+   "added": 0,
    "authorRate": 75
   },
   "waz": {
@@ -170,25 +169,25 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 2,
+   "added": 0,
    "authorRate": 100
   },
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 2,
-   "authorRate": 95
+   "added": 1,
+   "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 13,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 2,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
@@ -206,31 +205,31 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 30,
-   "added": 15,
-   "authorRate": 100
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 3,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 3,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
    "items": 12,
-   "added": 9,
+   "added": 4,
    "authorRate": 0
   }
  },
@@ -308,6 +307,10 @@
    "count": 21
   },
   {
+   "name": "주앙 펠릭스",
+   "count": 21
+  },
+  {
    "name": "리샤를리송",
    "count": 21
   },
@@ -321,10 +324,6 @@
   },
   {
    "name": "웨슬리 포파나",
-   "count": 20
-  },
-  {
-   "name": "주앙 펠릭스",
    "count": 20
   },
   {
@@ -358,7 +357,7 @@
  ],
  "issueHealth": {
   "recentIssues": 158,
-  "singleArticleRate": 50,
+  "singleArticleRate": 49,
   "broad": [
    {
     "slug": "crystal-palace-arsenal-2026-12-26",
@@ -410,6 +409,24 @@
    ]
   },
   {
+   "en": "David Moyes",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "데이비드 모예스",
+     "count": 15
+    },
+    {
+     "ko": "모예스",
+     "count": 4
+    },
+    {
+     "ko": "모이스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Gianluigi Donnarumma",
    "dictionary": null,
    "variants": [
@@ -446,20 +463,6 @@
    ]
   },
   {
-   "en": "Diogo Costa",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "디오구 코스타",
-     "count": 4
-    },
-    {
-     "ko": "디오고 코스타",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Lamine",
    "dictionary": null,
    "variants": [
@@ -470,6 +473,20 @@
     {
      "ko": "라민 야말",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Diogo Costa",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "디오구 코스타",
+     "count": 3
+    },
+    {
+     "ko": "디오고 코스타",
+     "count": 1
     }
    ]
   },
@@ -588,6 +605,20 @@
    ]
   },
   {
+   "en": "Thiago Pitarch",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "티아고 피타르크",
+     "count": 2
+    },
+    {
+     "ko": "티아구 피타르크",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Myles Lewis-Skelly",
    "dictionary": null,
    "variants": [
@@ -602,15 +633,15 @@
    ]
   },
   {
-   "en": "Scheidler",
+   "en": "Roberto Fernandez",
    "dictionary": null,
    "variants": [
     {
-     "ko": "샤르",
-     "count": 1
+     "ko": "로베르토 페르난데스",
+     "count": 2
     },
     {
-     "ko": "샤이들러",
+     "ko": "로베르투 페르난데스",
      "count": 1
     }
    ]
@@ -746,11 +777,25 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "키런 맥케나",
+     "ko": "키어런 매케나",
      "count": 1
     },
     {
-     "ko": "키어런 매케나",
+     "ko": "키런 맥케나",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Diego Moreira",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "디오구 모레이라",
+     "count": 1
+    },
+    {
+     "ko": "디에고 모레이라",
      "count": 1
     }
    ]
@@ -994,8 +1039,8 @@
    "llm": 567
   },
   "2026-12-29": {
-   "collected": 362,
-   "llm": 362
+   "collected": 408,
+   "llm": 408
   }
  },
  "llmErrors": []
