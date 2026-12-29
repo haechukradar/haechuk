@@ -491,5 +491,55 @@
     "leadHours": 74.6
    }
   }
+ },
+ {
+  "slug": "pitarch-racing-transfer",
+  "title": "피타르크 레이싱 이적 합의",
+  "players": [],
+  "transfer": {
+   "player": "티아고 피타르크",
+   "from": "레알 마드리드",
+   "to": "레이싱"
+  },
+  "result": "done",
+  "inferred": false,
+  "manual": false,
+  "note": null,
+  "resolvedAt": "2026-12-29T10:44:30.000Z",
+  "firstReportAt": "2026-12-28T11:42:09.000Z",
+  "durationDays": 1,
+  "scoredAt": "2026-12-29T11:30:07.366Z",
+  "revision": 0,
+  "scores": [
+   {
+    "source": "as",
+    "tier": 2,
+    "lastStage": "done",
+    "author": "As.com As.com",
+    "prediction": "success",
+    "hit": true,
+    "firstSignalAt": "2026-12-28T11:42:09.000Z",
+    "leadHours": 23
+   },
+   {
+    "source": "lequipe",
+    "tier": 2,
+    "lastStage": "done",
+    "author": "Elio Bono",
+    "prediction": "success",
+    "hit": true,
+    "firstSignalAt": "2026-12-29T10:44:30.000Z",
+    "leadHours": 0
+   }
+  ],
+  "summary": {
+   "scored": 2,
+   "hits": 2,
+   "excluded": 0,
+   "firstCorrect": {
+    "source": "as",
+    "leadHours": 23
+   }
+  }
  }
 ]
