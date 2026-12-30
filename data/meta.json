@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-30T01:38:12.425Z",
+ "updatedAt": "2026-12-30T05:20:09.981Z",
  "hot": [
   "everton-man-city-2026-12-29",
   "tottenham-brighton-2026-12-30",
-  "blackburn-wrexham-2026-12-29",
-  "benfica-sporting-2026-12-29",
-  "hull-city-leeds-2026-12-28"
+  "hull-city-leeds-2026-12-29",
+  "liverpool-affairs-january-plan",
+  "blackburn-wrexham-2026-12-29"
  ],
  "days": [
   "2026-10-18",
@@ -84,7 +84,7 @@
   "bbc": {
    "ok": true,
    "items": 76,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "guardian": {
@@ -94,7 +94,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 5,
+   "added": 0,
    "authorRate": 0
   },
   "espn": {
@@ -106,7 +106,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "marca": {
@@ -118,7 +118,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "gazzetta": {
@@ -136,7 +136,7 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 3,
+   "added": 1,
    "authorRate": 84
   },
   "fblondon": {
@@ -148,13 +148,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 7,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
@@ -178,25 +178,25 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 20,
+   "added": 7,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 5,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -231,7 +231,7 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 8,
+   "items": 0,
    "added": 0,
    "authorRate": 0
   }
@@ -243,7 +243,7 @@
   },
   {
    "name": "프레스티아니",
-   "count": 37
+   "count": 38
   },
   {
    "name": "마테타",
@@ -359,7 +359,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 167,
+  "recentIssues": 169,
   "singleArticleRate": 56,
   "broad": [
    {
@@ -368,7 +368,7 @@
    },
    {
     "slug": "everton-man-city-2026-12-29",
-    "count": 27
+    "count": 29
    },
    {
     "slug": "chelsea-coventry-2026-12-26",
@@ -379,16 +379,16 @@
     "count": 24
    },
    {
+    "slug": "benfica-sporting-2026-12-29",
+    "count": 21
+   },
+   {
     "slug": "donnarumma-manager-future",
-    "count": 19
+    "count": 18
    },
    {
     "slug": "man-utd-nottingham-forest-2026-12-27",
     "count": 18
-   },
-   {
-    "slug": "benfica-sporting-2026-12-29",
-    "count": 17
    }
   ]
  },
@@ -435,7 +435,7 @@
     },
     {
      "ko": "잔루이지 도나룸마",
-     "count": 3
+     "count": 4
     },
     {
      "ko": "돈나룸마",
@@ -562,24 +562,6 @@
    ]
   },
   {
-   "en": "Frank Lampard",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "램퍼드",
-     "count": 1
-    },
-    {
-     "ko": "프랭크 램퍼드",
-     "count": 1
-    },
-    {
-     "ko": "램파드",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Amad",
    "dictionary": null,
    "variants": [
@@ -663,6 +645,20 @@
     },
     {
      "ko": "다렌 잉글랜드",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Frank Lampard",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "램퍼드",
+     "count": 1
+    },
+    {
+     "ko": "램파드",
      "count": 1
     }
    ]
@@ -803,6 +799,20 @@
     },
     {
      "ko": "헤라르드 델로페우",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Zalazar",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "살라르사르",
+     "count": 1
+    },
+    {
+     "ko": "잘라자르",
      "count": 1
     }
    ]
@@ -1046,8 +1056,8 @@
    "llm": 483
   },
   "2026-12-30": {
-   "collected": 255,
-   "llm": 255
+   "collected": 281,
+   "llm": 281
   }
  },
  "llmErrors": []

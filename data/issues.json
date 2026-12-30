@@ -1,64 +1,885 @@
 [
  {
-  "slug": "benfica-sporting-2026-12-29",
+  "slug": "donnarumma-manager-future",
   "mode": "llm",
-  "titleKo": "벤피카 대 스포르팅 더비 경기 결과",
-  "createdAt": "2026-12-29T19:22:00.000Z",
-  "updatedAt": "2026-12-30T00:36:17.000Z",
+  "titleKo": "도나룸마 거취 논쟁, 마레스카 입장 표명",
+  "createdAt": "2026-12-26T22:56:18.000Z",
+  "updatedAt": "2026-12-30T05:00:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "man-city",
+   "man-utd",
+   "chelsea",
+   "everton"
+  ],
+  "players": [
+   "도나룸마",
+   "잔루이지 도나룸마",
+   "마커스 래시포드",
+   "돈나룸마",
+   "룰리",
+   "제로니모 룰리"
+  ],
+  "sig": [
+   "maresca",
+   "donnarumma"
+  ],
+  "articles": [
+   {
+    "id": "d2c92193261c",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-says-donnarumma-could-35107897",
+    "title": "Enzo Maresca says Donnarumma could keep his place despite another Man City error and rest admission",
+    "ko": "마레스카 \"도나룸마, 또 실수에도 주전 유지 가능\"",
+    "source": "men",
+    "publishedAt": "2026-12-26T22:56:18.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Simon Bajkowski",
+    "transfer": null
+   },
+   {
+    "id": "9519f384c379",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+    "title": "'You have to think to change something' - Maresca on Donnarumma error",
+    "ko": "마레스카 \"뭔가 바꿔야 한다는 생각 필요\"…도나룸마 실수 언급",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T23:02:03.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "f95661e84689",
+    "url": "https://www.kicker.de/torwartwechsel-bei-mancity-maresca-zaehlt-donnarumma-an-1284301/artikel#omrss",
+    "title": "Torwartwechsel bei ManCity? Maresca zählt Donnarumma an",
+    "ko": "맨시티 골키퍼 교체? 마레스카, 도나룸마 지목",
+    "source": "kicker",
+    "publishedAt": "2026-12-26T23:19:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "675293b3176e",
+    "url": "https://www.lequipe.fr/Football/Article/-on-ne-peut-pas-continuer-a-conceder-des-buts-betes-comme-ca-malgre-la-victoire-de-manchester-city-a-newcastle-les-erreurs-a-repetition-de-gianluigi-donnarumma-font-debat/1753351#at_medium=RSS_feeds",
+    "title": "« On ne peut pas continuer à concéder des buts bêtes comme ça » : malgré la victoire de Manchester City à Newcastle, les erreurs à répétition de Gianluigi Donnarumma font débat",
+    "ko": "도나룸마 잦은 실수 논란 속 맨시티 승리",
+    "source": "lequipe",
+    "publishedAt": "2026-12-26T23:28:13.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Damien Degorre",
+    "transfer": null
+   },
+   {
+    "id": "dcd5cf5b1d15",
+    "url": "https://www.thesun.co.uk/sport/41524156/enzo-maresca-ready-to-drop-gianluigi-donnarumma-after-mistakes/",
+    "title": "‘We cannot continue’ – Fuming Enzo Maresca ready to DROP Donnarumma as Sky Sports pundit left ‘amazed’ by interview",
+    "ko": "마레스카, 도나룸마 선발 제외 검토 격분…스카이 해설가 충격",
+    "source": "sun",
+    "publishedAt": "2026-12-26T23:38:43.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Jo Aujla",
+    "transfer": null
+   },
+   {
+    "id": "9ccb4e28f3c0",
+    "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+    "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+    "ko": "마레스카도 \"또 큰 실수\" 인정…도나룸마 휴식 필요 시사",
+    "source": "bbc",
+    "publishedAt": "2026-12-26T23:41:23.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4e985e087315",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+    "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+    "ko": "루니 \"도나룸마, 맨시티 선발에서 빼야\"",
+    "source": "bbc",
+    "publishedAt": "2026-12-27T00:10:52.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "0bf82de2aab2",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/every-word-enzo-maresca-gianluigi-35107984",
+    "title": "Every word from Enzo Maresca on Gianluigi Donnarumma position at Man City - 'the correct thing'",
+    "ko": "마레스카, 맨시티 도나룸마 위치에 대해 '올바른 판단' 언급",
+    "source": "men",
+    "publishedAt": "2026-12-27T04:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "잔루이지 도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Simon Bajkowski",
+    "transfer": null
+   },
+   {
+    "id": "3b51f86bef9b",
+    "url": "https://www.nytimes.com/athletic/7889584/2026/12/27/marcus-rashford-man-utd-sell-bayern/",
+    "title": "Premier League Forum: Should Man Utd let Rashford go? Does Donnarumma have to be dropped?",
+    "ko": null,
+    "source": "athletic",
+    "publishedAt": "2026-12-27T05:15:05.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd",
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "마커스 래시포드"
+    ],
+    "playerTags": [
+     "marcus-rashford"
+    ],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "9cecc8326f2f",
+    "url": "https://www.thesun.co.uk/sport/41524618/gianluigi-donnarumma-errors-europe-man-city-enzo-maresca/",
+    "title": "Blunder keeper Donnarumma has made MORE errors than any other player in Europe as Maresca finally ready to drop him",
+    "ko": "도나룸마, 유럽 최다 실수 골키퍼로 지목…마레스카 결국 기용 중단 준비",
+    "source": "sun",
+    "publishedAt": "2026-12-27T08:59:21.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Oli Gamp",
+    "transfer": null
+   },
+   {
+    "id": "7714c67aa103",
+    "url": "https://www.footballinsider247.com/manchester-city/transfers/man-city-have-no-choice-but-to-let-donnarumma-go-next-week-embarrassing-update-is-the-final-straw",
+    "title": "Man City have no choice but to let Donnarumma go next week, embarrassing update is the final straw",
+    "ko": "맨시티, 다음 주 도나룸마 내보낼 수밖에 없다는 전망",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-27T09:10:31.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "도나룸마",
+     "from": "맨체스터 시티",
+     "to": null
+    }
+   },
+   {
+    "id": "0d487906066c",
+    "url": "https://as.com/futbol/videos/todas-las-cantadas-de-donnarumma-el-recopilatorio-es-tremendo-f202612-v/",
+    "title": "Todas las cantadas de Donnarumma: el recopilatorio es tremendo",
+    "ko": "도나룸마 실수 모음 영상, 혹평 이어져",
+    "source": "as",
+    "publishedAt": "2026-12-27T09:23:01.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "AStv",
+    "transfer": null
+   },
+   {
+    "id": "b85db8132dad",
+    "url": "https://www.lequipe.fr/Football/Actualites/-cauchemar-catastrophique-calamiteux-les-medias-anglais-etrillent-gianluigi-donnarumma-apres-sa-nouvelle-bevue/1753365#at_medium=RSS_feeds",
+    "title": "« Cauchemar », « catastrophique », « calamiteux » : les médias anglais étrillent Gianluigi Donnarumma après sa nouvelle bévue",
+    "ko": "도나룸마, 또 실책에 영국 언론 혹평 쏟아져",
+    "source": "lequipe",
+    "publishedAt": "2026-12-27T09:40:37.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Vincent Villa",
+    "transfer": null
+   },
+   {
+    "id": "9a79787cdbe7",
+    "url": "https://as.com/futbol/internacional/maresca-hay-que-dar-descanso-a-donnarumma-encaja-goles-tontos-f202612-n/",
+    "title": "Maresca: “Hay que dar descanso a Donnarumma; encaja goles tontos”",
+    "ko": "마레스카 \"도나룸마 휴식 줘야…쓸데없는 실점 많아\"",
+    "source": "as",
+    "publishedAt": "2026-12-27T10:45:03.000Z",
+    "credited": null,
+    "clubs": [
+     "chelsea"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Simón Escudero",
+    "transfer": null
+   },
+   {
+    "id": "29d6705c9887",
+    "url": "https://www.kicker.de/maresca-wahrscheinlich-muessen-wir-donnarumma-eine-pause-geben-1284345/video#omrss",
+    "title": "Maresca: \"Wahrscheinlich müssen wir Donnarumma eine Pause geben\"",
+    "ko": "마레스카 \"도나룸마에게 휴식 줘야 할 것 같다\"",
+    "source": "kicker",
+    "publishedAt": "2026-12-27T11:45:59.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "0bf1a5a79548",
+    "url": "https://www.thesun.co.uk/sport/41525722/jamie-redknapp-blasts-enzo-maresca-interview-gianluigi-donnarumma/",
+    "title": "‘I’m amazed he’s said that’ – Jamie Redknapp blasts Enzo Maresca interview and fumes star ‘deserves a bit more respect’",
+    "ko": "제이미 레드냅, 마레스카 인터뷰 맹비판…“선수 더 존중받아야”",
+    "source": "sun",
+    "publishedAt": "2026-12-27T12:43:10.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "James Graham",
+    "transfer": null
+   },
+   {
+    "id": "7239a298666f",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/enzo-maresca-admits-man-city-35108972",
+    "title": "Enzo Maresca admits Man City could drop Gianluigi Donnarumma vs Everton - 'Need to think about it'",
+    "ko": "마레스카, 에버턴전 도나룸마 결장 가능성 시사",
+    "source": "lecho",
+    "publishedAt": "2026-12-27T17:33:17.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Theo Squires",
+    "transfer": null
+   },
+   {
+    "id": "f4cb230c1dae",
+    "url": "https://www.record.pt/internacional/detalhe/donnarumma-pode-regressar-a-milao-mas-para-o-inter",
+    "title": "Donnarumma pode regressar a Milão... mas para o Inter",
+    "ko": "도나룸마, 밀라노 복귀 가능성…인터행 거론",
+    "source": "record",
+    "publishedAt": "2026-12-27T18:58:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "도나룸마",
+     "from": "맨체스터 시티",
+     "to": "인터 밀란"
+    }
+   },
+   {
+    "id": "9a9521ba89ef",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+    "title": "Inter weigh up Donnarumma move - Monday's gossip",
+    "ko": "인터, 돈나룸마 영입 검토",
+    "source": "bbc",
+    "publishedAt": "2026-12-27T20:48:13.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "돈나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "돈나룸마",
+     "from": "맨체스터 시티",
+     "to": "인터 밀란"
+    }
+   },
+   {
+    "id": "48279a4ebf62",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/man-city-fans-agree-enzo-35110504",
+    "title": "Man City fans agree with Enzo Maresca's assessment of Gianluigi Donnarumma after latest error",
+    "ko": "맨시티 팬들, 마레스카의 도나룸마 실수 평가에 동의",
+    "source": "men",
+    "publishedAt": "2026-12-28T10:40:31.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Ross Jackson",
+    "transfer": null
+   },
+   {
+    "id": "07542b9ed44f",
+    "url": "https://www.footballinsider247.com/manchester-city/enzo-maresca-is-saying-different-thing-privately-about-gianluigi-donnarumma-expert",
+    "title": "Enzo Maresca is saying different thing 'privately' about Gianluigi Donnarumma - Expert",
+    "ko": "마레스카, 도나룸마에 대해 사적으로 다른 말 한다는 주장",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-28T18:45:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "잔루이지 도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "a7cea57ac003",
+    "url": "https://as.com/futbol/internacional/destino-sorpresa-para-donnarumma-en-plena-tormenta-f202612-n/",
+    "title": "Destino sorpresa para Donnarumma en plena tormenta",
+    "ko": "돈나룸마, 예상 밖 행선지 부상…격랑 속 거취",
+    "source": "as",
+    "publishedAt": "2026-12-29T00:32:56.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "돈나룸마"
+    ],
+    "playerTags": [],
+    "author": "Sabrina Uccello",
+    "transfer": {
+     "player": "돈나룸마",
+     "from": "맨체스터 시티",
+     "to": null
+    }
+   },
+   {
+    "id": "a01f21f6024e",
+    "url": "https://www.kicker.de/luis-enriques-vorahnung-was-ist-nur-mit-donnarumma-los-1284563/artikel#omrss",
+    "title": "Luis Enriques Vorahnung: Was ist nur mit Donnarumma los?",
+    "ko": "루이스 엔리케의 예감, 도나룸마에게 무슨 일이?",
+    "source": "kicker",
+    "publishedAt": "2026-12-29T10:59:01.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "702e07c47c68",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/gianluigi-donnarumma-been-dropped-man-35116366",
+    "title": "Why Gianluigi Donnarumma has been dropped by Man City as Enzo Maresca explains decision",
+    "ko": "마레스카, 돈나룸마 제외 이유 설명",
+    "source": "men",
+    "publishedAt": "2026-12-29T19:06:52.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "돈나룸마"
+    ],
+    "playerTags": [],
+    "author": "Simon Bajkowski",
+    "transfer": null
+   },
+   {
+    "id": "4de6520a6c69",
+    "url": "https://www.thesun.co.uk/sport/41553299/donnarumma-benched-rulli-stuns-everton-save-enzo-maresca/",
+    "title": "‘Donnarumma is getting benched forever’ – Fans in awe of Man City No2 Rulli after incredible reflex save vs Everton",
+    "ko": "루리 선방 화제, 도나룸마는 벤치 신세 전망",
+    "source": "sun",
+    "publishedAt": "2026-12-29T21:54:15.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "도나룸마",
+     "룰리"
+    ],
+    "playerTags": [],
+    "author": "Dane Massey",
+    "transfer": null
+   },
+   {
+    "id": "f4e3c08e9d3b",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-gives-geronimo-rulli-35116632",
+    "title": "Enzo Maresca gives Geronimo Rulli Man City verdict and offers telling Gianluigi Donnarumma insight",
+    "ko": "마레스카, 룰리 맨시티 판단과 도나룸마 관련 입장 밝혀",
+    "source": "men",
+    "publishedAt": "2026-12-29T23:05:33.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "룰리",
+     "도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Simon Bajkowski",
+    "transfer": null
+   },
+   {
+    "id": "9c90f402587d",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-geronimo-rulli-vs-everton-35116647",
+    "title": "What Geronimo Rulli did vs Everton gives Enzo Maresca a Gianluigi Donnarumma headache",
+    "ko": "룰리의 에버턴전 활약, 마레스카에게 도나룸마 고민 안겨",
+    "source": "men",
+    "publishedAt": "2026-12-30T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city",
+     "everton"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [
+     "제로니모 룰리",
+     "잔루이지 도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Alex James",
+    "transfer": null
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 10,
+  "score": 0.51,
+  "topTier": 1,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "marcus-rashford"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "Manchester Evening News",
+   "source": "men",
+   "at": "2026-12-26T22:56:18.000Z",
+   "viaQuote": false
+  },
+  "headline": "Premier League Forum: Should Man Utd let Rashford go? Does Donnarumma have to be dropped?"
+ },
+ {
+  "slug": "liverpool-affairs-january-plan",
+  "mode": "llm",
+  "titleKo": "리버풀 1월 방침 번복 여부 주목",
+  "createdAt": "2026-12-29T19:21:34.000Z",
+  "updatedAt": "2026-12-30T05:00:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "liverpool"
+  ],
+  "players": [
+   "은게산",
+   "라민 카마라"
+  ],
+  "sig": [
+   "djylian",
+   "guessan"
+  ],
+  "articles": [
+   {
+    "id": "5be5da4c191b",
+    "url": "https://www.footballinsider247.com/liverpool/liverpool-january-u-turn-should-unleash-djylian-nguessan-into-first-team",
+    "title": "Liverpool January U-turn should unleash Djylian N'Guessan into first team",
+    "ko": "리버풀, 1월 방침 번복 가능성…은게산 1군 기회 전망",
+    "source": "fbinsider",
+    "publishedAt": "2026-12-29T19:21:34.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [
+     "은게산"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d2ded8c6bc0c",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-state-play-lamine-35114689",
+    "title": "Liverpool transfer state of play - Lamine Camara and the two players key to January success",
+    "ko": "리버풀 1월 이적 점검, 라민 카마라와 핵심 2명 주목",
+    "source": "lecho",
+    "publishedAt": "2026-12-30T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "liverpool"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "라민 카마라"
+    ],
+    "playerTags": [],
+    "author": "Paul Gorst",
+    "transfer": {
+     "player": "라민 카마라",
+     "from": null,
+     "to": "리버풀"
+    }
+   }
+  ],
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 1.99,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "Football Insider",
+   "source": "fbinsider",
+   "at": "2026-12-29T19:21:34.000Z",
+   "viaQuote": false
+  },
+  "headline": "Liverpool transfer state of play - Lamine Camara and the two players key to January success"
+ },
+ {
+  "slug": "man-utd-sunderland-2026-12-29",
+  "mode": "llm",
+  "titleKo": "맨유 대 선덜랜드 경기 부상 점검",
+  "createdAt": "2026-12-30T04:00:00.000Z",
+  "updatedAt": "2026-12-30T05:00:00.000Z",
+  "category": "injury",
+  "stage": null,
+  "clubs": [
+   "man-utd"
+  ],
+  "players": [
+   "코냐",
+   "셰슈코",
+   "도르구",
+   "마운트"
+  ],
+  "sig": [
+   "sunderland",
+   "mauricio",
+   "pochettino"
+  ],
+  "articles": [
+   {
+    "id": "01422d0bad70",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-predicted-line-up-35113547",
+    "title": "Manchester United predicted line-up vs Sunderland as Mauricio Pochettino forced into change",
+    "ko": "포체티노 감독, 선덜랜드전 맨유 예상 라인업에서 변화 예고",
+    "source": "men",
+    "publishedAt": "2026-12-30T04:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ross Jackson",
+    "transfer": null
+   },
+   {
+    "id": "d7edc51899d3",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/eight-manchester-united-players-could-35116175",
+    "title": "Why eight Manchester United players could be missing from squad vs Sunderland",
+    "ko": "맨유 선수 8명 결장 가능성, 선덜랜드전 명단 우려",
+    "source": "men",
+    "publishedAt": "2026-12-30T04:15:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Ross Jackson",
+    "transfer": null
+   },
+   {
+    "id": "8138d3dab4c7",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/cunha-sesko-dorgu-mount-man-35113231",
+    "title": "Cunha, Sesko, Dorgu, Mount - Man United injury news and return dates vs Sunderland",
+    "ko": "맨유 부상 현황 정리, 선덜랜드전 복귀 일정 점검",
+    "source": "men",
+    "publishedAt": "2026-12-30T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-utd"
+    ],
+    "category": "injury",
+    "stage": null,
+    "players": [
+     "코냐",
+     "셰슈코",
+     "도르구",
+     "마운트"
+    ],
+    "playerTags": [
+     "benjamin-sesko"
+    ],
+    "author": "Ross Jackson",
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.59,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [
+   "benjamin-sesko"
+  ],
+  "transfer": null,
+  "firstReport": {
+   "name": "Manchester Evening News",
+   "source": "men",
+   "at": "2026-12-30T04:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Cunha, Sesko, Dorgu, Mount - Man United injury news and return dates vs Sunderland"
+ },
+ {
+  "slug": "george-everton-transfer",
+  "mode": "llm",
+  "titleKo": "에버턴 티리크 조지 이적 재고 여부",
+  "createdAt": "2026-12-30T05:00:00.000Z",
+  "updatedAt": "2026-12-30T05:00:00.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "everton"
+  ],
+  "players": [
+   "티리크 조지",
+   "잭 그릴리시"
+  ],
+  "sig": [
+   "tyrique",
+   "george",
+   "jack",
+   "grealish"
+  ],
+  "articles": [
+   {
+    "id": "9651807e21e6",
+    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-think-twice-over-transfer-35116521",
+    "title": "Everton may have to think twice over transfer as Tyrique George settles Jack Grealish debate",
+    "ko": "티리크 조지, 잭 그리얼리시 논쟁 정리하며 에버턴 이적 재고 가능성",
+    "source": "lecho",
+    "publishedAt": "2026-12-30T05:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "everton"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "티리크 조지",
+     "잭 그릴리시"
+    ],
+    "playerTags": [],
+    "author": "Theo Squires",
+    "transfer": {
+     "player": "티리크 조지",
+     "from": null,
+     "to": "에버턴"
+    }
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 1.89,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "9651807e21e6",
+    "at": "2026-12-30T05:00:00.000Z",
+    "source": "lecho",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "티리크 조지",
+   "from": null,
+   "to": "에버턴"
+  },
+  "firstReport": {
+   "name": "Liverpool Echo",
+   "source": "lecho",
+   "at": "2026-12-30T05:00:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Everton may have to think twice over transfer as Tyrique George settles Jack Grealish debate"
+ },
+ {
+  "slug": "hull-city-leeds-2026-12-29",
+  "mode": "llm",
+  "titleKo": "리즈 대 헐 시티 경기 결과",
+  "createdAt": "2026-12-29T22:29:08.000Z",
+  "updatedAt": "2026-12-30T04:40:00.000Z",
   "category": "match",
   "stage": null,
   "clubs": [],
   "players": [
-   "팔리냐",
-   "수아레스",
-   "렝글레",
-   "살라르사르"
+   "도나룸마"
   ],
   "sig": [
-   "estádio",
-   "luz",
-   "benfica"
+   "leeds",
+   "hull"
   ],
   "articles": [
    {
-    "id": "8d743eab2df4",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/ambiente-infernal-junto-ao-estadio-da-luz-na-chegada-do-autocarro-do-benfica",
-    "title": "Ambiente infernal junto ao Estádio da Luz na chegada do autocarro do Benfica",
-    "ko": "벤피카 버스 루즈 도착, 경기장 주변 열기 고조",
-    "source": "record",
-    "publishedAt": "2026-12-29T19:22:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "d2fbaba2477b",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/muitos-assobios-na-chegada-do-autocarro-do-sporting-ao-estadio-da-luz",
-    "title": "Muitos assobios na chegada do autocarro do Sporting ao Estádio da Luz",
-    "ko": "스포르팅 버스, 루즈 도착 시 야유 쏟아져",
-    "source": "record",
-    "publishedAt": "2026-12-29T19:34:29.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "4f390ff0e5e9",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/o-onze-do-benfica-para-o-derbi-de-hoje-com-o-sporting",
-    "title": "Os onzes de Benfica e Sporting para o dérbi desta noite",
-    "ko": "벤피카·스포르팅 더비 선발 명단 공개",
-    "source": "record",
-    "publishedAt": "2026-12-29T19:36:00.000Z",
+    "id": "8137d8303bac",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+    "title": "Five star Leeds thrash Hull to move into top four",
+    "ko": "리즈, 허들 시티 5골 대승으로 상위 4위 진입",
+    "source": "bbc",
+    "publishedAt": "2026-12-29T22:29:08.000Z",
     "credited": null,
     "clubs": [],
     "category": "match",
@@ -69,378 +890,62 @@
     "transfer": null
    },
    {
-    "id": "65cb132bd5e6",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/derbi-da-luz-ja-aquece-veja-todos-os-videos-do-ambiente-antes-do-benfica-e-sporting",
-    "title": "Dérbi da Luz já aquece: veja todos os vídeos do ambiente antes do Benfica e Sporting",
-    "ko": "벤피카 대 스포르팅 더비 전 현장 분위기 영상 공개",
-    "source": "record",
-    "publishedAt": "2026-12-29T19:41:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "208917171c5b",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/20261229-134400-benfica-sporting-em-direto",
-    "title": "Benfica-Sporting, em direto",
-    "ko": "벤피카 대 스포르팅 더비 실시간 중계",
-    "source": "record",
-    "publishedAt": "2026-12-29T19:49:00.000Z",
+    "id": "fce6a37f321b",
+    "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss",
+    "title": "Donnarumma dropped & Leeds move into top four",
+    "ko": "도나룸마 제외, 리즈 상위 4위 진입",
+    "source": "bbc",
+    "publishedAt": "2026-12-29T23:03:00.000Z",
     "credited": null,
     "clubs": [],
     "category": "match",
     "stage": null,
-    "players": [],
+    "players": [
+     "도나룸마"
+    ],
     "playerTags": [],
     "author": null,
     "transfer": null
    },
    {
-    "id": "b7918e52632a",
-    "url": "https://www.record.pt/multimedia/fotogalerias/detalhe/amigos-amigos-derbis-a-parte-jogadores-de-benfica-e-sporting-a-conversa-no-relvado-da-luz",
-    "title": "Amigos amigos, dérbis à parte: jogadores de Benfica e Sporting à conversa no relvado da Luz",
-    "ko": "벤피카·스포르팅 선수들, 더비 전 루즈 위에서 교류",
-    "source": "record",
-    "publishedAt": "2026-12-29T19:54:16.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "0a73f501fd83",
-    "url": "https://as.com/futbol/internacional/benfica-sporting-cp-en-directo-primeira-liga-hoy-en-vivo-f202612-n/",
-    "title": "Benfica 3-1 Sporting: goles, resumen y resultado",
-    "ko": "벤피카, 스포르팅과의 더비에서 3-1 승리",
-    "source": "as",
-    "publishedAt": "2026-12-29T20:35:11.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "As.com As.com",
-    "transfer": null
-   },
-   {
-    "id": "bf039281bfb7",
-    "url": "https://www.thesun.co.uk/sport/41548624/sporting-benfica-bus-derby-fans-flares-liga-portugal/",
-    "title": "‘Game’s back’ – Fans in awe as Benfica faithful line roads with flares and banners to welcome bus ahead of derby",
-    "ko": "벤피카 팬, 더비 앞두고 버스 환영 연출",
-    "source": "sun",
-    "publishedAt": "2026-12-29T21:44:01.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "Jamie Gordon",
-    "transfer": null
-   },
-   {
-    "id": "997559f8033c",
-    "url": "https://www.lequipe.fr/Football/Actualites/Benfica-s-impose-face-au-sporting-portugal-et-inflige-une-deuxieme-defaite-a-paulo-fonseca/1753785#at_medium=RSS_feeds",
-    "title": "Benfica s'impose face au Sporting Portugal et inflige une deuxième défaite à Paulo Fonseca",
-    "ko": "벤피카, 스포르팅 꺾고 폰세카에 두 번째 패배 안겨",
+    "id": "46db9a8913d5",
+    "url": "https://www.lequipe.fr/Football/Article/Chambrages-sifflets-et-parcage-bien-rempli-un-derby-vient-de-naitre-entre-hull-city-et-leeds/1753784#at_medium=RSS_feeds",
+    "title": "Chambrages, sifflets et parcage bien rempli : un derby vient de naître entre Hull City et Leeds",
+    "ko": "헐 시티와 리즈 더비, 신경전과 응원전으로 새 라이벌 탄생",
     "source": "lequipe",
-    "publishedAt": "2026-12-29T23:07:00.000Z",
+    "publishedAt": "2026-12-30T04:40:00.000Z",
     "credited": null,
     "clubs": [],
     "category": "match",
     "stage": null,
     "players": [],
     "playerTags": [],
-    "author": "Rédaction",
-    "transfer": null
-   },
-   {
-    "id": "78df6e024942",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/a-cronica-do-benfica-sporting-3-1-aguia-de-ferro-com-palha-de-aco",
-    "title": "A crónica do Benfica-Sporting, 3-1: limpar o dérbi com palha de aço",
-    "ko": "벤피카-스포르팅 3-1 더비 경기 칼럼",
-    "source": "record",
-    "publishedAt": "2026-12-29T23:40:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "b45db3ca3562",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/altimira-culpa-os-detalhes-e-admite-temos-de-tentar-estar-o-mais-acima-possivel",
-    "title": "Altimira aponta ao árbitro: «Não quis ver o penálti, era o 2-0 e o jogo mudava completamente»",
-    "ko": "알티미라, 심판의 페널티 판정 회피 비판",
-    "source": "record",
-    "publishedAt": "2026-12-29T23:46:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "f840a56fa0df",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/20261229-232021-em-direto-siga-a-conferencia-de-imprensa-de-paulo-fonseca",
-    "title": "Paulo Fonseca: a resposta seca sobre Palhinha, o recuo no possível penálti de Suárez e o resultado exagerado",
-    "ko": "파울루 폰세카, 팔리냐·수아레스 장면·대패 관련 답변",
-    "source": "record",
-    "publishedAt": "2026-12-29T23:47:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "팔리냐",
-     "수아레스"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "ea63dd9caeec",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/analise-ao-benfica-sporting-vitoria-de-uma-equipa-que-esta-mais-estruturada-e-e-mais-forte",
-    "title": "Análise ao Benfica-Sporting: «Vitória de uma equipa que está mais estruturada e é mais forte»",
-    "ko": "벤피카-스포르팅 더비 분석, 더 조직적인 팀의 승리",
-    "source": "record",
-    "publishedAt": "2026-12-30T00:08:12.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "174dbc1449f4",
-    "url": "https://www.record.pt/multimedia/videos/sporting/detalhe/paulo-fonseca-e-o-lance-entre-lenglet-e-suarez-no-momento-pareceu-penalti-mas-aceito-a-decisao-do-arbitro",
-    "title": "Paulo Fonseca e o lance entre Lenglet e Suárez: «No momento pareceu penálti, mas aceito a decisão do árbitro»",
-    "ko": "파울루 폰세카, 렝글레와 수아레스 장면 판정 수용 입장",
-    "source": "record",
-    "publishedAt": "2026-12-30T00:11:55.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "렝글레",
-     "수아레스"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "75529a2d184d",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/reviravolta-na-analise-de-paulo-fonseca-so-viu-toque-em-suarez-apos-conferencia-e-pede-vermelho",
-    "title": "Reviravolta na análise de Paulo Fonseca: só viu toque em Suárez após conferência e pede vermelho",
-    "ko": "파울루 폰세카, 수아레스 접촉 장면 재분석 후 퇴장 요구",
-    "source": "record",
-    "publishedAt": "2026-12-30T00:25:32.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "수아레스"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "a39b4364ad67",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/as-notas-dos-jogadores-do-sporting-diante-do-benfica-zalazar-pedia-sorte",
-    "title": "As notas dos jogadores do Sporting diante do Benfica: Zalazar pedia sorte",
-    "ko": "벤피카-스포르팅 더비 선수 평점, 스포르팅 살라르사르 주목",
-    "source": "record",
-    "publishedAt": "2026-12-30T00:31:40.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "살라르사르"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "d9af3e0e8907",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/as-notas-dos-jogadores-do-benfica-diante-do-sporting-os-herois-nao-se-medem-aos-palmos",
-    "title": "As notas dos jogadores do Benfica diante do Sporting: os heróis não se medem aos palmos",
-    "ko": "벤피카-스포르팅 더비 선수 평점, 벤피카 영웅들 조명",
-    "source": "record",
-    "publishedAt": "2026-12-30T00:36:17.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
+    "author": "Damien Degorre",
     "transfer": null
    }
   ],
-  "recentSources": 4,
-  "sourceCount": 4,
-  "score": 3.11,
-  "topTier": 2,
+  "recentSources": 2,
+  "sourceCount": 2,
+  "score": 2.7,
+  "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
   "playerTags": [],
   "transfer": null,
   "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-29T19:22:00.000Z",
+   "name": "BBC Sport",
+   "source": "bbc",
+   "at": "2026-12-29T22:29:08.000Z",
    "viaQuote": false
   },
-  "headline": "As notas dos jogadores do Benfica diante do Sporting: os heróis não se medem aos palmos"
- },
- {
-  "slug": "benfica-affairs-police-sporting-fans",
-  "mode": "llm",
-  "titleKo": "벤피카 더비 전 스포르팅 팬 경찰 진압 논란",
-  "createdAt": "2026-12-30T00:17:00.000Z",
-  "updatedAt": "2026-12-30T00:17:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "tottenham"
-  ],
-  "players": [],
-  "sig": [
-   "sporting",
-   "luz"
-  ],
-  "articles": [
-   {
-    "id": "17323c9cb7d3",
-    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/apda-denuncia-carga-policial-selvagem-e-gratuita-sobre-adeptos-do-sporting-antes-do-derbi-na-luz",
-    "title": "APDA denuncia carga policial \"selvagem e gratuita\" sobre adeptos do Sporting antes do dérbi na Luz",
-    "ko": "APDA, 루즈 앞 스포르팅 팬에 대한 경찰의 과잉 진압 주장",
-    "source": "record",
-    "publishedAt": "2026-12-30T00:17:00.000Z",
-    "credited": null,
-    "clubs": [
-     "tottenham"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.58,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-30T00:17:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "APDA denuncia carga policial \"selvagem e gratuita\" sobre adeptos do Sporting antes do dérbi na Luz"
- },
- {
-  "slug": "benfica-affairs-pyrotechnics-fire",
-  "mode": "llm",
-  "titleKo": "벤피카 루즈 경기장 폭죽 화재",
-  "createdAt": "2026-12-29T19:40:00.000Z",
-  "updatedAt": "2026-12-30T00:08:00.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [],
-  "players": [],
-  "sig": [
-   "estádio",
-   "luz"
-  ],
-  "articles": [
-   {
-    "id": "6ac9cf121415",
-    "url": "https://www.record.pt/multimedia/videos/detalhe/pirotecnia-provocou-pequeno-incendio-na-bancada-de-um-dos-campos-junto-ao-estadio-da-luz",
-    "title": "Pirotecnia provocou pequeno incêndio na bancada de um dos campos junto ao Estádio da Luz",
-    "ko": "벤피카 루즈 경기장 근처 폭죽으로 작은 화재 발생",
-    "source": "record",
-    "publishedAt": "2026-12-29T19:40:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "3eddb977a90e",
-    "url": "https://www.record.pt/multimedia/fotogalerias/olhar-record/detalhe/a-luz-que-iluminou-a-aguia",
-    "title": "A Luz que iluminou a águia",
-    "ko": "벤피카를 밝힌 루즈 경기장 칼럼",
-    "source": "record",
-    "publishedAt": "2026-12-30T00:08:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 0.71,
-  "topTier": 2,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "헤코르드",
-   "source": "record",
-   "at": "2026-12-29T19:40:00.000Z",
-   "viaQuote": false
-  },
-  "headline": "A Luz que iluminou a águia"
+  "headline": "Donnarumma dropped & Leeds move into top four"
  },
  {
   "slug": "everton-man-city-2026-12-29",
   "mode": "llm",
   "titleKo": "에버턴 대 맨시티 경기 전망",
   "createdAt": "2026-12-29T11:27:24.000Z",
-  "updatedAt": "2026-12-29T23:57:00.000Z",
+  "updatedAt": "2026-12-30T04:30:00.000Z",
   "category": "match",
   "stage": null,
   "clubs": [
@@ -457,7 +962,8 @@
    "세메뇨",
    "엘리엇 앤더슨",
    "알카라스",
-   "홀란"
+   "홀란",
+   "잔루이지 도나룸마"
   ],
   "sig": [
    "brennan",
@@ -1017,11 +1523,49 @@
     "playerTags": [],
     "author": null,
     "transfer": null
+   },
+   {
+    "id": "85f58d5538a2",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-says-man-city-35116645",
+    "title": "Enzo Maresca says Man City are 'where we want to be' after Everton draw",
+    "ko": "마레스카 맨시티 제자리 아닌 목표 위치라 강조",
+    "source": "men",
+    "publishedAt": "2026-12-30T04:00:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "manager",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Simon Bajkowski",
+    "transfer": null
+   },
+   {
+    "id": "5825815c9743",
+    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/gianluigi-donnarumma-reaction-speaks-volumes-35116495",
+    "title": "Gianluigi Donnarumma reaction speaks volumes but Man City fall short",
+    "ko": "도나룸마 반응 화제, 맨시티는 아쉽게 무승부",
+    "source": "men",
+    "publishedAt": "2026-12-30T04:30:00.000Z",
+    "credited": null,
+    "clubs": [
+     "man-city"
+    ],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "잔루이지 도나룸마"
+    ],
+    "playerTags": [],
+    "author": "Simon Bajkowski",
+    "transfer": null
    }
   ],
   "recentSources": 11,
   "sourceCount": 12,
-  "score": 7.44,
+  "score": 4.16,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -1038,6 +1582,517 @@
    "viaQuote": false
   },
   "headline": "Everton left to rue missed chances in goalless draw against Man City"
+ },
+ {
+  "slug": "benfica-sporting-2026-12-29",
+  "mode": "llm",
+  "titleKo": "벤피카 대 스포르팅 더비 경기 결과",
+  "createdAt": "2026-12-29T19:22:00.000Z",
+  "updatedAt": "2026-12-30T04:25:00.000Z",
+  "category": "match",
+  "stage": null,
+  "clubs": [],
+  "players": [
+   "팔리냐",
+   "수아레스",
+   "렝글레",
+   "살라르사르",
+   "에체베리",
+   "프레스티아니",
+   "잘라자르",
+   "라파"
+  ],
+  "sig": [
+   "estádio",
+   "luz",
+   "benfica"
+  ],
+  "articles": [
+   {
+    "id": "8d743eab2df4",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/ambiente-infernal-junto-ao-estadio-da-luz-na-chegada-do-autocarro-do-benfica",
+    "title": "Ambiente infernal junto ao Estádio da Luz na chegada do autocarro do Benfica",
+    "ko": "벤피카 버스 루즈 도착, 경기장 주변 열기 고조",
+    "source": "record",
+    "publishedAt": "2026-12-29T19:22:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d2fbaba2477b",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/muitos-assobios-na-chegada-do-autocarro-do-sporting-ao-estadio-da-luz",
+    "title": "Muitos assobios na chegada do autocarro do Sporting ao Estádio da Luz",
+    "ko": "스포르팅 버스, 루즈 도착 시 야유 쏟아져",
+    "source": "record",
+    "publishedAt": "2026-12-29T19:34:29.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "4f390ff0e5e9",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/o-onze-do-benfica-para-o-derbi-de-hoje-com-o-sporting",
+    "title": "Os onzes de Benfica e Sporting para o dérbi desta noite",
+    "ko": "벤피카·스포르팅 더비 선발 명단 공개",
+    "source": "record",
+    "publishedAt": "2026-12-29T19:36:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "65cb132bd5e6",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/derbi-da-luz-ja-aquece-veja-todos-os-videos-do-ambiente-antes-do-benfica-e-sporting",
+    "title": "Dérbi da Luz já aquece: veja todos os vídeos do ambiente antes do Benfica e Sporting",
+    "ko": "벤피카 대 스포르팅 더비 전 현장 분위기 영상 공개",
+    "source": "record",
+    "publishedAt": "2026-12-29T19:41:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "208917171c5b",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/20261229-134400-benfica-sporting-em-direto",
+    "title": "Benfica-Sporting, em direto",
+    "ko": "벤피카 대 스포르팅 더비 실시간 중계",
+    "source": "record",
+    "publishedAt": "2026-12-29T19:49:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "b7918e52632a",
+    "url": "https://www.record.pt/multimedia/fotogalerias/detalhe/amigos-amigos-derbis-a-parte-jogadores-de-benfica-e-sporting-a-conversa-no-relvado-da-luz",
+    "title": "Amigos amigos, dérbis à parte: jogadores de Benfica e Sporting à conversa no relvado da Luz",
+    "ko": "벤피카·스포르팅 선수들, 더비 전 루즈 위에서 교류",
+    "source": "record",
+    "publishedAt": "2026-12-29T19:54:16.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "0a73f501fd83",
+    "url": "https://as.com/futbol/internacional/benfica-sporting-cp-en-directo-primeira-liga-hoy-en-vivo-f202612-n/",
+    "title": "Benfica 3-1 Sporting: goles, resumen y resultado",
+    "ko": "벤피카, 스포르팅과의 더비에서 3-1 승리",
+    "source": "as",
+    "publishedAt": "2026-12-29T20:35:11.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "As.com As.com",
+    "transfer": null
+   },
+   {
+    "id": "bf039281bfb7",
+    "url": "https://www.thesun.co.uk/sport/41548624/sporting-benfica-bus-derby-fans-flares-liga-portugal/",
+    "title": "‘Game’s back’ – Fans in awe as Benfica faithful line roads with flares and banners to welcome bus ahead of derby",
+    "ko": "벤피카 팬, 더비 앞두고 버스 환영 연출",
+    "source": "sun",
+    "publishedAt": "2026-12-29T21:44:01.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Jamie Gordon",
+    "transfer": null
+   },
+   {
+    "id": "997559f8033c",
+    "url": "https://www.lequipe.fr/Football/Actualites/Benfica-s-impose-face-au-sporting-portugal-et-inflige-une-deuxieme-defaite-a-paulo-fonseca/1753785#at_medium=RSS_feeds",
+    "title": "Benfica s'impose face au Sporting Portugal et inflige une deuxième défaite à Paulo Fonseca",
+    "ko": "벤피카, 스포르팅 꺾고 폰세카에 두 번째 패배 안겨",
+    "source": "lequipe",
+    "publishedAt": "2026-12-29T23:07:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": "Rédaction",
+    "transfer": null
+   },
+   {
+    "id": "78df6e024942",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/a-cronica-do-benfica-sporting-3-1-aguia-de-ferro-com-palha-de-aco",
+    "title": "A crónica do Benfica-Sporting, 3-1: limpar o dérbi com palha de aço",
+    "ko": "벤피카-스포르팅 3-1 더비 경기 칼럼",
+    "source": "record",
+    "publishedAt": "2026-12-29T23:40:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "b45db3ca3562",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/altimira-culpa-os-detalhes-e-admite-temos-de-tentar-estar-o-mais-acima-possivel",
+    "title": "Altimira aponta ao árbitro: «Não quis ver o penálti, era o 2-0 e o jogo mudava completamente»",
+    "ko": "알티미라, 심판의 페널티 판정 회피 비판",
+    "source": "record",
+    "publishedAt": "2026-12-29T23:46:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "f840a56fa0df",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/20261229-232021-em-direto-siga-a-conferencia-de-imprensa-de-paulo-fonseca",
+    "title": "Paulo Fonseca: a resposta seca sobre Palhinha, o recuo no possível penálti de Suárez e o resultado exagerado",
+    "ko": "파울루 폰세카, 팔리냐·수아레스 장면·대패 관련 답변",
+    "source": "record",
+    "publishedAt": "2026-12-29T23:47:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "팔리냐",
+     "수아레스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "ea63dd9caeec",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/analise-ao-benfica-sporting-vitoria-de-uma-equipa-que-esta-mais-estruturada-e-e-mais-forte",
+    "title": "Análise ao Benfica-Sporting: «Vitória de uma equipa que está mais estruturada e é mais forte»",
+    "ko": "벤피카-스포르팅 더비 분석, 더 조직적인 팀의 승리",
+    "source": "record",
+    "publishedAt": "2026-12-30T00:08:12.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "174dbc1449f4",
+    "url": "https://www.record.pt/multimedia/videos/sporting/detalhe/paulo-fonseca-e-o-lance-entre-lenglet-e-suarez-no-momento-pareceu-penalti-mas-aceito-a-decisao-do-arbitro",
+    "title": "Paulo Fonseca e o lance entre Lenglet e Suárez: «No momento pareceu penálti, mas aceito a decisão do árbitro»",
+    "ko": "파울루 폰세카, 렝글레와 수아레스 장면 판정 수용 입장",
+    "source": "record",
+    "publishedAt": "2026-12-30T00:11:55.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "렝글레",
+     "수아레스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "75529a2d184d",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/reviravolta-na-analise-de-paulo-fonseca-so-viu-toque-em-suarez-apos-conferencia-e-pede-vermelho",
+    "title": "Reviravolta na análise de Paulo Fonseca: só viu toque em Suárez após conferência e pede vermelho",
+    "ko": "파울루 폰세카, 수아레스 접촉 장면 재분석 후 퇴장 요구",
+    "source": "record",
+    "publishedAt": "2026-12-30T00:25:32.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "수아레스"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "a39b4364ad67",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/as-notas-dos-jogadores-do-sporting-diante-do-benfica-zalazar-pedia-sorte",
+    "title": "As notas dos jogadores do Sporting diante do Benfica: Zalazar pedia sorte",
+    "ko": "벤피카-스포르팅 더비 선수 평점, 스포르팅 살라르사르 주목",
+    "source": "record",
+    "publishedAt": "2026-12-30T00:31:40.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "살라르사르"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "d9af3e0e8907",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/as-notas-dos-jogadores-do-benfica-diante-do-sporting-os-herois-nao-se-medem-aos-palmos",
+    "title": "As notas dos jogadores do Benfica diante do Sporting: os heróis não se medem aos palmos",
+    "ko": "벤피카-스포르팅 더비 선수 평점, 벤피카 영웅들 조명",
+    "source": "record",
+    "publishedAt": "2026-12-30T00:36:17.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "e29b6998f2c0",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/apito-record-os-casos-do-derbi-a-lupa-com-opinioes-divididas-e-uma-licao-sobre-justica",
+    "title": "Apito Record: os casos do dérbi à lupa, com opiniões divididas e uma lição sobre justiça",
+    "ko": "벤피카-스포르팅 더비 심판 논란, 판정 쟁점 재조명",
+    "source": "record",
+    "publishedAt": "2026-12-30T01:36:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "767ca1a2f994",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/echeverri-deu-prenda-a-prestianni-no-final-do-derbi",
+    "title": "Echeverri deu prenda a Prestianni no final do dérbi",
+    "ko": "에체베리, 더비 막판 프레스티아니에게 선물 전달",
+    "source": "record",
+    "publishedAt": "2026-12-30T02:50:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "에체베리",
+     "프레스티아니"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "39d2588c8e27",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/zalazar-mantem-tradicao-de-marcar-frente-ao-benfica",
+    "title": "Zalazar mantém tradição de marcar frente ao Benfica",
+    "ko": "잘라자르, 벤피카 상대 득점 전통 이어가",
+    "source": "record",
+    "publishedAt": "2026-12-30T03:37:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "잘라자르"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "74c16fd2c50b",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/fogos-dispararam-apos-o-lance-de-rafa-que-dava-o-3-1",
+    "title": "Fogos dispararam após o lance de Rafa que dava o 3-1",
+    "ko": "라파의 3-1 득점 직후 경기장 폭죽 터져",
+    "source": "record",
+    "publishedAt": "2026-12-30T04:25:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "match",
+    "stage": null,
+    "players": [
+     "라파"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 4,
+  "sourceCount": 4,
+  "score": 1.64,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-29T19:22:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "Fogos dispararam após o lance de Rafa que dava o 3-1"
+ },
+ {
+  "slug": "benfica-affairs-police-sporting-fans",
+  "mode": "llm",
+  "titleKo": "벤피카 더비 전 스포르팅 팬 경찰 진압 논란",
+  "createdAt": "2026-12-30T00:17:00.000Z",
+  "updatedAt": "2026-12-30T00:17:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [
+   "tottenham"
+  ],
+  "players": [],
+  "sig": [
+   "sporting",
+   "luz"
+  ],
+  "articles": [
+   {
+    "id": "17323c9cb7d3",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/apda-denuncia-carga-policial-selvagem-e-gratuita-sobre-adeptos-do-sporting-antes-do-derbi-na-luz",
+    "title": "APDA denuncia carga policial \"selvagem e gratuita\" sobre adeptos do Sporting antes do dérbi na Luz",
+    "ko": "APDA, 루즈 앞 스포르팅 팬에 대한 경찰의 과잉 진압 주장",
+    "source": "record",
+    "publishedAt": "2026-12-30T00:17:00.000Z",
+    "credited": null,
+    "clubs": [
+     "tottenham"
+    ],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.83,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-30T00:17:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "APDA denuncia carga policial \"selvagem e gratuita\" sobre adeptos do Sporting antes do dérbi na Luz"
+ },
+ {
+  "slug": "benfica-affairs-pyrotechnics-fire",
+  "mode": "llm",
+  "titleKo": "벤피카 루즈 경기장 폭죽 화재",
+  "createdAt": "2026-12-29T19:40:00.000Z",
+  "updatedAt": "2026-12-30T00:08:00.000Z",
+  "category": "other",
+  "stage": null,
+  "clubs": [],
+  "players": [],
+  "sig": [
+   "estádio",
+   "luz"
+  ],
+  "articles": [
+   {
+    "id": "6ac9cf121415",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/pirotecnia-provocou-pequeno-incendio-na-bancada-de-um-dos-campos-junto-ao-estadio-da-luz",
+    "title": "Pirotecnia provocou pequeno incêndio na bancada de um dos campos junto ao Estádio da Luz",
+    "ko": "벤피카 루즈 경기장 근처 폭죽으로 작은 화재 발생",
+    "source": "record",
+    "publishedAt": "2026-12-29T19:40:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   },
+   {
+    "id": "3eddb977a90e",
+    "url": "https://www.record.pt/multimedia/fotogalerias/olhar-record/detalhe/a-luz-que-iluminou-a-aguia",
+    "title": "A Luz que iluminou a águia",
+    "ko": "벤피카를 밝힌 루즈 경기장 칼럼",
+    "source": "record",
+    "publishedAt": "2026-12-30T00:08:00.000Z",
+    "credited": null,
+    "clubs": [],
+    "category": "other",
+    "stage": null,
+    "players": [],
+    "playerTags": [],
+    "author": null,
+    "transfer": null
+   }
+  ],
+  "recentSources": 1,
+  "sourceCount": 1,
+  "score": 0.37,
+  "topTier": 2,
+  "stageHistory": [],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": null,
+  "firstReport": {
+   "name": "헤코르드",
+   "source": "record",
+   "at": "2026-12-29T19:40:00.000Z",
+   "viaQuote": false
+  },
+  "headline": "A Luz que iluminou a águia"
  },
  {
   "slug": "stones-man-utd-transfer",
@@ -1113,7 +2168,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 1.42,
+  "score": 0.75,
   "topTier": 2,
   "stageHistory": [
    {
@@ -1215,7 +2270,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.41,
+  "score": 0.74,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -1266,7 +2321,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1.33,
+  "score": 0.7,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -1782,7 +2837,7 @@
   ],
   "recentSources": 10,
   "sourceCount": 10,
-  "score": 7.35,
+  "score": 3.87,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -1921,7 +2976,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 3,
-  "score": 0.39,
+  "score": 0.2,
   "topTier": 2,
   "stageHistory": [
    {
@@ -1946,647 +3001,6 @@
    "viaQuote": false
   },
   "headline": "Papers: Inter Milan to offer Donnarumma a Man City exit?"
- },
- {
-  "slug": "donnarumma-manager-future",
-  "mode": "llm",
-  "titleKo": "도나룸마 거취 논쟁, 마레스카 입장 표명",
-  "createdAt": "2026-12-26T22:56:18.000Z",
-  "updatedAt": "2026-12-29T23:05:33.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "man-city",
-   "man-utd",
-   "chelsea"
-  ],
-  "players": [
-   "도나룸마",
-   "잔루이지 도나룸마",
-   "마커스 래시포드",
-   "돈나룸마",
-   "룰리"
-  ],
-  "sig": [
-   "maresca",
-   "donnarumma"
-  ],
-  "articles": [
-   {
-    "id": "d2c92193261c",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-says-donnarumma-could-35107897",
-    "title": "Enzo Maresca says Donnarumma could keep his place despite another Man City error and rest admission",
-    "ko": "마레스카 \"도나룸마, 또 실수에도 주전 유지 가능\"",
-    "source": "men",
-    "publishedAt": "2026-12-26T22:56:18.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Simon Bajkowski",
-    "transfer": null
-   },
-   {
-    "id": "9519f384c379",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-    "title": "'You have to think to change something' - Maresca on Donnarumma error",
-    "ko": "마레스카 \"뭔가 바꿔야 한다는 생각 필요\"…도나룸마 실수 언급",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T23:02:03.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "f95661e84689",
-    "url": "https://www.kicker.de/torwartwechsel-bei-mancity-maresca-zaehlt-donnarumma-an-1284301/artikel#omrss",
-    "title": "Torwartwechsel bei ManCity? Maresca zählt Donnarumma an",
-    "ko": "맨시티 골키퍼 교체? 마레스카, 도나룸마 지목",
-    "source": "kicker",
-    "publishedAt": "2026-12-26T23:19:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "675293b3176e",
-    "url": "https://www.lequipe.fr/Football/Article/-on-ne-peut-pas-continuer-a-conceder-des-buts-betes-comme-ca-malgre-la-victoire-de-manchester-city-a-newcastle-les-erreurs-a-repetition-de-gianluigi-donnarumma-font-debat/1753351#at_medium=RSS_feeds",
-    "title": "« On ne peut pas continuer à concéder des buts bêtes comme ça » : malgré la victoire de Manchester City à Newcastle, les erreurs à répétition de Gianluigi Donnarumma font débat",
-    "ko": "도나룸마 잦은 실수 논란 속 맨시티 승리",
-    "source": "lequipe",
-    "publishedAt": "2026-12-26T23:28:13.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Damien Degorre",
-    "transfer": null
-   },
-   {
-    "id": "dcd5cf5b1d15",
-    "url": "https://www.thesun.co.uk/sport/41524156/enzo-maresca-ready-to-drop-gianluigi-donnarumma-after-mistakes/",
-    "title": "‘We cannot continue’ – Fuming Enzo Maresca ready to DROP Donnarumma as Sky Sports pundit left ‘amazed’ by interview",
-    "ko": "마레스카, 도나룸마 선발 제외 검토 격분…스카이 해설가 충격",
-    "source": "sun",
-    "publishedAt": "2026-12-26T23:38:43.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Jo Aujla",
-    "transfer": null
-   },
-   {
-    "id": "9ccb4e28f3c0",
-    "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-    "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-    "ko": "마레스카도 \"또 큰 실수\" 인정…도나룸마 휴식 필요 시사",
-    "source": "bbc",
-    "publishedAt": "2026-12-26T23:41:23.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "4e985e087315",
-    "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
-    "title": "Donnarumma needs to be taken out of Man City team - Rooney",
-    "ko": "루니 \"도나룸마, 맨시티 선발에서 빼야\"",
-    "source": "bbc",
-    "publishedAt": "2026-12-27T00:10:52.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "0bf82de2aab2",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/every-word-enzo-maresca-gianluigi-35107984",
-    "title": "Every word from Enzo Maresca on Gianluigi Donnarumma position at Man City - 'the correct thing'",
-    "ko": "마레스카, 맨시티 도나룸마 위치에 대해 '올바른 판단' 언급",
-    "source": "men",
-    "publishedAt": "2026-12-27T04:00:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "잔루이지 도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Simon Bajkowski",
-    "transfer": null
-   },
-   {
-    "id": "3b51f86bef9b",
-    "url": "https://www.nytimes.com/athletic/7889584/2026/12/27/marcus-rashford-man-utd-sell-bayern/",
-    "title": "Premier League Forum: Should Man Utd let Rashford go? Does Donnarumma have to be dropped?",
-    "ko": null,
-    "source": "athletic",
-    "publishedAt": "2026-12-27T05:15:05.000Z",
-    "credited": null,
-    "clubs": [
-     "man-utd",
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "마커스 래시포드"
-    ],
-    "playerTags": [
-     "marcus-rashford"
-    ],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "9cecc8326f2f",
-    "url": "https://www.thesun.co.uk/sport/41524618/gianluigi-donnarumma-errors-europe-man-city-enzo-maresca/",
-    "title": "Blunder keeper Donnarumma has made MORE errors than any other player in Europe as Maresca finally ready to drop him",
-    "ko": "도나룸마, 유럽 최다 실수 골키퍼로 지목…마레스카 결국 기용 중단 준비",
-    "source": "sun",
-    "publishedAt": "2026-12-27T08:59:21.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Oli Gamp",
-    "transfer": null
-   },
-   {
-    "id": "7714c67aa103",
-    "url": "https://www.footballinsider247.com/manchester-city/transfers/man-city-have-no-choice-but-to-let-donnarumma-go-next-week-embarrassing-update-is-the-final-straw",
-    "title": "Man City have no choice but to let Donnarumma go next week, embarrassing update is the final straw",
-    "ko": "맨시티, 다음 주 도나룸마 내보낼 수밖에 없다는 전망",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-27T09:10:31.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": {
-     "player": "도나룸마",
-     "from": "맨체스터 시티",
-     "to": null
-    }
-   },
-   {
-    "id": "0d487906066c",
-    "url": "https://as.com/futbol/videos/todas-las-cantadas-de-donnarumma-el-recopilatorio-es-tremendo-f202612-v/",
-    "title": "Todas las cantadas de Donnarumma: el recopilatorio es tremendo",
-    "ko": "도나룸마 실수 모음 영상, 혹평 이어져",
-    "source": "as",
-    "publishedAt": "2026-12-27T09:23:01.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "AStv",
-    "transfer": null
-   },
-   {
-    "id": "b85db8132dad",
-    "url": "https://www.lequipe.fr/Football/Actualites/-cauchemar-catastrophique-calamiteux-les-medias-anglais-etrillent-gianluigi-donnarumma-apres-sa-nouvelle-bevue/1753365#at_medium=RSS_feeds",
-    "title": "« Cauchemar », « catastrophique », « calamiteux » : les médias anglais étrillent Gianluigi Donnarumma après sa nouvelle bévue",
-    "ko": "도나룸마, 또 실책에 영국 언론 혹평 쏟아져",
-    "source": "lequipe",
-    "publishedAt": "2026-12-27T09:40:37.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Vincent Villa",
-    "transfer": null
-   },
-   {
-    "id": "9a79787cdbe7",
-    "url": "https://as.com/futbol/internacional/maresca-hay-que-dar-descanso-a-donnarumma-encaja-goles-tontos-f202612-n/",
-    "title": "Maresca: “Hay que dar descanso a Donnarumma; encaja goles tontos”",
-    "ko": "마레스카 \"도나룸마 휴식 줘야…쓸데없는 실점 많아\"",
-    "source": "as",
-    "publishedAt": "2026-12-27T10:45:03.000Z",
-    "credited": null,
-    "clubs": [
-     "chelsea"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Simón Escudero",
-    "transfer": null
-   },
-   {
-    "id": "29d6705c9887",
-    "url": "https://www.kicker.de/maresca-wahrscheinlich-muessen-wir-donnarumma-eine-pause-geben-1284345/video#omrss",
-    "title": "Maresca: \"Wahrscheinlich müssen wir Donnarumma eine Pause geben\"",
-    "ko": "마레스카 \"도나룸마에게 휴식 줘야 할 것 같다\"",
-    "source": "kicker",
-    "publishedAt": "2026-12-27T11:45:59.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "0bf1a5a79548",
-    "url": "https://www.thesun.co.uk/sport/41525722/jamie-redknapp-blasts-enzo-maresca-interview-gianluigi-donnarumma/",
-    "title": "‘I’m amazed he’s said that’ – Jamie Redknapp blasts Enzo Maresca interview and fumes star ‘deserves a bit more respect’",
-    "ko": "제이미 레드냅, 마레스카 인터뷰 맹비판…“선수 더 존중받아야”",
-    "source": "sun",
-    "publishedAt": "2026-12-27T12:43:10.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": "James Graham",
-    "transfer": null
-   },
-   {
-    "id": "7239a298666f",
-    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/enzo-maresca-admits-man-city-35108972",
-    "title": "Enzo Maresca admits Man City could drop Gianluigi Donnarumma vs Everton - 'Need to think about it'",
-    "ko": "마레스카, 에버턴전 도나룸마 결장 가능성 시사",
-    "source": "lecho",
-    "publishedAt": "2026-12-27T17:33:17.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Theo Squires",
-    "transfer": null
-   },
-   {
-    "id": "f4cb230c1dae",
-    "url": "https://www.record.pt/internacional/detalhe/donnarumma-pode-regressar-a-milao-mas-para-o-inter",
-    "title": "Donnarumma pode regressar a Milão... mas para o Inter",
-    "ko": "도나룸마, 밀라노 복귀 가능성…인터행 거론",
-    "source": "record",
-    "publishedAt": "2026-12-27T18:58:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": {
-     "player": "도나룸마",
-     "from": "맨체스터 시티",
-     "to": "인터 밀란"
-    }
-   },
-   {
-    "id": "9a9521ba89ef",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-    "title": "Inter weigh up Donnarumma move - Monday's gossip",
-    "ko": "인터, 돈나룸마 영입 검토",
-    "source": "bbc",
-    "publishedAt": "2026-12-27T20:48:13.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "돈나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": {
-     "player": "돈나룸마",
-     "from": "맨체스터 시티",
-     "to": "인터 밀란"
-    }
-   },
-   {
-    "id": "48279a4ebf62",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/man-city-fans-agree-enzo-35110504",
-    "title": "Man City fans agree with Enzo Maresca's assessment of Gianluigi Donnarumma after latest error",
-    "ko": "맨시티 팬들, 마레스카의 도나룸마 실수 평가에 동의",
-    "source": "men",
-    "publishedAt": "2026-12-28T10:40:31.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Ross Jackson",
-    "transfer": null
-   },
-   {
-    "id": "07542b9ed44f",
-    "url": "https://www.footballinsider247.com/manchester-city/enzo-maresca-is-saying-different-thing-privately-about-gianluigi-donnarumma-expert",
-    "title": "Enzo Maresca is saying different thing 'privately' about Gianluigi Donnarumma - Expert",
-    "ko": "마레스카, 도나룸마에 대해 사적으로 다른 말 한다는 주장",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-28T18:45:00.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "잔루이지 도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "a7cea57ac003",
-    "url": "https://as.com/futbol/internacional/destino-sorpresa-para-donnarumma-en-plena-tormenta-f202612-n/",
-    "title": "Destino sorpresa para Donnarumma en plena tormenta",
-    "ko": "돈나룸마, 예상 밖 행선지 부상…격랑 속 거취",
-    "source": "as",
-    "publishedAt": "2026-12-29T00:32:56.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "transfer",
-    "stage": "interest",
-    "players": [
-     "돈나룸마"
-    ],
-    "playerTags": [],
-    "author": "Sabrina Uccello",
-    "transfer": {
-     "player": "돈나룸마",
-     "from": "맨체스터 시티",
-     "to": null
-    }
-   },
-   {
-    "id": "a01f21f6024e",
-    "url": "https://www.kicker.de/luis-enriques-vorahnung-was-ist-nur-mit-donnarumma-los-1284563/artikel#omrss",
-    "title": "Luis Enriques Vorahnung: Was ist nur mit Donnarumma los?",
-    "ko": "루이스 엔리케의 예감, 도나룸마에게 무슨 일이?",
-    "source": "kicker",
-    "publishedAt": "2026-12-29T10:59:01.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "702e07c47c68",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/gianluigi-donnarumma-been-dropped-man-35116366",
-    "title": "Why Gianluigi Donnarumma has been dropped by Man City as Enzo Maresca explains decision",
-    "ko": "마레스카, 돈나룸마 제외 이유 설명",
-    "source": "men",
-    "publishedAt": "2026-12-29T19:06:52.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "돈나룸마"
-    ],
-    "playerTags": [],
-    "author": "Simon Bajkowski",
-    "transfer": null
-   },
-   {
-    "id": "4de6520a6c69",
-    "url": "https://www.thesun.co.uk/sport/41553299/donnarumma-benched-rulli-stuns-everton-save-enzo-maresca/",
-    "title": "‘Donnarumma is getting benched forever’ – Fans in awe of Man City No2 Rulli after incredible reflex save vs Everton",
-    "ko": "루리 선방 화제, 도나룸마는 벤치 신세 전망",
-    "source": "sun",
-    "publishedAt": "2026-12-29T21:54:15.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "도나룸마",
-     "룰리"
-    ],
-    "playerTags": [],
-    "author": "Dane Massey",
-    "transfer": null
-   },
-   {
-    "id": "f4e3c08e9d3b",
-    "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/enzo-maresca-gives-geronimo-rulli-35116632",
-    "title": "Enzo Maresca gives Geronimo Rulli Man City verdict and offers telling Gianluigi Donnarumma insight",
-    "ko": "마레스카, 룰리 맨시티 판단과 도나룸마 관련 입장 밝혀",
-    "source": "men",
-    "publishedAt": "2026-12-29T23:05:33.000Z",
-    "credited": null,
-    "clubs": [
-     "man-city"
-    ],
-    "category": "manager",
-    "stage": null,
-    "players": [
-     "룰리",
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": "Simon Bajkowski",
-    "transfer": null
-   }
-  ],
-  "recentSources": 2,
-  "sourceCount": 10,
-  "score": 0.96,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [
-   "marcus-rashford"
-  ],
-  "transfer": null,
-  "firstReport": {
-   "name": "Manchester Evening News",
-   "source": "men",
-   "at": "2026-12-26T22:56:18.000Z",
-   "viaQuote": false
-  },
-  "headline": "Premier League Forum: Should Man Utd let Rashford go? Does Donnarumma have to be dropped?"
- },
- {
-  "slug": "hull-city-leeds-2026-12-29",
-  "mode": "llm",
-  "titleKo": "리즈 대 헐 시티 경기 결과",
-  "createdAt": "2026-12-29T22:29:08.000Z",
-  "updatedAt": "2026-12-29T23:03:00.000Z",
-  "category": "match",
-  "stage": null,
-  "clubs": [],
-  "players": [
-   "도나룸마"
-  ],
-  "sig": [
-   "leeds",
-   "hull"
-  ],
-  "articles": [
-   {
-    "id": "8137d8303bac",
-    "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
-    "title": "Five star Leeds thrash Hull to move into top four",
-    "ko": "리즈, 허들 시티 5골 대승으로 상위 4위 진입",
-    "source": "bbc",
-    "publishedAt": "2026-12-29T22:29:08.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   },
-   {
-    "id": "fce6a37f321b",
-    "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss",
-    "title": "Donnarumma dropped & Leeds move into top four",
-    "ko": "도나룸마 제외, 리즈 상위 4위 진입",
-    "source": "bbc",
-    "publishedAt": "2026-12-29T23:03:00.000Z",
-    "credited": null,
-    "clubs": [],
-    "category": "match",
-    "stage": null,
-    "players": [
-     "도나룸마"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 1.74,
-  "topTier": 1,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "BBC Sport",
-   "source": "bbc",
-   "at": "2026-12-29T22:29:08.000Z",
-   "viaQuote": false
-  },
-  "headline": "Donnarumma dropped & Leeds move into top four"
  },
  {
   "slug": "man-utd-affairs-relegation-odds",
@@ -3356,7 +3770,7 @@
   ],
   "recentSources": 3,
   "sourceCount": 11,
-  "score": 1.69,
+  "score": 0.89,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -3443,7 +3857,7 @@
   ],
   "recentSources": 3,
   "sourceCount": 3,
-  "score": 3.65,
+  "score": 1.92,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -3559,7 +3973,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 2,
-  "score": 0.43,
+  "score": 0.55,
   "topTier": 2,
   "stageHistory": [
    {
@@ -3632,7 +4046,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.99,
+  "score": 0.52,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3685,7 +4099,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.99,
+  "score": 0.52,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3805,7 +4219,7 @@
   ],
   "recentSources": 4,
   "sourceCount": 4,
-  "score": 2.54,
+  "score": 1.34,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3853,7 +4267,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.98,
+  "score": 0.51,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -3902,7 +4316,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.25,
+  "score": 0.13,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -3963,7 +4377,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.77,
+  "score": 0.41,
   "topTier": 2,
   "stageHistory": [
    {
@@ -4029,7 +4443,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.23,
+  "score": 0.12,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -4077,7 +4491,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.74,
+  "score": 0.39,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4124,7 +4538,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.74,
+  "score": 0.39,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4194,7 +4608,7 @@
   ],
   "recentSources": 2,
   "sourceCount": 2,
-  "score": 1.41,
+  "score": 0.74,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4242,7 +4656,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.22,
+  "score": 0.11,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -4291,7 +4705,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.69,
+  "score": 0.36,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4304,62 +4718,6 @@
    "viaQuote": false
   },
   "headline": "Chelsea team news leak forces club to act as squad hit with immediate ban"
- },
- {
-  "slug": "liverpool-affairs-january-plan",
-  "mode": "llm",
-  "titleKo": "리버풀 1월 방침 번복 여부 주목",
-  "createdAt": "2026-12-29T19:21:34.000Z",
-  "updatedAt": "2026-12-29T19:21:34.000Z",
-  "category": "other",
-  "stage": null,
-  "clubs": [
-   "liverpool"
-  ],
-  "players": [
-   "은게산"
-  ],
-  "sig": [
-   "djylian",
-   "guessan"
-  ],
-  "articles": [
-   {
-    "id": "5be5da4c191b",
-    "url": "https://www.footballinsider247.com/liverpool/liverpool-january-u-turn-should-unleash-djylian-nguessan-into-first-team",
-    "title": "Liverpool January U-turn should unleash Djylian N'Guessan into first team",
-    "ko": "리버풀, 1월 방침 번복 가능성…은게산 1군 기회 전망",
-    "source": "fbinsider",
-    "publishedAt": "2026-12-29T19:21:34.000Z",
-    "credited": null,
-    "clubs": [
-     "liverpool"
-    ],
-    "category": "other",
-    "stage": null,
-    "players": [
-     "은게산"
-    ],
-    "playerTags": [],
-    "author": null,
-    "transfer": null
-   }
-  ],
-  "recentSources": 1,
-  "sourceCount": 1,
-  "score": 0.2,
-  "topTier": 4,
-  "stageHistory": [],
-  "stageChange": null,
-  "playerTags": [],
-  "transfer": null,
-  "firstReport": {
-   "name": "Football Insider",
-   "source": "fbinsider",
-   "at": "2026-12-29T19:21:34.000Z",
-   "viaQuote": false
-  },
-  "headline": "Liverpool January U-turn should unleash Djylian N'Guessan into first team"
  },
  {
   "slug": "fofana-chelsea-transfer",
@@ -4407,7 +4765,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.2,
+  "score": 0.11,
   "topTier": 4,
   "stageHistory": [
    {
@@ -4466,7 +4824,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 1,
+  "score": 0.53,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -4526,7 +4884,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.19,
+  "score": 0.1,
   "topTier": 4,
   "stageHistory": [
    {
@@ -4593,7 +4951,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.61,
+  "score": 0.32,
   "topTier": 2,
   "stageHistory": [
    {
@@ -4664,7 +5022,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.18,
+  "score": 0.09,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -4715,7 +5073,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.17,
+  "score": 0.09,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -4774,7 +5132,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.58,
+  "score": 0.3,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -4835,7 +5193,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.16,
+  "score": 0.08,
   "topTier": 4,
   "stageHistory": [
    {
@@ -4891,7 +5249,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 1,
-  "score": 0.53,
+  "score": 0.28,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5023,9 +5381,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 3,
+  "recentSources": 1,
   "sourceCount": 4,
-  "score": 0.55,
+  "score": 0.08,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -5594,7 +5952,7 @@
   ],
   "recentSources": 1,
   "sourceCount": 9,
-  "score": 0.71,
+  "score": 0.38,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -5652,9 +6010,9 @@
     }
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.14,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [
    {
@@ -5679,6 +6037,77 @@
    "viaQuote": false
   },
   "headline": "Newcastle must pull out all the stops to complete season-changing Younes Ebnoutalib transfer"
+ },
+ {
+  "slug": "willock-besiktas-transfer-20261229",
+  "mode": "llm",
+  "titleKo": "베식타스 윌록 영입 계획",
+  "createdAt": "2026-12-29T17:12:43.000Z",
+  "updatedAt": "2026-12-29T17:12:43.000Z",
+  "category": "transfer",
+  "stage": "interest",
+  "clubs": [
+   "besiktas"
+  ],
+  "players": [
+   "윌록"
+  ],
+  "sig": [
+   "willock"
+  ],
+  "articles": [
+   {
+    "id": "74572e22f48c",
+    "url": "https://www.fotomac.com.tr/besiktas/2026/12/30/joe-willock-plani",
+    "title": "Joe Willock planı",
+    "ko": "베식타스, 조 윌록 영입 계획 공개",
+    "source": "fotomac",
+    "publishedAt": "2026-12-29T17:12:43.000Z",
+    "credited": null,
+    "clubs": [
+     "besiktas"
+    ],
+    "category": "transfer",
+    "stage": "interest",
+    "players": [
+     "윌록"
+    ],
+    "playerTags": [],
+    "author": null,
+    "transfer": {
+     "player": "윌록",
+     "from": "뉴캐슬",
+     "to": "베식타스"
+    }
+   }
+  ],
+  "recentSources": 0,
+  "sourceCount": 1,
+  "score": 0,
+  "topTier": 2,
+  "stageHistory": [
+   {
+    "id": "74572e22f48c",
+    "at": "2026-12-29T17:12:43.000Z",
+    "source": "fotomac",
+    "from": null,
+    "to": "interest"
+   }
+  ],
+  "stageChange": null,
+  "playerTags": [],
+  "transfer": {
+   "player": "윌록",
+   "from": "뉴캐슬",
+   "to": "베식타스"
+  },
+  "firstReport": {
+   "name": "포토마치 (베식타스)",
+   "source": "fotomac",
+   "at": "2026-12-29T17:12:43.000Z",
+   "viaQuote": false
+  },
+  "headline": "Joe Willock planı"
  },
  {
   "slug": "lewis-skelly-everton-transfer",
@@ -5772,9 +6201,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.45,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -6188,9 +6617,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 9,
-  "score": 0.13,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -9858,9 +10287,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 17,
-  "score": 0.12,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [],
   "stageChange": null,
@@ -9985,9 +10414,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 2,
+  "recentSources": 0,
   "sourceCount": 2,
-  "score": 0.39,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -10065,9 +10494,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.35,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -10120,9 +10549,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.39,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [
    {
@@ -10362,9 +10791,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.36,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -10519,9 +10948,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 4,
-  "score": 0.32,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -10589,9 +11018,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.31,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -10638,9 +11067,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.09,
+  "score": 0,
   "topTier": 4,
   "stageHistory": [],
   "stageChange": null,
@@ -11044,9 +11473,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 8,
-  "score": 0.29,
+  "score": 0,
   "topTier": 1,
   "stageHistory": [
    {
@@ -11110,9 +11539,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.27,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -11460,9 +11889,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 7,
-  "score": 0.27,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -11509,9 +11938,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.25,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
@@ -11559,9 +11988,9 @@
     "transfer": null
    }
   ],
-  "recentSources": 1,
+  "recentSources": 0,
   "sourceCount": 1,
-  "score": 0.25,
+  "score": 0,
   "topTier": 2,
   "stageHistory": [],
   "stageChange": null,
