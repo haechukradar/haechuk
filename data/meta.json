@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-29T23:10:06.755Z",
+ "updatedAt": "2026-12-30T01:38:12.425Z",
  "hot": [
-  "tottenham-brighton-2026-12-30",
   "everton-man-city-2026-12-29",
-  "hull-city-leeds-2026-12-28",
+  "tottenham-brighton-2026-12-30",
   "blackburn-wrexham-2026-12-29",
-  "benfica-sporting-2026-12-29"
+  "benfica-sporting-2026-12-29",
+  "hull-city-leeds-2026-12-28"
  ],
  "days": [
   "2026-10-18",
@@ -83,8 +83,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 73,
-   "added": 7,
+   "items": 76,
+   "added": 6,
    "authorRate": 0
   },
   "guardian": {
@@ -94,14 +94,14 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 15,
+   "added": 5,
    "authorRate": 0
   },
   "espn": {
    "ok": true,
-   "items": 19,
-   "added": 14,
-   "authorRate": 79
+   "items": 0,
+   "added": 0,
+   "authorRate": 0
   },
   "athletic": {
    "ok": true,
@@ -118,7 +118,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 7,
+   "added": 4,
    "authorRate": 100
   },
   "gazzetta": {
@@ -130,25 +130,25 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 8,
-   "authorRate": 82
+   "added": 3,
+   "authorRate": 84
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "lecho": {
@@ -160,7 +160,7 @@
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 1,
+   "added": 0,
    "authorRate": 70
   },
   "waz": {
@@ -182,8 +182,10 @@
    "authorRate": 100
   },
   "record": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "items": 20,
+   "added": 20,
+   "authorRate": 0
   },
   "fotomac": {
    "ok": true,
@@ -194,12 +196,12 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
    "ok": true,
-   "items": 8,
+   "items": 7,
    "added": 0,
    "authorRate": 100
   },
@@ -212,32 +214,36 @@
   "sun": {
    "ok": true,
    "items": 14,
-   "added": 11,
+   "added": 0,
    "authorRate": 93
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 0,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 10,
-   "added": 8,
+   "items": 8,
+   "added": 0,
    "authorRate": 0
   }
  },
  "playerCandidates": [
   {
    "name": "도나룸마",
-   "count": 48
+   "count": 49
+  },
+  {
+   "name": "프레스티아니",
+   "count": 37
   },
   {
    "name": "마테타",
@@ -246,10 +252,6 @@
   {
    "name": "바르콜라",
    "count": 37
-  },
-  {
-   "name": "프레스티아니",
-   "count": 36
   },
   {
    "name": "이스테방",
@@ -357,8 +359,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 165,
-  "singleArticleRate": 58,
+  "recentIssues": 167,
+  "singleArticleRate": 56,
   "broad": [
    {
     "slug": "crystal-palace-arsenal-2026-12-26",
@@ -366,23 +368,27 @@
    },
    {
     "slug": "everton-man-city-2026-12-29",
-    "count": 26
+    "count": 27
    },
    {
     "slug": "chelsea-coventry-2026-12-26",
     "count": 25
    },
    {
-    "slug": "donnarumma-manager-future",
+    "slug": "tottenham-brighton-2026-12-30",
     "count": 24
    },
    {
-    "slug": "tottenham-brighton-2026-12-30",
-    "count": 23
+    "slug": "donnarumma-manager-future",
+    "count": 19
    },
    {
     "slug": "man-utd-nottingham-forest-2026-12-27",
     "count": 18
+   },
+   {
+    "slug": "benfica-sporting-2026-12-29",
+    "count": 17
    }
   ]
  },
@@ -393,7 +399,7 @@
    "variants": [
     {
      "ko": "도나룸마",
-     "count": 21
+     "count": 17
     },
     {
      "ko": "돈나룸마",
@@ -407,7 +413,7 @@
    "variants": [
     {
      "ko": "데이비드 모예스",
-     "count": 11
+     "count": 12
     },
     {
      "ko": "모예스",
@@ -425,7 +431,7 @@
    "variants": [
     {
      "ko": "도나룸마",
-     "count": 6
+     "count": 5
     },
     {
      "ko": "잔루이지 도나룸마",
@@ -447,7 +453,7 @@
    "variants": [
     {
      "ko": "마르코 실바",
-     "count": 5
+     "count": 8
     },
     {
      "ko": "마르쿠 실바",
@@ -1040,8 +1046,8 @@
    "llm": 483
   },
   "2026-12-30": {
-   "collected": 216,
-   "llm": 216
+   "collected": 255,
+   "llm": 255
   }
  },
  "llmErrors": []
