@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-30T14:50:04.395Z",
+ "updatedAt": "2026-12-30T16:33:32.117Z",
  "hot": [
   "diogenes-death-incident",
-  "everton-man-city-2026-12-29",
-  "aston-villa-liverpool-2026-12-29",
-  "man-utd-affairs-pochettino-january",
-  "chelsea-ipswich-2026-12-30"
+  "vitik-gladbach-transfer",
+  "club-brugge-manager-future",
+  "roberto-fernandez-everton-transfer",
+  "aston-villa-liverpool-2026-12-29"
  ],
  "days": [
   "2026-10-18",
@@ -78,13 +78,14 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 72,
-   "added": 4,
+   "items": 73,
+   "added": 1,
    "authorRate": 0
   },
   "guardian": {
@@ -94,7 +95,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 4,
+   "added": 2,
    "authorRate": 0
   },
   "espn": {
@@ -106,7 +107,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -118,7 +119,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 8,
+   "added": 5,
    "authorRate": 100
   },
   "gazzetta": {
@@ -130,7 +131,7 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 9,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
@@ -148,13 +149,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 1,
-   "authorRate": 100
+   "added": 2,
+   "authorRate": 96
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
@@ -184,7 +185,7 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 18,
+   "added": 12,
    "authorRate": 0
   },
   "fotomac": {
@@ -196,7 +197,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 6,
+   "added": 2,
    "authorRate": 100
   },
   "stoke": {
@@ -214,25 +215,25 @@
   "sun": {
    "ok": true,
    "items": 30,
-   "added": 11,
-   "authorRate": 97
+   "added": 5,
+   "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 11,
-   "added": 10,
+   "items": 13,
+   "added": 6,
    "authorRate": 0
   }
  },
@@ -342,33 +343,33 @@
    "count": 19
   },
   {
+   "name": "루이스 수아레스",
+   "count": 19
+  },
+  {
+   "name": "맥스 다우먼",
+   "count": 19
+  },
+  {
    "name": "가브리엘",
    "count": 19
   },
   {
    "name": "수아레스",
    "count": 19
-  },
-  {
-   "name": "리샬리송",
-   "count": 19
-  },
-  {
-   "name": "루이스 수아레스",
-   "count": 18
   }
  ],
  "issueHealth": {
-  "recentIssues": 169,
+  "recentIssues": 167,
   "singleArticleRate": 56,
   "broad": [
    {
-    "slug": "crystal-palace-arsenal-2026-12-26",
-    "count": 34
+    "slug": "everton-man-city-2026-12-29",
+    "count": 33
    },
    {
-    "slug": "everton-man-city-2026-12-29",
-    "count": 32
+    "slug": "crystal-palace-arsenal-2026-12-26",
+    "count": 33
    },
    {
     "slug": "benfica-sporting-2026-12-29",
@@ -381,10 +382,6 @@
    {
     "slug": "man-utd-nottingham-forest-2026-12-27",
     "count": 18
-   },
-   {
-    "slug": "chelsea-coventry-2026-12-26",
-    "count": 16
    }
   ]
  },
@@ -409,7 +406,7 @@
    "variants": [
     {
      "ko": "데이비드 모예스",
-     "count": 9
+     "count": 8
     },
     {
      "ko": "모예스",
@@ -462,6 +459,20 @@
    ]
   },
   {
+   "en": "Roberto Fernández",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "로베르투 페르난데스",
+     "count": 3
+    },
+    {
+     "ko": "로베르토 페르난데스",
+     "count": 3
+    }
+   ]
+  },
+  {
    "en": "Keith Wyness",
    "dictionary": null,
    "variants": [
@@ -498,16 +509,16 @@
    ]
   },
   {
-   "en": "Roberto Fernández",
+   "en": "Palhinha",
    "dictionary": null,
    "variants": [
     {
-     "ko": "로베르투 페르난데스",
-     "count": 3
+     "ko": "팔리냐",
+     "count": 4
     },
     {
-     "ko": "로베르토 페르난데스",
-     "count": 2
+     "ko": "팔린야",
+     "count": 1
     }
    ]
   },
@@ -530,6 +541,20 @@
    ]
   },
   {
+   "en": "Dowman",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "다우먼",
+     "count": 3
+    },
+    {
+     "ko": "도우먼",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Myles Lewis-Skelly",
    "dictionary": null,
    "variants": [
@@ -540,6 +565,20 @@
     {
      "ko": "마일스 루이스-스켈리",
      "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Alfred Schreuder",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "알프레드 슈로이더",
+     "count": 3
+    },
+    {
+     "ko": "슈레위더",
+     "count": 1
     }
    ]
   },
@@ -658,15 +697,19 @@
    ]
   },
   {
-   "en": "Alfred Schreuder",
+   "en": "Geronimo Rulli",
    "dictionary": null,
    "variants": [
     {
-     "ko": "알프레드 슈로이더",
-     "count": 2
+     "ko": "헤로니모 룰리",
+     "count": 1
     },
     {
-     "ko": "슈레위더",
+     "ko": "제로니모 룰리",
+     "count": 1
+    },
+    {
+     "ko": "룰리",
      "count": 1
     }
    ]
@@ -798,6 +841,20 @@
    ]
   },
   {
+   "en": "Jaissle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "제이슬레",
+     "count": 1
+    },
+    {
+     "ko": "야이슬레",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Gerard Deulofeu",
    "dictionary": null,
    "variants": [
@@ -816,11 +873,11 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "더글러스 프리드먼",
+     "ko": "프레디먼",
      "count": 1
     },
     {
-     "ko": "프레디먼",
+     "ko": "더글러스 프리드먼",
      "count": 1
     }
    ]
@@ -869,10 +926,6 @@
   }
  ],
  "daily": {
-  "2026-10-23": {
-   "collected": 582,
-   "llm": 0
-  },
   "2026-10-28": {
    "collected": 654,
    "llm": 1122
@@ -1108,6 +1161,10 @@
   "2026-12-30": {
    "collected": 535,
    "llm": 535
+  },
+  "2026-12-31": {
+   "collected": 46,
+   "llm": 46
   }
  },
  "llmErrors": []
