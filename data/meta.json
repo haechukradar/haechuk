@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-31T02:58:49.084Z",
+ "updatedAt": "2026-12-31T05:20:04.354Z",
  "hot": [
   "aston-villa-liverpool-2026-12-29",
-  "chelsea-ipswich-2026-12-30",
   "sunderland-man-utd-2026-12-29",
-  "fulham-arsenal-2026-12-30",
-  "crystal-palace-bournemouth-2026-12-29"
+  "chelsea-ipswich-2026-12-30",
+  "man-utd-affairs-january-transfer-plan",
+  "fulham-arsenal-2026-12-30"
  ],
  "days": [
   "2026-10-18",
@@ -107,7 +107,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 4,
    "authorRate": 0
   },
   "marca": {
@@ -119,7 +119,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "gazzetta": {
@@ -137,8 +137,8 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
-   "authorRate": 84
+   "added": 2,
+   "authorRate": 86
   },
   "fblondon": {
    "ok": true,
@@ -149,13 +149,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 5,
    "authorRate": 96
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "tz": {
@@ -173,7 +173,7 @@
   "augsburger": {
    "ok": true,
    "items": 42,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "rp": {
@@ -185,19 +185,19 @@
   "record": {
    "ok": true,
    "items": 20,
-   "added": 2,
+   "added": 6,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 8,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -227,7 +227,7 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
@@ -360,8 +360,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 158,
-  "singleArticleRate": 53,
+  "recentIssues": 162,
+  "singleArticleRate": 54,
   "broad": [
    {
     "slug": "everton-man-city-2026-12-29",
@@ -373,7 +373,7 @@
    },
    {
     "slug": "sunderland-man-utd-2026-12-29",
-    "count": 27
+    "count": 28
    },
    {
     "slug": "aston-villa-liverpool-2026-12-29",
@@ -400,7 +400,7 @@
     },
     {
      "ko": "모예스",
-     "count": 3
+     "count": 2
     },
     {
      "ko": "모이스",
@@ -451,10 +451,6 @@
     {
      "ko": "마르코 실바",
      "count": 8
-    },
-    {
-     "ko": "마르쿠 실바",
-     "count": 1
     },
     {
      "ko": "마르쿠 시우바",
@@ -635,6 +631,24 @@
    ]
   },
   {
+   "en": "Anis Hadj Moussa",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "하지 무사",
+     "count": 2
+    },
+    {
+     "ko": "아니스 하지 무사",
+     "count": 1
+    },
+    {
+     "ko": "안지스 하즈 무사",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Thiago Pitarch",
    "dictionary": null,
    "variants": [
@@ -758,6 +772,34 @@
     },
     {
      "ko": "룰리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Maxi Araújo",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마시 아라우호",
+     "count": 2
+    },
+    {
+     "ko": "마시 아라우주",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jorge Jesus",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "호르헤 제수스",
+     "count": 1
+    },
+    {
+     "ko": "조르제 제수스",
      "count": 1
     }
    ]
@@ -903,6 +945,20 @@
    ]
   },
   {
+   "en": "Geovany Quenda",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "케은다",
+     "count": 1
+    },
+    {
+     "ko": "케둥가",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Christos Tzolis",
    "dictionary": null,
    "variants": [
@@ -982,20 +1038,6 @@
     },
     {
      "ko": "도우먼",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Maxi Araújo",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마시 아라우호",
-     "count": 1
-    },
-    {
-     "ko": "마시 아라우주",
      "count": 1
     }
    ]
@@ -1239,8 +1281,8 @@
    "llm": 535
   },
   "2026-12-31": {
-   "collected": 284,
-   "llm": 284
+   "collected": 316,
+   "llm": 316
   }
  },
  "llmErrors": []
