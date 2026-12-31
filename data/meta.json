@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T22:29:54.417Z",
+ "updatedAt": "2026-12-31T02:10:01.510Z",
  "hot": [
   "aston-villa-liverpool-2026-12-29",
   "chelsea-ipswich-2026-12-30",
@@ -84,8 +84,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 61,
-   "added": 3,
+   "items": 70,
+   "added": 22,
    "authorRate": 0
   },
   "guardian": {
@@ -95,7 +95,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 14,
+   "added": 12,
    "authorRate": 0
   },
   "espn": {
@@ -107,7 +107,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "marca": {
@@ -119,7 +119,7 @@
   "as": {
    "ok": true,
    "items": 50,
-   "added": 16,
+   "added": 8,
    "authorRate": 100
   },
   "gazzetta": {
@@ -131,25 +131,25 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 27,
+   "added": 3,
    "authorRate": 84
   },
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 8,
+   "added": 2,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 96
   },
   "lecho": {
@@ -161,7 +161,7 @@
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 4,
+   "added": 0,
    "authorRate": 68
   },
   "waz": {
@@ -179,7 +179,7 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 1,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
@@ -191,13 +191,13 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 1,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 0,
    "authorRate": 100
   },
   "stoke": {
@@ -209,31 +209,31 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 22,
-   "added": 19,
-   "authorRate": 95
+   "items": 23,
+   "added": 8,
+   "authorRate": 91
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 2,
    "authorRate": 100
   },
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 5,
+   "added": 2,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 11,
-   "added": 11,
+   "items": 5,
+   "added": 4,
    "authorRate": 0
   }
  },
@@ -247,11 +247,11 @@
    "count": 40
   },
   {
-   "name": "마테타",
-   "count": 37
+   "name": "포파나",
+   "count": 38
   },
   {
-   "name": "포파나",
+   "name": "마테타",
    "count": 37
   },
   {
@@ -276,11 +276,11 @@
   },
   {
    "name": "누사",
-   "count": 29
+   "count": 30
   },
   {
    "name": "알리송",
-   "count": 27
+   "count": 28
   },
   {
    "name": "노이어",
@@ -360,8 +360,8 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 160,
-  "singleArticleRate": 54,
+  "recentIssues": 158,
+  "singleArticleRate": 53,
   "broad": [
    {
     "slug": "everton-man-city-2026-12-29",
@@ -369,15 +369,23 @@
    },
    {
     "slug": "benfica-sporting-2026-12-29",
-    "count": 30
+    "count": 32
+   },
+   {
+    "slug": "sunderland-man-utd-2026-12-29",
+    "count": 27
+   },
+   {
+    "slug": "aston-villa-liverpool-2026-12-29",
+    "count": 26
    },
    {
     "slug": "tottenham-brighton-2026-12-30",
     "count": 25
    },
    {
-    "slug": "sunderland-man-utd-2026-12-29",
-    "count": 23
+    "slug": "chelsea-ipswich-2026-12-30",
+    "count": 17
    }
   ]
  },
@@ -455,6 +463,24 @@
    ]
   },
   {
+   "en": "Myles Lewis-Skelly",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마일스 루이스 스켈리",
+     "count": 4
+    },
+    {
+     "ko": "마일스 루이스스켈리",
+     "count": 2
+    },
+    {
+     "ko": "마일스 루이스-스켈리",
+     "count": 2
+    }
+   ]
+  },
+  {
    "en": "Roberto Fernández",
    "dictionary": null,
    "variants": [
@@ -465,24 +491,6 @@
     {
      "ko": "로베르토 페르난데스",
      "count": 3
-    }
-   ]
-  },
-  {
-   "en": "Myles Lewis-Skelly",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마일스 루이스스켈리",
-     "count": 2
-    },
-    {
-     "ko": "마일스 루이스-스켈리",
-     "count": 2
-    },
-    {
-     "ko": "마일스 루이스 스켈리",
-     "count": 2
     }
    ]
   },
@@ -509,20 +517,6 @@
    ]
   },
   {
-   "en": "Arbeloa",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아르벨로아",
-     "count": 3
-    },
-    {
-     "ko": "아르베롤라",
-     "count": 2
-    }
-   ]
-  },
-  {
    "en": "Alvaro Arbeloa",
    "dictionary": null,
    "variants": [
@@ -541,20 +535,6 @@
    ]
   },
   {
-   "en": "Lamine",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "라민",
-     "count": 3
-    },
-    {
-     "ko": "라민 야말",
-     "count": 2
-    }
-   ]
-  },
-  {
    "en": "Palhinha",
    "dictionary": null,
    "variants": [
@@ -564,6 +544,28 @@
     },
     {
      "ko": "팔린야",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Matthias Jaissle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마티아스 야일레",
+     "count": 2
+    },
+    {
+     "ko": "야이슬레",
+     "count": 1
+    },
+    {
+     "ko": "하이슬",
+     "count": 1
+    },
+    {
+     "ko": "마티아스 야이슬레",
      "count": 1
     }
    ]
@@ -587,19 +589,61 @@
    ]
   },
   {
-   "en": "Matthias Jaissle",
+   "en": "Lewis-Skelly",
    "dictionary": null,
    "variants": [
     {
-     "ko": "마티아스 야일레",
+     "ko": "루이스 스켈리",
      "count": 2
     },
     {
-     "ko": "야이슬레",
+     "ko": "루이스-스켈리",
      "count": 1
     },
     {
-     "ko": "하이슬",
+     "ko": "레위스 스켈리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Arbeloa",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "아르벨로아",
+     "count": 2
+    },
+    {
+     "ko": "아르베롤라",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Lamine",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "라민",
+     "count": 2
+    },
+    {
+     "ko": "라민 야말",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Thiago Pitarch",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "티아고 피타르크",
+     "count": 3
+    },
+    {
+     "ko": "티아구 피타르크",
      "count": 1
     }
    ]
@@ -627,24 +671,6 @@
    ]
   },
   {
-   "en": "Lewis-Skelly",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "루이스-스켈리",
-     "count": 1
-    },
-    {
-     "ko": "루이스 스켈리",
-     "count": 1
-    },
-    {
-     "ko": "레위스 스켈리",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Amad",
    "dictionary": null,
    "variants": [
@@ -659,20 +685,6 @@
    ]
   },
   {
-   "en": "Thiago Pitarch",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "티아고 피타르크",
-     "count": 2
-    },
-    {
-     "ko": "티아구 피타르크",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Kieran McKenna",
    "dictionary": null,
    "variants": [
@@ -682,6 +694,20 @@
     },
     {
      "ko": "키런 맥케나",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jaissle",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "야이슬레",
+     "count": 2
+    },
+    {
+     "ko": "제이슬레",
      "count": 1
     }
    ]
@@ -793,6 +819,20 @@
    ]
   },
   {
+   "en": "Andy Madley",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "앤디 매들리",
+     "count": 1
+    },
+    {
+     "ko": "앤디 맷리",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Zack Nani",
    "dictionary": null,
    "variants": [
@@ -830,20 +870,6 @@
     },
     {
      "ko": "곤살루 하모스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Jaissle",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "제이슬레",
-     "count": 1
-    },
-    {
-     "ko": "야이슬레",
      "count": 1
     }
    ]
@@ -919,6 +945,20 @@
    ]
   },
   {
+   "en": "Maxi",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "맥시",
+     "count": 1
+    },
+    {
+     "ko": "막시",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Zalazar",
    "dictionary": null,
    "variants": [
@@ -951,11 +991,11 @@
    "dictionary": null,
    "variants": [
     {
-     "ko": "마시 아라우주",
+     "ko": "마시 아라우호",
      "count": 1
     },
     {
-     "ko": "마시 아라우호",
+     "ko": "마시 아라우주",
      "count": 1
     }
    ]
@@ -1199,8 +1239,8 @@
    "llm": 535
   },
   "2026-12-31": {
-   "collected": 194,
-   "llm": 194
+   "collected": 282,
+   "llm": 282
   }
  },
  "llmErrors": []
