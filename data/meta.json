@@ -1,11 +1,11 @@
 {
- "updatedAt": "2027-01-01T02:41:12.113Z",
+ "updatedAt": "2027-01-01T04:03:10.156Z",
  "hot": [
   "roberto-fernandez-espanyol-transfer",
-  "farke-leeds-contract",
   "endrick-injury-20261231",
   "jj-gabriel-real-madrid-transfer-20261231",
-  "everton-affairs-takeover-talks"
+  "everton-affairs-takeover-talks",
+  "diogenes-death-incident"
  ],
  "days": [
   "2026-10-18",
@@ -192,7 +192,7 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 6,
    "authorRate": 0
   },
   "hln": {
@@ -216,7 +216,7 @@
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 1,
+   "added": 0,
    "authorRate": 97
   },
   "star": {
@@ -361,7 +361,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 158,
+  "recentIssues": 160,
   "singleArticleRate": 49,
   "broad": [
    {
@@ -432,28 +432,6 @@
    ]
   },
   {
-   "en": "Gianluigi Donnarumma",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "돈나룸마",
-     "count": 3
-    },
-    {
-     "ko": "잔루이지 도나룸마",
-     "count": 3
-    },
-    {
-     "ko": "도나룸마",
-     "count": 2
-    },
-    {
-     "ko": "잔루이지 돈나룸마",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Stefan Borson",
    "dictionary": null,
    "variants": [
@@ -516,6 +494,28 @@
     {
      "ko": "로베르토 페르난데스",
      "count": 3
+    }
+   ]
+  },
+  {
+   "en": "Gianluigi Donnarumma",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "돈나룸마",
+     "count": 3
+    },
+    {
+     "ko": "잔루이지 도나룸마",
+     "count": 2
+    },
+    {
+     "ko": "도나룸마",
+     "count": 2
+    },
+    {
+     "ko": "잔루이지 돈나룸마",
+     "count": 1
     }
    ]
   },
@@ -1316,8 +1316,8 @@
    "llm": 572
   },
   "2027-01-01": {
-   "collected": 146,
-   "llm": 146
+   "collected": 152,
+   "llm": 152
   }
  },
  "llmErrors": []
