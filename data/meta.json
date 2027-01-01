@@ -1,11 +1,9 @@
 {
- "updatedAt": "2027-01-01T04:03:10.156Z",
+ "updatedAt": "2027-01-01T05:55:12.909Z",
  "hot": [
+  "man-utd-affairs-january-transfer-plan",
   "roberto-fernandez-espanyol-transfer",
-  "endrick-injury-20261231",
-  "jj-gabriel-real-madrid-transfer-20261231",
-  "everton-affairs-takeover-talks",
-  "diogenes-death-incident"
+  "endrick-injury-20261231"
  ],
  "days": [
   "2026-10-18",
@@ -108,7 +106,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 3,
    "authorRate": 0
   },
   "marca": {
@@ -138,7 +136,7 @@
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 3,
    "authorRate": 78
   },
   "fblondon": {
@@ -150,13 +148,13 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 4,
    "authorRate": 96
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "tz": {
@@ -192,7 +190,7 @@
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 6,
+   "added": 0,
    "authorRate": 0
   },
   "hln": {
@@ -228,7 +226,7 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 1,
    "authorRate": 100
   },
   "fbinsider": {
@@ -241,7 +239,7 @@
  "playerCandidates": [
   {
    "name": "도나룸마",
-   "count": 49
+   "count": 50
   },
   {
    "name": "프레스티아니",
@@ -361,7 +359,7 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 160,
+  "recentIssues": 159,
   "singleArticleRate": 49,
   "broad": [
    {
@@ -418,12 +416,12 @@
      "count": 5
     },
     {
-     "ko": "마일스 루이스스켈리",
+     "ko": "마일스 루이스-스켈리",
      "count": 2
     },
     {
-     "ko": "마일스 루이스-스켈리",
-     "count": 2
+     "ko": "마일스 루이스스켈리",
+     "count": 1
     },
     {
      "ko": "루이스-스켈리",
@@ -498,13 +496,23 @@
    ]
   },
   {
-   "en": "Gianluigi Donnarumma",
+   "en": "Paulo Fonseca",
    "dictionary": null,
    "variants": [
     {
-     "ko": "돈나룸마",
-     "count": 3
+     "ko": "파울루 폰세카",
+     "count": 6
     },
+    {
+     "ko": "포쇠카",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Gianluigi Donnarumma",
+   "dictionary": null,
+   "variants": [
     {
      "ko": "잔루이지 도나룸마",
      "count": 2
@@ -516,19 +524,9 @@
     {
      "ko": "잔루이지 돈나룸마",
      "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Paulo Fonseca",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "파울루 폰세카",
-     "count": 6
     },
     {
-     "ko": "포쇠카",
+     "ko": "돈나룸마",
      "count": 1
     }
    ]
@@ -561,24 +559,6 @@
     },
     {
      "ko": "레위스 스켈리",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Palhinha",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "팔리냐",
-     "count": 3
-    },
-    {
-     "ko": "팔린하",
-     "count": 1
-    },
-    {
-     "ko": "팔린야",
      "count": 1
     }
    ]
@@ -744,6 +724,24 @@
    ]
   },
   {
+   "en": "Palhinha",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "팔리냐",
+     "count": 2
+    },
+    {
+     "ko": "팔린하",
+     "count": 1
+    },
+    {
+     "ko": "팔린야",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Tyrone Mings",
    "dictionary": null,
    "variants": [
@@ -849,6 +847,20 @@
     },
     {
      "ko": "곤살루 하모스",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Mateta",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마테타",
+     "count": 1
+    },
+    {
+     "ko": "매티타",
      "count": 1
     }
    ]
@@ -1316,8 +1328,8 @@
    "llm": 572
   },
   "2027-01-01": {
-   "collected": 152,
-   "llm": 152
+   "collected": 166,
+   "llm": 166
   }
  },
  "llmErrors": []
