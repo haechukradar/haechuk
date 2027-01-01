@@ -1,9 +1,9 @@
 {
- "updatedAt": "2027-01-01T05:55:12.909Z",
+ "updatedAt": "2027-01-01T09:05:08.783Z",
  "hot": [
+  "tottenham-man-city-2026-12-31",
   "man-utd-affairs-january-transfer-plan",
-  "roberto-fernandez-espanyol-transfer",
-  "endrick-injury-20261231"
+  "goalkeeper-speedboat-death-incident"
  ],
  "days": [
   "2026-10-18",
@@ -83,8 +83,8 @@
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 85,
-   "added": 0,
+   "items": 79,
+   "added": 2,
    "authorRate": 0
   },
   "guardian": {
@@ -94,7 +94,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 2,
    "authorRate": 0
   },
   "espn": {
@@ -106,7 +106,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 3,
+   "added": 0,
    "authorRate": 0
   },
   "marca": {
@@ -118,7 +118,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 0,
+   "added": 6,
    "authorRate": 100
   },
   "gazzetta": {
@@ -130,7 +130,7 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "lequipe": {
@@ -142,14 +142,14 @@
   "fblondon": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 6,
    "authorRate": 100
   },
   "men": {
    "ok": true,
    "items": 25,
    "added": 4,
-   "authorRate": 96
+   "authorRate": 100
   },
   "lecho": {
    "ok": true,
@@ -160,7 +160,7 @@
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
+   "added": 1,
    "authorRate": 75
   },
   "waz": {
@@ -196,7 +196,7 @@
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 0,
+   "added": 4,
    "authorRate": 100
   },
   "stoke": {
@@ -208,13 +208,13 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 0,
+   "added": 3,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
    "items": 29,
-   "added": 0,
+   "added": 1,
    "authorRate": 97
   },
   "star": {
@@ -226,13 +226,13 @@
   "mirror": {
    "ok": true,
    "items": 25,
-   "added": 1,
+   "added": 7,
    "authorRate": 100
   },
   "fbinsider": {
    "ok": true,
-   "items": 0,
-   "added": 0,
+   "items": 7,
+   "added": 7,
    "authorRate": 0
   }
  },
@@ -294,6 +294,10 @@
    "count": 26
   },
   {
+   "name": "JJ 가브리엘",
+   "count": 25
+  },
+  {
    "name": "마누엘 노이어",
    "count": 24
   },
@@ -303,10 +307,6 @@
   },
   {
    "name": "웨슬리 포파나",
-   "count": 23
-  },
-  {
-   "name": "JJ 가브리엘",
    "count": 23
   },
   {
@@ -359,20 +359,20 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 159,
-  "singleArticleRate": 49,
+  "recentIssues": 164,
+  "singleArticleRate": 51,
   "broad": [
    {
     "slug": "everton-man-city-2026-12-29",
     "count": 36
    },
    {
-    "slug": "aston-villa-liverpool-2026-12-29",
+    "slug": "benfica-sporting-2026-12-29",
     "count": 33
    },
    {
-    "slug": "benfica-sporting-2026-12-29",
-    "count": 33
+    "slug": "aston-villa-liverpool-2026-12-29",
+    "count": 32
    },
    {
     "slug": "sunderland-man-utd-2026-12-29",
@@ -399,32 +399,10 @@
     },
     {
      "ko": "모예스",
-     "count": 3
-    },
-    {
-     "ko": "모이스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Myles Lewis-Skelly",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "마일스 루이스 스켈리",
-     "count": 5
-    },
-    {
-     "ko": "마일스 루이스-스켈리",
      "count": 2
     },
     {
-     "ko": "마일스 루이스스켈리",
-     "count": 1
-    },
-    {
-     "ko": "루이스-스켈리",
+     "ko": "모이스",
      "count": 1
     }
    ]
@@ -435,7 +413,7 @@
    "variants": [
     {
      "ko": "스테판 보르손",
-     "count": 6
+     "count": 7
     },
     {
      "ko": "스테판 보슨",
@@ -478,6 +456,10 @@
     {
      "ko": "매티아스 야일레",
      "count": 1
+    },
+    {
+     "ko": "야이슬",
+     "count": 1
     }
    ]
   },
@@ -492,6 +474,24 @@
     {
      "ko": "로베르토 페르난데스",
      "count": 3
+    }
+   ]
+  },
+  {
+   "en": "Myles Lewis-Skelly",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마일스 루이스 스켈리",
+     "count": 5
+    },
+    {
+     "ko": "마일스 루이스-스켈리",
+     "count": 2
+    },
+    {
+     "ko": "루이스-스켈리",
+     "count": 1
     }
    ]
   },
@@ -559,6 +559,20 @@
     },
     {
      "ko": "레위스 스켈리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Mourinho",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "무리뉴",
+     "count": 5
+    },
+    {
+     "ko": "모리뉴",
      "count": 1
     }
    ]
@@ -656,52 +670,6 @@
    ]
   },
   {
-   "en": "Kieran McKenna",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "키어런 매케나",
-     "count": 2
-    },
-    {
-     "ko": "키런 맥케나",
-     "count": 2
-    }
-   ]
-  },
-  {
-   "en": "Alvaro Arbeloa",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "아르벨로아",
-     "count": 2
-    },
-    {
-     "ko": "알바로 아르벨로아",
-     "count": 1
-    },
-    {
-     "ko": "아르베롤라",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Jaissle",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "야이슬레",
-     "count": 3
-    },
-    {
-     "ko": "제이슬레",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Dougie Freedman",
    "dictionary": null,
    "variants": [
@@ -774,6 +742,20 @@
    ]
   },
   {
+   "en": "Kieran McKenna",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "키어런 매케나",
+     "count": 2
+    },
+    {
+     "ko": "키런 맥케나",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Geronimo Rulli",
    "dictionary": null,
    "variants": [
@@ -787,6 +769,20 @@
     },
     {
      "ko": "룰리",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Lamine Camara",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "라미네 카마라",
+     "count": 2
+    },
+    {
+     "ko": "라민 카마라",
      "count": 1
     }
    ]
@@ -819,20 +815,6 @@
     },
     {
      "ko": "소를로트",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Diego Moreira",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "디에고 모레이라",
-     "count": 1
-    },
-    {
-     "ko": "디오구 모레이라",
      "count": 1
     }
    ]
@@ -950,15 +932,15 @@
    ]
   },
   {
-   "en": "Lamine Camara",
+   "en": "Alvaro Arbeloa",
    "dictionary": null,
    "variants": [
     {
-     "ko": "라민 카마라",
+     "ko": "아르벨로아",
      "count": 1
     },
     {
-     "ko": "라미네 카마라",
+     "ko": "아르베롤라",
      "count": 1
     }
    ]
@@ -1085,6 +1067,20 @@
     },
     {
      "ko": "칼버트르윈",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Pedro Porro",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "페드로 포로",
+     "count": 1
+    },
+    {
+     "ko": "페드루 포로",
      "count": 1
     }
    ]
@@ -1328,8 +1324,8 @@
    "llm": 572
   },
   "2027-01-01": {
-   "collected": 166,
-   "llm": 166
+   "collected": 216,
+   "llm": 216
   }
  },
  "llmErrors": []
