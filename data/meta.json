@@ -1,11 +1,11 @@
 {
- "updatedAt": "2027-01-02T13:20:21.306Z",
+ "updatedAt": "2027-01-02T15:51:54.387Z",
  "hot": [
   "ipswich-manager-appointment",
   "man-utd-brighton-2027-01-01",
-  "ipswich-benitez-appointment",
-  "barcelona-espanyol-2027-01-03",
-  "newcastle-chelsea-2027-01-01"
+  "rayo-atletico-2027-01-02",
+  "arsenal-ipswich-2026-12-30",
+  "levante-valencia-2027-01-02"
  ],
  "days": [
   "2026-10-18",
@@ -81,13 +81,14 @@
   "2026-12-30",
   "2026-12-31",
   "2027-01-01",
-  "2027-01-02"
+  "2027-01-02",
+  "2027-01-03"
  ],
  "feeds": {
   "bbc": {
    "ok": true,
-   "items": 67,
-   "added": 3,
+   "items": 65,
+   "added": 4,
    "authorRate": 0
   },
   "guardian": {
@@ -97,7 +98,7 @@
   "sky": {
    "ok": true,
    "items": 20,
-   "added": 6,
+   "added": 5,
    "authorRate": 0
   },
   "espn": {
@@ -109,7 +110,7 @@
   "athletic": {
    "ok": true,
    "items": 100,
-   "added": 0,
+   "added": 3,
    "authorRate": 0
   },
   "marca": {
@@ -121,7 +122,7 @@
   "as": {
    "ok": true,
    "items": 51,
-   "added": 18,
+   "added": 16,
    "authorRate": 100
   },
   "gazzetta": {
@@ -133,14 +134,14 @@
   "kicker": {
    "ok": true,
    "items": 20,
-   "added": 18,
+   "added": 17,
    "authorRate": 0
   },
   "lequipe": {
    "ok": true,
    "items": 50,
-   "added": 11,
-   "authorRate": 92
+   "added": 17,
+   "authorRate": 86
   },
   "fblondon": {
    "ok": true,
@@ -151,20 +152,20 @@
   "men": {
    "ok": true,
    "items": 25,
-   "added": 2,
+   "added": 4,
    "authorRate": 100
   },
   "lecho": {
    "ok": true,
    "items": 25,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "tz": {
    "ok": true,
    "items": 40,
-   "added": 0,
-   "authorRate": 83
+   "added": 1,
+   "authorRate": 85
   },
   "waz": {
    "ok": true,
@@ -181,25 +182,25 @@
   "rp": {
    "ok": true,
    "items": 20,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "record": {
    "ok": true,
    "items": 20,
-   "added": 19,
+   "added": 18,
    "authorRate": 0
   },
   "fotomac": {
    "ok": true,
    "items": 50,
-   "added": 0,
+   "added": 1,
    "authorRate": 0
   },
   "hln": {
    "ok": true,
    "items": 30,
-   "added": 4,
+   "added": 1,
    "authorRate": 100
   },
   "stoke": {
@@ -211,19 +212,19 @@
   "chronicle": {
    "ok": true,
    "items": 25,
-   "added": 6,
+   "added": 1,
    "authorRate": 100
   },
   "sun": {
    "ok": true,
-   "items": 27,
-   "added": 4,
-   "authorRate": 96
+   "items": 18,
+   "added": 9,
+   "authorRate": 100
   },
   "star": {
    "ok": true,
    "items": 25,
-   "added": 3,
+   "added": 0,
    "authorRate": 100
   },
   "mirror": {
@@ -234,8 +235,8 @@
   },
   "fbinsider": {
    "ok": true,
-   "items": 8,
-   "added": 6,
+   "items": 12,
+   "added": 7,
    "authorRate": 0
   }
  },
@@ -362,20 +363,28 @@
   }
  ],
  "issueHealth": {
-  "recentIssues": 169,
-  "singleArticleRate": 51,
+  "recentIssues": 187,
+  "singleArticleRate": 55,
   "broad": [
+   {
+    "slug": "man-utd-brighton-2027-01-01",
+    "count": 30
+   },
    {
     "slug": "aston-villa-liverpool-2026-12-29",
     "count": 25
    },
    {
-    "slug": "sunderland-man-utd-2026-12-29",
-    "count": 18
+    "slug": "ipswich-manager-appointment",
+    "count": 19
    },
    {
-    "slug": "man-utd-brighton-2027-01-01",
-    "count": 15
+    "slug": "sunderland-man-utd-2026-12-29",
+    "count": 17
+   },
+   {
+    "slug": "arsenal-ipswich-2026-12-30",
+    "count": 16
    },
    {
     "slug": "chelsea-ipswich-2026-12-30",
@@ -384,6 +393,38 @@
   ]
  },
  "nameReport": [
+  {
+   "en": "Mourinho",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "무리뉴",
+     "count": 10
+    },
+    {
+     "ko": "모리뉴",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Myles Lewis-Skelly",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "마일스 루이스 스켈리",
+     "count": 6
+    },
+    {
+     "ko": "마일스 루이스-스켈리",
+     "count": 3
+    },
+    {
+     "ko": "루이스-스켈리",
+     "count": 2
+    }
+   ]
+  },
   {
    "en": "Nuno Santos",
    "dictionary": null,
@@ -399,33 +440,19 @@
    ]
   },
   {
-   "en": "Myles Lewis-Skelly",
+   "en": "Lewis-Skelly",
    "dictionary": null,
    "variants": [
-    {
-     "ko": "마일스 루이스 스켈리",
-     "count": 6
-    },
-    {
-     "ko": "마일스 루이스-스켈리",
-     "count": 2
-    },
     {
      "ko": "루이스-스켈리",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Mourinho",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "무리뉴",
-     "count": 8
+     "count": 5
     },
     {
-     "ko": "모리뉴",
+     "ko": "루이스 스켈리",
+     "count": 3
+    },
+    {
+     "ko": "레위스 스켈리",
      "count": 1
     }
    ]
@@ -469,19 +496,19 @@
    ]
   },
   {
-   "en": "Lewis-Skelly",
+   "en": "Rafa Benitez",
    "dictionary": null,
    "variants": [
     {
-     "ko": "루이스-스켈리",
-     "count": 4
+     "ko": "라파 베니테즈",
+     "count": 5
     },
     {
-     "ko": "루이스 스켈리",
+     "ko": "베니테스",
      "count": 3
     },
     {
-     "ko": "레위스 스켈리",
+     "ko": "라파 베니테스",
      "count": 1
     }
    ]
@@ -505,20 +532,6 @@
    ]
   },
   {
-   "en": "Roberto Fernandez",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "로베르토 페르난데스",
-     "count": 5
-    },
-    {
-     "ko": "로베르투 페르난데스",
-     "count": 2
-    }
-   ]
-  },
-  {
    "en": "Stefan Borson",
    "dictionary": null,
    "variants": [
@@ -533,15 +546,29 @@
    ]
   },
   {
-   "en": "Paulo Fonseca",
+   "en": "Roberto Fernandez",
    "dictionary": null,
    "variants": [
     {
-     "ko": "파울루 폰세카",
+     "ko": "로베르토 페르난데스",
+     "count": 5
+    },
+    {
+     "ko": "로베르투 페르난데스",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "en": "Benitez",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "베니테스",
      "count": 6
     },
     {
-     "ko": "포쇠카",
+     "ko": "베니테즈",
      "count": 1
     }
    ]
@@ -573,15 +600,15 @@
      "count": 1
     },
     {
+     "ko": "칼버트 르윈",
+     "count": 1
+    },
+    {
      "ko": "캘버트-루윈",
      "count": 1
     },
     {
      "ko": "도미닉 칼버트-르윈",
-     "count": 1
-    },
-    {
-     "ko": "칼버트 르윈",
      "count": 1
     }
    ]
@@ -601,47 +628,15 @@
    ]
   },
   {
-   "en": "Benitez",
+   "en": "Paulo Fonseca",
    "dictionary": null,
    "variants": [
     {
-     "ko": "베니테스",
+     "ko": "파울루 폰세카",
      "count": 5
     },
     {
-     "ko": "베니테즈",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Rafa Benitez",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "라파 베니테즈",
-     "count": 5
-    },
-    {
-     "ko": "라파 베니테스",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Ivan Leko",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "이반 레코",
-     "count": 3
-    },
-    {
-     "ko": "레코",
-     "count": 1
-    },
-    {
-     "ko": "르코",
+     "ko": "포쇠카",
      "count": 1
     }
    ]
@@ -697,38 +692,6 @@
    ]
   },
   {
-   "en": "Alfred Schreuder",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "알프레드 슈로이더",
-     "count": 2
-    },
-    {
-     "ko": "슈레위더",
-     "count": 1
-    },
-    {
-     "ko": "알프레드 스후로이더",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Dowman",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "다우먼",
-     "count": 3
-    },
-    {
-     "ko": "도우먼",
-     "count": 1
-    }
-   ]
-  },
-  {
    "en": "Roberto",
    "dictionary": null,
    "variants": [
@@ -771,6 +734,24 @@
    ]
   },
   {
+   "en": "Bruno Genesio",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "브뤼노 제네시오",
+     "count": 1
+    },
+    {
+     "ko": "브루노 제네시오",
+     "count": 1
+    },
+    {
+     "ko": "즈네지오",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Sorloth",
    "dictionary": null,
    "variants": [
@@ -803,6 +784,24 @@
    ]
   },
   {
+   "en": "Palhinha",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "팔린하",
+     "count": 1
+    },
+    {
+     "ko": "팔린야",
+     "count": 1
+    },
+    {
+     "ko": "팔리냐",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Dougie Freedman",
    "dictionary": null,
    "variants": [
@@ -817,6 +816,20 @@
    ]
   },
   {
+   "en": "Ivan Leko",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "이반 레코",
+     "count": 2
+    },
+    {
+     "ko": "르코",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Senne Lammens",
    "dictionary": null,
    "variants": [
@@ -825,11 +838,11 @@
      "count": 1
     },
     {
-     "ko": "라멘스",
+     "ko": "람멘스",
      "count": 1
     },
     {
-     "ko": "람멘스",
+     "ko": "라멘스",
      "count": 1
     }
    ]
@@ -849,6 +862,38 @@
    ]
   },
   {
+   "en": "Maxim De Cuyper",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "막심 더 쾨이퍼",
+     "count": 1
+    },
+    {
+     "ko": "맥심 데 퀴페르",
+     "count": 1
+    },
+    {
+     "ko": "맥심 데 쿠이페르",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Rafael Benitez",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "라파엘 베니테즈",
+     "count": 2
+    },
+    {
+     "ko": "베니테스",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Merlin Rohl",
    "dictionary": null,
    "variants": [
@@ -863,43 +908,15 @@
    ]
   },
   {
-   "en": "Vítor Pinto",
+   "en": "Pellegrino",
    "dictionary": null,
    "variants": [
     {
-     "ko": "빅토르 피투",
-     "count": 1
+     "ko": "페그리노",
+     "count": 2
     },
     {
-     "ko": "비토르 핀투",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Aaron Ramsey",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "애런 램지",
-     "count": 1
-    },
-    {
-     "ko": "아론 램지",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Bruno Genesio",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "브뤼노 제네시오",
-     "count": 1
-    },
-    {
-     "ko": "브루노 제네시오",
+     "ko": "펠레그리노",
      "count": 1
     }
    ]
@@ -942,20 +959,6 @@
     },
     {
      "ko": "히친하",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Palhinha",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "팔린하",
-     "count": 1
-    },
-    {
-     "ko": "팔린야",
      "count": 1
     }
    ]
@@ -1045,6 +1048,20 @@
    ]
   },
   {
+   "en": "Vasco Sousa",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "바스코 소우자",
+     "count": 1
+    },
+    {
+     "ko": "비토리아 소우사",
+     "count": 1
+    }
+   ]
+  },
+  {
    "en": "Jadon Sancho",
    "dictionary": null,
    "variants": [
@@ -1073,57 +1090,15 @@
    ]
   },
   {
-   "en": "Maxim De Cuyper",
+   "en": "Alan Shearer",
    "dictionary": null,
    "variants": [
     {
-     "ko": "맥심 데 퀴페르",
+     "ko": "셰어러",
      "count": 1
     },
     {
-     "ko": "막심 더 쾨이퍼",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Jordan Pickford",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "픽퍼드",
-     "count": 1
-    },
-    {
-     "ko": "조던 픽포드",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Selke",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "젤케",
-     "count": 1
-    },
-    {
-     "ko": "셀케",
-     "count": 1
-    }
-   ]
-  },
-  {
-   "en": "Trent",
-   "dictionary": null,
-   "variants": [
-    {
-     "ko": "트렌트 알렉산더아놀드",
-     "count": 1
-    },
-    {
-     "ko": "트렌트",
+     "ko": "앨런 시어러",
      "count": 1
     }
    ]
@@ -1155,13 +1130,51 @@
      "count": 1
     }
    ]
+  },
+  {
+   "en": "Trent",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "트렌트",
+     "count": 1
+    },
+    {
+     "ko": "트렌트 알렉산더아놀드",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Franclim Carvalho",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "프란클림 카르발류",
+     "count": 1
+    },
+    {
+     "ko": "프랭클림 카르발류",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "en": "Jordan Pickford",
+   "dictionary": null,
+   "variants": [
+    {
+     "ko": "픽퍼드",
+     "count": 1
+    },
+    {
+     "ko": "조던 픽포드",
+     "count": 1
+    }
+   ]
   }
  ],
  "daily": {
-  "2026-11-04": {
-   "collected": 975,
-   "llm": 2479
-  },
   "2026-11-05": {
    "collected": 933,
    "llm": 933
@@ -1397,6 +1410,10 @@
   "2027-01-02": {
    "collected": 562,
    "llm": 562
+  },
+  "2027-01-03": {
+   "collected": 112,
+   "llm": 112
   }
  },
  "llmErrors": []
